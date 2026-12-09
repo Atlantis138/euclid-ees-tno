@@ -10,6 +10,7 @@ import os
 import time
 import urllib.error
 import urllib.parse
+import http.client
 import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -39,7 +40,7 @@ def get(url, data=None, timeout=300, retries=4, headers=None):
             req = urllib.request.Request(url, data=body, headers=headers or {})
             with urllib.request.urlopen(req, timeout=timeout) as r:
                 return r.read()
-        except (urllib.error.URLError, TimeoutError, ConnectionError, OSError) as e:
+        except (urllib.error.URLError, TimeoutError, ConnectionError, OSError, http.client.HTTPException) as e:
             last = e
             if isinstance(e, urllib.error.HTTPError) and e.code in (400, 403, 404, 416):
                 raise
