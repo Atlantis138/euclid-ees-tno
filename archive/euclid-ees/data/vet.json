@@ -1,0 +1,164 @@
+{
+ "note": "mover_sn: aperture S/N (r=2.5 px, pixel-rms based, indicative only) at the track position; static_sn: at the first-epoch sky position in that stack",
+ "tracks": [
+  {
+   "n": 0,
+   "tier": 1,
+   "rate": 0.2225,
+   "pa": 98.1,
+   "mags": [
+    26.0,
+    26.18,
+    26.33
+   ],
+   "ident": null,
+   "ra0": 11.185097124723065,
+   "dec0": 5.521559524333945,
+   "stacks": [
+    {
+     "obs": "66306",
+     "mover_sn": 11.7,
+     "static_sn": 11.7
+    },
+    {
+     "obs": "66309",
+     "mover_sn": 9.8,
+     "static_sn": -0.2
+    },
+    {
+     "obs": "66312",
+     "mover_sn": 9.3,
+     "static_sn": 1.2
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "tier": 1,
+   "rate": 0.2874,
+   "pa": 32.94,
+   "mags": [
+    25.78,
+    25.8,
+    25.98
+   ],
+   "ident": null,
+   "ra0": 11.060044454899506,
+   "dec0": 5.440728433142521,
+   "stacks": [
+    {
+     "obs": "66306",
+     "mover_sn": 13.9,
+     "static_sn": 13.9
+    },
+    {
+     "obs": "66309",
+     "mover_sn": 11.5,
+     "static_sn": -1.5
+    },
+    {
+     "obs": "66312",
+     "mover_sn": 11.7,
+     "static_sn": 4.2
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "tier": 1,
+   "rate": 0.2323,
+   "pa": 74.69,
+   "mags": [
+    26.1,
+    26.45,
+    26.06
+   ],
+   "ident": null,
+   "ra0": 11.115600235629126,
+   "dec0": 5.4831778935057836,
+   "stacks": [
+    {
+     "obs": "66306",
+     "mover_sn": 8.6,
+     "static_sn": 8.6
+    },
+    {
+     "obs": "66309",
+     "mover_sn": 7.2,
+     "static_sn": -1.2
+    },
+    {
+     "obs": "66312",
+     "mover_sn": 8.7,
+     "static_sn": 0.0
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "tier": 1,
+   "rate": 0.0956,
+   "pa": 64.8,
+   "mags": [
+    24.43,
+    24.48,
+    24.32
+   ],
+   "ident": {
+    "name": "2015 RR277",
+    "source": "known.json",
+    "sep_arcsec": 0.19
+   },
+   "ra0": 11.251643400300466,
+   "dec0": 5.657274922165143,
+   "stacks": [
+    {
+     "obs": "66306",
+     "mover_sn": 44.1,
+     "static_sn": 44.1
+    },
+    {
+     "obs": "66309",
+     "mover_sn": 46.3,
+     "static_sn": 6.1
+    },
+    {
+     "obs": "66312",
+     "mover_sn": 50.8,
+     "static_sn": 0.4
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "tier": 1,
+   "rate": 0.2183,
+   "pa": 81.92,
+   "mags": [
+    25.44,
+    25.63,
+    25.4
+   ],
+   "ident": null,
+   "ra0": 11.17751990094372,
+   "dec0": 5.656958722028241,
+   "stacks": [
+    {
+     "obs": "66306",
+     "mover_sn": 18.7,
+     "static_sn": 18.7
+    },
+    {
+     "obs": "66309",
+     "mover_sn": 16.8,
+     "static_sn": 0.2
+    },
+    {
+     "obs": "66312",
+     "mover_sn": 19.5,
+     "static_sn": 0.4
+    }
+   ]
+  }
+ ]
+}

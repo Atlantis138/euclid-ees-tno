@@ -1,0 +1,243 @@
+{
+ "note": "O-C = measured minus Horizons(500@-680) at stack epoch, arcsec (dRA*cosDec, dDec). mag: VIS AB, aperture 0.3\" corrected to 1.2\".",
+ "objects": [
+  {
+   "name": "2015 VS207",
+   "V": 23.82,
+   "rate": 0.375,
+   "unc3": 29.278,
+   "search_radius": 35.133599999999994,
+   "n_obs": 3,
+   "stacks": {
+    "66306": {
+     "found": false,
+     "jd": 2460307.7832545843,
+     "reason": "below detection threshold or lost in stack",
+     "forced_flux_uJy": [
+      -0.01523222477386007,
+      0.01646310229389846
+     ],
+     "n_candidates_in_radius": 38
+    },
+    "66309": {
+     "found": false,
+     "jd": 2460307.9390881136,
+     "reason": "below detection threshold or lost in stack",
+     "forced_flux_uJy": [
+      0.06951283779206872,
+      0.017240548025233615
+     ],
+     "n_candidates_in_radius": 45
+    },
+    "66312": {
+     "found": false,
+     "jd": 2460308.094921731,
+     "reason": "below detection threshold or lost in stack",
+     "forced_flux_uJy": [
+      -0.0036340910962969096,
+      0.017558011229395796
+     ],
+     "n_candidates_in_radius": 42
+    }
+   },
+   "static_rejected": [
+    {
+     "obs": "66312",
+     "matched_in": "66306"
+    },
+    {
+     "obs": "66309",
+     "matched_in": "66306"
+    }
+   ],
+   "offset_arcsec": null,
+   "n_found": 0
+  },
+  {
+   "name": "2015 RR277",
+   "V": 24.85,
+   "rate": 0.009,
+   "unc3": 1.522,
+   "search_radius": 1.8264,
+   "n_obs": 3,
+   "stacks": {
+    "66306": {
+     "found": true,
+     "jd": 2460307.7832545843,
+     "ra": 11.251643400300466,
+     "dec": 5.657274922165143,
+     "o_c_arcsec": [
+      0.147,
+      -0.122
+     ],
+     "mag": 24.432,
+     "magerr": 0.031,
+     "snr": 34.8,
+     "fr": 1.113,
+     "fr_median_same_mag": 1.658,
+     "a": 1.483,
+     "b": 1.357,
+     "flag": 0
+    },
+    "66309": {
+     "found": true,
+     "jd": 2460307.9390881136,
+     "ra": 11.251728395020892,
+     "dec": 5.657315572415279,
+     "o_c_arcsec": [
+      0.133,
+      -0.131
+     ],
+     "mag": 24.477,
+     "magerr": 0.028,
+     "snr": 38.6,
+     "fr": 1.152,
+     "fr_median_same_mag": 1.655,
+     "a": 1.534,
+     "b": 1.474,
+     "flag": 0
+    },
+    "66312": {
+     "found": true,
+     "jd": 2460308.094921731,
+     "ra": 11.251823867362836,
+     "dec": 5.657359463197764,
+     "o_c_arcsec": [
+      0.128,
+      -0.141
+     ],
+     "mag": 24.323,
+     "magerr": 0.028,
+     "snr": 38.4,
+     "fr": 1.122,
+     "fr_median_same_mag": 1.661,
+     "a": 1.852,
+     "b": 1.617,
+     "flag": 0
+    }
+   },
+   "offset_arcsec": [
+    0.1357593118280818,
+    -0.1312326271513342
+   ],
+   "n_found": 3
+  },
+  {
+   "name": "2013 SW112",
+   "V": 23.92,
+   "rate": 0.067,
+   "unc3": 10.606,
+   "search_radius": 12.7272,
+   "n_obs": 1,
+   "stacks": {
+    "66324": {
+     "status": "not processed"
+    }
+   },
+   "offset_arcsec": null,
+   "n_found": 0
+  },
+  {
+   "name": "2015 RM279",
+   "V": 25.07,
+   "rate": 0.02,
+   "unc3": 35.221,
+   "search_radius": 40.0,
+   "n_obs": 3,
+   "stacks": {
+    "66332": {
+     "status": "not processed"
+    },
+    "66335": {
+     "status": "not processed"
+    },
+    "66338": {
+     "status": "not processed"
+    }
+   },
+   "offset_arcsec": null,
+   "n_found": 0
+  },
+  {
+   "name": "2013 SE106",
+   "V": 23.73,
+   "rate": 0.015,
+   "unc3": 3.506,
+   "search_radius": 4.207199999999999,
+   "n_obs": 4,
+   "stacks": {
+    "66332": {
+     "status": "not processed"
+    },
+    "66335": {
+     "status": "not processed"
+    },
+    "66338": {
+     "status": "not processed"
+    },
+    "66341": {
+     "status": "not processed"
+    }
+   },
+   "offset_arcsec": null,
+   "n_found": 0
+  },
+  {
+   "name": "2015 RN280",
+   "V": 24.65,
+   "rate": 0.174,
+   "unc3": 24.174,
+   "search_radius": 29.008799999999997,
+   "n_obs": 3,
+   "stacks": {
+    "66335": {
+     "status": "not processed"
+    },
+    "66338": {
+     "status": "not processed"
+    },
+    "66341": {
+     "status": "not processed"
+    }
+   },
+   "offset_arcsec": null,
+   "n_found": 0
+  },
+  {
+   "name": "2003 QT91",
+   "V": 23.72,
+   "rate": 0.012,
+   "unc3": 1.657,
+   "search_radius": 1.9884,
+   "n_obs": 3,
+   "stacks": {
+    "66341": {
+     "status": "not processed"
+    },
+    "66347": {
+     "status": "not processed"
+    },
+    "66350": {
+     "status": "not processed"
+    }
+   },
+   "offset_arcsec": null,
+   "n_found": 0
+  },
+  {
+   "name": "2015 RL279",
+   "V": 25.58,
+   "rate": 0.049,
+   "unc3": 26.945,
+   "search_radius": 32.333999999999996,
+   "n_obs": 1,
+   "stacks": {
+    "66347": {
+     "status": "not processed"
+    }
+   },
+   "offset_arcsec": null,
+   "n_found": 0
+  }
+ ]
+}

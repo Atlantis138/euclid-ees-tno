@@ -1,0 +1,166 @@
+{
+ "note": "dt_mid_s > 0: the asteroid is further along its track than predicted for start + EXPTIME/2, i.e. the true exposure midpoint is later.",
+ "rows": [
+  {
+   "obs": "66306",
+   "exposure": "EUC_VIS_SWL-DET-066306-00-1-0000000",
+   "asteroid": "(51952) 2001 QG226",
+   "ext": "5-2.G.SCI",
+   "t_start_utc": "2023-12-29T06:15:57.913",
+   "exptime": 560.52,
+   "rate_arcsec_s": 0.00649,
+   "fit": {
+    "x": 1667.788,
+    "y": 1671.33,
+    "L_px": 36.48,
+    "L_pred_px": 36.37,
+    "sigma_px": 0.776,
+    "ex": 0.057,
+    "ey": 0.024
+   },
+   "d_along_arcsec": 0.061,
+   "d_cross_arcsec": 0.0043,
+   "dt_mid_s": 9.41,
+   "dt_err_s": 0.95,
+   "trail_duration_s": 562.4
+  },
+  {
+   "obs": "66306",
+   "exposure": "EUC_VIS_SWL-DET-066306-00-1-0000000",
+   "asteroid": "(15169) Wilfriedboland",
+   "ext": "3-4.G.SCI",
+   "t_start_utc": "2023-12-29T06:15:57.913",
+   "exptime": 560.52,
+   "rate_arcsec_s": 0.00799,
+   "fit": {
+    "x": 72.197,
+    "y": 1826.769,
+    "L_px": 45.0,
+    "L_pred_px": 44.93,
+    "sigma_px": 0.764,
+    "ex": 0.213,
+    "ey": 0.04
+   },
+   "d_along_arcsec": 0.0767,
+   "d_cross_arcsec": 0.002,
+   "dt_mid_s": 9.59,
+   "dt_err_s": 2.71,
+   "trail_duration_s": 562.9
+  },
+  {
+   "obs": "66306",
+   "exposure": "EUC_VIS_SWL-DET-066306-00-2-0000000",
+   "asteroid": "(51952) 2001 QG226",
+   "ext": "5-2.G.SCI",
+   "t_start_utc": "2023-12-29T06:30:40.914",
+   "exptime": 89.52,
+   "rate_arcsec_s": 0.00649,
+   "fit": {
+    "x": 1628.217,
+    "y": 1652.125,
+    "L_px": 6.02,
+    "L_pred_px": 5.81,
+    "sigma_px": 0.74,
+    "ex": 0.012,
+    "ey": 0.006
+   },
+   "d_along_arcsec": 0.0604,
+   "d_cross_arcsec": 0.0034,
+   "dt_mid_s": 9.31,
+   "dt_err_s": 0.21,
+   "trail_duration_s": 92.8
+  },
+  {
+   "obs": "66306",
+   "exposure": "EUC_VIS_SWL-DET-066306-01-1-0000000",
+   "asteroid": "(51952) 2001 QG226",
+   "ext": "6-2.F.SCI",
+   "t_start_utc": "2023-12-29T06:33:53.928",
+   "exptime": 560.52,
+   "rate_arcsec_s": 0.00649,
+   "fit": {
+    "x": 1015.593,
+    "y": 45.2,
+    "L_px": 36.36,
+    "L_pred_px": 36.37,
+    "sigma_px": 0.819,
+    "ex": 0.057,
+    "ey": 0.024
+   },
+   "d_along_arcsec": 0.0579,
+   "d_cross_arcsec": 0.0053,
+   "dt_mid_s": 8.92,
+   "dt_err_s": 0.95,
+   "trail_duration_s": 560.4
+  },
+  {
+   "obs": "66306",
+   "exposure": "EUC_VIS_SWL-DET-066306-01-1-0000000",
+   "asteroid": "(15169) Wilfriedboland",
+   "ext": "3-3.G.SCI",
+   "t_start_utc": "2023-12-29T06:33:53.928",
+   "exptime": 560.52,
+   "rate_arcsec_s": 0.008,
+   "fit": {
+    "x": 1564.926,
+    "y": 848.359,
+    "L_px": 45.02,
+    "L_pred_px": 44.92,
+    "sigma_px": 0.744,
+    "ex": 0.219,
+    "ey": 0.041
+   },
+   "d_along_arcsec": 0.0703,
+   "d_cross_arcsec": 0.0015,
+   "dt_mid_s": 8.79,
+   "dt_err_s": 2.79,
+   "trail_duration_s": 563.0
+  },
+  {
+   "obs": "66306",
+   "exposure": "EUC_VIS_SWL-DET-066306-03-1-0000000",
+   "asteroid": "(51952) 2001 QG226",
+   "ext": "6-2.G.SCI",
+   "t_start_utc": "2023-12-29T07:09:45.936",
+   "exptime": 560.52,
+   "rate_arcsec_s": 0.00649,
+   "fit": {
+    "x": 282.38,
+    "y": 133.61,
+    "L_px": 36.49,
+    "L_pred_px": 36.4,
+    "sigma_px": 0.788,
+    "ex": 0.684,
+    "ey": 0.286
+   },
+   "d_along_arcsec": 0.0648,
+   "d_cross_arcsec": 0.0042,
+   "dt_mid_s": 9.97,
+   "dt_err_s": 11.42,
+   "trail_duration_s": 562.0
+  },
+  {
+   "obs": "66306",
+   "exposure": "EUC_VIS_SWL-DET-066306-03-1-0000000",
+   "asteroid": "(15169) Wilfriedboland",
+   "ext": "4-3.F.SCI",
+   "t_start_utc": "2023-12-29T07:09:45.936",
+   "exptime": 560.52,
+   "rate_arcsec_s": 0.008,
+   "fit": {
+    "x": 776.971,
+    "y": 320.989,
+    "L_px": 45.01,
+    "L_pred_px": 44.92,
+    "sigma_px": 0.735,
+    "ex": 0.38,
+    "ey": 0.07
+   },
+   "d_along_arcsec": 0.0766,
+   "d_cross_arcsec": 0.0017,
+   "dt_mid_s": 9.57,
+   "dt_err_s": 4.83,
+   "trail_duration_s": 562.5
+  }
+ ]
+}
