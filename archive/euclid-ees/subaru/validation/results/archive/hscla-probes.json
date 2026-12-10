@@ -1,0 +1,3244 @@
+[
+  {
+    "site": "subaru",
+    "utc": "2017-09-17T10:59:58.000",
+    "ra_deg": "6.889509533893614",
+    "dec_deg": "3.374771538403991",
+    "formal_major_arcsec": "43.4476696336881",
+    "formal_minor_arcsec": "0.12182453051568858",
+    "operational_major_arcsec": "149.46245776027942",
+    "operational_minor_arcsec": "0.9566739342340472",
+    "angle_east_through_north_deg": "-156.37739685490885",
+    "max_alternate_offset_arcsec": "95.31622115588233",
+    "info_http": 200,
+    "tracts": [
+      {
+        "tract": 9959,
+        "rerun": "la2020",
+        "filter": "HSC-R",
+        "fullness": 1.0
+      }
+    ],
+    "warp_http": 200,
+    "warp_visits": [
+      {
+        "visit": 185186,
+        "utc": "2019-10-02T05:26:05.716",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185188,
+        "utc": "2019-10-02T05:27:36.664",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185224,
+        "utc": "2019-10-02T05:54:55.302",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185226,
+        "utc": "2019-10-02T05:56:28.864",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185262,
+        "utc": "2019-10-02T06:26:18.778",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185264,
+        "utc": "2019-10-02T06:27:49.985",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185300,
+        "utc": "2019-10-02T07:00:58.222",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185302,
+        "utc": "2019-10-02T07:02:28.588",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185338,
+        "utc": "2019-10-02T07:29:49.589",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185340,
+        "utc": "2019-10-02T07:31:20.679",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185422,
+        "utc": "2019-10-02T08:59:13.124",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185424,
+        "utc": "2019-10-02T09:00:43.623",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185426,
+        "utc": "2019-10-02T09:02:14.180",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185428,
+        "utc": "2019-10-02T09:03:44.909",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185430,
+        "utc": "2019-10-02T09:05:15.568",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185432,
+        "utc": "2019-10-02T09:06:46.426",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185434,
+        "utc": "2019-10-02T09:08:17.280",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185436,
+        "utc": "2019-10-02T09:09:48.264",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185438,
+        "utc": "2019-10-02T09:11:18.899",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185440,
+        "utc": "2019-10-02T09:12:49.707",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185442,
+        "utc": "2019-10-02T09:14:21.019",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185444,
+        "utc": "2019-10-02T09:15:52.449",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185446,
+        "utc": "2019-10-02T09:17:23.425",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185448,
+        "utc": "2019-10-02T09:18:54.726",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185450,
+        "utc": "2019-10-02T09:20:26.334",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185452,
+        "utc": "2019-10-02T09:21:57.006",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185454,
+        "utc": "2019-10-02T09:23:27.730",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185456,
+        "utc": "2019-10-02T09:24:59.063",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185648,
+        "utc": "2019-10-02T12:32:06.193",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 216394,
+        "utc": "2020-05-25T14:10:25.860",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 216418,
+        "utc": "2020-05-25T14:24:40.434",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 216442,
+        "utc": "2020-05-25T14:38:51.353",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 216466,
+        "utc": "2020-05-25T14:53:02.789",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 216912,
+        "utc": "2020-05-26T14:30:09.634",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 217336,
+        "utc": "2020-05-27T14:22:35.451",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 217384,
+        "utc": "2020-05-27T14:51:00.286",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 217842,
+        "utc": "2020-05-28T14:16:04.525",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 217890,
+        "utc": "2020-05-28T14:44:26.659",
+        "filter": "r2",
+        "exposure_s": 40.0
+      }
+    ]
+  },
+  {
+    "site": "subaru",
+    "utc": "2017-10-17T10:59:58.000",
+    "ra_deg": "6.349314980500942",
+    "dec_deg": "3.1433179151993307",
+    "formal_major_arcsec": "47.32561088249695",
+    "formal_minor_arcsec": "0.11893255766103601",
+    "operational_major_arcsec": "162.80237291729918",
+    "operational_minor_arcsec": "0.952357978407868",
+    "angle_east_through_north_deg": "-156.38839325481317",
+    "max_alternate_offset_arcsec": "102.15423128099212",
+    "info_http": 200,
+    "tracts": [
+      {
+        "tract": 9958,
+        "rerun": "la2020",
+        "filter": "HSC-R",
+        "fullness": 1.0
+      }
+    ],
+    "warp_http": 200,
+    "warp_visits": [
+      {
+        "visit": 185180,
+        "utc": "2019-10-02T05:21:33.433",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185188,
+        "utc": "2019-10-02T05:27:36.664",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185218,
+        "utc": "2019-10-02T05:50:22.309",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185224,
+        "utc": "2019-10-02T05:54:55.302",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185256,
+        "utc": "2019-10-02T06:21:46.155",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185262,
+        "utc": "2019-10-02T06:26:18.778",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185294,
+        "utc": "2019-10-02T06:56:25.764",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185300,
+        "utc": "2019-10-02T07:00:58.222",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185332,
+        "utc": "2019-10-02T07:25:17.776",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185338,
+        "utc": "2019-10-02T07:29:49.589",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185368,
+        "utc": "2019-10-02T08:18:21.297",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185370,
+        "utc": "2019-10-02T08:19:51.940",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185372,
+        "utc": "2019-10-02T08:21:22.609",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185374,
+        "utc": "2019-10-02T08:22:53.299",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185376,
+        "utc": "2019-10-02T08:24:24.015",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185378,
+        "utc": "2019-10-02T08:25:55.067",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185380,
+        "utc": "2019-10-02T08:27:25.735",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185382,
+        "utc": "2019-10-02T08:28:56.559",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185384,
+        "utc": "2019-10-02T08:30:27.231",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185422,
+        "utc": "2019-10-02T08:59:13.124",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185424,
+        "utc": "2019-10-02T09:00:43.623",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185426,
+        "utc": "2019-10-02T09:02:14.180",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185428,
+        "utc": "2019-10-02T09:03:44.909",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185430,
+        "utc": "2019-10-02T09:05:15.568",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185432,
+        "utc": "2019-10-02T09:06:46.426",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185434,
+        "utc": "2019-10-02T09:08:17.280",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185436,
+        "utc": "2019-10-02T09:09:48.264",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185438,
+        "utc": "2019-10-02T09:11:18.899",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185640,
+        "utc": "2019-10-02T12:26:01.670",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 216386,
+        "utc": "2020-05-25T14:05:40.872",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 216388,
+        "utc": "2020-05-25T14:06:52.427",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 216410,
+        "utc": "2020-05-25T14:19:55.872",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 216412,
+        "utc": "2020-05-25T14:21:07.682",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 216434,
+        "utc": "2020-05-25T14:34:07.727",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 216436,
+        "utc": "2020-05-25T14:35:18.478",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 216458,
+        "utc": "2020-05-25T14:48:18.455",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 216460,
+        "utc": "2020-05-25T14:49:29.759",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 216904,
+        "utc": "2020-05-26T14:25:26.061",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 217376,
+        "utc": "2020-05-27T14:46:16.713",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 217378,
+        "utc": "2020-05-27T14:47:27.979",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 217834,
+        "utc": "2020-05-28T14:11:20.322",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 217836,
+        "utc": "2020-05-28T14:12:31.346",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 217858,
+        "utc": "2020-05-28T14:25:34.046",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 217882,
+        "utc": "2020-05-28T14:39:42.757",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 217884,
+        "utc": "2020-05-28T14:40:53.446",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 217906,
+        "utc": "2020-05-28T14:53:57.990",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 217908,
+        "utc": "2020-05-28T14:55:08.793",
+        "filter": "r2",
+        "exposure_s": 40.0
+      }
+    ]
+  },
+  {
+    "site": "subaru",
+    "utc": "2017-11-16T10:59:58.000",
+    "ra_deg": "5.909796862646198",
+    "dec_deg": "2.952440445305469",
+    "formal_major_arcsec": "49.832797116629266",
+    "formal_minor_arcsec": "0.11639892039041484",
+    "operational_major_arcsec": "171.42697928147913",
+    "operational_minor_arcsec": "0.9486464035109632",
+    "angle_east_through_north_deg": "-156.37389850519332",
+    "max_alternate_offset_arcsec": "106.19890620491023",
+    "info_http": 200,
+    "tracts": [
+      {
+        "tract": 9716,
+        "rerun": "la2020",
+        "filter": "HSC-R",
+        "fullness": 1.0
+      },
+      {
+        "tract": 9958,
+        "rerun": "la2020",
+        "filter": "HSC-R",
+        "fullness": 1.0
+      }
+    ],
+    "warp_http": 200,
+    "warp_visits": [
+      {
+        "visit": 185180,
+        "utc": "2019-10-02T05:21:33.433",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185182,
+        "utc": "2019-10-02T05:23:04.105",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185216,
+        "utc": "2019-10-02T05:48:51.291",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185218,
+        "utc": "2019-10-02T05:50:22.309",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185254,
+        "utc": "2019-10-02T06:20:14.983",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185256,
+        "utc": "2019-10-02T06:21:46.155",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185292,
+        "utc": "2019-10-02T06:54:55.004",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185294,
+        "utc": "2019-10-02T06:56:25.764",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185330,
+        "utc": "2019-10-02T07:23:46.899",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185332,
+        "utc": "2019-10-02T07:25:17.776",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185350,
+        "utc": "2019-10-02T08:04:44.138",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185352,
+        "utc": "2019-10-02T08:06:14.998",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185354,
+        "utc": "2019-10-02T08:07:45.614",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185356,
+        "utc": "2019-10-02T08:09:16.045",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185358,
+        "utc": "2019-10-02T08:10:46.893",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185360,
+        "utc": "2019-10-02T08:12:17.621",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185362,
+        "utc": "2019-10-02T08:13:48.531",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185364,
+        "utc": "2019-10-02T08:15:19.563",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185366,
+        "utc": "2019-10-02T08:16:50.385",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185368,
+        "utc": "2019-10-02T08:18:21.297",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185370,
+        "utc": "2019-10-02T08:19:51.940",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185372,
+        "utc": "2019-10-02T08:21:22.609",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185374,
+        "utc": "2019-10-02T08:22:53.299",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185376,
+        "utc": "2019-10-02T08:24:24.015",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185378,
+        "utc": "2019-10-02T08:25:55.067",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185380,
+        "utc": "2019-10-02T08:27:25.735",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185382,
+        "utc": "2019-10-02T08:28:56.559",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185384,
+        "utc": "2019-10-02T08:30:27.231",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185640,
+        "utc": "2019-10-02T12:26:01.670",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 216388,
+        "utc": "2020-05-25T14:06:52.427",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 216412,
+        "utc": "2020-05-25T14:21:07.682",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 216436,
+        "utc": "2020-05-25T14:35:18.478",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 216460,
+        "utc": "2020-05-25T14:49:29.759",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 217378,
+        "utc": "2020-05-27T14:47:27.979",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 217836,
+        "utc": "2020-05-28T14:12:31.346",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 217884,
+        "utc": "2020-05-28T14:40:53.446",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 217908,
+        "utc": "2020-05-28T14:55:08.793",
+        "filter": "r2",
+        "exposure_s": 40.0
+      }
+    ]
+  },
+  {
+    "site": "subaru",
+    "utc": "2018-09-17T10:59:58.000",
+    "ra_deg": "8.081781951986184",
+    "dec_deg": "3.89401083404428",
+    "formal_major_arcsec": "23.040555184349113",
+    "formal_minor_arcsec": "0.10239835421517329",
+    "operational_major_arcsec": "79.26417538302822",
+    "operational_minor_arcsec": "0.9293440164834025",
+    "angle_east_through_north_deg": "-156.44512228226634",
+    "max_alternate_offset_arcsec": "51.04810257191011",
+    "info_http": 200,
+    "tracts": [
+      {
+        "tract": 9959,
+        "rerun": "la2020",
+        "filter": "HSC-R",
+        "fullness": 1.0
+      }
+    ],
+    "warp_http": 200,
+    "warp_visits": [
+      {
+        "visit": 185194,
+        "utc": "2019-10-02T05:32:09.639",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185234,
+        "utc": "2019-10-02T06:02:38.095",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185236,
+        "utc": "2019-10-02T06:04:09.019",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185272,
+        "utc": "2019-10-02T06:39:44.319",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185310,
+        "utc": "2019-10-02T07:08:32.342",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185312,
+        "utc": "2019-10-02T07:10:03.245",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185512,
+        "utc": "2019-10-02T10:07:23.240",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185514,
+        "utc": "2019-10-02T10:08:54.141",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185516,
+        "utc": "2019-10-02T10:10:25.043",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185518,
+        "utc": "2019-10-02T10:11:55.605",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185520,
+        "utc": "2019-10-02T10:13:26.578",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185522,
+        "utc": "2019-10-02T10:14:57.134",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185524,
+        "utc": "2019-10-02T10:16:27.924",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185526,
+        "utc": "2019-10-02T10:17:58.858",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185528,
+        "utc": "2019-10-02T10:19:29.859",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185530,
+        "utc": "2019-10-02T10:21:00.406",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185532,
+        "utc": "2019-10-02T10:22:31.727",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185534,
+        "utc": "2019-10-02T10:24:02.481",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185536,
+        "utc": "2019-10-02T10:25:33.826",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185538,
+        "utc": "2019-10-02T10:27:04.684",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185540,
+        "utc": "2019-10-02T10:28:35.546",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185542,
+        "utc": "2019-10-02T10:30:06.148",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185544,
+        "utc": "2019-10-02T10:31:36.932",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185546,
+        "utc": "2019-10-02T10:33:07.445",
+        "filter": "r2",
+        "exposure_s": 60.0
+      }
+    ]
+  },
+  {
+    "site": "subaru",
+    "utc": "2018-10-17T10:59:58.000",
+    "ra_deg": "7.540720234946213",
+    "dec_deg": "3.6631403692626123",
+    "formal_major_arcsec": "25.89050651704016",
+    "formal_minor_arcsec": "0.09959355257190734",
+    "operational_major_arcsec": "89.06749442291517",
+    "operational_minor_arcsec": "0.9257299863609947",
+    "angle_east_through_north_deg": "-156.4658701380971",
+    "max_alternate_offset_arcsec": "55.617565626991365",
+    "info_http": 200,
+    "tracts": [
+      {
+        "tract": 9959,
+        "rerun": "la2020",
+        "filter": "HSC-R",
+        "fullness": 1.0
+      }
+    ],
+    "warp_http": 200,
+    "warp_visits": [
+      {
+        "visit": 185186,
+        "utc": "2019-10-02T05:26:05.716",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185226,
+        "utc": "2019-10-02T05:56:28.864",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185234,
+        "utc": "2019-10-02T06:02:38.095",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185264,
+        "utc": "2019-10-02T06:27:49.985",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185272,
+        "utc": "2019-10-02T06:39:44.319",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185302,
+        "utc": "2019-10-02T07:02:28.588",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185310,
+        "utc": "2019-10-02T07:08:32.342",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185340,
+        "utc": "2019-10-02T07:31:20.679",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185440,
+        "utc": "2019-10-02T09:12:49.707",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185442,
+        "utc": "2019-10-02T09:14:21.019",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185444,
+        "utc": "2019-10-02T09:15:52.449",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185446,
+        "utc": "2019-10-02T09:17:23.425",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185448,
+        "utc": "2019-10-02T09:18:54.726",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185450,
+        "utc": "2019-10-02T09:20:26.334",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185452,
+        "utc": "2019-10-02T09:21:57.006",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185454,
+        "utc": "2019-10-02T09:23:27.730",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185456,
+        "utc": "2019-10-02T09:24:59.063",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185512,
+        "utc": "2019-10-02T10:07:23.240",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185514,
+        "utc": "2019-10-02T10:08:54.141",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185516,
+        "utc": "2019-10-02T10:10:25.043",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185518,
+        "utc": "2019-10-02T10:11:55.605",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185520,
+        "utc": "2019-10-02T10:13:26.578",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185522,
+        "utc": "2019-10-02T10:14:57.134",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185524,
+        "utc": "2019-10-02T10:16:27.924",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185526,
+        "utc": "2019-10-02T10:17:58.858",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185528,
+        "utc": "2019-10-02T10:19:29.859",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185648,
+        "utc": "2019-10-02T12:32:06.193",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 216394,
+        "utc": "2020-05-25T14:10:25.860",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 216418,
+        "utc": "2020-05-25T14:24:40.434",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 216442,
+        "utc": "2020-05-25T14:38:51.353",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 216466,
+        "utc": "2020-05-25T14:53:02.789",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 216912,
+        "utc": "2020-05-26T14:30:09.634",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 217336,
+        "utc": "2020-05-27T14:22:35.451",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 217384,
+        "utc": "2020-05-27T14:51:00.286",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 217842,
+        "utc": "2020-05-28T14:16:04.525",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 217890,
+        "utc": "2020-05-28T14:44:26.659",
+        "filter": "r2",
+        "exposure_s": 40.0
+      }
+    ]
+  },
+  {
+    "site": "subaru",
+    "utc": "2018-11-16T10:59:58.000",
+    "ra_deg": "7.091688382025167",
+    "dec_deg": "3.468864472633341",
+    "formal_major_arcsec": "27.831420531670975",
+    "formal_minor_arcsec": "0.09726150495220223",
+    "operational_major_arcsec": "95.74394909193217",
+    "operational_minor_arcsec": "0.9227911428754095",
+    "angle_east_through_north_deg": "-156.4488274573135",
+    "max_alternate_offset_arcsec": "58.30822005823031",
+    "info_http": 200,
+    "tracts": [
+      {
+        "tract": 9959,
+        "rerun": "la2020",
+        "filter": "HSC-R",
+        "fullness": 1.0
+      }
+    ],
+    "warp_http": 200,
+    "warp_visits": [
+      {
+        "visit": 185186,
+        "utc": "2019-10-02T05:26:05.716",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185188,
+        "utc": "2019-10-02T05:27:36.664",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185224,
+        "utc": "2019-10-02T05:54:55.302",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185226,
+        "utc": "2019-10-02T05:56:28.864",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185262,
+        "utc": "2019-10-02T06:26:18.778",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185264,
+        "utc": "2019-10-02T06:27:49.985",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185300,
+        "utc": "2019-10-02T07:00:58.222",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185302,
+        "utc": "2019-10-02T07:02:28.588",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185310,
+        "utc": "2019-10-02T07:08:32.342",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185338,
+        "utc": "2019-10-02T07:29:49.589",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185340,
+        "utc": "2019-10-02T07:31:20.679",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185422,
+        "utc": "2019-10-02T08:59:13.124",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185424,
+        "utc": "2019-10-02T09:00:43.623",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185426,
+        "utc": "2019-10-02T09:02:14.180",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185428,
+        "utc": "2019-10-02T09:03:44.909",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185430,
+        "utc": "2019-10-02T09:05:15.568",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185432,
+        "utc": "2019-10-02T09:06:46.426",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185434,
+        "utc": "2019-10-02T09:08:17.280",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185436,
+        "utc": "2019-10-02T09:09:48.264",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185438,
+        "utc": "2019-10-02T09:11:18.899",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185440,
+        "utc": "2019-10-02T09:12:49.707",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185442,
+        "utc": "2019-10-02T09:14:21.019",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185444,
+        "utc": "2019-10-02T09:15:52.449",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185446,
+        "utc": "2019-10-02T09:17:23.425",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185448,
+        "utc": "2019-10-02T09:18:54.726",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185450,
+        "utc": "2019-10-02T09:20:26.334",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185452,
+        "utc": "2019-10-02T09:21:57.006",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185454,
+        "utc": "2019-10-02T09:23:27.730",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185456,
+        "utc": "2019-10-02T09:24:59.063",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185518,
+        "utc": "2019-10-02T10:11:55.605",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185520,
+        "utc": "2019-10-02T10:13:26.578",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185522,
+        "utc": "2019-10-02T10:14:57.134",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185524,
+        "utc": "2019-10-02T10:16:27.924",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185648,
+        "utc": "2019-10-02T12:32:06.193",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 216394,
+        "utc": "2020-05-25T14:10:25.860",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 216396,
+        "utc": "2020-05-25T14:11:36.867",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 216418,
+        "utc": "2020-05-25T14:24:40.434",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 216420,
+        "utc": "2020-05-25T14:25:51.733",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 216442,
+        "utc": "2020-05-25T14:38:51.353",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 216444,
+        "utc": "2020-05-25T14:40:01.937",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 216466,
+        "utc": "2020-05-25T14:53:02.789",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 216468,
+        "utc": "2020-05-25T14:54:13.721",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 216912,
+        "utc": "2020-05-26T14:30:09.634",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 217336,
+        "utc": "2020-05-27T14:22:35.451",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 217338,
+        "utc": "2020-05-27T14:23:46.153",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 217384,
+        "utc": "2020-05-27T14:51:00.286",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 217386,
+        "utc": "2020-05-27T14:52:11.228",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 217842,
+        "utc": "2020-05-28T14:16:04.525",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 217890,
+        "utc": "2020-05-28T14:44:26.659",
+        "filter": "r2",
+        "exposure_s": 40.0
+      },
+      {
+        "visit": 217892,
+        "utc": "2020-05-28T14:45:37.739",
+        "filter": "r2",
+        "exposure_s": 40.0
+      }
+    ]
+  },
+  {
+    "site": "subaru",
+    "utc": "2019-09-17T10:59:58.000",
+    "ra_deg": "9.275831776524429",
+    "dec_deg": "4.411643417695161",
+    "formal_major_arcsec": "8.362174048721677",
+    "formal_minor_arcsec": "0.08306104373003176",
+    "operational_major_arcsec": "28.778731364866275",
+    "operational_minor_arcsec": "0.9062238285500311",
+    "angle_east_through_north_deg": "-156.50880990550328",
+    "max_alternate_offset_arcsec": "19.280881190354126",
+    "info_http": 200,
+    "tracts": [
+      {
+        "tract": 9960,
+        "rerun": "la2020",
+        "filter": "HSC-R",
+        "fullness": 1.0
+      },
+      {
+        "tract": 10202,
+        "rerun": "la2020",
+        "filter": "HSC-R",
+        "fullness": 1.0
+      }
+    ],
+    "warp_http": 200,
+    "warp_visits": [
+      {
+        "visit": 185204,
+        "utc": "2019-10-02T05:39:44.447",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185210,
+        "utc": "2019-10-02T05:44:16.334",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185244,
+        "utc": "2019-10-02T06:10:15.308",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185246,
+        "utc": "2019-10-02T06:11:46.589",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185252,
+        "utc": "2019-10-02T06:16:23.134",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185282,
+        "utc": "2019-10-02T06:47:17.853",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185284,
+        "utc": "2019-10-02T06:48:48.667",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185290,
+        "utc": "2019-10-02T06:53:21.112",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185320,
+        "utc": "2019-10-02T07:16:08.358",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185322,
+        "utc": "2019-10-02T07:17:39.015",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185328,
+        "utc": "2019-10-02T07:22:11.527",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185602,
+        "utc": "2019-10-02T11:15:42.416",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185604,
+        "utc": "2019-10-02T11:17:14.709",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185606,
+        "utc": "2019-10-02T11:18:45.751",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185608,
+        "utc": "2019-10-02T11:20:16.414",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185610,
+        "utc": "2019-10-02T11:21:47.443",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185612,
+        "utc": "2019-10-02T11:23:18.238",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185614,
+        "utc": "2019-10-02T11:24:48.942",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185616,
+        "utc": "2019-10-02T11:26:20.006",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185618,
+        "utc": "2019-10-02T11:27:50.695",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185620,
+        "utc": "2019-10-02T11:29:21.973",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185622,
+        "utc": "2019-10-02T11:30:53.025",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185630,
+        "utc": "2019-10-02T11:36:55.868",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185632,
+        "utc": "2019-10-02T11:38:26.506",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185634,
+        "utc": "2019-10-02T11:39:57.289",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185636,
+        "utc": "2019-10-02T11:41:27.679",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185666,
+        "utc": "2019-10-02T12:45:55.087",
+        "filter": "r2",
+        "exposure_s": 60.0
+      }
+    ]
+  },
+  {
+    "site": "subaru",
+    "utc": "2019-10-17T10:59:58.000",
+    "ra_deg": "8.734321897071432",
+    "dec_deg": "4.181690800377418",
+    "formal_major_arcsec": "10.113581285510927",
+    "formal_minor_arcsec": "0.08028412049946758",
+    "operational_major_arcsec": "34.80134727029373",
+    "operational_minor_arcsec": "0.903257406388538",
+    "angle_east_through_north_deg": "-156.55730212210182",
+    "max_alternate_offset_arcsec": "21.53685387948678",
+    "info_http": 200,
+    "tracts": [
+      {
+        "tract": 9960,
+        "rerun": "la2020",
+        "filter": "HSC-R",
+        "fullness": 1.0
+      }
+    ],
+    "warp_http": 200,
+    "warp_visits": [
+      {
+        "visit": 185204,
+        "utc": "2019-10-02T05:39:44.447",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185244,
+        "utc": "2019-10-02T06:10:15.308",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185282,
+        "utc": "2019-10-02T06:47:17.853",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185320,
+        "utc": "2019-10-02T07:16:08.358",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185602,
+        "utc": "2019-10-02T11:15:42.416",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185604,
+        "utc": "2019-10-02T11:17:14.709",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185606,
+        "utc": "2019-10-02T11:18:45.751",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185608,
+        "utc": "2019-10-02T11:20:16.414",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185610,
+        "utc": "2019-10-02T11:21:47.443",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185612,
+        "utc": "2019-10-02T11:23:18.238",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185614,
+        "utc": "2019-10-02T11:24:48.942",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185616,
+        "utc": "2019-10-02T11:26:20.006",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185618,
+        "utc": "2019-10-02T11:27:50.695",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185666,
+        "utc": "2019-10-02T12:45:55.087",
+        "filter": "r2",
+        "exposure_s": 60.0
+      }
+    ]
+  },
+  {
+    "site": "subaru",
+    "utc": "2019-11-16T10:59:58.000",
+    "ra_deg": "8.276065989481461",
+    "dec_deg": "3.984301145559342",
+    "formal_major_arcsec": "11.437726168688052",
+    "formal_minor_arcsec": "0.07816408822548908",
+    "operational_major_arcsec": "39.355175619245955",
+    "operational_minor_arcsec": "0.9010543017539847",
+    "angle_east_through_north_deg": "-156.5396613604913",
+    "max_alternate_offset_arcsec": "22.666934020038518",
+    "info_http": 200,
+    "tracts": [
+      {
+        "tract": 9960,
+        "rerun": "la2020",
+        "filter": "HSC-R",
+        "fullness": 1.0
+      },
+      {
+        "tract": 9959,
+        "rerun": "la2020",
+        "filter": "HSC-R",
+        "fullness": 1.0
+      }
+    ],
+    "warp_http": 200,
+    "warp_visits": [
+      {
+        "visit": 185194,
+        "utc": "2019-10-02T05:32:09.639",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185204,
+        "utc": "2019-10-02T05:39:44.447",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185234,
+        "utc": "2019-10-02T06:02:38.095",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185236,
+        "utc": "2019-10-02T06:04:09.019",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185244,
+        "utc": "2019-10-02T06:10:15.308",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185272,
+        "utc": "2019-10-02T06:39:44.319",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185282,
+        "utc": "2019-10-02T06:47:17.853",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185310,
+        "utc": "2019-10-02T07:08:32.342",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185312,
+        "utc": "2019-10-02T07:10:03.245",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185320,
+        "utc": "2019-10-02T07:16:08.358",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185512,
+        "utc": "2019-10-02T10:07:23.240",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185514,
+        "utc": "2019-10-02T10:08:54.141",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185516,
+        "utc": "2019-10-02T10:10:25.043",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185518,
+        "utc": "2019-10-02T10:11:55.605",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185520,
+        "utc": "2019-10-02T10:13:26.578",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185522,
+        "utc": "2019-10-02T10:14:57.134",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185524,
+        "utc": "2019-10-02T10:16:27.924",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185526,
+        "utc": "2019-10-02T10:17:58.858",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185528,
+        "utc": "2019-10-02T10:19:29.859",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185530,
+        "utc": "2019-10-02T10:21:00.406",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185532,
+        "utc": "2019-10-02T10:22:31.727",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185534,
+        "utc": "2019-10-02T10:24:02.481",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185538,
+        "utc": "2019-10-02T10:27:04.684",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185540,
+        "utc": "2019-10-02T10:28:35.546",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185542,
+        "utc": "2019-10-02T10:30:06.148",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185544,
+        "utc": "2019-10-02T10:31:36.932",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185546,
+        "utc": "2019-10-02T10:33:07.445",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185602,
+        "utc": "2019-10-02T11:15:42.416",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185604,
+        "utc": "2019-10-02T11:17:14.709",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185606,
+        "utc": "2019-10-02T11:18:45.751",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185608,
+        "utc": "2019-10-02T11:20:16.414",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185610,
+        "utc": "2019-10-02T11:21:47.443",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185612,
+        "utc": "2019-10-02T11:23:18.238",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185614,
+        "utc": "2019-10-02T11:24:48.942",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185616,
+        "utc": "2019-10-02T11:26:20.006",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185618,
+        "utc": "2019-10-02T11:27:50.695",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185666,
+        "utc": "2019-10-02T12:45:55.087",
+        "filter": "r2",
+        "exposure_s": 60.0
+      }
+    ]
+  },
+  {
+    "site": "subaru",
+    "utc": "2021-09-16T11:00:00.000",
+    "ra_deg": "11.670366589645036",
+    "dec_deg": "5.441473828444488",
+    "formal_major_arcsec": "4.734745390484884",
+    "formal_minor_arcsec": "0.043673634313630985",
+    "operational_major_arcsec": "16.310212834832598",
+    "operational_minor_arcsec": "0.8730241960701461",
+    "angle_east_through_north_deg": "-156.866904355944",
+    "max_alternate_offset_arcsec": "6.489384376308011",
+    "info_http": 200,
+    "tracts": []
+  },
+  {
+    "site": "subaru",
+    "utc": "2021-10-16T11:00:00.000",
+    "ra_deg": "11.129070080299",
+    "dec_deg": "5.214244935997791",
+    "formal_major_arcsec": "4.473615842993416",
+    "formal_minor_arcsec": "0.042455099519374366",
+    "operational_major_arcsec": "15.413249547279863",
+    "operational_minor_arcsec": "0.8723126162330375",
+    "angle_east_through_north_deg": "-156.80501190808224",
+    "max_alternate_offset_arcsec": "8.909759926726597",
+    "info_http": 200,
+    "tracts": [
+      {
+        "tract": 10203,
+        "rerun": "la2020",
+        "filter": "HSC-R",
+        "fullness": 1.0
+      },
+      {
+        "tract": 10204,
+        "rerun": "la2020",
+        "filter": "HSC-R",
+        "fullness": 1.0
+      }
+    ],
+    "warp_http": 200,
+    "warp_visits": [
+      {
+        "visit": 83932,
+        "utc": "2016-08-26T08:45:10.188",
+        "filter": "r2",
+        "exposure_s": 300.0
+      },
+      {
+        "visit": 83940,
+        "utc": "2016-08-26T09:07:51.483",
+        "filter": "r2",
+        "exposure_s": 300.0
+      },
+      {
+        "visit": 83954,
+        "utc": "2016-08-26T09:43:38.618",
+        "filter": "r2",
+        "exposure_s": 300.0
+      },
+      {
+        "visit": 83966,
+        "utc": "2016-08-26T10:17:59.850",
+        "filter": "r2",
+        "exposure_s": 300.0
+      },
+      {
+        "visit": 83978,
+        "utc": "2016-08-26T10:52:32.053",
+        "filter": "r2",
+        "exposure_s": 300.0
+      },
+      {
+        "visit": 83990,
+        "utc": "2016-08-26T11:27:29.270",
+        "filter": "r2",
+        "exposure_s": 300.0
+      },
+      {
+        "visit": 84002,
+        "utc": "2016-08-26T12:02:48.726",
+        "filter": "r2",
+        "exposure_s": 300.0
+      },
+      {
+        "visit": 84014,
+        "utc": "2016-08-26T12:38:58.067",
+        "filter": "r2",
+        "exposure_s": 300.0
+      },
+      {
+        "visit": 84026,
+        "utc": "2016-08-26T13:15:25.139",
+        "filter": "r2",
+        "exposure_s": 300.0
+      },
+      {
+        "visit": 84038,
+        "utc": "2016-08-26T13:51:07.541",
+        "filter": "r2",
+        "exposure_s": 300.0
+      },
+      {
+        "visit": 84050,
+        "utc": "2016-08-26T14:25:57.664",
+        "filter": "r2",
+        "exposure_s": 300.0
+      },
+      {
+        "visit": 84064,
+        "utc": "2016-08-26T15:02:03.234",
+        "filter": "r2",
+        "exposure_s": 300.0
+      },
+      {
+        "visit": 84160,
+        "utc": "2016-08-27T08:39:49.269",
+        "filter": "r2",
+        "exposure_s": 300.0
+      },
+      {
+        "visit": 84168,
+        "utc": "2016-08-27T09:02:31.250",
+        "filter": "r2",
+        "exposure_s": 300.0
+      },
+      {
+        "visit": 84182,
+        "utc": "2016-08-27T09:37:50.430",
+        "filter": "r2",
+        "exposure_s": 300.0
+      },
+      {
+        "visit": 84194,
+        "utc": "2016-08-27T10:12:10.276",
+        "filter": "r2",
+        "exposure_s": 300.0
+      },
+      {
+        "visit": 84206,
+        "utc": "2016-08-27T10:46:41.822",
+        "filter": "r2",
+        "exposure_s": 300.0
+      },
+      {
+        "visit": 84218,
+        "utc": "2016-08-27T11:21:45.001",
+        "filter": "r2",
+        "exposure_s": 300.0
+      },
+      {
+        "visit": 84254,
+        "utc": "2016-08-27T13:09:13.730",
+        "filter": "r2",
+        "exposure_s": 300.0
+      },
+      {
+        "visit": 84266,
+        "utc": "2016-08-27T13:44:52.708",
+        "filter": "r2",
+        "exposure_s": 300.0
+      },
+      {
+        "visit": 84278,
+        "utc": "2016-08-27T14:19:44.576",
+        "filter": "r2",
+        "exposure_s": 300.0
+      },
+      {
+        "visit": 84292,
+        "utc": "2016-08-27T14:55:34.993",
+        "filter": "r2",
+        "exposure_s": 300.0
+      },
+      {
+        "visit": 229756,
+        "utc": "2020-10-14T10:25:41.400",
+        "filter": "r2",
+        "exposure_s": 30.0
+      },
+      {
+        "visit": 229758,
+        "utc": "2020-10-14T10:27:42.444",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 229760,
+        "utc": "2020-10-14T10:30:43.233",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 229770,
+        "utc": "2020-10-14T10:45:50.928",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 229772,
+        "utc": "2020-10-14T10:48:51.534",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 229782,
+        "utc": "2020-10-14T11:03:55.694",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 229784,
+        "utc": "2020-10-14T11:06:56.600",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 229794,
+        "utc": "2020-10-14T11:22:01.151",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 229796,
+        "utc": "2020-10-14T11:25:01.991",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 229806,
+        "utc": "2020-10-14T11:40:16.394",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 229808,
+        "utc": "2020-10-14T11:43:17.141",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 229818,
+        "utc": "2020-10-14T11:58:21.317",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 229820,
+        "utc": "2020-10-14T12:01:22.037",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 229830,
+        "utc": "2020-10-14T12:16:26.367",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 229832,
+        "utc": "2020-10-14T12:19:27.259",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 229842,
+        "utc": "2020-10-14T12:34:31.967",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 229844,
+        "utc": "2020-10-14T12:37:32.697",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 229854,
+        "utc": "2020-10-14T12:52:37.661",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 229856,
+        "utc": "2020-10-14T12:55:38.178",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 229866,
+        "utc": "2020-10-14T13:10:42.388",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 229868,
+        "utc": "2020-10-14T13:13:42.926",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 229878,
+        "utc": "2020-10-14T13:28:46.877",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 229880,
+        "utc": "2020-10-14T13:31:47.635",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 229890,
+        "utc": "2020-10-14T13:46:51.284",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 229892,
+        "utc": "2020-10-14T13:49:52.197",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230166,
+        "utc": "2020-10-15T10:29:26.368",
+        "filter": "r2",
+        "exposure_s": 30.0
+      },
+      {
+        "visit": 230168,
+        "utc": "2020-10-15T10:31:26.953",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230170,
+        "utc": "2020-10-15T10:34:28.140",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230180,
+        "utc": "2020-10-15T10:49:31.756",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230182,
+        "utc": "2020-10-15T10:52:32.744",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230192,
+        "utc": "2020-10-15T11:07:37.224",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230194,
+        "utc": "2020-10-15T11:10:38.066",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230204,
+        "utc": "2020-10-15T11:25:42.122",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230206,
+        "utc": "2020-10-15T11:28:43.210",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230216,
+        "utc": "2020-10-15T11:43:47.269",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230218,
+        "utc": "2020-10-15T11:46:48.260",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230228,
+        "utc": "2020-10-15T12:01:52.812",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230230,
+        "utc": "2020-10-15T12:04:53.748",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230240,
+        "utc": "2020-10-15T12:19:58.042",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230242,
+        "utc": "2020-10-15T12:22:59.655",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230252,
+        "utc": "2020-10-15T12:38:04.254",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230254,
+        "utc": "2020-10-15T12:41:05.894",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230264,
+        "utc": "2020-10-15T12:56:21.801",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230266,
+        "utc": "2020-10-15T12:59:22.913",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230276,
+        "utc": "2020-10-15T13:14:27.229",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230278,
+        "utc": "2020-10-15T13:17:28.196",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230288,
+        "utc": "2020-10-15T13:32:32.198",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230290,
+        "utc": "2020-10-15T13:35:33.147",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230300,
+        "utc": "2020-10-15T13:50:37.267",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230302,
+        "utc": "2020-10-15T13:53:38.281",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230486,
+        "utc": "2020-10-16T12:41:41.267",
+        "filter": "r2",
+        "exposure_s": 30.0
+      },
+      {
+        "visit": 230488,
+        "utc": "2020-10-16T12:43:42.037",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230490,
+        "utc": "2020-10-16T12:46:43.232",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230500,
+        "utc": "2020-10-16T13:01:46.842",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230502,
+        "utc": "2020-10-16T13:04:47.723",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230512,
+        "utc": "2020-10-16T13:19:50.925",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230514,
+        "utc": "2020-10-16T13:22:51.767",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230524,
+        "utc": "2020-10-16T13:37:55.905",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230526,
+        "utc": "2020-10-16T13:40:56.769",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230796,
+        "utc": "2020-10-17T10:15:08.318",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230806,
+        "utc": "2020-10-17T10:30:14.718",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230808,
+        "utc": "2020-10-17T10:33:15.582",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230818,
+        "utc": "2020-10-17T10:48:20.096",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230820,
+        "utc": "2020-10-17T10:51:20.935",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230830,
+        "utc": "2020-10-17T11:06:24.052",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230832,
+        "utc": "2020-10-17T11:09:24.730",
+        "filter": "r2",
+        "exposure_s": 150.0
+      }
+    ]
+  },
+  {
+    "site": "subaru",
+    "utc": "2021-11-15T11:00:00.000",
+    "ra_deg": "10.65337429526811",
+    "dec_deg": "5.01152384700633",
+    "formal_major_arcsec": "4.910898850898543",
+    "formal_minor_arcsec": "0.04080052722731986",
+    "operational_major_arcsec": "16.915367969545517",
+    "operational_minor_arcsec": "0.8713777556315412",
+    "angle_east_through_north_deg": "-156.79196344642236",
+    "max_alternate_offset_arcsec": "11.458225505668432",
+    "info_http": 200,
+    "tracts": [
+      {
+        "tract": 10203,
+        "rerun": "la2020",
+        "filter": "HSC-R",
+        "fullness": 1.0
+      }
+    ],
+    "warp_http": 200,
+    "warp_visits": [
+      {
+        "visit": 83932,
+        "utc": "2016-08-26T08:45:10.188",
+        "filter": "r2",
+        "exposure_s": 300.0
+      },
+      {
+        "visit": 83940,
+        "utc": "2016-08-26T09:07:51.483",
+        "filter": "r2",
+        "exposure_s": 300.0
+      },
+      {
+        "visit": 83954,
+        "utc": "2016-08-26T09:43:38.618",
+        "filter": "r2",
+        "exposure_s": 300.0
+      },
+      {
+        "visit": 83966,
+        "utc": "2016-08-26T10:17:59.850",
+        "filter": "r2",
+        "exposure_s": 300.0
+      },
+      {
+        "visit": 83978,
+        "utc": "2016-08-26T10:52:32.053",
+        "filter": "r2",
+        "exposure_s": 300.0
+      },
+      {
+        "visit": 83990,
+        "utc": "2016-08-26T11:27:29.270",
+        "filter": "r2",
+        "exposure_s": 300.0
+      },
+      {
+        "visit": 84002,
+        "utc": "2016-08-26T12:02:48.726",
+        "filter": "r2",
+        "exposure_s": 300.0
+      },
+      {
+        "visit": 84014,
+        "utc": "2016-08-26T12:38:58.067",
+        "filter": "r2",
+        "exposure_s": 300.0
+      },
+      {
+        "visit": 84026,
+        "utc": "2016-08-26T13:15:25.139",
+        "filter": "r2",
+        "exposure_s": 300.0
+      },
+      {
+        "visit": 84038,
+        "utc": "2016-08-26T13:51:07.541",
+        "filter": "r2",
+        "exposure_s": 300.0
+      },
+      {
+        "visit": 84050,
+        "utc": "2016-08-26T14:25:57.664",
+        "filter": "r2",
+        "exposure_s": 300.0
+      },
+      {
+        "visit": 84064,
+        "utc": "2016-08-26T15:02:03.234",
+        "filter": "r2",
+        "exposure_s": 300.0
+      },
+      {
+        "visit": 84160,
+        "utc": "2016-08-27T08:39:49.269",
+        "filter": "r2",
+        "exposure_s": 300.0
+      },
+      {
+        "visit": 84168,
+        "utc": "2016-08-27T09:02:31.250",
+        "filter": "r2",
+        "exposure_s": 300.0
+      },
+      {
+        "visit": 84182,
+        "utc": "2016-08-27T09:37:50.430",
+        "filter": "r2",
+        "exposure_s": 300.0
+      },
+      {
+        "visit": 84194,
+        "utc": "2016-08-27T10:12:10.276",
+        "filter": "r2",
+        "exposure_s": 300.0
+      },
+      {
+        "visit": 84206,
+        "utc": "2016-08-27T10:46:41.822",
+        "filter": "r2",
+        "exposure_s": 300.0
+      },
+      {
+        "visit": 84218,
+        "utc": "2016-08-27T11:21:45.001",
+        "filter": "r2",
+        "exposure_s": 300.0
+      },
+      {
+        "visit": 84254,
+        "utc": "2016-08-27T13:09:13.730",
+        "filter": "r2",
+        "exposure_s": 300.0
+      },
+      {
+        "visit": 84266,
+        "utc": "2016-08-27T13:44:52.708",
+        "filter": "r2",
+        "exposure_s": 300.0
+      },
+      {
+        "visit": 84278,
+        "utc": "2016-08-27T14:19:44.576",
+        "filter": "r2",
+        "exposure_s": 300.0
+      },
+      {
+        "visit": 84292,
+        "utc": "2016-08-27T14:55:34.993",
+        "filter": "r2",
+        "exposure_s": 300.0
+      },
+      {
+        "visit": 185210,
+        "utc": "2019-10-02T05:44:16.334",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185252,
+        "utc": "2019-10-02T06:16:23.134",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185290,
+        "utc": "2019-10-02T06:53:21.112",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 185328,
+        "utc": "2019-10-02T07:22:11.527",
+        "filter": "r2",
+        "exposure_s": 60.0
+      },
+      {
+        "visit": 229756,
+        "utc": "2020-10-14T10:25:41.400",
+        "filter": "r2",
+        "exposure_s": 30.0
+      },
+      {
+        "visit": 229758,
+        "utc": "2020-10-14T10:27:42.444",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 229760,
+        "utc": "2020-10-14T10:30:43.233",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 229770,
+        "utc": "2020-10-14T10:45:50.928",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 229772,
+        "utc": "2020-10-14T10:48:51.534",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 229782,
+        "utc": "2020-10-14T11:03:55.694",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 229784,
+        "utc": "2020-10-14T11:06:56.600",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 229794,
+        "utc": "2020-10-14T11:22:01.151",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 229796,
+        "utc": "2020-10-14T11:25:01.991",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 229806,
+        "utc": "2020-10-14T11:40:16.394",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 229808,
+        "utc": "2020-10-14T11:43:17.141",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 229818,
+        "utc": "2020-10-14T11:58:21.317",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 229820,
+        "utc": "2020-10-14T12:01:22.037",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 229830,
+        "utc": "2020-10-14T12:16:26.367",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 229832,
+        "utc": "2020-10-14T12:19:27.259",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 229842,
+        "utc": "2020-10-14T12:34:31.967",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 229844,
+        "utc": "2020-10-14T12:37:32.697",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 229854,
+        "utc": "2020-10-14T12:52:37.661",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 229856,
+        "utc": "2020-10-14T12:55:38.178",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 229866,
+        "utc": "2020-10-14T13:10:42.388",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 229868,
+        "utc": "2020-10-14T13:13:42.926",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 229878,
+        "utc": "2020-10-14T13:28:46.877",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 229880,
+        "utc": "2020-10-14T13:31:47.635",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 229890,
+        "utc": "2020-10-14T13:46:51.284",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 229892,
+        "utc": "2020-10-14T13:49:52.197",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230166,
+        "utc": "2020-10-15T10:29:26.368",
+        "filter": "r2",
+        "exposure_s": 30.0
+      },
+      {
+        "visit": 230168,
+        "utc": "2020-10-15T10:31:26.953",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230170,
+        "utc": "2020-10-15T10:34:28.140",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230180,
+        "utc": "2020-10-15T10:49:31.756",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230182,
+        "utc": "2020-10-15T10:52:32.744",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230192,
+        "utc": "2020-10-15T11:07:37.224",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230194,
+        "utc": "2020-10-15T11:10:38.066",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230204,
+        "utc": "2020-10-15T11:25:42.122",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230206,
+        "utc": "2020-10-15T11:28:43.210",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230216,
+        "utc": "2020-10-15T11:43:47.269",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230218,
+        "utc": "2020-10-15T11:46:48.260",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230228,
+        "utc": "2020-10-15T12:01:52.812",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230230,
+        "utc": "2020-10-15T12:04:53.748",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230240,
+        "utc": "2020-10-15T12:19:58.042",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230242,
+        "utc": "2020-10-15T12:22:59.655",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230252,
+        "utc": "2020-10-15T12:38:04.254",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230254,
+        "utc": "2020-10-15T12:41:05.894",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230264,
+        "utc": "2020-10-15T12:56:21.801",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230266,
+        "utc": "2020-10-15T12:59:22.913",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230276,
+        "utc": "2020-10-15T13:14:27.229",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230278,
+        "utc": "2020-10-15T13:17:28.196",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230288,
+        "utc": "2020-10-15T13:32:32.198",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230290,
+        "utc": "2020-10-15T13:35:33.147",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230300,
+        "utc": "2020-10-15T13:50:37.267",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230302,
+        "utc": "2020-10-15T13:53:38.281",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230486,
+        "utc": "2020-10-16T12:41:41.267",
+        "filter": "r2",
+        "exposure_s": 30.0
+      },
+      {
+        "visit": 230488,
+        "utc": "2020-10-16T12:43:42.037",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230490,
+        "utc": "2020-10-16T12:46:43.232",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230500,
+        "utc": "2020-10-16T13:01:46.842",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230502,
+        "utc": "2020-10-16T13:04:47.723",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230512,
+        "utc": "2020-10-16T13:19:50.925",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230514,
+        "utc": "2020-10-16T13:22:51.767",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230524,
+        "utc": "2020-10-16T13:37:55.905",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230526,
+        "utc": "2020-10-16T13:40:56.769",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230796,
+        "utc": "2020-10-17T10:15:08.318",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230806,
+        "utc": "2020-10-17T10:30:14.718",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230808,
+        "utc": "2020-10-17T10:33:15.582",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230818,
+        "utc": "2020-10-17T10:48:20.096",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230820,
+        "utc": "2020-10-17T10:51:20.935",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230830,
+        "utc": "2020-10-17T11:06:24.052",
+        "filter": "r2",
+        "exposure_s": 150.0
+      },
+      {
+        "visit": 230832,
+        "utc": "2020-10-17T11:09:24.730",
+        "filter": "r2",
+        "exposure_s": 150.0
+      }
+    ]
+  }
+]

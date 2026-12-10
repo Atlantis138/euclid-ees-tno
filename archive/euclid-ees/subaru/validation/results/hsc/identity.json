@@ -1,0 +1,124 @@
+{
+  "skybot": [
+    {
+      "utc": "2020-10-14T11:37:20.792",
+      "params": {
+        "-ep": 2459136.984268426,
+        "-ra": 9.965579934842026,
+        "-dec": 4.7137744511964454,
+        "-rd": 0.05,
+        "-mime": "text",
+        "-output": "all",
+        "-loc": "568",
+        "-filter": "0",
+        "-objFilter": "111",
+        "-from": "Euclid-EES-Subaru"
+      },
+      "http": 200,
+      "result": "# Flag: 1\n# Ticket: 188421707925204610\n# Num | Name | RA(h) | DE(deg) | Class | Mv | Err(arcsec) | d(arcsec) | dRA(arcsec/h) | dDEC(arcsec/h) | Dg(ua) | Dh(ua) | Phase(deg) | SunElong(deg) | x(au) | y(au) | z(au) | vx(au/d) | vy(au/d) | vz(au/d) | Ref. Epoch(JD) \n - | 2020 SY52 | 00 39 44.8981 | +04 42 53.716 | MB>Inner | 20.8 | 0.720 | 102.353 | -31.9568 | -9.312 | 1.03664256608 | 2.02573487230 | 5.06 | 10.33 | 1.958120369 | 0.429617407 | 0.190311579 | -0.00137023 | 0.011676678 | 0.005613396 | 2459130 \n - | 2015 KS523 | 00 39 54.1645 | +04 44 36.109 | MB>Inner | 22.7 | 0.000 | 112.522 | -33.6598 | -12.270 | 1.65996268636 | 2.64728386044 | 3.86 | 10.28 | 2.578930796 | 0.558352077 | 0.252169442 | -0.002789925 | 0.00872593 | 0.004200199 | 2459130 \n 603447 | 2015 DC81 | 00 39 40.3593 | +04 42 55.698 | MB>Inner | 20.1 | 0.068 | 170.231 | -36.2550 | -6.110 | 1.28804462820 | 2.27623305799 | 4.51 | 10.35 | 2.202661102 | 0.483276418 | 0.209521346 | -0.001088722 | 0.01011299 | 0.00581901 | 2459130\n"
+    }
+  ],
+  "jpl": {
+    "params": {
+      "mpc-code": 568,
+      "obs-time": "2020-10-14T11:37:20",
+      "fov-ra-center": "00-39-51.74",
+      "fov-dec-center": "04-42-49.6",
+      "fov-ra-hwidth": 0.05,
+      "fov-dec-hwidth": 0.05,
+      "two-pass": "true",
+      "suppress-first-pass": "true",
+      "mag-required": "false",
+      "req-elem": "false",
+      "vmag-lim": 27,
+      "sb-kind": "a"
+    },
+    "http": 200,
+    "result": {
+      "signature": {
+        "source": "NASA/JPL Small-Body Identification API",
+        "version": "1.1"
+      },
+      "summary": {
+        "fov-dec-center": "04-42-49.6",
+        "mag-required": "false",
+        "fov-ra-hwidth": "0.05",
+        "fov-dec-hwidth": "0.05",
+        "two-pass": "true",
+        "fov-ra-center": "00-39-51.74",
+        "vmag-lim": "27",
+        "req-elem": "false",
+        "mpc-code": "568",
+        "suppress-first-pass": "true",
+        "obs-time": "2020-10-14 11:37:20"
+      },
+      "sb_constraints": {
+        "sb-kind": "a"
+      },
+      "fields_second": [
+        "Object name",
+        "Astrometric RA (hh:mm:ss)",
+        "Astrometric Dec (dd mm'ss\")",
+        "Dist. from center RA (\")",
+        "Dist. from center Dec (\")",
+        "Dist. from center Norm (\")",
+        "Visual magnitude (V)",
+        "RA rate (\"/h)",
+        "Dec rate (\"/h)"
+      ],
+      "observer": {
+        "fov_offset": "00:00:12.00, +00 03'00.00\"",
+        "location": "Mauna Kea",
+        "fov_center": "00:39:51.74, +04 42'49.60\" (J2000)",
+        "obs_date": "2020-Oct-14 11:37:20 (2459136.984259 UT)"
+      },
+      "n_second_pass": 4,
+      "data_second_pass": [
+        [
+          "227250 (2005 ST59)",
+          "00:39:41.33",
+          "+04 45'46.3\"",
+          "-156.",
+          "177.",
+          "235.4",
+          "20.9",
+          "-3.601E+01",
+          "-1.219E+01"
+        ],
+        [
+          "603447 (2015 DC81)",
+          "00:39:40.14",
+          "+04 42'53.9\"",
+          "-173.",
+          "4.30",
+          "173.5",
+          "20.4",
+          "-3.768E+01",
+          "-6.186E+00"
+        ],
+        [
+          "(2015 KS523)",
+          "00:39:54.00",
+          "+04 44'34.7\"",
+          "33.7",
+          "105.",
+          "110.4",
+          "23.0",
+          "-3.477E+01",
+          "-1.233E+01"
+        ],
+        [
+          "(2020 SY52)",
+          "00:39:44.62",
+          "+04 42'51.4\"",
+          "-106.",
+          "1.81",
+          "106.5",
+          "21.3",
+          "-3.373E+01",
+          "-9.406E+00"
+        ]
+      ]
+    }
+  }
+}

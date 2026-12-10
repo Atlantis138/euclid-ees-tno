@@ -1,0 +1,222 @@
+{
+  "cfht-2010-season": {
+    "group": "cfht-2010-season",
+    "science_crops": 10,
+    "distinct_exposures": 4,
+    "exposure_dates": [
+      "2010-11-05"
+    ],
+    "grid_in_ellipse": 13665,
+    "grid_with_unmasked_pixels": 13534,
+    "grid_with_calibrated_pixels": 12927,
+    "grid_two_groups": 0,
+    "depth_r_equiv_5sigma_quantiles": [
+      17.39051582339846,
+      17.39051582339846,
+      17.39051582339846
+    ],
+    "background_scale": 1.0,
+    "detectable_grid_points": 0,
+    "highest": {
+      "index": 13152,
+      "uv": [
+        0.016755421936511583,
+        2.457142857142857
+      ],
+      "snr": [
+        35.43274208530784,
+        -0.03448585048317909,
+        35.43274208530784
+      ],
+      "count": [
+        1,
+        0,
+        1
+      ],
+      "modeled_r2436_snr": [
+        0.008150351401371745,
+        0.0,
+        0.008150351401371745
+      ],
+      "r_equiv_mag": 15.263372719221278
+    },
+    "threshold_peak": null,
+    "photometric_gate_peak": null,
+    "photometric_passing_grid_points": 0,
+    "capped_major_halfwidth_arcsec": 210.0,
+    "full_major_halfwidth_arcsec": 1231.8400621725643,
+    "controls": [
+      {
+        "offset_north_arcsec": -15,
+        "eligible": 0,
+        "joint_max": null,
+        "passing": 0
+      },
+      {
+        "offset_north_arcsec": -10,
+        "eligible": 0,
+        "joint_max": null,
+        "passing": 0
+      },
+      {
+        "offset_north_arcsec": -5,
+        "eligible": 0,
+        "joint_max": null,
+        "passing": 0
+      },
+      {
+        "offset_north_arcsec": 5,
+        "eligible": 0,
+        "joint_max": null,
+        "passing": 0
+      },
+      {
+        "offset_north_arcsec": 10,
+        "eligible": 0,
+        "joint_max": null,
+        "passing": 0
+      },
+      {
+        "offset_north_arcsec": 15,
+        "eligible": 0,
+        "joint_max": null,
+        "passing": 0
+      }
+    ],
+    "injections": {
+      "tested": 5000,
+      "pass_count": 0,
+      "usable_tested": 4731,
+      "two_groups_tested": 0,
+      "description": "Unit r=24.36 flux added to matched samples, includes uncovered grid points"
+    },
+    "peak_visits": [
+      {
+        "source": "1257738p",
+        "utc": "2010-11-05T05:18:44.094",
+        "snr": 30.625259399414062,
+        "exposure_center_ra_dec": [
+          357.774073483659,
+          -0.6343116373714383
+        ],
+        "roundtrack_offset_arcsec": [
+          5.137829777864721,
+          3.2185196954919713
+        ]
+      },
+      {
+        "source": "1257739p",
+        "utc": "2010-11-05T05:26:26.653",
+        "snr": 16.916475296020508,
+        "exposure_center_ra_dec": [
+          357.7740086599666,
+          -0.6343393899038079
+        ],
+        "roundtrack_offset_arcsec": [
+          5.137839489643926,
+          3.218521862771082
+        ]
+      },
+      {
+        "source": "1257740p",
+        "utc": "2010-11-05T05:34:09.756",
+        "snr": 30.09065055847168,
+        "exposure_center_ra_dec": [
+          357.77394373931355,
+          -0.6343671711642709
+        ],
+        "roundtrack_offset_arcsec": [
+          5.137849217953982,
+          3.2185240226121117
+        ]
+      },
+      {
+        "source": "1257741p",
+        "utc": "2010-11-05T05:41:48.115",
+        "snr": 35.467227935791016,
+        "exposure_center_ra_dec": [
+          357.773879465226,
+          -0.634394663930239
+        ],
+        "roundtrack_offset_arcsec": [
+          5.1378588507389615,
+          3.218526150528406
+        ]
+      }
+    ],
+    "alternate_centers": {
+      "large_floors": {
+        "snr": [
+          -1.2031616307795048,
+          -0.03448585048317909,
+          -1.2031616307795048
+        ],
+        "count": [
+          1,
+          0,
+          1
+        ]
+      },
+      "leave_decam_out": {
+        "snr": [
+          -0.03448585048317909,
+          -0.03448585048317909,
+          -0.03448585048317909
+        ],
+        "count": [
+          0,
+          0,
+          0
+        ]
+      },
+      "euclid_stacks": {
+        "snr": [
+          -0.36097222939133644,
+          -0.03448585048317909,
+          -0.36097222939133644
+        ],
+        "count": [
+          1,
+          0,
+          1
+        ]
+      },
+      "leave_first_hsc_out": {
+        "snr": [
+          0.4355199597775936,
+          -0.03448585048317909,
+          0.4355199597775936
+        ],
+        "count": [
+          1,
+          0,
+          1
+        ]
+      },
+      "leave_second_hsc_out": {
+        "snr": [
+          -0.3586276210844517,
+          -0.03448585048317909,
+          -0.3586276210844517
+        ],
+        "count": [
+          1,
+          0,
+          1
+        ]
+      },
+      "leave_third_hsc_out": {
+        "snr": [
+          -0.03448585048317909,
+          -0.03448585048317909,
+          -0.03448585048317909
+        ],
+        "count": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  }
+}

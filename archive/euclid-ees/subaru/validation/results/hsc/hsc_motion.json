@@ -1,0 +1,22 @@
+{
+  "visits": 21,
+  "span_hours": 3.369375977665186,
+  "velocities_arcsec_per_hour": {
+    "East": {
+      "measured": -2.7304840505052574,
+      "formal_ci95_arcsec_per_hour": [
+        -2.7494624429329084,
+        -2.705366763077457
+      ],
+      "frozen_prediction": -2.7246063560474427
+    },
+    "North": {
+      "measured": -1.1550928863474639,
+      "formal_ci95_arcsec_per_hour": [
+        -1.1735715182104536,
+        -1.1314962710938137
+      ],
+      "frozen_prediction": -1.1476308475409946
+    }
+  }
+}

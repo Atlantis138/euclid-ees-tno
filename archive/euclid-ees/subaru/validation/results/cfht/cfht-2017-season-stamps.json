@@ -1,0 +1,54 @@
+[
+  {
+    "offset_en_arcsec": [
+      -0.19057231317139234,
+      0.028215206121566166
+    ],
+    "fwhm_arcsec": 0.6594000000000002,
+    "peak_snr_pixel": 13.013981134979632,
+    "effective_mjd_utc": 58079.37572052014,
+    "used_visits": 1,
+    "fit_radec_deg": [
+      5.83784333280495,
+      2.9207784730747646
+    ],
+    "r_equiv_mag_aperture_approx": 23.649067412632913,
+    "source": "2229134p",
+    "band": "gri",
+    "utc": "2017-11-22T09:01:02.253",
+    "file": "2229134p-2.fits",
+    "source_flux_counts": 4781.1740786075525,
+    "measured_near_expected_radec_deg": [
+      5.837896338645662,
+      2.9207706355175085
+    ],
+    "references_fwhm_arcsec": 0.6981611464915891,
+    "legacy_image_available": true
+  },
+  {
+    "offset_en_arcsec": [
+      0.26932577437384225,
+      0.059540560464533335
+    ],
+    "fwhm_arcsec": 0.6594000000000002,
+    "peak_snr_pixel": 3.057554074656687,
+    "effective_mjd_utc": 58110.315863642594,
+    "used_visits": 1,
+    "fit_radec_deg": [
+      5.7102466368131415,
+      2.8619430621493858
+    ],
+    "r_equiv_mag_aperture_approx": 24.747148558664556,
+    "source": "2236300p",
+    "band": "gri",
+    "utc": "2017-12-23T07:34:50.619",
+    "file": "2236300p-1.fits",
+    "source_flux_counts": 2265.889947213614,
+    "measured_near_expected_radec_deg": [
+      5.710171730356999,
+      2.8619265231048123
+    ],
+    "references_fwhm_arcsec": 0.6855172849970759,
+    "legacy_image_available": true
+  }
+]

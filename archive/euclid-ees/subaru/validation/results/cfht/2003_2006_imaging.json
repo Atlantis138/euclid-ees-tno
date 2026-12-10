@@ -1,0 +1,1032 @@
+{
+  "cfht-2003-season": {
+    "group": "cfht-2003-season",
+    "science_crops": 6,
+    "distinct_exposures": 3,
+    "exposure_dates": [
+      "2003-11-22"
+    ],
+    "grid_in_ellipse": 15319,
+    "grid_with_unmasked_pixels": 14778,
+    "grid_with_calibrated_pixels": 14778,
+    "grid_two_groups": 14398,
+    "depth_r_equiv_5sigma_quantiles": [
+      24.00111817102967,
+      24.00111817102967,
+      24.00111817102967
+    ],
+    "background_scale": 1.0926012737184922,
+    "detectable_grid_points": 11,
+    "highest": {
+      "index": 4475,
+      "uv": [
+        0.1810386447788498,
+        -1.911111111111111
+      ],
+      "snr": [
+        8.433753754966677,
+        6.5494613192383175,
+        5.30845924964598
+      ],
+      "count": [
+        3,
+        2,
+        1
+      ],
+      "modeled_r2436_snr": [
+        3.592669547187108,
+        2.721005664733603,
+        2.345933214687337
+      ],
+      "r_equiv_mag": 23.43128578578026
+    },
+    "threshold_peak": {
+      "index": 6277,
+      "uv": [
+        0.1810386447788498,
+        -1.1466666666666665
+      ],
+      "snr": [
+        20.97425316085483,
+        13.753994421419764,
+        16.157146151693144
+      ],
+      "count": [
+        3,
+        2,
+        1
+      ],
+      "modeled_r2436_snr": [
+        3.592669547187108,
+        2.721005664733603,
+        2.345933214687337
+      ],
+      "r_equiv_mag": 22.44343970595532
+    },
+    "photometric_gate_peak": {
+      "index": 4475,
+      "uv": [
+        0.1810386447788498,
+        -1.911111111111111
+      ],
+      "snr": [
+        8.433753754966677,
+        6.5494613192383175,
+        5.30845924964598
+      ],
+      "count": [
+        3,
+        2,
+        1
+      ],
+      "modeled_r2436_snr": [
+        3.592669547187108,
+        2.721005664733603,
+        2.345933214687337
+      ],
+      "r_equiv_mag": 23.43128578578026
+    },
+    "photometric_passing_grid_points": 3,
+    "capped_major_halfwidth_arcsec": 180.0,
+    "full_major_halfwidth_arcsec": 3199.8471967554046,
+    "controls": [
+      {
+        "offset_north_arcsec": -15,
+        "eligible": 14168,
+        "joint_max": 91.82940437188948,
+        "passing": 27
+      },
+      {
+        "offset_north_arcsec": -10,
+        "eligible": 14437,
+        "joint_max": 92.07913770185806,
+        "passing": 23
+      },
+      {
+        "offset_north_arcsec": -5,
+        "eligible": 14435,
+        "joint_max": 92.33146208369327,
+        "passing": 4
+      },
+      {
+        "offset_north_arcsec": 5,
+        "eligible": 14382,
+        "joint_max": 92.76166286853315,
+        "passing": 5
+      },
+      {
+        "offset_north_arcsec": 10,
+        "eligible": 14368,
+        "joint_max": 96.6214228110439,
+        "passing": 24
+      },
+      {
+        "offset_north_arcsec": 15,
+        "eligible": 14375,
+        "joint_max": 371.65792440900265,
+        "passing": 167
+      }
+    ],
+    "injections": {
+      "tested": 5000,
+      "pass_count": 140,
+      "usable_tested": 4826,
+      "two_groups_tested": 4695,
+      "description": "Unit r=24.36 flux added to matched samples, includes uncovered grid points"
+    },
+    "peak_visits": [
+      {
+        "source": "727764p",
+        "utc": "2003-11-22T05:46:24.095",
+        "snr": 1.5401369333267212,
+        "exposure_center_ra_dec": [
+          349.3466930898629,
+          -4.328857340224007
+        ],
+        "roundtrack_offset_arcsec": [
+          154.82781740767376,
+          66.23932239559882
+        ]
+      },
+      {
+        "source": "727779p",
+        "utc": "2003-11-22T07:00:22.741",
+        "snr": 5.818763256072998,
+        "exposure_center_ra_dec": [
+          349.3464931068414,
+          -4.32893804607444
+        ],
+        "roundtrack_offset_arcsec": [
+          154.82484419734178,
+          66.23796559747883
+        ]
+      },
+      {
+        "source": "727793p",
+        "utc": "2003-11-22T08:09:50.511",
+        "snr": 8.62267780303955,
+        "exposure_center_ra_dec": [
+          349.3463080123036,
+          -4.329013100824819
+        ],
+        "roundtrack_offset_arcsec": [
+          154.82202073470177,
+          66.23668123270369
+        ]
+      }
+    ],
+    "alternate_centers": {
+      "large_floors": {
+        "snr": [
+          0.9198600633922505,
+          1.1041542332929852,
+          0.1172519538864605
+        ],
+        "count": [
+          3,
+          2,
+          1
+        ]
+      },
+      "leave_decam_out": {
+        "snr": [
+          -0.017146161987648054,
+          -0.017146161987648054,
+          -0.017146161987648054
+        ],
+        "count": [
+          0,
+          0,
+          0
+        ]
+      },
+      "euclid_stacks": {
+        "snr": [
+          -0.017146161987648054,
+          -0.017146161987648054,
+          -0.017146161987648054
+        ],
+        "count": [
+          0,
+          0,
+          0
+        ]
+      },
+      "leave_first_hsc_out": {
+        "snr": [
+          0.777006424181029,
+          1.7912845415458738,
+          -0.8985107138427048
+        ],
+        "count": [
+          3,
+          2,
+          1
+        ]
+      },
+      "leave_second_hsc_out": {
+        "snr": [
+          -5.915589102913726,
+          0.3681932401437235,
+          -9.497240005449635
+        ],
+        "count": [
+          3,
+          2,
+          1
+        ]
+      },
+      "leave_third_hsc_out": {
+        "snr": [
+          -0.017146161987648054,
+          -0.017146161987648054,
+          -0.017146161987648054
+        ],
+        "count": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "cfht-2004-season": {
+    "group": "cfht-2004-season",
+    "science_crops": 22,
+    "distinct_exposures": 6,
+    "exposure_dates": [
+      "2004-07-14",
+      "2004-09-12",
+      "2004-09-14"
+    ],
+    "grid_in_ellipse": 15319,
+    "grid_with_unmasked_pixels": 15261,
+    "grid_with_calibrated_pixels": 15261,
+    "grid_two_groups": 10829,
+    "depth_r_equiv_5sigma_quantiles": [
+      24.495623972967174,
+      24.605089125779532,
+      24.675166515895597
+    ],
+    "background_scale": 1.0,
+    "detectable_grid_points": 4,
+    "highest": {
+      "index": 7831,
+      "uv": [
+        0.08435875530727216,
+        -0.382222222222222
+      ],
+      "snr": [
+        11.144016476516825,
+        9.748676942568983,
+        5.379509614688123
+      ],
+      "count": [
+        2,
+        1,
+        1
+      ],
+      "modeled_r2436_snr": [
+        6.266220234308419,
+        5.665256705756108,
+        2.6777569872454268
+      ],
+      "r_equiv_mag": 23.725703168866517
+    },
+    "threshold_peak": {
+      "index": 7831,
+      "uv": [
+        0.08435875530727216,
+        -0.382222222222222
+      ],
+      "snr": [
+        11.144016476516825,
+        9.748676942568983,
+        5.379509614688123
+      ],
+      "count": [
+        2,
+        1,
+        1
+      ],
+      "modeled_r2436_snr": [
+        6.266220234308419,
+        5.665256705756108,
+        2.6777569872454268
+      ],
+      "r_equiv_mag": 23.725703168866517
+    },
+    "photometric_gate_peak": {
+      "index": 7831,
+      "uv": [
+        0.08435875530727216,
+        -0.382222222222222
+      ],
+      "snr": [
+        11.144016476516825,
+        9.748676942568983,
+        5.379509614688123
+      ],
+      "count": [
+        2,
+        1,
+        1
+      ],
+      "modeled_r2436_snr": [
+        6.266220234308419,
+        5.665256705756108,
+        2.6777569872454268
+      ],
+      "r_equiv_mag": 23.725703168866517
+    },
+    "photometric_passing_grid_points": 4,
+    "capped_major_halfwidth_arcsec": 180.0,
+    "full_major_halfwidth_arcsec": 2821.852920102048,
+    "controls": [
+      {
+        "offset_north_arcsec": -15,
+        "eligible": 10888,
+        "joint_max": 4291.433592895478,
+        "passing": 81
+      },
+      {
+        "offset_north_arcsec": -10,
+        "eligible": 10872,
+        "joint_max": 5712.294125324013,
+        "passing": 61
+      },
+      {
+        "offset_north_arcsec": -5,
+        "eligible": 10988,
+        "joint_max": 6246.633179293584,
+        "passing": 113
+      },
+      {
+        "offset_north_arcsec": 5,
+        "eligible": 10873,
+        "joint_max": 8360.747349809262,
+        "passing": 1
+      },
+      {
+        "offset_north_arcsec": 10,
+        "eligible": 10765,
+        "joint_max": 8558.21391609791,
+        "passing": 0
+      },
+      {
+        "offset_north_arcsec": 15,
+        "eligible": 10884,
+        "joint_max": 8532.059327386438,
+        "passing": 0
+      }
+    ],
+    "injections": {
+      "tested": 5000,
+      "pass_count": 1073,
+      "usable_tested": 4981,
+      "two_groups_tested": 3524,
+      "description": "Unit r=24.36 flux added to matched samples, includes uncovered grid points"
+    },
+    "peak_visits": [
+      {
+        "source": "754247p",
+        "utc": "2004-07-14T13:35:30.817",
+        "snr": 9.843575477600098,
+        "exposure_center_ra_dec": [
+          352.3305170002342,
+          -3.049269212331902
+        ],
+        "roundtrack_offset_arcsec": [
+          60.604328129751664,
+          26.40649010662334
+        ]
+      },
+      {
+        "source": "761421p",
+        "utc": "2004-09-12T10:11:48.579",
+        "snr": 5.474408149719238,
+        "exposure_center_ra_dec": [
+          351.4638519224352,
+          -3.415126833751112
+        ],
+        "roundtrack_offset_arcsec": [
+          63.38640026194507,
+          27.523493615906062
+        ]
+      },
+      {
+        "source": "761436p",
+        "utc": "2004-09-12T10:55:34.320",
+        "snr": 0.28682252764701843,
+        "exposure_center_ra_dec": [
+          351.463285959579,
+          -3.4153631120919017
+        ],
+        "roundtrack_offset_arcsec": [
+          63.387828756308735,
+          27.52404300927046
+        ]
+      },
+      {
+        "source": "761448p",
+        "utc": "2004-09-12T11:28:21.706",
+        "snr": 2.2630319595336914,
+        "exposure_center_ra_dec": [
+          351.4628620761741,
+          -3.4155400733504786
+        ],
+        "roundtrack_offset_arcsec": [
+          63.388896813412146,
+          27.524453680025953
+        ]
+      },
+      {
+        "source": "761461p",
+        "utc": "2004-09-12T12:06:36.676",
+        "snr": 1.0632243156433105,
+        "exposure_center_ra_dec": [
+          351.4623680359486,
+          -3.4157464220387013
+        ],
+        "roundtrack_offset_arcsec": [
+          63.39013959740665,
+          27.524931715439156
+        ]
+      },
+      {
+        "source": "761661p",
+        "utc": "2004-09-14T09:23:59.894",
+        "snr": null,
+        "exposure_center_ra_dec": [
+          351.4279112643263,
+          -3.430424593980105
+        ],
+        "roundtrack_offset_arcsec": [
+          63.47587983252048,
+          27.55869385177001
+        ]
+      }
+    ],
+    "alternate_centers": {
+      "large_floors": {
+        "snr": [
+          0.051305987344226645,
+          0.09265579460259721,
+          -0.11895084576610282
+        ],
+        "count": [
+          2,
+          1,
+          1
+        ]
+      },
+      "leave_decam_out": {
+        "snr": [
+          -0.09489853503111556,
+          -0.09489853503111556,
+          -0.09489853503111556
+        ],
+        "count": [
+          0,
+          0,
+          0
+        ]
+      },
+      "euclid_stacks": {
+        "snr": [
+          -0.09489853503111556,
+          -0.09489853503111556,
+          -0.09489853503111556
+        ],
+        "count": [
+          0,
+          0,
+          0
+        ]
+      },
+      "leave_first_hsc_out": {
+        "snr": [
+          4.120282074345775,
+          3.9436241853057985,
+          1.2248560654937868
+        ],
+        "count": [
+          2,
+          1,
+          1
+        ]
+      },
+      "leave_second_hsc_out": {
+        "snr": [
+          -0.5038809013545866,
+          -0.5038809013545866,
+          -0.09489853503111556
+        ],
+        "count": [
+          1,
+          1,
+          0
+        ]
+      },
+      "leave_third_hsc_out": {
+        "snr": [
+          -0.09489853503111556,
+          -0.09489853503111556,
+          -0.09489853503111556
+        ],
+        "count": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "cfht-2004-season-r": {
+    "group": "cfht-2004-season-r",
+    "science_crops": 22,
+    "distinct_exposures": 6,
+    "exposure_dates": [
+      "2004-07-14",
+      "2004-09-12",
+      "2004-09-14"
+    ],
+    "grid_in_ellipse": 15319,
+    "grid_with_unmasked_pixels": 15261,
+    "grid_with_calibrated_pixels": 15261,
+    "grid_two_groups": 10829,
+    "depth_r_equiv_5sigma_quantiles": [
+      24.495623972967174,
+      24.605089125779532,
+      24.675166515895597
+    ],
+    "background_scale": 1.0,
+    "detectable_grid_points": 4,
+    "highest": {
+      "index": 7831,
+      "uv": [
+        0.08435875530727216,
+        -0.382222222222222
+      ],
+      "snr": [
+        11.144016476516825,
+        9.748676942568983,
+        5.379509614688123
+      ],
+      "count": [
+        2,
+        1,
+        1
+      ],
+      "modeled_r2436_snr": [
+        6.266220234308419,
+        5.665256705756108,
+        2.6777569872454268
+      ],
+      "r_equiv_mag": 23.725703168866517
+    },
+    "threshold_peak": {
+      "index": 7831,
+      "uv": [
+        0.08435875530727216,
+        -0.382222222222222
+      ],
+      "snr": [
+        11.144016476516825,
+        9.748676942568983,
+        5.379509614688123
+      ],
+      "count": [
+        2,
+        1,
+        1
+      ],
+      "modeled_r2436_snr": [
+        6.266220234308419,
+        5.665256705756108,
+        2.6777569872454268
+      ],
+      "r_equiv_mag": 23.725703168866517
+    },
+    "photometric_gate_peak": {
+      "index": 7831,
+      "uv": [
+        0.08435875530727216,
+        -0.382222222222222
+      ],
+      "snr": [
+        11.144016476516825,
+        9.748676942568983,
+        5.379509614688123
+      ],
+      "count": [
+        2,
+        1,
+        1
+      ],
+      "modeled_r2436_snr": [
+        6.266220234308419,
+        5.665256705756108,
+        2.6777569872454268
+      ],
+      "r_equiv_mag": 23.725703168866517
+    },
+    "photometric_passing_grid_points": 4,
+    "capped_major_halfwidth_arcsec": 180.0,
+    "full_major_halfwidth_arcsec": 2821.852920102048,
+    "controls": [
+      {
+        "offset_north_arcsec": -15,
+        "eligible": 10888,
+        "joint_max": 4291.433592895478,
+        "passing": 81
+      },
+      {
+        "offset_north_arcsec": -10,
+        "eligible": 10872,
+        "joint_max": 5712.294125324013,
+        "passing": 61
+      },
+      {
+        "offset_north_arcsec": -5,
+        "eligible": 10988,
+        "joint_max": 6246.633179293584,
+        "passing": 113
+      },
+      {
+        "offset_north_arcsec": 5,
+        "eligible": 10873,
+        "joint_max": 8360.747349809262,
+        "passing": 1
+      },
+      {
+        "offset_north_arcsec": 10,
+        "eligible": 10765,
+        "joint_max": 8558.21391609791,
+        "passing": 0
+      },
+      {
+        "offset_north_arcsec": 15,
+        "eligible": 10884,
+        "joint_max": 8532.059327386438,
+        "passing": 0
+      }
+    ],
+    "injections": {
+      "tested": 5000,
+      "pass_count": 1073,
+      "usable_tested": 4981,
+      "two_groups_tested": 3524,
+      "description": "Unit r=24.36 flux added to matched samples, includes uncovered grid points"
+    },
+    "peak_visits": [
+      {
+        "source": "754247p",
+        "utc": "2004-07-14T13:35:30.817",
+        "snr": 9.843575477600098,
+        "exposure_center_ra_dec": [
+          352.3305170002342,
+          -3.049269212331902
+        ],
+        "roundtrack_offset_arcsec": [
+          60.604328129751664,
+          26.40649010662334
+        ]
+      },
+      {
+        "source": "761421p",
+        "utc": "2004-09-12T10:11:48.579",
+        "snr": 5.474408149719238,
+        "exposure_center_ra_dec": [
+          351.4638519224352,
+          -3.415126833751112
+        ],
+        "roundtrack_offset_arcsec": [
+          63.38640026194507,
+          27.523493615906062
+        ]
+      },
+      {
+        "source": "761436p",
+        "utc": "2004-09-12T10:55:34.320",
+        "snr": 0.28682252764701843,
+        "exposure_center_ra_dec": [
+          351.463285959579,
+          -3.4153631120919017
+        ],
+        "roundtrack_offset_arcsec": [
+          63.387828756308735,
+          27.52404300927046
+        ]
+      },
+      {
+        "source": "761448p",
+        "utc": "2004-09-12T11:28:21.706",
+        "snr": 2.2630319595336914,
+        "exposure_center_ra_dec": [
+          351.4628620761741,
+          -3.4155400733504786
+        ],
+        "roundtrack_offset_arcsec": [
+          63.388896813412146,
+          27.524453680025953
+        ]
+      },
+      {
+        "source": "761461p",
+        "utc": "2004-09-12T12:06:36.676",
+        "snr": 1.0632243156433105,
+        "exposure_center_ra_dec": [
+          351.4623680359486,
+          -3.4157464220387013
+        ],
+        "roundtrack_offset_arcsec": [
+          63.39013959740665,
+          27.524931715439156
+        ]
+      },
+      {
+        "source": "761661p",
+        "utc": "2004-09-14T09:23:59.894",
+        "snr": null,
+        "exposure_center_ra_dec": [
+          351.4279112643263,
+          -3.430424593980105
+        ],
+        "roundtrack_offset_arcsec": [
+          63.47587983252048,
+          27.55869385177001
+        ]
+      }
+    ],
+    "alternate_centers": {
+      "large_floors": {
+        "snr": [
+          0.051305987344226645,
+          0.09265579460259721,
+          -0.11895084576610282
+        ],
+        "count": [
+          2,
+          1,
+          1
+        ]
+      },
+      "leave_decam_out": {
+        "snr": [
+          -0.09489853503111556,
+          -0.09489853503111556,
+          -0.09489853503111556
+        ],
+        "count": [
+          0,
+          0,
+          0
+        ]
+      },
+      "euclid_stacks": {
+        "snr": [
+          -0.09489853503111556,
+          -0.09489853503111556,
+          -0.09489853503111556
+        ],
+        "count": [
+          0,
+          0,
+          0
+        ]
+      },
+      "leave_first_hsc_out": {
+        "snr": [
+          4.120282074345775,
+          3.9436241853057985,
+          1.2248560654937868
+        ],
+        "count": [
+          2,
+          1,
+          1
+        ]
+      },
+      "leave_second_hsc_out": {
+        "snr": [
+          -0.5038809013545866,
+          -0.5038809013545866,
+          -0.09489853503111556
+        ],
+        "count": [
+          1,
+          1,
+          0
+        ]
+      },
+      "leave_third_hsc_out": {
+        "snr": [
+          -0.09489853503111556,
+          -0.09489853503111556,
+          -0.09489853503111556
+        ],
+        "count": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "cfht-2006-season": {
+    "group": "cfht-2006-season",
+    "science_crops": 3,
+    "distinct_exposures": 2,
+    "exposure_dates": [
+      "2006-08-19",
+      "2006-08-20"
+    ],
+    "grid_in_ellipse": 13517,
+    "grid_with_unmasked_pixels": 12113,
+    "grid_with_calibrated_pixels": 12113,
+    "grid_two_groups": 0,
+    "depth_r_equiv_5sigma_quantiles": [
+      24.15855503359174,
+      24.15855503359174,
+      24.15855503359174
+    ],
+    "background_scale": 1.0003121521890164,
+    "detectable_grid_points": 0,
+    "highest": {
+      "index": 11531,
+      "uv": [
+        0.17199675862652603,
+        1.7200000000000002
+      ],
+      "snr": [
+        17.22771278086828,
+        17.22771278086828,
+        -0.022372843022407624
+      ],
+      "count": [
+        1,
+        1,
+        0
+      ],
+      "modeled_r2436_snr": [
+        4.153287717767898,
+        4.153287717767898,
+        0.0
+      ],
+      "r_equiv_mag": 22.814001906648993
+    },
+    "threshold_peak": null,
+    "photometric_gate_peak": null,
+    "photometric_passing_grid_points": 0,
+    "capped_major_halfwidth_arcsec": 180.0,
+    "full_major_halfwidth_arcsec": 2152.040555623093,
+    "controls": [
+      {
+        "offset_north_arcsec": -15,
+        "eligible": 0,
+        "joint_max": null,
+        "passing": 0
+      },
+      {
+        "offset_north_arcsec": -10,
+        "eligible": 0,
+        "joint_max": null,
+        "passing": 0
+      },
+      {
+        "offset_north_arcsec": -5,
+        "eligible": 0,
+        "joint_max": null,
+        "passing": 0
+      },
+      {
+        "offset_north_arcsec": 5,
+        "eligible": 0,
+        "joint_max": null,
+        "passing": 0
+      },
+      {
+        "offset_north_arcsec": 10,
+        "eligible": 0,
+        "joint_max": null,
+        "passing": 0
+      },
+      {
+        "offset_north_arcsec": 15,
+        "eligible": 0,
+        "joint_max": null,
+        "passing": 0
+      }
+    ],
+    "injections": {
+      "tested": 5000,
+      "pass_count": 0,
+      "usable_tested": 4506,
+      "two_groups_tested": 0,
+      "description": "Unit r=24.36 flux added to matched samples, includes uncovered grid points"
+    },
+    "peak_visits": [
+      {
+        "source": "862816p",
+        "utc": "2006-08-19T12:15:17.103",
+        "snr": 17.255470275878906,
+        "exposure_center_ra_dec": [
+          354.28216970309796,
+          -2.1855502352163394
+        ],
+        "roundtrack_offset_arcsec": [
+          98.09902817331648,
+          43.97930934928157
+        ]
+      },
+      {
+        "source": "862954p",
+        "utc": "2006-08-20T12:31:07.089",
+        "snr": null,
+        "exposure_center_ra_dec": [
+          354.26614889474706,
+          -2.19236585196984
+        ],
+        "roundtrack_offset_arcsec": [
+          98.18800886266199,
+          44.01579881827862
+        ]
+      }
+    ],
+    "alternate_centers": {
+      "large_floors": {
+        "snr": [
+          -0.12291996628892556,
+          -0.12291996628892556,
+          -0.022372843022407624
+        ],
+        "count": [
+          1,
+          1,
+          0
+        ]
+      },
+      "leave_decam_out": {
+        "snr": [
+          -0.022372843022407624,
+          -0.022372843022407624,
+          -0.022372843022407624
+        ],
+        "count": [
+          0,
+          0,
+          0
+        ]
+      },
+      "euclid_stacks": {
+        "snr": [
+          -0.022372843022407624,
+          -0.022372843022407624,
+          -0.022372843022407624
+        ],
+        "count": [
+          0,
+          0,
+          0
+        ]
+      },
+      "leave_first_hsc_out": {
+        "snr": [
+          0.023472540721596387,
+          0.023472540721596387,
+          -0.022372843022407624
+        ],
+        "count": [
+          1,
+          1,
+          0
+        ]
+      },
+      "leave_second_hsc_out": {
+        "snr": [
+          1.5120072581113901,
+          1.5120072581113901,
+          -0.022372843022407624
+        ],
+        "count": [
+          1,
+          1,
+          0
+        ]
+      },
+      "leave_third_hsc_out": {
+        "snr": [
+          -0.022372843022407624,
+          -0.022372843022407624,
+          -0.022372843022407624
+        ],
+        "count": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  }
+}

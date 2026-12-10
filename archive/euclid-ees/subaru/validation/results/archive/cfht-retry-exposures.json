@@ -1,0 +1,2586 @@
+[
+  {
+    "observationID": "1257738",
+    "productID": "1257738p",
+    "calibrationLevel": "2",
+    "proposal_id": "10BC22",
+    "instrument_name": "MegaPrime",
+    "time_bounds_lower": "55505.2189705",
+    "time_bounds_upper": "55505.22371686574",
+    "time_exposure": "410.0859999999998",
+    "energy_bandpassName": "i.MP9702",
+    "position_bounds": "polygon 357.61061732115184 -1.0106104481087437 357.6073226588504 -0.012660553121628665 358.5888755189585 -0.009549703441585847 358.59335600192804 -1.007202967785558",
+    "position_resolution": "",
+    "metrics_magLimit": "",
+    "dataRelease": "2012-02-28T00:00:00.000",
+    "site": "cfht",
+    "utc": "2010-11-05T05:18:44.094",
+    "mjd_utc": 55505.22134368287,
+    "ra_deg": 357.774073483659,
+    "dec_deg": -0.6343116373714383,
+    "sky_cov_arcsec2": [
+      [
+        107320.63784727972,
+        47370.16010606094
+      ],
+      [
+        47370.16010606094,
+        20908.74752925609
+      ]
+    ],
+    "operational_major_arcsec": 1231.8341005296325,
+    "operational_minor_arcsec": 1.2176880245007966,
+    "angle_deg": -156.18384685244936,
+    "alternate_radec_deg": {
+      "large_floors": [
+        357.7665814632982,
+        -0.637618116155606
+      ],
+      "leave_decam_out": [
+        357.97126728762703,
+        -0.5472860475703051
+      ],
+      "euclid_stacks": [
+        357.83201881972343,
+        -0.6087375077779871
+      ],
+      "leave_first_hsc_out": [
+        357.7806250367828,
+        -0.6314198839305368
+      ],
+      "leave_second_hsc_out": [
+        357.7736738247238,
+        -0.6344821581195064
+      ],
+      "leave_third_hsc_out": [
+        357.79961669933317,
+        -0.6230332165223763
+      ]
+    },
+    "nominal_footprint_distance_arcsec": 0.0,
+    "alternate_footprint_distances_arcsec": {
+      "large_floors": 0.0,
+      "leave_decam_out": 0.0,
+      "euclid_stacks": 0.0,
+      "leave_first_hsc_out": 0.0,
+      "leave_second_hsc_out": 0.0,
+      "leave_third_hsc_out": 0.0
+    }
+  },
+  {
+    "observationID": "1257739",
+    "productID": "1257739p",
+    "calibrationLevel": "2",
+    "proposal_id": "10BC22",
+    "instrument_name": "MegaPrime",
+    "time_bounds_lower": "55505.2243242",
+    "time_bounds_upper": "55505.22907055416",
+    "time_exposure": "410.0849999999996",
+    "energy_bandpassName": "i.MP9702",
+    "position_bounds": "polygon 357.618944661586 -1.0281098097575536 357.61565260262 -0.030159906149880084 358.597205566648 -0.027049066416181388 358.6016886741221 -1.024702319026752",
+    "position_resolution": "",
+    "metrics_magLimit": "",
+    "dataRelease": "2012-02-28T00:00:00.000",
+    "site": "cfht",
+    "utc": "2010-11-05T05:26:26.653",
+    "mjd_utc": 55505.226697377075,
+    "ra_deg": 357.7740086599666,
+    "dec_deg": -0.6343393899038079,
+    "sky_cov_arcsec2": [
+      [
+        107320.99100771177,
+        47370.30790401638
+      ],
+      [
+        47370.30790401638,
+        20908.80919728102
+      ]
+    ],
+    "operational_major_arcsec": 1231.8360930525614,
+    "operational_minor_arcsec": 1.2176858395385652,
+    "angle_deg": -156.1838504643314,
+    "alternate_radec_deg": {
+      "large_floors": [
+        357.7665166276193,
+        -0.637645873399792
+      ],
+      "leave_decam_out": [
+        357.9712027496396,
+        -0.5473136885772166
+      ],
+      "euclid_stacks": [
+        357.8319540952617,
+        -0.6087652210212402
+      ],
+      "leave_first_hsc_out": [
+        357.780560232167,
+        -0.6314476286344309
+      ],
+      "leave_second_hsc_out": [
+        357.7736089999863,
+        -0.6345099110939867
+      ],
+      "leave_third_hsc_out": [
+        357.7995519498746,
+        -0.6230609385993379
+      ]
+    },
+    "nominal_footprint_distance_arcsec": 0.0,
+    "alternate_footprint_distances_arcsec": {
+      "large_floors": 0.0,
+      "leave_decam_out": 0.0,
+      "euclid_stacks": 0.0,
+      "leave_first_hsc_out": 0.0,
+      "leave_second_hsc_out": 0.0,
+      "leave_third_hsc_out": 0.0
+    }
+  },
+  {
+    "observationID": "1257740",
+    "productID": "1257740p",
+    "calibrationLevel": "2",
+    "proposal_id": "10BC22",
+    "instrument_name": "MegaPrime",
+    "time_bounds_lower": "55505.2296842",
+    "time_bounds_upper": "55505.23443053102",
+    "time_exposure": "410.08300000000014",
+    "energy_bandpassName": "i.MP9702",
+    "position_bounds": "polygon 357.62311993503744 -0.9931110864530811 357.6198226691217 0.004838799906684771 358.6013755168736 0.007949659533049028 358.6058533757848 -0.9897036165374223",
+    "position_resolution": "",
+    "metrics_magLimit": "",
+    "dataRelease": "2012-02-28T00:00:00.000",
+    "site": "cfht",
+    "utc": "2010-11-05T05:34:09.756",
+    "mjd_utc": 55505.23205736551,
+    "ra_deg": 357.77394373931355,
+    "dec_deg": -0.6343671711642709,
+    "sky_cov_arcsec2": [
+      [
+        107321.3446563135,
+        47370.45580857132
+      ],
+      [
+        47370.45580857132,
+        20908.87086430064
+      ]
+    ],
+    "operational_major_arcsec": 1231.8380879122408,
+    "operational_minor_arcsec": 1.2176836428347766,
+    "angle_deg": -156.18385412483715,
+    "alternate_radec_deg": {
+      "large_floors": [
+        357.76645169496317,
+        -0.6376736593718054
+      ],
+      "leave_decam_out": [
+        357.97113811508535,
+        -0.5473413583306805
+      ],
+      "euclid_stacks": [
+        357.8318892739764,
+        -0.6087929629914146
+      ],
+      "leave_first_hsc_out": [
+        357.7804953306171,
+        -0.631475402062683
+      ],
+      "leave_second_hsc_out": [
+        357.7735440782867,
+        -0.6345376927967593
+      ],
+      "leave_third_hsc_out": [
+        357.7994871035588,
+        -0.6230886893898767
+      ]
+    },
+    "nominal_footprint_distance_arcsec": 0.0,
+    "alternate_footprint_distances_arcsec": {
+      "large_floors": 0.0,
+      "leave_decam_out": 0.0,
+      "euclid_stacks": 0.0,
+      "leave_first_hsc_out": 0.0,
+      "leave_second_hsc_out": 0.0,
+      "leave_third_hsc_out": 0.0
+    }
+  },
+  {
+    "observationID": "1257741",
+    "productID": "1257741p",
+    "calibrationLevel": "2",
+    "proposal_id": "10BC22",
+    "instrument_name": "MegaPrime",
+    "time_bounds_lower": "55505.2349893",
+    "time_bounds_upper": "55505.239735573145",
+    "time_exposure": "410.0779999999997",
+    "energy_bandpassName": "i.MP9702",
+    "position_bounds": "polygon 357.61479213915396 -0.9781116335999985 357.6114926413459 0.01983824535949008 358.593045551384 0.02294911351125633 358.5975211614568 -0.9747041726050086",
+    "position_resolution": "",
+    "metrics_magLimit": "",
+    "dataRelease": "2012-02-28T00:00:00.000",
+    "site": "cfht",
+    "utc": "2010-11-05T05:41:48.115",
+    "mjd_utc": 55505.23736243657,
+    "ra_deg": 357.773879465226,
+    "dec_deg": -0.634394663930239,
+    "sky_cov_arcsec2": [
+      [
+        107321.69472190333,
+        47370.602123791694
+      ],
+      [
+        47370.602123791694,
+        20908.931826352877
+      ]
+    ],
+    "operational_major_arcsec": 1231.8400621725643,
+    "operational_minor_arcsec": 1.2176814597561425,
+    "angle_deg": -156.18385778881793,
+    "alternate_radec_deg": {
+      "large_floors": [
+        357.7663874089942,
+        -0.6377011567952735
+      ],
+      "leave_decam_out": [
+        357.9710741241946,
+        -0.5473687408809736
+      ],
+      "euclid_stacks": [
+        357.8318250982501,
+        -0.608820416914449
+      ],
+      "leave_first_hsc_out": [
+        357.78043107543994,
+        -0.6315028870821281
+      ],
+      "leave_second_hsc_out": [
+        357.7734798031631,
+        -0.6345651860001851
+      ],
+      "leave_third_hsc_out": [
+        357.79942290305837,
+        -0.6231161520192808
+      ]
+    },
+    "nominal_footprint_distance_arcsec": 0.0,
+    "alternate_footprint_distances_arcsec": {
+      "large_floors": 0.0,
+      "leave_decam_out": 0.0,
+      "euclid_stacks": 0.0,
+      "leave_first_hsc_out": 0.0,
+      "leave_second_hsc_out": 0.0,
+      "leave_third_hsc_out": 0.0
+    }
+  },
+  {
+    "observationID": "1257742",
+    "productID": "1257742p",
+    "calibrationLevel": "2",
+    "proposal_id": "10BC22",
+    "instrument_name": "MegaPrime",
+    "time_bounds_lower": "55505.2403295",
+    "time_bounds_upper": "55505.24507585416",
+    "time_exposure": "410.0849999999996",
+    "energy_bandpassName": "i.MP9702",
+    "position_bounds": "polygon 356.7006173211518 -1.0106104481087437 356.6973226588504 -0.012660553121628665 357.6788755189585 -0.009549703441585847 357.683356001928 -1.007202967785558",
+    "position_resolution": "",
+    "metrics_magLimit": "",
+    "dataRelease": "2012-02-28T00:00:00.000",
+    "site": "cfht",
+    "utc": "2010-11-05T05:49:29.511",
+    "mjd_utc": 55505.242702677075,
+    "ra_deg": 357.7738147482284,
+    "dec_deg": -0.6344223350775584,
+    "sky_cov_arcsec2": [
+      [
+        107322.04711722209,
+        47370.74932701987
+      ],
+      [
+        47370.74932701987,
+        20908.993118426864
+      ]
+    ],
+    "operational_major_arcsec": 1231.8420492050957,
+    "operational_minor_arcsec": 1.21767925413513,
+    "angle_deg": -156.18386151546844,
+    "alternate_radec_deg": {
+      "large_floors": [
+        357.76632268003624,
+        -0.6377288326251164
+      ],
+      "leave_decam_out": [
+        357.97100969227284,
+        -0.5473963012328125
+      ],
+      "euclid_stacks": [
+        357.8317604802689,
+        -0.6088480490067228
+      ],
+      "leave_first_hsc_out": [
+        357.78036637747994,
+        -0.6315305504370781
+      ],
+      "leave_second_hsc_out": [
+        357.7734150851226,
+        -0.6345928575875389
+      ],
+      "leave_third_hsc_out": [
+        357.7993582601429,
+        -0.6231437928516961
+      ]
+    },
+    "nominal_footprint_distance_arcsec": 331.6548077787356,
+    "alternate_footprint_distances_arcsec": {
+      "large_floors": 304.6316378942497,
+      "leave_decam_out": 1042.9291760227272,
+      "euclid_stacks": 540.6606175779833,
+      "leave_first_hsc_out": 355.2859376232046,
+      "leave_second_hsc_out": 330.21335566547083,
+      "leave_third_hsc_out": 423.7881367056162
+    }
+  },
+  {
+    "observationID": "1257743",
+    "productID": "1257743p",
+    "calibrationLevel": "2",
+    "proposal_id": "10BC22",
+    "instrument_name": "MegaPrime",
+    "time_bounds_lower": "55505.2456876",
+    "time_bounds_upper": "55505.25043382685",
+    "time_exposure": "410.0740000000001",
+    "energy_bandpassName": "i.MP9702",
+    "position_bounds": "polygon 356.708944661586 -1.0281098097575536 356.70565260262 -0.030159906149880084 357.68720556664795 -0.027049066416181388 357.6916886741221 -1.024702319026752",
+    "position_resolution": "",
+    "metrics_magLimit": "",
+    "dataRelease": "2012-02-28T00:00:00.000",
+    "site": "cfht",
+    "utc": "2010-11-05T05:57:12.446",
+    "mjd_utc": 55505.24806071342,
+    "ra_deg": 357.77374980053924,
+    "dec_deg": -0.6344500945161731,
+    "sky_cov_arcsec2": [
+      [
+        107322.40066398183,
+        47370.89693038863
+      ],
+      [
+        47370.89693038863,
+        20909.05453940516
+      ]
+    ],
+    "operational_major_arcsec": 1231.8440423841982,
+    "operational_minor_arcsec": 1.217677033555161,
+    "angle_deg": -156.18386529039284,
+    "alternate_radec_deg": {
+      "large_floors": [
+        357.7662577203478,
+        -0.6377565967559085
+      ],
+      "leave_decam_out": [
+        357.97094503058264,
+        -0.5474239496601023
+      ],
+      "euclid_stacks": [
+        357.83169563192047,
+        -0.6088757693062873
+      ],
+      "leave_first_hsc_out": [
+        357.78030144889254,
+        -0.631558302062954
+      ],
+      "leave_second_hsc_out": [
+        357.773350136387,
+        -0.6346206174673269
+      ],
+      "leave_third_hsc_out": [
+        357.79929338678545,
+        -0.6231715218961766
+      ]
+    },
+    "nominal_footprint_distance_arcsec": 301.71167969733267,
+    "alternate_footprint_distances_arcsec": {
+      "large_floors": 274.688454870705,
+      "leave_decam_out": 1012.9874229008807,
+      "euclid_stacks": 510.71794143344584,
+      "leave_first_hsc_out": 325.34288872114206,
+      "leave_second_hsc_out": 300.27022320643215,
+      "leave_third_hsc_out": 393.84531726913707
+    }
+  },
+  {
+    "observationID": "1257744",
+    "productID": "1257744p",
+    "calibrationLevel": "2",
+    "proposal_id": "10BC22",
+    "instrument_name": "MegaPrime",
+    "time_bounds_lower": "55505.250989",
+    "time_bounds_upper": "55505.25573536574",
+    "time_exposure": "410.0859999999998",
+    "energy_bandpassName": "i.MP9702",
+    "position_bounds": "polygon 356.7131199350374 -0.9931110864530811 356.70982266912165 0.004838799906684771 357.69137551687356 0.007949659533049028 357.6958533757848 -0.9897036165374223",
+    "position_resolution": "",
+    "metrics_magLimit": "",
+    "dataRelease": "2012-02-28T00:00:00.000",
+    "site": "cfht",
+    "utc": "2010-11-05T06:04:50.493",
+    "mjd_utc": 55505.25336218287,
+    "ra_deg": 357.7736855256337,
+    "dec_deg": -0.6344775570146838,
+    "sky_cov_arcsec2": [
+      [
+        107322.75042356491,
+        47371.04287862397
+      ],
+      [
+        47371.04287862397,
+        20909.115237107242
+      ]
+    ],
+    "operational_major_arcsec": 1231.8460138954626,
+    "operational_minor_arcsec": 1.2176748291812187,
+    "angle_deg": -156.1838690579265,
+    "alternate_radec_deg": {
+      "large_floors": [
+        357.7661934335716,
+        -0.6377840638911503
+      ],
+      "leave_decam_out": [
+        357.97088103860193,
+        -0.547451302471619
+      ],
+      "euclid_stacks": [
+        357.8316314552926,
+        -0.6089031931247804
+      ],
+      "leave_first_hsc_out": [
+        357.78023719288655,
+        -0.6315857568367684
+      ],
+      "leave_second_hsc_out": [
+        357.77328586044615,
+        -0.6346480804020264
+      ],
+      "leave_third_hsc_out": [
+        357.79922918542496,
+        -0.6231989543430716
+      ]
+    },
+    "nominal_footprint_distance_arcsec": 285.91514587270626,
+    "alternate_footprint_distances_arcsec": {
+      "large_floors": 258.8919504777266,
+      "leave_decam_out": 997.1900274736523,
+      "euclid_stacks": 494.92120510682446,
+      "leave_first_hsc_out": 309.5463599214825,
+      "leave_second_hsc_out": 284.47368937103323,
+      "leave_third_hsc_out": 378.0488026746755
+    }
+  },
+  {
+    "observationID": "1257745",
+    "productID": "1257745p",
+    "calibrationLevel": "2",
+    "proposal_id": "10BC22",
+    "instrument_name": "MegaPrime",
+    "time_bounds_lower": "55505.2563199",
+    "time_bounds_upper": "55505.26106630046",
+    "time_exposure": "410.089",
+    "energy_bandpassName": "i.MP9702",
+    "position_bounds": "polygon 356.70479213915394 -0.9781116335999985 356.70149264134585 0.01983824535949008 357.683045551384 0.02294911351125633 357.6875211614568 -0.9747041726050086",
+    "position_resolution": "",
+    "metrics_magLimit": "",
+    "dataRelease": "2012-02-28T00:00:00.000",
+    "site": "cfht",
+    "utc": "2010-11-05T06:12:31.084",
+    "mjd_utc": 55505.25869310023,
+    "ra_deg": 357.7736208827163,
+    "dec_deg": -0.6345051681672186,
+    "sky_cov_arcsec2": [
+      [
+        107323.10203939902,
+        47371.18953287728
+      ],
+      [
+        47371.18953287728,
+        20909.176196420536
+      ]
+    ],
+    "operational_major_arcsec": 1231.847995576085,
+    "operational_minor_arcsec": 1.2176726062067416,
+    "angle_deg": -156.18387287606515,
+    "alternate_radec_deg": {
+      "large_floors": [
+        357.7661287787207,
+        -0.6378116797002038
+      ],
+      "leave_decam_out": [
+        357.9708166800978,
+        -0.5474788034816902
+      ],
+      "euclid_stacks": [
+        357.83156691117586,
+        -0.6089307654287066
+      ],
+      "leave_first_hsc_out": [
+        357.7801725689721,
+        -0.6316133602273052
+      ],
+      "leave_second_hsc_out": [
+        357.77322121648774,
+        -0.6346756919928431
+      ],
+      "leave_third_hsc_out": [
+        357.79916461645473,
+        -0.6232265352988973
+      ]
+    },
+    "nominal_footprint_distance_arcsec": 315.4307263219535,
+    "alternate_footprint_distances_arcsec": {
+      "large_floors": 288.40749567591143,
+      "leave_decam_out": 1026.706393930785,
+      "euclid_stacks": 524.4370783878747,
+      "leave_first_hsc_out": 339.06200201744747,
+      "leave_second_hsc_out": 313.9892664693932,
+      "leave_third_hsc_out": 407.56462253339635
+    }
+  },
+  {
+    "observationID": "1604886",
+    "productID": "1604886p",
+    "calibrationLevel": "2",
+    "proposal_id": "12BH45",
+    "instrument_name": "MegaPrime",
+    "time_bounds_lower": "56297.2006063",
+    "time_bounds_upper": "56297.20130183241",
+    "time_exposure": "60.09400000000004",
+    "energy_bandpassName": "r.MP9601",
+    "position_bounds": "polygon 332.00337993664823 -11.496808396968461 331.0006685905898 -11.500222202846857 330.998928355766 -10.50226833191249 331.9972000540074 -10.499163515992336",
+    "position_resolution": "",
+    "metrics_magLimit": "",
+    "dataRelease": "2014-02-28T00:00:00.000",
+    "site": "cfht",
+    "utc": "2013-01-05T04:49:22.431",
+    "mjd_utc": 56297.200954066204,
+    "ra_deg": 359.997201544134,
+    "dec_deg": 0.34311798042180913,
+    "sky_cov_arcsec2": [
+      [
+        1679037180827.4844,
+        -114570818.59781069
+      ],
+      [
+        -114570818.59781069,
+        9016.90778639173
+      ]
+    ],
+    "operational_major_arcsec": 4457471.758245278,
+    "operational_minor_arcsec": 119.1210629874386,
+    "angle_deg": 179.99609036391186,
+    "alternate_radec_deg": {
+      "large_floors": [
+        359.9922916771476,
+        0.3409486994684625
+      ],
+      "leave_decam_out": [
+        0.12642952944175792,
+        0.40020401523838134
+      ],
+      "euclid_stacks": [
+        0.03527508494580113,
+        0.35994019030376256
+      ],
+      "leave_first_hsc_out": [
+        0.0015850400639223028,
+        0.345055328773967
+      ],
+      "leave_second_hsc_out": [
+        359.9969331099997,
+        0.3430041705031697
+      ],
+      "leave_third_hsc_out": [
+        0.014306759124003978,
+        0.3506811012023266
+      ]
+    },
+    "nominal_footprint_distance_arcsec": 108091.58330225568,
+    "alternate_footprint_distances_arcsec": {
+      "large_floors": 108072.30195897285,
+      "leave_decam_out": 1191758.4181185022,
+      "euclid_stacks": 1192087.1756862479,
+      "leave_first_hsc_out": 1192208.5392869022,
+      "leave_second_hsc_out": 108090.5353283357,
+      "leave_third_hsc_out": 1192162.7201264743
+    }
+  },
+  {
+    "observationID": "1604887",
+    "productID": "1604887p",
+    "calibrationLevel": "2",
+    "proposal_id": "12BH45",
+    "instrument_name": "MegaPrime",
+    "time_bounds_lower": "56297.2018562",
+    "time_bounds_upper": "56297.2025512463",
+    "time_exposure": "60.05199999999997",
+    "energy_bandpassName": "r.MP9601",
+    "position_bounds": "polygon 332.0016755554308 -10.496846857807071 331.0023598013557 -10.500260047479344 331.00046840614596 -9.50230645277513 331.99567238614105 -9.49920105008026",
+    "position_resolution": "",
+    "metrics_magLimit": "",
+    "dataRelease": "2014-02-28T00:00:00.000",
+    "site": "cfht",
+    "utc": "2013-01-05T04:51:10.402",
+    "mjd_utc": 56297.20220372315,
+    "ra_deg": 359.9972118930827,
+    "dec_deg": 0.34312250019956214,
+    "sky_cov_arcsec2": [
+      [
+        1679037180157.1636,
+        -114570616.95474327
+      ],
+      [
+        -114570616.95474327,
+        9016.876058580365
+      ]
+    ],
+    "operational_major_arcsec": 4457471.757355465,
+    "operational_minor_arcsec": 119.12085375956336,
+    "angle_deg": 179.99609037079122,
+    "alternate_radec_deg": {
+      "large_floors": [
+        359.9923020347486,
+        0.34095322305469633
+      ],
+      "leave_decam_out": [
+        0.12643965390354975,
+        0.4002084361815116
+      ],
+      "euclid_stacks": [
+        0.035285366627876597,
+        0.3599446804741698
+      ],
+      "leave_first_hsc_out": [
+        0.0015953808422437814,
+        0.34505984495895115
+      ],
+      "leave_second_hsc_out": [
+        359.99694345943635,
+        0.3430086904916959
+      ],
+      "leave_third_hsc_out": [
+        0.014317076256602607,
+        0.3506856069867484
+      ]
+    },
+    "nominal_footprint_distance_arcsec": 106849.6391432139,
+    "alternate_footprint_distances_arcsec": {
+      "large_floors": 106830.39592007178,
+      "leave_decam_out": 1191650.7981901104,
+      "euclid_stacks": 1191980.0242612748,
+      "leave_first_hsc_out": 1192101.56097425,
+      "leave_second_hsc_out": 106848.592744024,
+      "leave_third_hsc_out": 1192055.6763992275
+    }
+  },
+  {
+    "observationID": "1604888",
+    "productID": "1604888p",
+    "calibrationLevel": "2",
+    "proposal_id": "12BH45",
+    "instrument_name": "MegaPrime",
+    "time_bounds_lower": "56297.2031102",
+    "time_bounds_upper": "56297.20380523472",
+    "time_exposure": "60.05099999999998",
+    "energy_bandpassName": "r.MP9601",
+    "position_bounds": "polygon 332.00013445680474 -9.496855071822054 331.00388903589305 -9.50026764916177 331.0018477886262 -8.5023143526695 331.9943041394153 -8.499208366673628",
+    "position_resolution": "",
+    "metrics_magLimit": "",
+    "dataRelease": "2014-02-28T00:00:00.000",
+    "site": "cfht",
+    "utc": "2013-01-05T04:52:58.747",
+    "mjd_utc": 56297.20345771736,
+    "ra_deg": 359.9972222797526,
+    "dec_deg": 0.3431270358836866,
+    "sky_cov_arcsec2": [
+      [
+        1679037179484.5225,
+        -114570414.60142371
+      ],
+      [
+        -114570414.60142371,
+        9016.844219069733
+      ]
+    ],
+    "operational_major_arcsec": 4457471.756462572,
+    "operational_minor_arcsec": 119.1206437947415,
+    "angle_deg": 179.99609037769477,
+    "alternate_radec_deg": {
+      "large_floors": [
+        359.99231243010183,
+        0.3409577625607152
+      ],
+      "leave_decam_out": [
+        0.12644981528255092,
+        0.40021287268294276
+      ],
+      "euclid_stacks": [
+        0.035295685790018266,
+        0.35994918644665774
+      ],
+      "leave_first_hsc_out": [
+        0.0016057593123687689,
+        0.345064377037641
+      ],
+      "leave_second_hsc_out": [
+        359.996953846596,
+        0.34301322638733656
+      ],
+      "leave_third_hsc_out": [
+        0.01432743099593185,
+        0.35069012862821286
+      ]
+    },
+    "nominal_footprint_distance_arcsec": 105715.16289619835,
+    "alternate_footprint_distances_arcsec": {
+      "large_floors": 105695.97831901297,
+      "leave_decam_out": 1191553.4630026422,
+      "euclid_stacks": 1191883.1546619548,
+      "leave_first_hsc_out": 1192004.863411451,
+      "leave_second_hsc_out": 105714.11917650573,
+      "leave_third_hsc_out": 1191958.9138279827
+    }
+  },
+  {
+    "observationID": "1605052",
+    "productID": "1605052p",
+    "calibrationLevel": "2",
+    "proposal_id": "12BH45",
+    "instrument_name": "MegaPrime",
+    "time_bounds_lower": "56300.2006086",
+    "time_bounds_upper": "56300.20130358842",
+    "time_exposure": "60.04700000000001",
+    "energy_bandpassName": "r.MP9601",
+    "position_bounds": "polygon 335.00337988304057 -11.496778398126253 334.00066864378255 -11.500192203986117 333.9989284044017 -10.502238333059694 334.997200005762 -10.49913351712189",
+    "position_resolution": "",
+    "metrics_magLimit": "",
+    "dataRelease": "2014-02-28T00:00:00.000",
+    "site": "cfht",
+    "utc": "2013-01-08T04:49:22.607",
+    "mjd_utc": 56300.20095609421,
+    "ra_deg": 0.024558561004417567,
+    "dec_deg": 0.3546607599865011,
+    "sky_cov_arcsec2": [
+      [
+        1259193731298.1323,
+        -103840565.5613138
+      ],
+      [
+        -103840565.5613138,
+        8938.911661065022
+      ]
+    ],
+    "operational_major_arcsec": 3860154.7948268964,
+    "operational_minor_arcsec": 66.67450487704077,
+    "angle_deg": 179.9952750510193,
+    "alternate_radec_deg": {
+      "large_floors": [
+        0.01967038403267873,
+        0.35250085922402125
+      ],
+      "leave_decam_out": [
+        0.1532244523781689,
+        0.41150354657925664
+      ],
+      "euclid_stacks": [
+        0.062463333839209254,
+        0.37141000768558174
+      ],
+      "leave_first_hsc_out": [
+        0.02892138878115594,
+        0.3565892071803937
+      ],
+      "leave_second_hsc_out": [
+        0.024291358979762805,
+        0.3545474720068428
+      ],
+      "leave_third_hsc_out": [
+        0.04158329401828359,
+        0.36218921258785003
+      ]
+    },
+    "nominal_footprint_distance_arcsec": 1202919.8305262993,
+    "alternate_footprint_distances_arcsec": {
+      "large_floors": 1202937.445275637,
+      "leave_decam_out": 1202455.5879551338,
+      "euclid_stacks": 1202783.183379151,
+      "leave_first_hsc_out": 1202904.1074991717,
+      "leave_second_hsc_out": 1202920.7933811145,
+      "leave_third_hsc_out": 1202858.468287207
+    }
+  },
+  {
+    "observationID": "1605053",
+    "productID": "1605053p",
+    "calibrationLevel": "2",
+    "proposal_id": "12BH45",
+    "instrument_name": "MegaPrime",
+    "time_bounds_lower": "56300.2018597",
+    "time_bounds_upper": "56300.20255463055",
+    "time_exposure": "60.041999999999966",
+    "energy_bandpassName": "r.MP9601",
+    "position_bounds": "polygon 335.00167555543084 -10.496846857807071 334.0023598013557 -10.500260047479344 334.00046840614596 -9.502306452775144 334.99567238614105 -9.49920105008026",
+    "position_resolution": "",
+    "metrics_magLimit": "",
+    "dataRelease": "2014-02-28T00:00:00.000",
+    "site": "cfht",
+    "utc": "2013-01-08T04:51:10.699",
+    "mjd_utc": 56300.202207165275,
+    "ra_deg": 0.02457024747813219,
+    "dec_deg": 0.35466585862566796,
+    "sky_cov_arcsec2": [
+      [
+        1259193730793.6626,
+        -103840371.3920346
+      ],
+      [
+        -103840371.3920346,
+        8938.87829413656
+      ]
+    ],
+    "operational_major_arcsec": 3860154.7940536016,
+    "operational_minor_arcsec": 66.67438545795707,
+    "angle_deg": 179.99527505985247,
+    "alternate_radec_deg": {
+      "large_floors": [
+        0.019682079646867016,
+        0.35250596188383543
+      ],
+      "leave_decam_out": [
+        0.1532359020454833,
+        0.4115085410268631
+      ],
+      "euclid_stacks": [
+        0.062474949176527024,
+        0.3714150750355421
+      ],
+      "leave_first_hsc_out": [
+        0.02893306652519732,
+        0.35659430198393427
+      ],
+      "leave_second_hsc_out": [
+        0.024303045973660353,
+        0.3545525708708189
+      ],
+      "leave_third_hsc_out": [
+        0.041594946498632365,
+        0.3621942962882546
+      ]
+    },
+    "nominal_footprint_distance_arcsec": 1202813.7488923147,
+    "alternate_footprint_distances_arcsec": {
+      "large_floors": 1202831.3885195474,
+      "leave_decam_out": 1202348.8512625394,
+      "euclid_stacks": 1202676.9087974285,
+      "leave_first_hsc_out": 1202798.0036550085,
+      "leave_second_hsc_out": 1202814.7130554738,
+      "leave_third_hsc_out": 1202752.2999451784
+    }
+  },
+  {
+    "observationID": "1605054",
+    "productID": "1605054p",
+    "calibrationLevel": "2",
+    "proposal_id": "12BH45",
+    "instrument_name": "MegaPrime",
+    "time_bounds_lower": "56300.2031189",
+    "time_bounds_upper": "56300.20381391157",
+    "time_exposure": "60.04899999999999",
+    "energy_bandpassName": "r.MP9601",
+    "position_bounds": "polygon 335.50013450061147 -9.496885070679127 334.50388899242284 -9.500297648037161 334.50184774963424 -8.50234435153564 335.49430417809174 -8.499238365557218",
+    "position_resolution": "",
+    "metrics_magLimit": "",
+    "dataRelease": "2014-02-28T00:00:00.000",
+    "site": "cfht",
+    "utc": "2013-01-08T04:52:59.497",
+    "mjd_utc": 56300.20346640579,
+    "ra_deg": 0.024582012224488626,
+    "dec_deg": 0.354670990775415,
+    "sky_cov_arcsec2": [
+      [
+        1259193730285.9204,
+        -103840175.94560757
+      ],
+      [
+        -103840175.94560757,
+        8938.844707801854
+      ]
+    ],
+    "operational_major_arcsec": 3860154.7932752906,
+    "operational_minor_arcsec": 66.67426525357709,
+    "angle_deg": 179.99527506874378,
+    "alternate_radec_deg": {
+      "large_floors": [
+        0.01969385359441363,
+        0.3525110980806753
+      ],
+      "leave_decam_out": [
+        0.15324742841291047,
+        0.41151356829978214
+      ],
+      "euclid_stacks": [
+        0.062486642313876926,
+        0.3714201756902761
+      ],
+      "leave_first_hsc_out": [
+        0.02894482248377804,
+        0.3565994302728192
+      ],
+      "leave_second_hsc_out": [
+        0.02431481124366253,
+        0.35455770324685454
+      ],
+      "leave_third_hsc_out": [
+        0.04160667702536329,
+        0.36219941340094897
+      ]
+    },
+    "nominal_footprint_distance_arcsec": 1204517.1844740636,
+    "alternate_footprint_distances_arcsec": {
+      "large_floors": 1204534.84957096,
+      "leave_decam_out": 1204051.6152656577,
+      "euclid_stacks": 1204380.146753059,
+      "leave_first_hsc_out": 1204501.416495975,
+      "leave_second_hsc_out": 1204518.1499763625,
+      "leave_third_hsc_out": 1204455.646735351
+    }
+  },
+  {
+    "observationID": "1605055",
+    "productID": "1605055p",
+    "calibrationLevel": "2",
+    "proposal_id": "12BH45",
+    "instrument_name": "MegaPrime",
+    "time_bounds_lower": "56300.2043717",
+    "time_bounds_upper": "56300.20506678102",
+    "time_exposure": "60.055000000000014",
+    "energy_bandpassName": "r.MP9601",
+    "position_bounds": "polygon 336.00337993664823 -11.496808396968461 335.0006685905898 -11.500222202846842 334.998928355766 -10.50226833191249 335.9972000540073 -10.499163515992336",
+    "position_resolution": "",
+    "metrics_magLimit": "",
+    "dataRelease": "2014-02-28T00:00:00.000",
+    "site": "cfht",
+    "utc": "2013-01-08T04:54:47.742",
+    "mjd_utc": 56300.20471924051,
+    "ra_deg": 0.024593719100392233,
+    "dec_deg": 0.3546760970342789,
+    "sky_cov_arcsec2": [
+      [
+        1259193729780.783,
+        -103839981.4842201
+      ],
+      [
+        -103839981.4842201,
+        8938.8112908048
+      ]
+    ],
+    "operational_major_arcsec": 3860154.7925009723,
+    "operational_minor_arcsec": 66.67414565519974,
+    "angle_deg": 179.99527507759026,
+    "alternate_radec_deg": {
+      "large_floors": [
+        0.019705569625731088,
+        0.35251620836623276
+      ],
+      "leave_decam_out": [
+        0.15325889809618565,
+        0.41151857021044236
+      ],
+      "euclid_stacks": [
+        0.062498277936914225,
+        0.3714252506128586
+      ],
+      "leave_first_hsc_out": [
+        0.028956520615498697,
+        0.35660453269027026
+      ],
+      "leave_second_hsc_out": [
+        0.024326518640609772,
+        0.35456280973086607
+      ],
+      "leave_third_hsc_out": [
+        0.041618349851403724,
+        0.36220450469851406
+      ]
+    },
+    "nominal_footprint_distance_arcsec": 1206517.7431048646,
+    "alternate_footprint_distances_arcsec": {
+      "large_floors": 1206535.359412656,
+      "leave_decam_out": 1206053.457574775,
+      "euclid_stacks": 1206381.0836954983,
+      "leave_first_hsc_out": 1206502.018687996,
+      "leave_second_hsc_out": 1206518.7060412334,
+      "leave_third_hsc_out": 1206456.3754155943
+    }
+  },
+  {
+    "observationID": "1605056",
+    "productID": "1605056p",
+    "calibrationLevel": "2",
+    "proposal_id": "12BH45",
+    "instrument_name": "MegaPrime",
+    "time_bounds_lower": "56300.2056541",
+    "time_bounds_upper": "56300.20634901898",
+    "time_exposure": "60.04099999999997",
+    "energy_bandpassName": "r.MP9601",
+    "position_bounds": "polygon 336.0016755554308 -10.496846857807071 335.0023598013557 -10.500260047479344 335.00046840614596 -9.502306452775144 335.9956723861411 -9.49920105008026",
+    "position_resolution": "",
+    "metrics_magLimit": "",
+    "dataRelease": "2014-02-28T00:00:00.000",
+    "site": "cfht",
+    "utc": "2013-01-08T04:56:38.535",
+    "mjd_utc": 56300.20600155949,
+    "ra_deg": 0.024605703552763925,
+    "dec_deg": 0.35468132368755334,
+    "sky_cov_arcsec2": [
+      [
+        1259193729263.7812,
+        -103839782.43689364
+      ],
+      [
+        -103839782.43689364,
+        8938.777085808702
+      ]
+    ],
+    "operational_major_arcsec": 3860154.791708468,
+    "operational_minor_arcsec": 66.67402323654694,
+    "angle_deg": 179.99527508664536,
+    "alternate_radec_deg": {
+      "large_floors": [
+        0.019717563450060135,
+        0.3525214391411621
+      ],
+      "leave_decam_out": [
+        0.153270639746409,
+        0.41152369005474715
+      ],
+      "euclid_stacks": [
+        0.06251018945108339,
+        0.3714304451908554
+      ],
+      "leave_first_hsc_out": [
+        0.028968496116751733,
+        0.356609755411534
+      ],
+      "leave_second_hsc_out": [
+        0.02433850362635642,
+        0.3545680366145985
+      ],
+      "leave_third_hsc_out": [
+        0.041630299448094654,
+        0.36220971603763075
+      ]
+    },
+    "nominal_footprint_distance_arcsec": 1206411.9896897858,
+    "alternate_footprint_distances_arcsec": {
+      "large_floors": 1206429.630796362,
+      "leave_decam_out": 1205947.0511844852,
+      "euclid_stacks": 1206275.1379463463,
+      "leave_first_hsc_out": 1206396.2431334346,
+      "leave_second_hsc_out": 1206412.9539303232,
+      "leave_third_hsc_out": 1206350.5355684594
+    }
+  },
+  {
+    "observationID": "1605057",
+    "productID": "1605057p",
+    "calibrationLevel": "2",
+    "proposal_id": "12BH45",
+    "instrument_name": "MegaPrime",
+    "time_bounds_lower": "56300.2069063",
+    "time_bounds_upper": "56300.20760131157",
+    "time_exposure": "60.04899999999999",
+    "energy_bandpassName": "r.MP9601",
+    "position_bounds": "polygon 336.50013450061147 -9.496885070679113 335.50388899242284 -9.500297648037147 335.50184774963424 -8.502344351535655 336.4943041780917 -8.49923836555719",
+    "position_resolution": "",
+    "metrics_magLimit": "",
+    "dataRelease": "2014-02-28T00:00:00.000",
+    "site": "cfht",
+    "utc": "2013-01-08T04:58:26.729",
+    "mjd_utc": 56300.207253805784,
+    "ra_deg": 0.0246174089903437,
+    "dec_deg": 0.3546864279850806,
+    "sky_cov_arcsec2": [
+      [
+        1259193728758.9268,
+        -103839588.04833488
+      ],
+      [
+        -103839588.04833488,
+        8938.743681456583
+      ]
+    ],
+    "operational_major_arcsec": 3860154.790934584,
+    "operational_minor_arcsec": 66.67390368332315,
+    "angle_deg": 179.99527509548855,
+    "alternate_radec_deg": {
+      "large_floors": [
+        0.019729278040867642,
+        0.3525265474638744
+      ],
+      "leave_decam_out": [
+        0.15328210804897546,
+        0.41152869004325565
+      ],
+      "euclid_stacks": [
+        0.06252182365264408,
+        0.3714355181638352
+      ],
+      "leave_first_hsc_out": [
+        0.028980192811994078,
+        0.3566148558690719
+      ],
+      "leave_second_hsc_out": [
+        0.02435020958486896,
+        0.3545731411371904
+      ],
+      "leave_third_hsc_out": [
+        0.041641970842994064,
+        0.3622148053794015
+      ]
+    },
+    "nominal_footprint_distance_arcsec": 1208115.7298115739,
+    "alternate_footprint_distances_arcsec": {
+      "large_floors": 1208133.3963077492,
+      "leave_decam_out": 1207650.1218367335,
+      "euclid_stacks": 1207978.681063073,
+      "leave_first_hsc_out": 1208099.960585927,
+      "leave_second_hsc_out": 1208116.6953870323,
+      "leave_third_hsc_out": 1208054.187177759
+    }
+  },
+  {
+    "observationID": "1605058",
+    "productID": "1605058p",
+    "calibrationLevel": "2",
+    "proposal_id": "12BH45",
+    "instrument_name": "MegaPrime",
+    "time_bounds_lower": "56300.2081858",
+    "time_bounds_upper": "56300.208880869446",
+    "time_exposure": "60.05400000000004",
+    "energy_bandpassName": "r.MP9601",
+    "position_bounds": "polygon 335.00337993664823 -11.496808396968461 334.00066859058984 -11.500222202846842 333.998928355766 -10.502268331912475 334.99720005400735 -10.499163515992336",
+    "position_resolution": "",
+    "metrics_magLimit": "",
+    "dataRelease": "2014-02-28T00:00:00.000",
+    "site": "cfht",
+    "utc": "2013-01-08T05:00:17.280",
+    "mjd_utc": 56300.20853333472,
+    "ra_deg": 0.02462937156025587,
+    "dec_deg": 0.35469164371195916,
+    "sky_cov_arcsec2": [
+      [
+        1259193728243.099,
+        -103839389.41526604
+      ],
+      [
+        -103839389.41526604,
+        8938.70954778052
+      ]
+    ],
+    "operational_major_arcsec": 3860154.790143879,
+    "operational_minor_arcsec": 66.67378151982187,
+    "angle_deg": 179.9952751045248,
+    "alternate_radec_deg": {
+      "large_floors": [
+        0.019741249964519033,
+        0.35253176730382846
+      ],
+      "leave_decam_out": [
+        0.15329382828968435,
+        0.41153379918356214
+      ],
+      "euclid_stacks": [
+        0.06253371342595022,
+        0.3714407018821886
+      ],
+      "leave_first_hsc_out": [
+        0.028992146447932052,
+        0.3566200676721064
+      ],
+      "leave_second_hsc_out": [
+        0.024362172687131922,
+        0.3545783570940483
+      ],
+      "leave_third_hsc_out": [
+        0.04165389862398956,
+        0.3622200058239296
+      ]
+    },
+    "nominal_footprint_distance_arcsec": 1202919.5786846431,
+    "alternate_footprint_distances_arcsec": {
+      "large_floors": 1202937.1932571616,
+      "leave_decam_out": 1202455.3406985903,
+      "euclid_stacks": 1202782.9329155423,
+      "leave_first_hsc_out": 1202903.855827842,
+      "leave_second_hsc_out": 1202920.541529293,
+      "leave_third_hsc_out": 1202858.2171087856
+    }
+  },
+  {
+    "observationID": "1605059",
+    "productID": "1605059p",
+    "calibrationLevel": "2",
+    "proposal_id": "12BH45",
+    "instrument_name": "MegaPrime",
+    "time_bounds_lower": "56300.2094397",
+    "time_bounds_upper": "56300.21013478102",
+    "time_exposure": "60.055000000000014",
+    "energy_bandpassName": "r.MP9601",
+    "position_bounds": "polygon 335.00167555543084 -10.496846857807071 334.0023598013557 -10.500260047479344 334.00046840614596 -9.502306452775144 334.99567238614105 -9.49920105008026",
+    "position_resolution": "",
+    "metrics_magLimit": "",
+    "dataRelease": "2014-02-28T00:00:00.000",
+    "site": "cfht",
+    "utc": "2013-01-08T05:02:05.618",
+    "mjd_utc": 56300.20978724051,
+    "ra_deg": 0.024641096665451563,
+    "dec_deg": 0.3546967552103728,
+    "sky_cov_arcsec2": [
+      [
+        1259193727737.6267,
+        -103839194.75070557
+      ],
+      [
+        -103839194.75070557,
+        8938.676096129271
+      ]
+    ],
+    "operational_major_arcsec": 3860154.7893690476,
+    "operational_minor_arcsec": 66.67366179722005,
+    "angle_deg": 179.9952751133805,
+    "alternate_radec_deg": {
+      "large_floors": [
+        0.01975298423722027,
+        0.3525368828331416
+      ],
+      "leave_decam_out": [
+        0.15330531589096894,
+        0.4115388062249599
+      ],
+      "euclid_stacks": [
+        0.06254536718383677,
+        0.3714457820115772
+      ],
+      "leave_first_hsc_out": [
+        0.029003862796903743,
+        0.3566251753250631
+      ],
+      "leave_second_hsc_out": [
+        0.024373898314085457,
+        0.3545834688178469
+      ],
+      "leave_third_hsc_out": [
+        0.04166558963242693,
+        0.36222510234528943
+      ]
+    },
+    "nominal_footprint_distance_arcsec": 1202813.4932208539,
+    "alternate_footprint_distances_arcsec": {
+      "large_floors": 1202831.1326716607,
+      "leave_decam_out": 1202348.600165672,
+      "euclid_stacks": 1202676.654500976,
+      "leave_first_hsc_out": 1202797.7481535487,
+      "leave_second_hsc_out": 1202814.4573738663,
+      "leave_third_hsc_out": 1202752.0449356784
+    }
+  },
+  {
+    "observationID": "1605060",
+    "productID": "1605060p",
+    "calibrationLevel": "2",
+    "proposal_id": "12BH45",
+    "instrument_name": "MegaPrime",
+    "time_bounds_lower": "56300.2106924",
+    "time_bounds_upper": "56300.211387376854",
+    "time_exposure": "60.04600000000002",
+    "energy_bandpassName": "r.MP9601",
+    "position_bounds": "polygon 335.50013445680474 -9.496855071822054 334.50388903589305 -9.50026764916177 334.5018477886262 -8.502314352669515 335.4943041394153 -8.499208366673628",
+    "position_resolution": "",
+    "metrics_magLimit": "",
+    "dataRelease": "2014-02-28T00:00:00.000",
+    "site": "cfht",
+    "utc": "2013-01-08T05:03:53.846",
+    "mjd_utc": 56300.211039888425,
+    "ra_deg": 0.024652812098720375,
+    "dec_deg": 0.3547018617975112,
+    "sky_cov_arcsec2": [
+      [
+        1259193727232.686,
+        -103839000.27234253
+      ],
+      [
+        -103839000.27234253,
+        8938.642676538882
+      ]
+    ],
+    "operational_major_arcsec": 3860154.7885950315,
+    "operational_minor_arcsec": 66.67354218931558,
+    "angle_deg": 179.99527512222778,
+    "alternate_radec_deg": {
+      "large_floors": [
+        0.01976470882987263,
+        0.3525419934473232
+      ],
+      "leave_decam_out": [
+        0.15331679403122075,
+        0.4115438084550468
+      ],
+      "euclid_stacks": [
+        0.06255701133291189,
+        0.37145085725969357
+      ],
+      "leave_first_hsc_out": [
+        0.029015569481577436,
+        0.35663027807041425
+      ],
+      "leave_second_hsc_out": [
+        0.024385614268656042,
+        0.35458857563015483
+      ],
+      "leave_third_hsc_out": [
+        0.041677270998650484,
+        0.36223019396966866
+      ]
+    },
+    "nominal_footprint_distance_arcsec": 1204516.9258973442,
+    "alternate_footprint_distances_arcsec": {
+      "large_floors": 1204534.5908184485,
+      "leave_decam_out": 1204051.3612468038,
+      "euclid_stacks": 1204379.8895464425,
+      "leave_first_hsc_out": 1204501.1580887022,
+      "leave_second_hsc_out": 1204517.8913895297,
+      "leave_third_hsc_out": 1204455.3888184265
+    }
+  },
+  {
+    "observationID": "1605061",
+    "productID": "1605061p",
+    "calibrationLevel": "2",
+    "proposal_id": "12BH45",
+    "instrument_name": "MegaPrime",
+    "time_bounds_lower": "56300.2119603",
+    "time_bounds_upper": "56300.21265524213",
+    "time_exposure": "60.04299999999996",
+    "energy_bandpassName": "r.MP9601",
+    "position_bounds": "polygon 336.00337993664823 -11.496808396968461 335.0006685905898 -11.500222202846842 334.998928355766 -10.50226833191249 335.9972000540073 -10.499163515992336",
+    "position_resolution": "",
+    "metrics_magLimit": "",
+    "dataRelease": "2014-02-28T00:00:00.000",
+    "site": "cfht",
+    "utc": "2013-01-08T05:05:43.391",
+    "mjd_utc": 56300.21230777107,
+    "ra_deg": 0.024664672165469845,
+    "dec_deg": 0.35470703071099596,
+    "sky_cov_arcsec2": [
+      [
+        1259193726721.6323,
+        -103838803.41952296
+      ],
+      [
+        -103838803.41952296,
+        8938.608848982014
+      ]
+    ],
+    "operational_major_arcsec": 3860154.787811645,
+    "operational_minor_arcsec": 66.67342112126207,
+    "angle_deg": 179.99527513118304,
+    "alternate_radec_deg": {
+      "large_floors": [
+        0.019776578168502448,
+        0.35254716643701783
+      ],
+      "leave_decam_out": [
+        0.15332841389095211,
+        0.41154887173740046
+      ],
+      "euclid_stacks": [
+        0.06256879923983813,
+        0.37145599445152544
+      ],
+      "leave_first_hsc_out": [
+        0.029027420692148243,
+        0.35663544309519807
+      ],
+      "leave_second_hsc_out": [
+        0.024397474863116577,
+        0.35459374477155914
+      ],
+      "leave_third_hsc_out": [
+        0.04168909657942301,
+        0.3622353477376768
+      ]
+    },
+    "nominal_footprint_distance_arcsec": 1206517.4873920395,
+    "alternate_footprint_distances_arcsec": {
+      "large_floors": 1206535.1035234896,
+      "leave_decam_out": 1206053.206434339,
+      "euclid_stacks": 1206380.829357033,
+      "leave_first_hsc_out": 1206501.763145102,
+      "leave_second_hsc_out": 1206518.4503182657,
+      "leave_third_hsc_out": 1206456.1203644592
+    }
+  },
+  {
+    "observationID": "1605062",
+    "productID": "1605062p",
+    "calibrationLevel": "2",
+    "proposal_id": "12BH45",
+    "instrument_name": "MegaPrime",
+    "time_bounds_lower": "56300.2132571",
+    "time_bounds_upper": "56300.213952146296",
+    "time_exposure": "60.05199999999997",
+    "energy_bandpassName": "r.MP9601",
+    "position_bounds": "polygon 336.0016355554308 -10.496846857807071 335.00231980135567 -10.500260047479344 335.00042840614594 -9.502306452775144 335.99563238614104 -9.49920105008026",
+    "position_resolution": "",
+    "metrics_magLimit": "",
+    "dataRelease": "2014-02-28T00:00:00.000",
+    "site": "cfht",
+    "utc": "2013-01-08T05:07:35.439",
+    "mjd_utc": 56300.213604623146,
+    "ra_deg": 0.024676805482948955,
+    "dec_deg": 0.3547123179569074,
+    "sky_cov_arcsec2": [
+      [
+        1259193726198.9302,
+        -103838602.05929124
+      ],
+      [
+        -103838602.05929124,
+        8938.57424693103
+      ]
+    ],
+    "operational_major_arcsec": 3860154.7870104024,
+    "operational_minor_arcsec": 66.67329728126035,
+    "angle_deg": 179.99527514034338,
+    "alternate_radec_deg": {
+      "large_floors": [
+        0.019788720970868593,
+        0.35255245785247274
+      ],
+      "leave_decam_out": [
+        0.15334030148355995,
+        0.4115540509335602
+      ],
+      "euclid_stacks": [
+        0.06258085873963529,
+        0.3714612492494402
+      ],
+      "leave_first_hsc_out": [
+        0.029039544949854456,
+        0.3566407263633594
+      ],
+      "leave_second_hsc_out": [
+        0.024409608720437046,
+        0.35459903225060924
+      ],
+      "leave_third_hsc_out": [
+        0.04170119461812531,
+        0.36224061949128616
+      ]
+    },
+    "nominal_footprint_distance_arcsec": 1206411.589148907,
+    "alternate_footprint_distances_arcsec": {
+      "large_floors": 1206429.2300784506,
+      "leave_decam_out": 1205946.655234019,
+      "euclid_stacks": 1206274.7387852238,
+      "leave_first_hsc_out": 1206395.8427631508,
+      "leave_second_hsc_out": 1206412.5533792633,
+      "leave_third_hsc_out": 1206350.135691856
+    }
+  },
+  {
+    "observationID": "1605063",
+    "productID": "1605063p",
+    "calibrationLevel": "2",
+    "proposal_id": "12BH45",
+    "instrument_name": "MegaPrime",
+    "time_bounds_lower": "56300.2145105",
+    "time_bounds_upper": "56300.215205650464",
+    "time_exposure": "60.06099999999997",
+    "energy_bandpassName": "r.MP9601",
+    "position_bounds": "polygon 336.50013450061147 -9.496885070679113 335.50388899242284 -9.500297648037147 335.50184774963424 -8.502344351535655 336.4943041780917 -8.49923836555719",
+    "position_resolution": "",
+    "metrics_magLimit": "",
+    "dataRelease": "2014-02-28T00:00:00.000",
+    "site": "cfht",
+    "utc": "2013-01-08T05:09:23.738",
+    "mjd_utc": 56300.21485807523,
+    "ra_deg": 0.02468853494951812,
+    "dec_deg": 0.354717428481998,
+    "sky_cov_arcsec2": [
+      [
+        1259193725693.7495,
+        -103838407.4285377
+      ],
+      [
+        -103838407.4285377,
+        8938.540801349318
+      ]
+    ],
+    "operational_major_arcsec": 3860154.7862360184,
+    "operational_minor_arcsec": 66.6731775801934,
+    "angle_deg": 179.99527514919754,
+    "alternate_radec_deg": {
+      "large_floors": [
+        0.019800459606027786,
+        0.3525575724077605
+      ],
+      "leave_decam_out": [
+        0.15335179342011557,
+        0.4115590570199858
+      ],
+      "euclid_stacks": [
+        0.0625925168500716,
+        0.37146632841094884
+      ],
+      "leave_first_hsc_out": [
+        0.02905126565863899,
+        0.3566458330436286
+      ],
+      "leave_second_hsc_out": [
+        0.024421338708851745,
+        0.3546041430010472
+      ],
+      "leave_third_hsc_out": [
+        0.04171288998186188,
+        0.36224571504179803
+      ]
+    },
+    "nominal_footprint_distance_arcsec": 1208115.472753807,
+    "alternate_footprint_distances_arcsec": {
+      "large_floors": 1208133.1390727242,
+      "leave_decam_out": 1207649.8693751132,
+      "euclid_stacks": 1207978.4253868158,
+      "leave_first_hsc_out": 1208099.7036989797,
+      "leave_second_hsc_out": 1208116.4383190705,
+      "leave_third_hsc_out": 1208053.9307851412
+    }
+  },
+  {
+    "observationID": "1605064",
+    "productID": "1605064p",
+    "calibrationLevel": "2",
+    "proposal_id": "12BH45",
+    "instrument_name": "MegaPrime",
+    "time_bounds_lower": "56300.215794",
+    "time_bounds_upper": "56300.21648908102",
+    "time_exposure": "60.055000000000014",
+    "energy_bandpassName": "r.MP9601",
+    "position_bounds": "polygon 335.0033399366482 -11.496808396968461 334.00062859058977 -11.500222202846842 333.998888355766 -10.502268331912504 334.99716005400734 -10.499163515992336",
+    "position_resolution": "",
+    "metrics_magLimit": "",
+    "dataRelease": "2014-02-28T00:00:00.000",
+    "site": "cfht",
+    "utc": "2013-01-08T05:11:14.629",
+    "mjd_utc": 56300.21614154051,
+    "ra_deg": 0.024700547535289902,
+    "dec_deg": 0.354722661600393,
+    "sky_cov_arcsec2": [
+      [
+        1259193725176.5032,
+        -103838208.12813357
+      ],
+      [
+        -103838208.12813357,
+        8938.506553395859
+      ]
+    ],
+    "operational_major_arcsec": 3860154.7854431383,
+    "operational_minor_arcsec": 66.67305500740535,
+    "angle_deg": 179.99527515826418,
+    "alternate_radec_deg": {
+      "large_floors": [
+        0.019812481581075268,
+        0.3525628096530458
+      ],
+      "leave_decam_out": [
+        0.15336356275910826,
+        0.4115641831940393
+      ],
+      "euclid_stacks": [
+        0.0626044563620824,
+        0.37147152941327366
+      ],
+      "leave_first_hsc_out": [
+        0.02906326927568882,
+        0.3566510622249475
+      ],
+      "leave_second_hsc_out": [
+        0.02443335182903657,
+        0.3546093763501969
+      ],
+      "leave_third_hsc_out": [
+        0.04172486764341263,
+        0.3622509328263055
+      ]
+    },
+    "nominal_footprint_distance_arcsec": 1202919.1782709502,
+    "alternate_footprint_distances_arcsec": {
+      "large_floors": 1202936.7926664776,
+      "leave_decam_out": 1202454.9448742,
+      "euclid_stacks": 1202782.53388128,
+      "leave_first_hsc_out": 1202903.4555847056,
+      "leave_second_hsc_out": 1202920.1411054207,
+      "leave_third_hsc_out": 1202857.8173592172
+    }
+  },
+  {
+    "observationID": "1605065",
+    "productID": "1605065p",
+    "calibrationLevel": "2",
+    "proposal_id": "12BH45",
+    "instrument_name": "MegaPrime",
+    "time_bounds_lower": "56300.2170462",
+    "time_bounds_upper": "56300.217741304165",
+    "time_exposure": "60.057",
+    "energy_bandpassName": "r.MP9601",
+    "position_bounds": "polygon 335.00167555543084 -10.496846857807071 334.0023598013557 -10.500260047479344 334.00046840614596 -9.502306452775144 334.99567238614105 -9.49920105008026",
+    "position_resolution": "",
+    "metrics_magLimit": "",
+    "dataRelease": "2014-02-28T00:00:00.000",
+    "site": "cfht",
+    "utc": "2013-01-08T05:13:02.820",
+    "mjd_utc": 56300.217393752086,
+    "ra_deg": 0.024712269832422442,
+    "dec_deg": 0.35472776750595103,
+    "sky_cov_arcsec2": [
+      [
+        1259193724671.8818,
+        -103838013.67183274
+      ],
+      [
+        -103838013.67183274,
+        8938.473137922281
+      ]
+    ],
+    "operational_major_arcsec": 3860154.7846696116,
+    "operational_minor_arcsec": 66.67293541400296,
+    "angle_deg": 179.9952751671104,
+    "alternate_radec_deg": {
+      "large_floors": [
+        0.019824213039971828,
+        0.3525679195851867
+      ],
+      "leave_decam_out": [
+        0.15337504770405613,
+        0.4115691847546489
+      ],
+      "euclid_stacks": [
+        0.06261610735599386,
+        0.371476603983359
+      ],
+      "leave_first_hsc_out": [
+        0.029074982821281764,
+        0.3566561642891137
+      ],
+      "leave_second_hsc_out": [
+        0.0244450746476396,
+        0.3546144824809012
+      ],
+      "leave_third_hsc_out": [
+        0.04173655586203469,
+        0.3622560237706419
+      ]
+    },
+    "nominal_footprint_distance_arcsec": 1202813.2363805228,
+    "alternate_footprint_distances_arcsec": {
+      "large_floors": 1202830.8756541524,
+      "leave_decam_out": 1202348.347919375,
+      "euclid_stacks": 1202676.3990415279,
+      "leave_first_hsc_out": 1202797.4914839603,
+      "leave_second_hsc_out": 1202814.2005233455,
+      "leave_third_hsc_out": 1202751.7887601939
+    }
+  },
+  {
+    "observationID": "1605066",
+    "productID": "1605066p",
+    "calibrationLevel": "2",
+    "proposal_id": "12BH45",
+    "instrument_name": "MegaPrime",
+    "time_bounds_lower": "56300.2183013",
+    "time_bounds_upper": "56300.218996161115",
+    "time_exposure": "60.036000000000044",
+    "energy_bandpassName": "r.MP9601",
+    "position_bounds": "polygon 335.50013450061147 -9.496885070679127 334.50388899242284 -9.500297648037161 334.50184774963424 -8.50234435153564 335.49430417809174 -8.499238365557218",
+    "position_resolution": "",
+    "metrics_magLimit": "",
+    "dataRelease": "2014-02-28T00:00:00.000",
+    "site": "cfht",
+    "utc": "2013-01-08T05:14:51.250",
+    "mjd_utc": 56300.21864873056,
+    "ra_deg": 0.024724020263108475,
+    "dec_deg": 0.3547328849102439,
+    "sky_cov_arcsec2": [
+      [
+        1259193724166.1768,
+        -103837818.7769154
+      ],
+      [
+        -103837818.7769154,
+        8938.43964714106
+      ]
+    ],
+    "operational_major_arcsec": 3860154.7838944234,
+    "operational_minor_arcsec": 66.67281555103678,
+    "angle_deg": 179.9952751759766,
+    "alternate_radec_deg": {
+      "large_floors": [
+        0.01983597265379297,
+        0.3525730410251448
+      ],
+      "leave_decam_out": [
+        0.15338656022946637,
+        0.4115741975786859
+      ],
+      "euclid_stacks": [
+        0.06262778631704624,
+        0.37148168998149717
+      ],
+      "leave_first_hsc_out": [
+        0.029086724479879592,
+        0.35666127784334234
+      ],
+      "leave_second_hsc_out": [
+        0.0244568256010192,
+        0.3546196001108487
+      ],
+      "leave_third_hsc_out": [
+        0.04174827213419018,
+        0.36226112617993483
+      ]
+    },
+    "nominal_footprint_distance_arcsec": 1204516.6712826784,
+    "alternate_footprint_distances_arcsec": {
+      "large_floors": 1204534.33602555,
+      "leave_decam_out": 1204051.1112538115,
+      "euclid_stacks": 1204379.636320856,
+      "leave_first_hsc_out": 1204500.9036457464,
+      "leave_second_hsc_out": 1204517.636764617,
+      "leave_third_hsc_out": 1204455.1348723823
+    }
+  },
+  {
+    "observationID": "1605067",
+    "productID": "1605067p",
+    "calibrationLevel": "2",
+    "proposal_id": "12BH45",
+    "instrument_name": "MegaPrime",
+    "time_bounds_lower": "56300.2195953",
+    "time_bounds_upper": "56300.22029026527",
+    "time_exposure": "60.04500000000002",
+    "energy_bandpassName": "r.MP9601",
+    "position_bounds": "polygon 336.00337993664823 -11.496808396968461 335.0006685905898 -11.500222202846842 334.998928355766 -10.50226833191249 335.9972000540073 -10.499163515992336",
+    "position_resolution": "",
+    "metrics_magLimit": "",
+    "dataRelease": "2014-02-28T00:00:00.000",
+    "site": "cfht",
+    "utc": "2013-01-08T05:16:43.056",
+    "mjd_utc": 56300.219942782634,
+    "ra_deg": 0.02473613890858082,
+    "dec_deg": 0.35473816187285767,
+    "sky_cov_arcsec2": [
+      [
+        1259193723644.7588,
+        -103837617.80456007
+      ],
+      [
+        -103837617.80456007,
+        8938.405112079145
+      ]
+    ],
+    "operational_major_arcsec": 3860154.7830951493,
+    "operational_minor_arcsec": 66.67269195055556,
+    "angle_deg": 179.99527518511928,
+    "alternate_radec_deg": {
+      "large_floors": [
+        0.01984810076950511,
+        0.3525783221492671
+      ],
+      "leave_decam_out": [
+        0.15339843353220112,
+        0.4115793666999547
+      ],
+      "euclid_stacks": [
+        0.06263983125831038,
+        0.3714869345586119
+      ],
+      "leave_first_hsc_out": [
+        0.029098834078861102,
+        0.3566665508358254
+      ],
+      "leave_second_hsc_out": [
+        0.024468944785533953,
+        0.354624877306154
+      ],
+      "leave_third_hsc_out": [
+        0.04176035555261385,
+        0.36226638767992353
+      ]
+    },
+    "nominal_footprint_distance_arcsec": 1206517.2298279519,
+    "alternate_footprint_distances_arcsec": {
+      "large_floors": 1206534.8457818413,
+      "leave_decam_out": 1206052.953474209,
+      "euclid_stacks": 1206380.5731768266,
+      "leave_first_hsc_out": 1206501.5057521388,
+      "leave_second_hsc_out": 1206518.192743965,
+      "leave_third_hsc_out": 1206455.8634667045
+    }
+  },
+  {
+    "observationID": "1605068",
+    "productID": "1605068p",
+    "calibrationLevel": "2",
+    "proposal_id": "12BH45",
+    "instrument_name": "MegaPrime",
+    "time_bounds_lower": "56300.2208463",
+    "time_bounds_upper": "56300.221541427316",
+    "time_exposure": "60.05899999999998",
+    "energy_bandpassName": "r.MP9601",
+    "position_bounds": "polygon 336.0016755554308 -10.496846857807071 335.0023598013557 -10.500260047479344 335.00046840614596 -9.502306452775144 335.9956723861411 -9.49920105008026",
+    "position_resolution": "",
+    "metrics_magLimit": "",
+    "dataRelease": "2014-02-28T00:00:00.000",
+    "site": "cfht",
+    "utc": "2013-01-08T05:18:31.150",
+    "mjd_utc": 56300.22119386366,
+    "ra_deg": 0.02474785744051533,
+    "dec_deg": 0.35474326382537474,
+    "sky_cov_arcsec2": [
+      [
+        1259193723140.6885,
+        -103837423.49678873
+      ],
+      [
+        -103837423.49678873,
+        8938.371722323654
+      ]
+    ],
+    "operational_major_arcsec": 3860154.7823224673,
+    "operational_minor_arcsec": 66.67257244906978,
+    "angle_deg": 179.9952751939588,
+    "alternate_radec_deg": {
+      "large_floors": [
+        0.01985982845836165,
+        0.3525834281252895
+      ],
+      "leave_decam_out": [
+        0.15340991483898173,
+        0.41158436438738283
+      ],
+      "euclid_stacks": [
+        0.06265147852439859,
+        0.37149200519958603
+      ],
+      "leave_first_hsc_out": [
+        0.029110543863461884,
+        0.35667164894986
+      ],
+      "leave_second_hsc_out": [
+        0.024480663838682522,
+        0.354629979483646
+      ],
+      "leave_third_hsc_out": [
+        0.0417720400224168,
+        0.36227147468254983
+      ]
+    },
+    "nominal_footprint_distance_arcsec": 1206411.4766585596,
+    "alternate_footprint_distances_arcsec": {
+      "large_floors": 1206429.1174113776,
+      "leave_decam_out": 1205946.5473258554,
+      "euclid_stacks": 1206274.627672242,
+      "leave_first_hsc_out": 1206395.7304431272,
+      "leave_second_hsc_out": 1206412.44087875,
+      "leave_third_hsc_out": 1206350.023864726
+    }
+  },
+  {
+    "observationID": "1605069",
+    "productID": "1605069p",
+    "calibrationLevel": "2",
+    "proposal_id": "12BH45",
+    "instrument_name": "MegaPrime",
+    "time_bounds_lower": "56300.2220974",
+    "time_bounds_upper": "56300.22279230741",
+    "time_exposure": "60.03999999999998",
+    "energy_bandpassName": "r.MP9601",
+    "position_bounds": "polygon 336.50013445680474 -9.496855071822054 335.50388903589305 -9.50026764916177 335.5018477886262 -8.502314352669515 336.4943041394153 -8.499208366673628",
+    "position_resolution": "",
+    "metrics_magLimit": "",
+    "dataRelease": "2014-02-28T00:00:00.000",
+    "site": "cfht",
+    "utc": "2013-01-08T05:20:19.235",
+    "mjd_utc": 56300.2224448537,
+    "ra_deg": 0.024759577409815,
+    "dec_deg": 0.3547483656235079,
+    "sky_cov_arcsec2": [
+      [
+        1259193722636.687,
+        -103837229.19428319
+      ],
+      [
+        -103837229.19428319,
+        8938.338333537125
+      ]
+    ],
+    "operational_major_arcsec": 3860154.7815498905,
+    "operational_minor_arcsec": 66.67245295100993,
+    "angle_deg": 179.99527520279804,
+    "alternate_radec_deg": {
+      "large_floors": [
+        0.01987155758506405,
+        0.3525885339468189
+      ],
+      "leave_decam_out": [
+        0.15342139757124126,
+        0.41158936192330514
+      ],
+      "euclid_stacks": [
+        0.06266312722401883,
+        0.37149707568702406
+      ],
+      "leave_first_hsc_out": [
+        0.02912225508482865,
+        0.3566767469096066
+      ],
+      "leave_second_hsc_out": [
+        0.02449238432923199,
+        0.35463508150674916
+      ],
+      "leave_third_hsc_out": [
+        0.04178372592725249,
+        0.36227656153116533
+      ]
+    },
+    "nominal_footprint_distance_arcsec": 1208115.2132884413,
+    "alternate_footprint_distances_arcsec": {
+      "large_floors": 1208132.879431104,
+      "leave_decam_out": 1207649.6144795131,
+      "euclid_stacks": 1207978.1672951807,
+      "leave_first_hsc_out": 1208099.4444035362,
+      "leave_second_hsc_out": 1208116.1788435634,
+      "leave_third_hsc_out": 1208053.671981422
+    }
+  },
+  {
+    "observationID": "1605070",
+    "productID": "1605070p",
+    "calibrationLevel": "2",
+    "proposal_id": "12BH45",
+    "instrument_name": "MegaPrime",
+    "time_bounds_lower": "56300.2233809",
+    "time_bounds_upper": "56300.22407600417",
+    "time_exposure": "60.057",
+    "energy_bandpassName": "r.MP9601",
+    "position_bounds": "polygon 335.00337988304057 -11.496778398126253 334.00066864378255 -11.500192203986117 333.9989284044017 -10.502238333059694 334.997200005762 -10.49913351712189",
+    "position_resolution": "",
+    "metrics_magLimit": "",
+    "dataRelease": "2014-02-28T00:00:00.000",
+    "site": "cfht",
+    "utc": "2013-01-08T05:22:10.138",
+    "mjd_utc": 56300.22372845208,
+    "ra_deg": 0.024771605273150886,
+    "dec_deg": 0.3547536006297077,
+    "sky_cov_arcsec2": [
+      [
+        1259193722119.5833,
+        -103837029.81792852
+      ],
+      [
+        -103837029.81792852,
+        8938.30407293109
+      ]
+    ],
+    "operational_major_arcsec": 3860154.7807572293,
+    "operational_minor_arcsec": 66.67233033267856,
+    "angle_deg": 179.99527521186812,
+    "alternate_radec_deg": {
+      "large_floors": [
+        0.019883594845696698,
+        0.3525937730814778
+      ],
+      "leave_decam_out": [
+        0.15343318198326417,
+        0.41159448994473563
+      ],
+      "euclid_stacks": [
+        0.06267508195053442,
+        0.3715022785649072
+      ],
+      "leave_first_hsc_out": [
+        0.02913427397091774,
+        0.3566819779771797
+      ],
+      "leave_second_hsc_out": [
+        0.024504412727480062,
+        0.354640316743794
+      ],
+      "leave_third_hsc_out": [
+        0.04179571883317055,
+        0.36228178119743554
+      ]
+    },
+    "nominal_footprint_distance_arcsec": 1202919.0627917675,
+    "alternate_footprint_distances_arcsec": {
+      "large_floors": 1202936.6770115388,
+      "leave_decam_out": 1202454.8339517354,
+      "euclid_stacks": 1202782.4197719374,
+      "leave_first_hsc_out": 1202903.3402749689,
+      "leave_second_hsc_out": 1202920.025616124,
+      "leave_third_hsc_out": 1202857.7025398253
+    }
+  },
+  {
+    "observationID": "1605071",
+    "productID": "1605071p",
+    "calibrationLevel": "2",
+    "proposal_id": "12BH45",
+    "instrument_name": "MegaPrime",
+    "time_bounds_lower": "56300.2246326",
+    "time_bounds_upper": "56300.22532773889",
+    "time_exposure": "60.05999999999996",
+    "energy_bandpassName": "r.MP9601",
+    "position_bounds": "polygon 335.00167555543084 -10.496846857807071 334.0023598013557 -10.500260047479344 334.00046840614596 -9.502306452775144 334.99567238614105 -9.49920105008026",
+    "position_resolution": "",
+    "metrics_magLimit": "",
+    "dataRelease": "2014-02-28T00:00:00.000",
+    "site": "cfht",
+    "utc": "2013-01-08T05:23:58.287",
+    "mjd_utc": 56300.22498016944,
+    "ra_deg": 0.02478333676489944,
+    "dec_deg": 0.35475870583312835,
+    "sky_cov_arcsec2": [
+      [
+        1259193721615.358,
+        -103836835.38457127
+      ],
+      [
+        -103836835.38457127,
+        8938.270661789084
+      ]
+    ],
+    "operational_major_arcsec": 3860154.7799843103,
+    "operational_minor_arcsec": 66.67221075452709,
+    "angle_deg": 179.99527522071332,
+    "alternate_radec_deg": {
+      "large_floors": [
+        0.019895335502517437,
+        0.3525988823110031
+      ],
+      "leave_decam_out": [
+        0.15344467604039094,
+        0.41159949081583797
+      ],
+      "euclid_stacks": [
+        0.06268674211270378,
+        0.37150735243654437
+      ],
+      "leave_first_hsc_out": [
+        0.02914599670711759,
+        0.35668707933961263
+      ],
+      "leave_second_hsc_out": [
+        0.02451614474093077,
+        0.3546454221723377
+      ],
+      "leave_third_hsc_out": [
+        0.04180741623079433,
+        0.36228687144120514
+      ]
+    },
+    "nominal_footprint_distance_arcsec": 1202812.9799238744,
+    "alternate_footprint_distances_arcsec": {
+      "large_floors": 1202830.6190206506,
+      "leave_decam_out": 1202348.096048267,
+      "euclid_stacks": 1202676.1439632426,
+      "leave_first_hsc_out": 1202797.2351977578,
+      "leave_second_hsc_out": 1202813.9440565247,
+      "leave_third_hsc_out": 1202751.53296724
+    }
+  },
+  {
+    "observationID": "1605072",
+    "productID": "1605072p",
+    "calibrationLevel": "2",
+    "proposal_id": "12BH45",
+    "instrument_name": "MegaPrime",
+    "time_bounds_lower": "56300.2258854",
+    "time_bounds_upper": "56300.226580515744",
+    "time_exposure": "60.05800000000001",
+    "energy_bandpassName": "r.MP9601",
+    "position_bounds": "polygon 335.50013445680474 -9.496855071822054 334.50388903589305 -9.50026764916177 334.5018477886262 -8.502314352669515 335.4943041394153 -8.499208366673628",
+    "position_resolution": "",
+    "metrics_magLimit": "",
+    "dataRelease": "2014-02-28T00:00:00.000",
+    "site": "cfht",
+    "utc": "2013-01-08T05:25:46.528",
+    "mjd_utc": 56300.22623295787,
+    "ra_deg": 0.024795080654486237,
+    "dec_deg": 0.3547638156214981,
+    "sky_cov_arcsec2": [
+      [
+        1259193721110.736,
+        -103836640.776066
+      ],
+      [
+        -103836640.776066,
+        8938.237220614194
+      ]
+    ],
+    "operational_major_arcsec": 3860154.7792107826,
+    "operational_minor_arcsec": 66.67209106885026,
+    "angle_deg": 179.9952752295665,
+    "alternate_radec_deg": {
+      "large_floors": [
+        0.019907088566186778,
+        0.3526039961291028
+      ],
+      "leave_decam_out": [
+        0.15345618226243707,
+        0.41160449617795736
+      ],
+      "euclid_stacks": [
+        0.06269841460246334,
+        0.3715124308649042
+      ],
+      "leave_first_hsc_out": [
+        0.02915773183239711,
+        0.35669218528352503
+      ],
+      "leave_second_hsc_out": [
+        0.024527889152736803,
+        0.35465053218603215
+      ],
+      "leave_third_hsc_out": [
+        0.04181912599216181,
+        0.3622919662564148
+      ]
+    },
+    "nominal_footprint_distance_arcsec": 1204516.411765673,
+    "alternate_footprint_distances_arcsec": {
+      "large_floors": 1204534.0763322199,
+      "leave_decam_out": 1204050.8563083403,
+      "euclid_stacks": 1204379.3781781264,
+      "leave_first_hsc_out": 1204500.6442987341,
+      "leave_second_hsc_out": 1204517.3772374652,
+      "leave_third_hsc_out": 1204454.8760173009
+    }
+  },
+  {
+    "observationID": "1605073",
+    "productID": "1605073p",
+    "calibrationLevel": "2",
+    "proposal_id": "12BH45",
+    "instrument_name": "MegaPrime",
+    "time_bounds_lower": "56300.2271388",
+    "time_bounds_upper": "56300.22783385787",
+    "time_exposure": "60.05299999999995",
+    "energy_bandpassName": "r.MP9601",
+    "position_bounds": "polygon 336.00337993664823 -11.496808396968461 335.0006685905898 -11.500222202846842 334.998928355766 -10.50226833191249 335.9972000540073 -10.499163515992336",
+    "position_resolution": "",
+    "metrics_magLimit": "",
+    "dataRelease": "2014-02-28T00:00:00.000",
+    "site": "cfht",
+    "utc": "2013-01-08T05:27:34.819",
+    "mjd_utc": 56300.227486328935,
+    "ra_deg": 0.024806832392454313,
+    "dec_deg": 0.3547689280043773,
+    "sky_cov_arcsec2": [
+      [
+        1259193720605.9153,
+        -103836446.06823818
+      ],
+      [
+        -103836446.06823818,
+        8938.203762436271
+      ]
+    ],
+    "operational_major_arcsec": 3860154.7784369495,
+    "operational_minor_arcsec": 66.67197132228256,
+    "angle_deg": 179.9952752384242,
+    "alternate_radec_deg": {
+      "large_floors": [
+        0.019918849483685133,
+        0.3526091125437682
+      ],
+      "leave_decam_out": [
+        0.1534676961922921,
+        0.4116095040813439
+      ],
+      "euclid_stacks": [
+        0.06271009489809824,
+        0.37151751187176735
+      ],
+      "leave_first_hsc_out": [
+        0.029169474800708195,
+        0.3566972938199779
+      ],
+      "leave_second_hsc_out": [
+        0.024539641413242986,
+        0.35465564479435235
+      ],
+      "leave_third_hsc_out": [
+        0.0418308435810708,
+        0.36229706365846026
+      ]
+    },
+    "nominal_footprint_distance_arcsec": 1206516.9750507162,
+    "alternate_footprint_distances_arcsec": {
+      "large_floors": 1206534.5908290276,
+      "leave_decam_out": 1206052.7032494466,
+      "euclid_stacks": 1206380.3197680304,
+      "leave_first_hsc_out": 1206501.2511441335,
+      "leave_second_hsc_out": 1206517.9379566293,
+      "leave_third_hsc_out": 1206455.6093484294
+    }
+  },
+  {
+    "observationID": "1605074",
+    "productID": "1605074p",
+    "calibrationLevel": "2",
+    "proposal_id": "12BH45",
+    "instrument_name": "MegaPrime",
+    "time_bounds_lower": "56300.2284235",
+    "time_bounds_upper": "56300.22911851157",
+    "time_exposure": "60.04899999999999",
+    "energy_bandpassName": "r.MP9601",
+    "position_bounds": "polygon 336.00167550676224 -10.496816858957061 335.0023598496489 -10.500230048610902 335.00046844992534 -9.502276453915329 335.9956723427144 -9.499171051202893",
+    "position_resolution": "",
+    "metrics_magLimit": "",
+    "dataRelease": "2014-02-28T00:00:00.000",
+    "site": "cfht",
+    "utc": "2013-01-08T05:29:25.815",
+    "mjd_utc": 56300.228771005786,
+    "ra_deg": 0.02481888015615214,
+    "dec_deg": 0.35477416830682246,
+    "sky_cov_arcsec2": [
+      [
+        1259193720088.5234,
+        -103836246.4880284
+      ],
+      [
+        -103836246.4880284,
+        8938.169467065416
+      ]
+    ],
+    "operational_major_arcsec": 3860154.777643847,
+    "operational_minor_arcsec": 66.67184857936645,
+    "angle_deg": 179.99527524750354,
+    "alternate_radec_deg": {
+      "large_floors": [
+        0.01993090665742645,
+        0.3526143569788905
+      ],
+      "leave_decam_out": [
+        0.15347950017671283,
+        0.41161463728984965
+      ],
+      "euclid_stacks": [
+        0.06272206942531611,
+        0.37152272001303943
+      ],
+      "leave_first_hsc_out": [
+        0.029181513574372955,
+        0.3567025301797341
+      ],
+      "leave_second_hsc_out": [
+        0.02455168971260862,
+        0.35466088532788037
+      ],
+      "leave_third_hsc_out": [
+        0.04184285633756721,
+        0.36230228860515545
+      ]
+    },
+    "nominal_footprint_distance_arcsec": 1206411.2173201088,
+    "alternate_footprint_distances_arcsec": {
+      "large_floors": 1206428.8578970172,
+      "leave_decam_out": 1205946.292548166,
+      "euclid_stacks": 1206274.3697048444,
+      "leave_first_hsc_out": 1206395.471274281,
+      "leave_second_hsc_out": 1206412.1815301767,
+      "leave_third_hsc_out": 1206349.765186684
+    }
+  },
+  {
+    "observationID": "1605075",
+    "productID": "1605075p",
+    "calibrationLevel": "2",
+    "proposal_id": "12BH45",
+    "instrument_name": "MegaPrime",
+    "time_bounds_lower": "56300.2296757",
+    "time_bounds_upper": "56300.23037078102",
+    "time_exposure": "60.055000000000014",
+    "energy_bandpassName": "r.MP9601",
+    "position_bounds": "polygon 336.50013450061147 -9.496885070679113 335.50388899242284 -9.500297648037147 335.50184774963424 -8.502344351535655 336.4943041780917 -8.49923836555719",
+    "position_resolution": "",
+    "metrics_magLimit": "",
+    "dataRelease": "2014-02-28T00:00:00.000",
+    "site": "cfht",
+    "utc": "2013-01-08T05:31:14.008",
+    "mjd_utc": 56300.23002324051,
+    "ra_deg": 0.024830626131108327,
+    "dec_deg": 0.3547792764947628,
+    "sky_cov_arcsec2": [
+      [
+        1259193719584.2346,
+        -103836051.93903296
+      ],
+      [
+        -103836051.93903296,
+        8938.136036311145
+      ]
+    ],
+    "operational_major_arcsec": 3860154.77687083,
+    "operational_minor_arcsec": 66.67172893087127,
+    "angle_deg": 179.995275256354,
+    "alternate_radec_deg": {
+      "large_floors": [
+        0.019942661806001627,
+        0.3526194691953274
+      ],
+      "leave_decam_out": [
+        0.15349100849787853,
+        0.4116196410836341
+      ],
+      "euclid_stacks": [
+        0.06273374400373258,
+        0.3715277968505555
+      ],
+      "leave_first_hsc_out": [
+        0.029193250785017073,
+        0.35670763452436866
+      ],
+      "leave_second_hsc_out": [
+        0.024563436209781204,
+        0.3546659937410788
+      ],
+      "leave_third_hsc_out": [
+        0.041854568184278046,
+        0.3623073818244157
+      ]
+    },
+    "nominal_footprint_distance_arcsec": 1208114.9592211163,
+    "alternate_footprint_distances_arcsec": {
+      "large_floors": 1208132.6251860997,
+      "leave_decam_out": 1207649.3650194171,
+      "euclid_stacks": 1207977.9146126476,
+      "leave_first_hsc_out": 1208099.1905074199,
+      "leave_second_hsc_out": 1208115.924766021,
+      "leave_third_hsc_out": 1208053.4185807665
+    }
+  },
+  {
+    "observationID": "1741736",
+    "productID": "1741736p",
+    "calibrationLevel": "2",
+    "proposal_id": "14BH99",
+    "instrument_name": "MegaPrime",
+    "time_bounds_lower": "56919.3108392",
+    "time_bounds_upper": "56919.311534084256",
+    "time_exposure": "60.038",
+    "energy_bandpassName": "r.MP9601",
+    "position_bounds": "polygon 3.3508598384251136 2.1657521284880943 3.36105028775313 1.1565468304047641 2.4862072397010966 1.1525702789799794 2.3771742357313546 1.1648869468034349 2.374645238658376 2.151089413106675 2.587329358234944 2.1633049721786364",
+    "position_resolution": "",
+    "metrics_magLimit": "",
+    "dataRelease": "2016-02-28T00:00:00.000",
+    "site": "cfht",
+    "utc": "2014-09-19T07:28:06.526",
+    "mjd_utc": 56919.311186642124,
+    "ra_deg": 3.2992340093353762,
+    "dec_deg": 1.8000906859246288,
+    "sky_cov_arcsec2": [
+      [
+        16178.56497601085,
+        7128.440852189808
+      ],
+      [
+        7128.440852189808,
+        3140.9024427197105
+      ]
+    ],
+    "operational_major_arcsec": 478.14140821954874,
+    "operational_minor_arcsec": 1.0595244767304954,
+    "angle_deg": -156.2211783782125,
+    "alternate_radec_deg": {
+      "large_floors": [
+        3.2963237592954795,
+        1.798809178572084
+      ],
+      "leave_decam_out": [
+        3.3762898131587495,
+        1.8340120568061011
+      ],
+      "euclid_stacks": [
+        3.3217712090500147,
+        1.8100151791829313
+      ],
+      "leave_first_hsc_out": [
+        3.301763246209438,
+        1.8012049399452728
+      ],
+      "leave_second_hsc_out": [
+        3.2990760531960284,
+        1.8000253061507323
+      ],
+      "leave_third_hsc_out": [
+        3.3091190243965145,
+        1.804448319821154
+      ]
+    },
+    "nominal_footprint_distance_arcsec": 0.0,
+    "alternate_footprint_distances_arcsec": {
+      "large_floors": 0.0,
+      "leave_decam_out": 79.44406219759493,
+      "euclid_stacks": 0.0,
+      "leave_first_hsc_out": 0.0,
+      "leave_second_hsc_out": 0.0,
+      "leave_third_hsc_out": 0.0
+    }
+  },
+  {
+    "observationID": "1741737",
+    "productID": "1741737p",
+    "calibrationLevel": "2",
+    "proposal_id": "14BH99",
+    "instrument_name": "MegaPrime",
+    "time_bounds_lower": "56919.3121001",
+    "time_bounds_upper": "56919.31279513473",
+    "time_exposure": "60.05099999999998",
+    "energy_bandpassName": "r.MP9601",
+    "position_bounds": "polygon 3.244204361681495 2.1618034494591427 3.3584698118918532 2.1496816578050613 3.358754939108732 1.166460319407804 2.379845105646732 1.148620801777085 2.3723615937732796 2.154822286336895",
+    "position_resolution": "",
+    "metrics_magLimit": "",
+    "dataRelease": "2016-02-28T00:00:00.000",
+    "site": "cfht",
+    "utc": "2014-09-19T07:29:55.474",
+    "mjd_utc": 56919.31244761737,
+    "ra_deg": 3.299210971574314,
+    "dec_deg": 1.8000809138178484,
+    "sky_cov_arcsec2": [
+      [
+        16178.638345598429,
+        7128.472711793291
+      ],
+      [
+        7128.472711793291,
+        3140.916274193282
+      ]
+    ],
+    "operational_major_arcsec": 478.14248729584017,
+    "operational_minor_arcsec": 1.0595240981410972,
+    "angle_deg": -156.22117976580398,
+    "alternate_radec_deg": {
+      "large_floors": [
+        3.2963007150769834,
+        1.798799403697343
+      ],
+      "leave_decam_out": [
+        3.376266933244363,
+        1.834002352395489
+      ],
+      "euclid_stacks": [
+        3.3217482233062956,
+        1.810005429369962
+      ],
+      "leave_first_hsc_out": [
+        3.30174021704462,
+        1.801195171517217
+      ],
+      "leave_second_hsc_out": [
+        3.299053014946794,
+        1.8000155338336632
+      ],
+      "leave_third_hsc_out": [
+        3.309096020105186,
+        1.8044385620373156
+      ]
+    },
+    "nominal_footprint_distance_arcsec": 0.0,
+    "alternate_footprint_distances_arcsec": {
+      "large_floors": 0.0,
+      "leave_decam_out": 63.70742179097368,
+      "euclid_stacks": 0.0,
+      "leave_first_hsc_out": 0.0,
+      "leave_second_hsc_out": 0.0,
+      "leave_third_hsc_out": 0.0
+    }
+  },
+  {
+    "observationID": "1741738",
+    "productID": "1741738p",
+    "calibrationLevel": "2",
+    "proposal_id": "14BH99",
+    "instrument_name": "MegaPrime",
+    "time_bounds_lower": "56919.3133535",
+    "time_bounds_upper": "56919.31404866204",
+    "time_exposure": "60.06199999999995",
+    "energy_bandpassName": "r.MP9601",
+    "position_bounds": "polygon 3.361430575111199 2.152061571047426 3.3655899160767735 1.1544069097460437 2.4907475260791956 1.1504303264086673 2.3821402955736737 1.1629554015411685 2.3748528385024112 2.157703813616081 3.2471321682530707 2.1641035692030783",
+    "position_resolution": "",
+    "metrics_magLimit": "",
+    "dataRelease": "2016-02-28T00:00:00.000",
+    "site": "cfht",
+    "utc": "2014-09-19T07:31:43.773",
+    "mjd_utc": 56919.31370108102,
+    "ra_deg": 3.2991880684098898,
+    "dec_deg": 1.800071199809755,
+    "sky_cov_arcsec2": [
+      [
+        16178.711286632693,
+        7128.504383377941
+      ],
+      [
+        7128.504383377941,
+        3140.9300231793723
+      ]
+    ],
+    "operational_major_arcsec": 478.14356004580526,
+    "operational_minor_arcsec": 1.0595237210422441,
+    "angle_deg": -156.22118115099076,
+    "alternate_radec_deg": {
+      "large_floors": [
+        3.296277805492855,
+        1.7987896869378037
+      ],
+      "leave_decam_out": [
+        3.3762441870045805,
+        1.8339927056795697
+      ],
+      "euclid_stacks": [
+        3.3217253718552517,
+        1.809995737522683
+      ],
+      "leave_first_hsc_out": [
+        3.3017173224261605,
+        1.8011854611659226
+      ],
+      "leave_second_hsc_out": [
+        3.299030111297051,
+        1.800005819616533
+      ],
+      "leave_third_hsc_out": [
+        3.3090731502147364,
+        1.8044288622668025
+      ]
+    },
+    "nominal_footprint_distance_arcsec": 0.0,
+    "alternate_footprint_distances_arcsec": {
+      "large_floors": 0.0,
+      "leave_decam_out": 48.5298680788761,
+      "euclid_stacks": 0.0,
+      "leave_first_hsc_out": 0.0,
+      "leave_second_hsc_out": 0.0,
+      "leave_third_hsc_out": 0.0
+    }
+  }
+]

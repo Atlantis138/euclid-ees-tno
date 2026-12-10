@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="固定轨道后验证 P1-574。Subaru 10 月 14 日复现点源、位置和速度，另有 DECam 与 CFHT 科学图像搜索。">
+<title>P1-574 跨历元独立验证 · Euclid EES</title>
+<style>
+:root{color-scheme:dark;--bg:#070b14;--card:#0e1420;--stroke:#273344;--ink:#e8ecf2;--muted:#acb7c6;--accent:#f2c46d;--link:#8bbcf6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+main{max-width:1000px;margin:auto;padding:36px 20px 78px}
+a{color:var(--link);text-underline-offset:.18em}
+a:hover{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.back,.muted,figcaption,footer{color:var(--muted)}
+header{margin:38px 0 28px}
+h1,h2,p,figure{margin:0}
+h1{font:700 clamp(2.05rem,6vw,3.5rem)/1.2 "Songti SC","Noto Serif CJK SC",system-ui,serif;letter-spacing:.012em}
+h2{font-size:clamp(1.35rem,4vw,1.8rem);line-height:1.35;margin-bottom:12px}
+header p{margin-top:17px;max-width:72ch}
+section{margin-top:42px}
+section p+p{margin-top:12px}
+nav{display:flex;flex-wrap:wrap;gap:12px 22px;margin:24px 0}
+.cards{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));margin:24px 0}
+.cards div{padding:12px 15px;border:1px solid var(--stroke);border-radius:12px;background:var(--card)}
+.cards dt{color:var(--muted);font-size:.88rem}
+.cards dd{margin:0;color:var(--accent);font-weight:700;font-size:1.38rem}
+figure{padding:12px;background:var(--card);border:1px solid var(--stroke);border-radius:12px;margin:16px 0}
+img{display:block;width:100%;height:auto;border-radius:5px;background:white}
+figcaption{margin:8px 3px 1px;font-size:.9rem}
+.scroll{overflow-x:auto;margin:18px 0}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+td,th{padding:7px 10px;text-align:right;white-space:nowrap;border-bottom:1px solid var(--stroke)}
+td:first-child,th:first-child{text-align:left}
+th{color:var(--muted);font-weight:500}
+details{margin:18px 0}
+summary{cursor:pointer;color:var(--link)}
+footer{margin-top:40px;font-size:.84rem}
+</style>
+</head>
+<body>
+<main>
+<a class="back" href="../">← Subaru 历史找回研究</a>
+<header>
+<h1>P1-574 跨历元独立验证</h1>
+<p>用此前冻结的轨道，在 2020 年 10 月 14 日 Subaru 的科学图像中找到了同一运动点源。新历元的位置与预测相差 0.023″，单帧测到的运动方向和速度也与预测一致。</p>
+<dl class="cards">
+<div><dt>独立留出历元</dt><dd>2020-10-14</dd></div>
+<div><dt>差分测位</dt><dd>22 张 · r2 24.34</dd></div>
+<div><dt>更新半长轴</dt><dd>42.96 ± 0.11 AU</dd></div>
+</dl>
+</header>
+<nav aria-label="本页内容">
+<a href="#heldout">留出历元</a><a href="#decam">DECam</a><a href="#cfht">早期档案</a><a href="#files">报告与数据</a>
+</nav>
+<section id="heldout">
+<h2>冻结轨道准确预报了 10 月 14 日</h2>
+<p>这夜的图像未参与原轨道拟合。目标比主搜索三夜的位置更偏东，落在另一块有有效像素的裁片内。两组分别包含 11 张曝光，并检出相同亮度的点源。21 个单帧测位同时检验了约 3.37 小时内的运动。</p>
+<figure>
+<img src="results/hsc/hsc_holdout_stamps.png" width="1312" height="934" alt="两组 Subaru 科学图、静止参考和差分叠加。差分中心均有圆形点源。">
+<figcaption>每行是一组不重叠的科学曝光。静止背景取同一天区、相隔至少 85 分钟的其他曝光。</figcaption>
+</figure>
+<figure>
+<img src="results/hsc/hsc_motion.png" width="1408" height="928" loading="lazy" alt="单帧实测位置沿东西和南北方向紧贴冻结轨道，两轴残差在零点附近。">
+<figcaption>实测东、北速度分别为 −2.730″/h 和 −1.155″/h。冻结预报为 −2.725″/h 和 −1.148″/h。</figcaption>
+</figure>
+<p>SkyBoT 和 JPL 均未返回匹配的已知天体。加入测位后联合拟合 χ² 为 14.84，自由度为 26，观测弧向前延长近一天。P1-574 仍是项目内编号。</p>
+</section>
+<section id="decam">
+<h2>2024–2025 年 DECam 实图搜索</h2>
+<p>按逐曝光星历选取 CCD，并下载实际科学图像和掩码。2024 年 r、i 组合在窗口内的中位 5σ 深度约为 r 24.31，但 24.36 等注入很少同时满足联合和两个分组门槛。最高的候选峰受静止源和亮星光晕污染。2025 年的有效曝光整体更浅。</p>
+<figure>
+<img src="results/decam/decam-2024-season-stamps.png" loading="lazy" alt="2024 年两个 DECam 候选位置的原始画面与 Legacy Surveys 参照都显示邻近静止源。">
+<figcaption>2024 年过初筛峰值的原科学图和独立静止天空图。左侧的亮结构可在右侧找到对应。</figcaption>
+</figure>
+<p>扩大静止源遮罩后，2024 年仍有联合 S/N 8.06 的弱候选。它的点源形状和光度随静止天空模板而变，暂未用于轨道拟合。</p>
+<nav aria-label="DECam 候选与灵敏度"><a href="results/decam/multiband/decam_peak_stacks.png">2024 弱候选分组复查</a><a href="results/epoch_sensitivity.png">各历元的深度和注入恢复率</a></nav>
+</section>
+<section id="cfht">
+<h2>更早的 CFHT 和 Subaru</h2>
+<p>CFHT 科学图像搜索覆盖 2003–2006、2010 和 2015–2017 的多个窗口。2017 年的两夜峰在独立静止天空图上可见邻近亮源，其中一夜的目标形状和光度无法可靠提取。2019 年 Subaru 重处理仍受扩展残差影响。2021 年 Subaru 未取得该年的可用科学图像。</p>
+<nav aria-label="早期图像与预测">
+<a href="results/cfht/cfht-2017-season-stamps.png">CFHT 双夜峰复查</a>
+<a href="results/hsc/subaru-2019-season.png">2019 年 Subaru 重处理</a>
+<a href="../results/ephemeris_2021.csv">2021 年 Subaru 逐夜星历</a>
+</nav>
+</section>
+<section id="files">
+<h2>报告、观测记录与复算</h2>
+<nav aria-label="独立验证研究文件">
+<a href="REPORT.md">完整报告</a><a href="PROTOCOL.md">冻结判据</a><a href="REPRODUCE.md">复算说明</a>
+<a href="results/hsc/hsc_per_visit_astrometry.csv">Subaru 单帧测位</a>
+<a href="results/decam/jobs.json">DECam 逐曝光和 CCD 清单</a><a href="results/refit.json">联合轨道数据</a>
+</nav>
+</section>
+<footer>图像来自 Subaru Telescope 的 HSCLA、NOIRLab、CADC 和 Legacy Surveys。完整致谢见<a href="REPORT.md">研究报告</a>。</footer>
+</main>
+</body>
+</html>

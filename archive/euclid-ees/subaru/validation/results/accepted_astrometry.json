@@ -1,0 +1,11 @@
+[
+  {
+    "site": "subaru",
+    "utc": "2020-10-14T11:37:20.792",
+    "ra_deg": 9.965579934842026,
+    "dec_deg": 4.7137744511964454,
+    "sigma_arcsec": 0.08,
+    "source": "2020-10-14 HSC split difference holdout",
+    "mag_ab": 24.340572922600824
+  }
+]

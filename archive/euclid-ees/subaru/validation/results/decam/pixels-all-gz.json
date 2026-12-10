@@ -1,0 +1,222 @@
+[
+  {
+    "key": "c4d_241024_044441",
+    "ccd": "S24",
+    "file": "c4d_241024_044441-S24.fits",
+    "sha256": "37b3f9a40eed1a55e8f8d724e868b999a96f2263d005bb52560964bcfa12c2bb",
+    "shape": [
+      842,
+      1519
+    ],
+    "has_mask": true
+  },
+  {
+    "key": "c4d_241030_045229",
+    "ccd": "S24",
+    "file": "c4d_241030_045229-S24.fits",
+    "sha256": "c6c0c637af9fd0fc094747be2e729e75218cfdb0e5d15bd5532b7e6371abf59a",
+    "shape": [
+      1499,
+      1295
+    ],
+    "has_mask": true
+  },
+  {
+    "key": "c4d_241105_022825",
+    "ccd": "S24",
+    "file": "c4d_241105_022825-S24.fits",
+    "sha256": "39571d0d4617d9614b4e652e8a8dcaf2cf8fd57350a27d48d494851a3da77266",
+    "shape": [
+      1481,
+      710
+    ],
+    "has_mask": true
+  },
+  {
+    "key": "c4d_241105_022825",
+    "ccd": "S18",
+    "file": "c4d_241105_022825-S18.fits",
+    "sha256": "88d8be42fe1dcd9924708c6cd943dfab9bf82888c322a8a0fd8ee30fac1a7497",
+    "shape": [
+      1440,
+      568
+    ],
+    "has_mask": true
+  },
+  {
+    "key": "c4d_241111_013358",
+    "ccd": "S18",
+    "file": "c4d_241111_013358-S18.fits",
+    "sha256": "e44f6776d9c61a99ae592b1a5adf0b4611e933ffb4918828516cf7384daf8b0b",
+    "shape": [
+      1463,
+      1057
+    ],
+    "has_mask": true
+  },
+  {
+    "key": "c4d_241120_023904",
+    "ccd": "S18",
+    "file": "c4d_241120_023904-S18.fits",
+    "sha256": "23ab2f543163a56c3b1fa4e6b76677836f66c5850beb554cd8c534dd5589a942",
+    "shape": [
+      1160,
+      1439
+    ],
+    "has_mask": true
+  },
+  {
+    "key": "c4d_241123_042104",
+    "ccd": "S17",
+    "file": "c4d_241123_042104-S17.fits",
+    "sha256": "908f55d13c72c72f71ce2336612c8eeef109ab99ad5a03bf7ff9c7acb79b3283",
+    "shape": [
+      616,
+      1431
+    ],
+    "has_mask": true
+  },
+  {
+    "key": "c4d_241123_042104",
+    "ccd": "S18",
+    "file": "c4d_241123_042104-S18.fits",
+    "sha256": "0762fb6b074f4bf388e951a269bee57eada3ea878c628be5a0849f98a7b576cc",
+    "shape": [
+      659,
+      1431
+    ],
+    "has_mask": true
+  },
+  {
+    "key": "c4d_241126_025756",
+    "ccd": "S17",
+    "file": "c4d_241126_025756-S17.fits",
+    "sha256": "a89902991488037a0aeb298fc83a439c06aa5e7597cb7b9d780a817f6fe61f65",
+    "shape": [
+      1110,
+      1303
+    ],
+    "has_mask": true
+  },
+  {
+    "key": "c4d_241129_032041",
+    "ccd": "S17",
+    "file": "c4d_241129_032041-S17.fits",
+    "sha256": "481c5c7c208400214e1264631b4039d0443d21a480532c39fc3228ba98ba5734",
+    "shape": [
+      1419,
+      1090
+    ],
+    "has_mask": true
+  },
+  {
+    "key": "c4d_241202_022414",
+    "ccd": "S17",
+    "file": "c4d_241202_022414-S17.fits",
+    "sha256": "2d6901b003a79d3bd3a861a831f0e5e3c92db52295a00c23bede0863ee449fc9",
+    "shape": [
+      1413,
+      936
+    ],
+    "has_mask": true
+  },
+  {
+    "key": "c4d_241208_011521",
+    "ccd": "S17",
+    "file": "c4d_241208_011521-S17.fits",
+    "sha256": "9ef59840e19e0a7f2e096231daae6785552d680b4451366ce9cd8546476d716b",
+    "shape": [
+      1405,
+      633
+    ],
+    "has_mask": true
+  },
+  {
+    "key": "c4d_241208_011521",
+    "ccd": "S11",
+    "file": "c4d_241208_011521-S11.fits",
+    "sha256": "7c7d886e9183dbe571e4f9d88e8ea0496718a99355bf3ca4f0f85daa369fd0d3",
+    "shape": [
+      1405,
+      571
+    ],
+    "has_mask": true
+  },
+  {
+    "key": "c4d_241220_022918",
+    "ccd": "S11",
+    "file": "c4d_241220_022918-S11.fits",
+    "sha256": "42ad1d64b246c3bbfb15aae324c89fde472397f48c1b895d72d97959b5eae326",
+    "shape": [
+      1393,
+      923
+    ],
+    "has_mask": true
+  },
+  {
+    "key": "c4d_241223_022317",
+    "ccd": "S11",
+    "file": "c4d_241223_022317-S11.fits",
+    "sha256": "c0153b7946a928b736541ab1d034b0e5eb5db0a81e8f61d07fce57059a2c6319",
+    "shape": [
+      1393,
+      951
+    ],
+    "has_mask": true
+  },
+  {
+    "key": "c4d_241229_022513",
+    "ccd": "S11",
+    "file": "c4d_241229_022513-S11.fits",
+    "sha256": "d9bd07dd846efbfd3a718257ba4840e04571a26bbd7658135da166cc3f2844a5",
+    "shape": [
+      1393,
+      986
+    ],
+    "has_mask": true
+  },
+  {
+    "key": "c4d_250101_021421",
+    "ccd": "S11",
+    "file": "c4d_250101_021421-S11.fits",
+    "sha256": "ac4e3e66fbd9d0d271a3e824158e2cd2c4bd76150977b82b4a2200e4159fad00",
+    "shape": [
+      1393,
+      983
+    ],
+    "has_mask": true
+  },
+  {
+    "key": "c4d_250104_012020",
+    "ccd": "S11",
+    "file": "c4d_250104_012020-S11.fits",
+    "sha256": "cc29d484d9ee3081489b162fb43a8b626cd44dc1a5187547a883e8a350cd343c",
+    "shape": [
+      1395,
+      947
+    ],
+    "has_mask": true
+  },
+  {
+    "key": "c4d_250113_011600",
+    "ccd": "S11",
+    "file": "c4d_250113_011600-S11.fits",
+    "sha256": "9523d47a7e3a43dc028d705dba9644e93c5f7695c7a93a1fd6f850a3696c5970",
+    "shape": [
+      1405,
+      781
+    ],
+    "has_mask": true
+  },
+  {
+    "key": "c4d_250114_015158",
+    "ccd": "S11",
+    "file": "c4d_250114_015158-S11.fits",
+    "sha256": "6459f3565f6e5630db0b8f5fd495ff51e9ad87467e8211124f6f0c4b9c59ad96",
+    "shape": [
+      1407,
+      757
+    ],
+    "has_mask": true
+  }
+]
