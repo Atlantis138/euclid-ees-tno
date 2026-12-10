@@ -26,6 +26,7 @@ R_Z = 0.40            # r - z assumed for the supplementary r+i+z stack (D10)
 SYS_MAS = 30.0        # DECam frame systematic per coordinate (PLAN_EXT B4)
 VR_MAS = 5.0
 SEED = 20261210
+ZP_FALLBACK = {"r": 30.565, "ri": 30.523, "riz": 30.497}   # 2013 SE106 stacks (used only if < 3 stars)
 O = Observers()
 T = tracks()
 CAL = json.load(open(os.path.join(X.D, "calib.json")))
@@ -158,18 +159,20 @@ class Ctx:
         self.sig_psf_px = float(np.sqrt((P * ((xx - c) ** 2 + (yy - c) ** 2)).sum() / 2))
 
     def flux_zp(self, key):
-        """Magnitude zero point of the PSF-flux map from Gaia-XP r magnitudes of unsaturated stars."""
+        """Magnitude zero point of the PSF-flux map from Gaia-XP r magnitudes of unsaturated stars.
+        Falls back to looser cuts, then to ZP_FALLBACK (median of the stacks that calibrated)."""
         s = self.st[key]
         x, y = self.grid.sky2pix(self.G["ra"], self.G["dec"])
         m = np.isfinite(self.G["dec_r"]) & (x > 20) & (x < self.grid.n - 20) & (y > 20) & (y < self.grid.n - 20)
-        if m.sum() == 0:
-            return 30.0
         f = sample(s["flux"], x[m], y[m])
         sn = sample(s["snr"], x[m], y[m])
-        ok = (f > 0) & (sn > 30) & (self.G["dec_r"][m] > 16.0)
-        if ok.sum() < 3:
-            return 30.0
-        return float(np.median(self.G["dec_r"][m][ok] + 2.5 * np.log10(f[ok])))
+        for snmin, rmin in ((30, 16.0), (15, 15.5)):
+            ok = (f > 0) & (sn > snmin) & (self.G["dec_r"][m] > rmin)
+            if ok.sum() >= 3:
+                s["zp_n"] = int(ok.sum())
+                return float(np.median(self.G["dec_r"][m][ok] + 2.5 * np.log10(f[ok])))
+        s["zp_n"] = 0
+        return ZP_FALLBACK[key]
 
     def mag(self, key, x, y):
         f = float(sample(self.st[key]["flux"], x, y)[0])
@@ -340,6 +343,7 @@ def run_known():
         C = Ctx(n, 15, 150)
         res = dict(n=n, name=name, t_ref=C.t_ref, rate_w84=C.rate, npsf=C.st["ri"]["npsf"], n_z=C.nz,
                    psf_sigma_arcsec=C.sig_psf_px * X.PIX, zp={k: v["zp"] for k, v in C.st.items() if "zp" in v},
+                   zp_n={k: v.get("zp_n") for k, v in C.st.items() if "zp" in v},
                    snr_scale={k: v["scale"] for k, v in C.st.items() if "scale" in v})
         # B3: recovery near the Horizons W84 position; static sources vetoed as in C3 (D10); decision on r+i
         hz, hz2 = horizons_w84(name, C.t_ref)
@@ -393,9 +397,10 @@ def run_cand(ns):
         if os.path.exists(p):
             continue
         C = Ctx(n, 10, 200)
-        res = dict(n=n, vis=T[n]["vis"], t_ref=C.t_ref, rate_w84=C.rate, npsf=C.st["ri"]["npsf"],
-                   psf_sigma_arcsec=C.sig_psf_px * X.PIX, zp=dict(r=C.st["r"]["zp"], ri=C.st["ri"]["zp"]),
-                   snr_scale=dict(r=C.st["r"]["scale"], ri=C.st["ri"]["scale"]), r30_frames=C.st["r30"]["n"])
+        res = dict(n=n, vis=T[n]["vis"], t_ref=C.t_ref, rate_w84=C.rate, npsf=C.st["ri"]["npsf"], n_z=C.nz,
+                   zp_n={k: v.get("zp_n") for k, v in C.st.items() if "zp" in v},
+                   psf_sigma_arcsec=C.sig_psf_px * X.PIX, zp={k: v["zp"] for k, v in C.st.items() if "zp" in v},
+                   snr_scale={k: v["scale"] for k, v in C.st.items() if "scale" in v}, r30_frames=C.st["r30"]["n"])
         ls = C.line_search(key="ri", thresh=4.0, veto=True)
         res["line_ri"] = ls
         if ls["best"]:
@@ -407,6 +412,13 @@ def run_cand(ns):
             for band in ("g", "i", "z"):
                 pass
         res["line_r"] = C.line_search(key="r", thresh=4.0, veto=True)
+        if "riz" in C.st:                     # supplementary, not used for the decision (D10)
+            lz = C.line_search(key="riz", thresh=4.0, veto=True)
+            res["line_riz"] = lz
+            if lz["best"]:
+                res["parallax_riz"] = C.delta_of(lz["best"], key="riz")
+                res["mag_r_at_riz"] = C.mag("r", lz["best"]["x"], lz["best"]["y"])[0]
+        # g, i, z forced photometry at the r+i peak is not done: colours only for confirmed ones (C6)
         # fake lines: same search, same veto; shifted lines must stay > 10" from the real line
         fakes = []
         for dx, dy in shifts[n]:
