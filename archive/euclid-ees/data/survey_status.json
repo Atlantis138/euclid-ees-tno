@@ -39,6 +39,11 @@
    "extract_s": 299,
    "astrometry_s": 15,
    "t": "02:38:41"
+  },
+  "66210": {
+   "extract_s": 291,
+   "astrometry_s": 11,
+   "t": "02:43:43"
   }
  },
  "failed": {}
