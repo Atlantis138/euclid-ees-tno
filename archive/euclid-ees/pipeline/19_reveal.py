@@ -6,8 +6,8 @@ For every track: 6" stamps of the stack (STK) at the track position in each dete
 FIRST detection's sky position in every epoch (a real mover leaves that spot). Numerical checks for the
 four pre-registered rejection rules:
   1. static residue: aperture S/N (r = 2.5 px) at the first-epoch position in every stack where the
-     track has moved >= 0.4" away; S/N >= 5 in any of them -> reject. (Too slow to move 0.4": untestable,
-     noted.)
+     fitted track (rate x time since the first detection) has moved >= 0.4" away (D11); S/N >= 5 in any of
+     them -> reject. (Too slow to move 0.4": untestable, noted.)
   2. bright star: a Gaia G < 17 star or a catalogue source with VIS < 17 within 20" of any detection ->
      reject. Diffraction spikes and ghosts: by eye from the stamps.
   3. edge / gap: a zero-weight pixel within 2" of any detection (WGT stamp) -> reject.
@@ -115,6 +115,8 @@ def vet_track(t, draw=True):
         e = dict(obs=d["obs"], mag=d["mag"], snr=d["snr"], fr=d["fr"])
         moved = np.hypot((d["ra"] - ra0) * np.cos(np.radians(de0)), d["dec"] - de0) * 3600
         e["moved_arcsec"] = round(float(moved), 3)
+        model_moved = t["rate"] * (d["jd"] - dets[0]["jd"]) * 24
+        e["model_moved_arcsec"] = round(float(model_moved), 3)
         for row, (r_, d_) in enumerate([(d["ra"], d["dec"]), (ra0, de0)]):
             cut = stack_cutout(d["obs"], r_, d_, HALF)
             if cut is None:
@@ -134,7 +136,7 @@ def vet_track(t, draw=True):
                         rec["auto_reject"].append(dict(rule="3", obs=d["obs"], why="zero weight within 2\" (edge/gap)"))
             else:
                 e["static_sn"] = round(sn, 1)
-                if moved >= 0.4 and k > 0:
+                if model_moved >= 0.4 and k > 0:   # D11: where the fitted track says it has left the spot
                     static_tested = True
                     if sn >= 5:
                         rec["auto_reject"].append(dict(rule="1", obs=d["obs"], why=f"S/N {sn:.1f} at first-epoch position"))

@@ -4,8 +4,9 @@
   track near a tile edge can be found by both neighbours with different detection sets: tracks that share
   >= 2 detections (same observation, same catalogue row) are merged, keeping the one with more detections
   (then tier 1 over tier 2, then the better chi2 probability).
-* Each detection gets its catalogue values (position, VIS mag, S/N, fr) so later steps do not need the
-  tile data.
+* Tile tracks index each detection in the tile's RA-window selection of the catalogue; these rows are
+  converted to full-catalogue rows first (D11), then each detection gets its catalogue values (position,
+  VIS mag, S/N, fr) so later steps do not need the tile data.
 * Null tests, fake efficiency and areas are summed over the tiles.
 
 This file is written and committed BEFORE any image of an unidentified track is looked at (blind reveal).
@@ -24,6 +25,23 @@ import numpy as np
 from common import DATA, WORK, load, log, save
 
 NULL_SHIFTS = ("150", "300", "450", "600")
+TILES = importlib.import_module("15_tiles")
+
+
+def global_rows(tracks, T):
+    """Tile tracks index detections in the tile's RA-window selection of each catalogue (15_tiles.load_tile),
+    not in the full catalogue (D11): convert to full-catalogue rows (kept as "i"; the tile index as "i_tile")."""
+    win = {tile["tile"]: (tile["ra_a"], tile["ra_b"]) for tile in T}
+    rows = {}
+    for t in tracks:
+        a, b = win[t["tile"]]
+        for d in t["dets"]:
+            key = (t["tile"], d["obs"])
+            if key not in rows:
+                ra = np.load(os.path.join(WORK, "cat", d["obs"] + ".npz"))["ra_c"]
+                rows[key] = np.nonzero((ra >= a - TILES.MARGIN) & (ra < b + TILES.MARGIN))[0]
+            d["i_tile"] = d["i"]
+            d["i"] = int(rows[key][d["i_tile"]])
 
 
 def det_info(tracks):
@@ -142,6 +160,7 @@ def main():
     log(len(files), "tile files,", len(T), "searched")
     tracks = [t for tile in T for t in tile.get("tracks", [])]
     n_raw = len(tracks)
+    global_rows(tracks, T)
     tracks = merge(tracks)
     det_info(tracks)
     demoted = recheck_ident(tracks, load("known.json")["objects"])
