@@ -53,9 +53,9 @@ def part_b():
             z = (p["delta_tref"] - d["delta_horizons"]) / sc
         passed = bool(rec and z is not None and abs(z) <= 2)
         ok += passed
-        out.append(dict(n=n, name=name, recovered=rec, snr_r=round(d["recover_r"]["snr"], 1),
-                        snr_ri=round(d["recover_ri"]["snr"], 1), o_c_arcsec=[round(v, 3) for v in d["recover_r"]["o_c_arcsec"]],
-                        mag_r=round(d["recover_r"]["mag"], 2) if d["recover_r"]["mag"] else None,
+        out.append(dict(n=n, name=name, recovered=rec, snr_r=round(d["recover_r"]["snr"], 1) if d["recover_r"].get("snr") is not None else None,
+                        snr_ri=round(d["recover_ri"]["snr"], 1) if d["recover_ri"].get("snr") is not None else None, o_c_arcsec=[round(v, 3) for v in d["recover_r"]["o_c_arcsec"]] if d["recover_r"].get("o_c_arcsec") else None,
+                        mag_r=round(d["recover_r"]["mag"], 2) if d["recover_r"].get("mag") else None,
                         V_horizons=d["recover_r"]["V_horizons"], vis=tracks()[n]["vis"],
                         parallax_au=round(p["delta_tref"], 3) if p else None, parallax_sigma=round(p["sigma"], 3) if p else None,
                         sigma_centroid_mas=round(p["sigma_centroid_mas"], 1) if p else None,
