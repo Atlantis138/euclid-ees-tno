@@ -614,6 +614,16 @@
    "extract_s": 273,
    "astrometry_s": 9,
    "t": "12:23:03"
+  },
+  "66336": {
+   "extract_s": 266,
+   "astrometry_s": 10,
+   "t": "12:27:39"
+  },
+  "66337": {
+   "extract_s": 267,
+   "astrometry_s": 10,
+   "t": "12:32:16"
   }
  },
  "failed": {
