@@ -4,10 +4,10 @@
   magnitude m and rate v.
 * Efficiency eps(m, v) from the per-tile fakes: fraction of all injected fakes (placed where >= 3 stacks
   cover, detection probability from the injection test) that were linked, in bins of m and log v.
-* N(<m) = sum over objects with mag < m of 1/eps(m_i, v_i), divided by the area covered by >= 3 stacks;
+* N(<m) = sum over objects with mag < m of 1/eps(m_i, v_i), divided by the area searched (covered by >= 3
+  full-depth stacks, the search's own coverage test, where the fakes were placed);
   error from Poisson statistics of the weighted counts, sqrt(sum 1/eps^2).
-* Also split by ecliptic latitude into two bands at the area-median |beta| (the strip covers |beta| < 1.1 deg;
-  area per band from the inventory coverage grid, >= 3 observations).
+* Also split by ecliptic latitude into two bands at the area-median |beta| (the strip covers |beta| < 1.1 deg).
 
 usage: python3 euclid-ees/pipeline/21_density.py
 Output: data/density.json
@@ -67,6 +67,34 @@ def eps_of(E, m, v):
     return E[i, j]
 
 
+def searched_grid(step=20.0):
+    """Points of a step" grid in each tile's core RA range covered by >= 3 full-depth stacks (D9: only
+    observations with stacks). Returns ra, dec of the points and the cell area in deg2."""
+    from matplotlib.path import Path
+    M = importlib.import_module("08_motion")
+    inv = {o["id"]: o for o in load("inventory.json")["obs"]}
+    st = step / 3600
+    ras, des = [], []
+    for p in sorted(glob.glob(os.path.join(DATA, "tiles", "tile_*.json"))):
+        T = json.load(open(p))
+        if T.get("skipped"):
+            continue
+        S = [dict(paths=[Path(np.array(f["poly"])) for f in inv[o]["vis"]], nfr=len(inv[o]["vis"]))
+             for o in T["obs"] if inv[o]["stk"] and inv[o]["wgt"]]
+        if not S:
+            continue
+        de_all = np.concatenate([np.array(q.vertices)[:, 1] for s in S for q in s["paths"]])
+        dmid = np.radians(de_all.mean())
+        g = np.mgrid[de_all.min():de_all.max():st, T["ra_a"]:T["ra_b"]:st / np.cos(dmid)]
+        pts = np.column_stack([g[1].ravel(), g[0].ravel()])
+        n = np.zeros(len(pts), int)
+        for s in S:
+            n += M.covered(s, pts[:, 0], pts[:, 1])
+        ras.append(pts[n >= 3, 0])
+        des.append(pts[n >= 3, 1])
+    return np.concatenate(ras), np.concatenate(des), st * st
+
+
 def main():
     P = load("phase1_tracks.json")
     vet = {r["name"]: r["verdict"] for r in load("phase1_vet.json")["tracks"]}
@@ -84,17 +112,12 @@ def main():
         objs.append(dict(name=t["name"], ident=(t.get("ident") or {}).get("name"), mag=round(m, 2), rate=t["rate"],
                          beta=round(float(ecl_lat(d0["ra"], d0["dec"])[0]), 2),
                          eps=None if not np.isfinite(e) else round(float(e), 3)))
-    # area with >= 3 observations, total and per ecliptic-latitude band
-    z = np.load(os.path.join(WORK, "coverage.npz"))
-    has_stack = {o["id"] for o in load("inventory.json")["obs"] if o["stk"] and o["wgt"]}     # D9
-    keep = np.array([str(k) in has_stack for k in z["ids"]])
-    depth = z["masks"][keep].sum(0)
-    GX, GY = np.meshgrid(z["gx"], z["gy"])
-    sel = depth >= 3
-    ra, de = untan(GX.ravel()[sel], GY.ravel()[sel])
+    # area searched: covered by >= 3 stacks at full depth, with the search's own test (08_motion.covered, as in
+    # 15_tiles.core_area, where the fakes were also placed), tile by tile over each tile's core RA range; the
+    # inventory coverage grid counts any frame overlap and gives a larger, inconsistent area (17.25 deg2)
+    ra, de, cell = searched_grid()
     beta = ecl_lat(ra, de)
-    cell = INV.CELL ** 2
-    area_tot = float(sel.sum() * cell)
+    area_tot = float(len(ra) * cell)
 
     def nlt(group, area):
         out = []
@@ -114,6 +137,13 @@ def main():
         a = float(((np.abs(beta) >= lo) & (np.abs(beta) < hi)).sum() * cell)
         g = [o for o in objs if lo <= abs(o["beta"]) < hi]
         res["by_beta"].append(dict(beta=[lo, hi], area_deg2=round(a, 3), n=len(g), cum=nlt(g, a)))
+    # vetting losses (the fakes are not vetted): rule 2 (bright star within 20") removes real objects at the rate
+    # bright stars cover the sky; measured on tier-1 tracks not removed by rule 1 (same rate on the known TNOs)
+    V = load("phase1_vet.json")["tracks"]
+    t1 = [r for r in V if r["tier"] == 1 and "1" not in r.get("reasons", []) and r["verdict"] != "identified"]
+    n2 = sum(1 for r in t1 if "2" in r.get("reasons", []))
+    res["vetting_completeness"] = dict(value=round(1 - n2 / len(t1), 4), rule2_rejected=n2, tier1_tracks=len(t1),
+                                       note="divide per_deg2 by this to include the area lost around bright stars")
     log("area >=3 obs", round(area_tot, 2), "deg2;", len(objs), "objects;",
         [(r["m"], r["n_raw"], r["per_deg2"]) for r in res["all"]])
     save("density.json", dict(note="N(<m) per deg2 of TNO-like slow movers (<= 1\"/h), efficiency-corrected with "

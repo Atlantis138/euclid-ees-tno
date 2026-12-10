@@ -1,0 +1,5102 @@
+{
+ "note": "N(<m) per deg2 of TNO-like slow movers (<= 1\"/h), efficiency-corrected with the per-tile fakes; VIS AB.",
+ "mag_bins": [
+  22.0,
+  22.5,
+  23.0,
+  23.5,
+  24.0,
+  24.5,
+  25.0,
+  25.5,
+  26.0,
+  26.5,
+  27.0
+ ],
+ "rate_bins": [
+  0.02,
+  0.05,
+  0.1,
+  0.2,
+  0.5,
+  1.0
+ ],
+ "efficiency": [
+  [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   0.848,
+   0.977,
+   1.0,
+   0.949,
+   0.906
+  ],
+  [
+   0.79,
+   0.913,
+   0.943,
+   0.891,
+   0.919
+  ],
+  [
+   0.892,
+   0.97,
+   0.919,
+   0.895,
+   0.872
+  ],
+  [
+   0.86,
+   0.975,
+   0.98,
+   0.949,
+   1.0
+  ],
+  [
+   0.789,
+   0.909,
+   0.976,
+   0.959,
+   0.938
+  ],
+  [
+   0.545,
+   0.806,
+   0.894,
+   0.936,
+   0.941
+  ],
+  [
+   0.143,
+   0.538,
+   0.814,
+   0.833,
+   0.829
+  ],
+  [
+   0.021,
+   0.128,
+   0.023,
+   0.048,
+   0.122
+  ]
+ ],
+ "n_fakes": [
+  [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   46,
+   44,
+   41,
+   59,
+   53
+  ],
+  [
+   62,
+   46,
+   35,
+   55,
+   37
+  ],
+  [
+   65,
+   33,
+   37,
+   57,
+   39
+  ],
+  [
+   50,
+   40,
+   49,
+   59,
+   52
+  ],
+  [
+   57,
+   44,
+   42,
+   49,
+   48
+  ],
+  [
+   44,
+   36,
+   47,
+   47,
+   34
+  ],
+  [
+   56,
+   52,
+   43,
+   48,
+   41
+  ],
+  [
+   48,
+   47,
+   44,
+   63,
+   41
+  ]
+ ],
+ "objects": [
+  {
+   "name": "P1-001",
+   "ident": null,
+   "mag": 24.79,
+   "rate": 0.2309,
+   "beta": 0.97,
+   "eps": 0.949
+  },
+  {
+   "name": "P1-002",
+   "ident": null,
+   "mag": 25.83,
+   "rate": 0.2547,
+   "beta": 0.26,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-003",
+   "ident": null,
+   "mag": 25.88,
+   "rate": 0.2204,
+   "beta": 0.67,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-004",
+   "ident": null,
+   "mag": 26.25,
+   "rate": 0.1677,
+   "beta": 0.31,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-006",
+   "ident": null,
+   "mag": 24.65,
+   "rate": 0.1775,
+   "beta": 0.68,
+   "eps": 0.98
+  },
+  {
+   "name": "P1-007",
+   "ident": null,
+   "mag": 24.61,
+   "rate": 0.2073,
+   "beta": -0.28,
+   "eps": 0.949
+  },
+  {
+   "name": "P1-008",
+   "ident": null,
+   "mag": 24.3,
+   "rate": 0.2005,
+   "beta": 0.21,
+   "eps": 0.895
+  },
+  {
+   "name": "P1-009",
+   "ident": null,
+   "mag": 25.92,
+   "rate": 0.2007,
+   "beta": 0.26,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-010",
+   "ident": null,
+   "mag": 26.44,
+   "rate": 0.1568,
+   "beta": 0.11,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-011",
+   "ident": "2016 QZ134",
+   "mag": 24.06,
+   "rate": 0.2414,
+   "beta": 0.62,
+   "eps": 0.895
+  },
+  {
+   "name": "P1-012",
+   "ident": null,
+   "mag": 26.36,
+   "rate": 0.1838,
+   "beta": 0.15,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-013",
+   "ident": null,
+   "mag": 25.98,
+   "rate": 0.2179,
+   "beta": -0.36,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-014",
+   "ident": null,
+   "mag": 25.9,
+   "rate": 0.2076,
+   "beta": 0.65,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-015",
+   "ident": null,
+   "mag": 25.79,
+   "rate": 0.3647,
+   "beta": 0.34,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-016",
+   "ident": null,
+   "mag": 26.15,
+   "rate": 0.1981,
+   "beta": 0.67,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-017",
+   "ident": null,
+   "mag": 25.25,
+   "rate": 0.2207,
+   "beta": -0.51,
+   "eps": 0.959
+  },
+  {
+   "name": "P1-020",
+   "ident": null,
+   "mag": 24.65,
+   "rate": 0.2601,
+   "beta": -0.01,
+   "eps": 0.949
+  },
+  {
+   "name": "P1-021",
+   "ident": null,
+   "mag": 25.82,
+   "rate": 0.1921,
+   "beta": 0.99,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-022",
+   "ident": null,
+   "mag": 25.87,
+   "rate": 0.3254,
+   "beta": 0.41,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-023",
+   "ident": null,
+   "mag": 25.95,
+   "rate": 0.2972,
+   "beta": 0.1,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-024",
+   "ident": null,
+   "mag": 26.24,
+   "rate": 0.2171,
+   "beta": 0.4,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-026",
+   "ident": null,
+   "mag": 24.44,
+   "rate": 0.1634,
+   "beta": -0.26,
+   "eps": 0.919
+  },
+  {
+   "name": "P1-027",
+   "ident": null,
+   "mag": 26.23,
+   "rate": 0.1971,
+   "beta": 0.1,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-028",
+   "ident": null,
+   "mag": 25.45,
+   "rate": 0.1601,
+   "beta": -0.28,
+   "eps": 0.976
+  },
+  {
+   "name": "P1-029",
+   "ident": null,
+   "mag": 25.82,
+   "rate": 0.0797,
+   "beta": 0.53,
+   "eps": 0.806
+  },
+  {
+   "name": "P1-030",
+   "ident": null,
+   "mag": 25.61,
+   "rate": 0.2454,
+   "beta": 0.07,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-031",
+   "ident": null,
+   "mag": 26.5,
+   "rate": 0.165,
+   "beta": 0.07,
+   "eps": 0.023
+  },
+  {
+   "name": "P1-032",
+   "ident": null,
+   "mag": 25.66,
+   "rate": 0.1977,
+   "beta": -0.59,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-033",
+   "ident": null,
+   "mag": 26.4,
+   "rate": 0.1841,
+   "beta": -0.46,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-034",
+   "ident": "2004 PA108",
+   "mag": 23.17,
+   "rate": 0.2386,
+   "beta": -0.91,
+   "eps": 0.949
+  },
+  {
+   "name": "P1-035",
+   "ident": null,
+   "mag": 26.46,
+   "rate": 0.1786,
+   "beta": -0.28,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-036",
+   "ident": null,
+   "mag": 26.4,
+   "rate": 0.3242,
+   "beta": -0.38,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-037",
+   "ident": null,
+   "mag": 24.94,
+   "rate": 0.2385,
+   "beta": -0.36,
+   "eps": 0.949
+  },
+  {
+   "name": "P1-038",
+   "ident": null,
+   "mag": 26.34,
+   "rate": 0.2011,
+   "beta": -0.57,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-040",
+   "ident": null,
+   "mag": 26.14,
+   "rate": 0.3529,
+   "beta": 0.68,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-041",
+   "ident": null,
+   "mag": 26.31,
+   "rate": 0.2007,
+   "beta": 0.19,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-042",
+   "ident": null,
+   "mag": 24.25,
+   "rate": 0.1653,
+   "beta": -0.87,
+   "eps": 0.919
+  },
+  {
+   "name": "P1-044",
+   "ident": null,
+   "mag": 25.53,
+   "rate": 0.1701,
+   "beta": 0.53,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-045",
+   "ident": null,
+   "mag": 25.88,
+   "rate": 0.1016,
+   "beta": 0.53,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-046",
+   "ident": null,
+   "mag": 26.14,
+   "rate": 0.1185,
+   "beta": 0.23,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-047",
+   "ident": null,
+   "mag": 26.5,
+   "rate": 0.2272,
+   "beta": 0.37,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-048",
+   "ident": null,
+   "mag": 25.91,
+   "rate": 0.1956,
+   "beta": 1.04,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-050",
+   "ident": null,
+   "mag": 25.71,
+   "rate": 0.2133,
+   "beta": -0.89,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-051",
+   "ident": null,
+   "mag": 24.62,
+   "rate": 0.2409,
+   "beta": -0.38,
+   "eps": 0.949
+  },
+  {
+   "name": "P1-052",
+   "ident": null,
+   "mag": 25.99,
+   "rate": 0.3267,
+   "beta": 0.25,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-053",
+   "ident": null,
+   "mag": 25.24,
+   "rate": 0.1525,
+   "beta": 0.01,
+   "eps": 0.976
+  },
+  {
+   "name": "P1-055",
+   "ident": null,
+   "mag": 26.05,
+   "rate": 0.2045,
+   "beta": -0.33,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-056",
+   "ident": null,
+   "mag": 26.11,
+   "rate": 0.2124,
+   "beta": -0.85,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-057",
+   "ident": null,
+   "mag": 24.99,
+   "rate": 0.1366,
+   "beta": -0.29,
+   "eps": 0.98
+  },
+  {
+   "name": "P1-058",
+   "ident": "2013 RQ156",
+   "mag": 23.52,
+   "rate": 0.1791,
+   "beta": 0.09,
+   "eps": 0.943
+  },
+  {
+   "name": "P1-059",
+   "ident": null,
+   "mag": 25.94,
+   "rate": 0.2272,
+   "beta": 0.5,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-060",
+   "ident": null,
+   "mag": 25.57,
+   "rate": 0.1382,
+   "beta": 0.53,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-061",
+   "ident": null,
+   "mag": 26.14,
+   "rate": 0.161,
+   "beta": -0.51,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-062",
+   "ident": null,
+   "mag": 25.85,
+   "rate": 0.1736,
+   "beta": -0.81,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-063",
+   "ident": null,
+   "mag": 26.14,
+   "rate": 0.1213,
+   "beta": -0.78,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-064",
+   "ident": null,
+   "mag": 25.86,
+   "rate": 0.2075,
+   "beta": -0.48,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-065",
+   "ident": null,
+   "mag": 25.18,
+   "rate": 0.3335,
+   "beta": 0.41,
+   "eps": 0.959
+  },
+  {
+   "name": "P1-066",
+   "ident": null,
+   "mag": 25.71,
+   "rate": 0.3678,
+   "beta": -0.24,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-067",
+   "ident": null,
+   "mag": 24.81,
+   "rate": 0.1556,
+   "beta": -0.71,
+   "eps": 0.98
+  },
+  {
+   "name": "P1-068",
+   "ident": null,
+   "mag": 25.61,
+   "rate": 0.2959,
+   "beta": -0.91,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-069",
+   "ident": null,
+   "mag": 25.79,
+   "rate": 0.1884,
+   "beta": -1.01,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-071",
+   "ident": null,
+   "mag": 25.95,
+   "rate": 0.1398,
+   "beta": -1.02,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-072",
+   "ident": null,
+   "mag": 26.14,
+   "rate": 0.1994,
+   "beta": 1.0,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-073",
+   "ident": null,
+   "mag": 24.98,
+   "rate": 0.2142,
+   "beta": -0.21,
+   "eps": 0.949
+  },
+  {
+   "name": "P1-074",
+   "ident": null,
+   "mag": 25.86,
+   "rate": 0.2181,
+   "beta": -0.16,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-075",
+   "ident": null,
+   "mag": 25.96,
+   "rate": 0.1602,
+   "beta": 0.1,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-076",
+   "ident": null,
+   "mag": 26.42,
+   "rate": 0.1486,
+   "beta": -0.99,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-077",
+   "ident": null,
+   "mag": 26.03,
+   "rate": 0.1674,
+   "beta": -1.02,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-078",
+   "ident": null,
+   "mag": 26.05,
+   "rate": 0.2299,
+   "beta": -0.45,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-080",
+   "ident": null,
+   "mag": 25.29,
+   "rate": 0.2023,
+   "beta": -0.59,
+   "eps": 0.959
+  },
+  {
+   "name": "P1-081",
+   "ident": null,
+   "mag": 25.73,
+   "rate": 0.2318,
+   "beta": -0.42,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-082",
+   "ident": null,
+   "mag": 25.96,
+   "rate": 0.2222,
+   "beta": 0.59,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-083",
+   "ident": null,
+   "mag": 25.85,
+   "rate": 0.1555,
+   "beta": -0.32,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-084",
+   "ident": null,
+   "mag": 25.53,
+   "rate": 0.2399,
+   "beta": -0.67,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-085",
+   "ident": null,
+   "mag": 25.82,
+   "rate": 0.2248,
+   "beta": -0.11,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-086",
+   "ident": null,
+   "mag": 25.53,
+   "rate": 0.2055,
+   "beta": -0.89,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-087",
+   "ident": null,
+   "mag": 26.19,
+   "rate": 0.1867,
+   "beta": 0.55,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-088",
+   "ident": null,
+   "mag": 25.62,
+   "rate": 0.252,
+   "beta": 0.33,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-089",
+   "ident": null,
+   "mag": 26.11,
+   "rate": 0.2336,
+   "beta": -0.91,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-091",
+   "ident": null,
+   "mag": 25.5,
+   "rate": 0.2344,
+   "beta": -0.53,
+   "eps": 0.959
+  },
+  {
+   "name": "P1-092",
+   "ident": null,
+   "mag": 24.55,
+   "rate": 0.2482,
+   "beta": 0.07,
+   "eps": 0.949
+  },
+  {
+   "name": "P1-093",
+   "ident": null,
+   "mag": 25.36,
+   "rate": 0.2786,
+   "beta": -0.84,
+   "eps": 0.959
+  },
+  {
+   "name": "P1-094",
+   "ident": null,
+   "mag": 24.67,
+   "rate": 0.158,
+   "beta": -0.43,
+   "eps": 0.98
+  },
+  {
+   "name": "P1-095",
+   "ident": null,
+   "mag": 24.59,
+   "rate": 0.2433,
+   "beta": -0.97,
+   "eps": 0.949
+  },
+  {
+   "name": "P1-096",
+   "ident": null,
+   "mag": 25.87,
+   "rate": 0.2036,
+   "beta": 0.71,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-097",
+   "ident": null,
+   "mag": 25.81,
+   "rate": 0.2127,
+   "beta": -0.9,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-098",
+   "ident": null,
+   "mag": 26.14,
+   "rate": 0.2151,
+   "beta": 0.33,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-099",
+   "ident": null,
+   "mag": 24.88,
+   "rate": 0.3098,
+   "beta": -0.22,
+   "eps": 0.949
+  },
+  {
+   "name": "P1-100",
+   "ident": null,
+   "mag": 25.84,
+   "rate": 0.2763,
+   "beta": -0.99,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-102",
+   "ident": null,
+   "mag": 25.74,
+   "rate": 0.214,
+   "beta": 0.24,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-103",
+   "ident": null,
+   "mag": 25.46,
+   "rate": 0.2761,
+   "beta": 0.78,
+   "eps": 0.959
+  },
+  {
+   "name": "P1-104",
+   "ident": null,
+   "mag": 25.69,
+   "rate": 0.2451,
+   "beta": -0.76,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-105",
+   "ident": null,
+   "mag": 26.25,
+   "rate": 0.1724,
+   "beta": -0.57,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-106",
+   "ident": null,
+   "mag": 25.63,
+   "rate": 0.4266,
+   "beta": -0.46,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-107",
+   "ident": null,
+   "mag": 26.26,
+   "rate": 0.1397,
+   "beta": 0.35,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-108",
+   "ident": "2013 UL49",
+   "mag": 23.18,
+   "rate": 0.2108,
+   "beta": 0.6,
+   "eps": 0.949
+  },
+  {
+   "name": "P1-109",
+   "ident": null,
+   "mag": 26.27,
+   "rate": 0.2718,
+   "beta": 0.06,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-111",
+   "ident": null,
+   "mag": 24.58,
+   "rate": 0.3006,
+   "beta": 0.28,
+   "eps": 0.949
+  },
+  {
+   "name": "P1-112",
+   "ident": null,
+   "mag": 25.96,
+   "rate": 0.529,
+   "beta": -0.27,
+   "eps": 0.941
+  },
+  {
+   "name": "P1-113",
+   "ident": null,
+   "mag": 26.17,
+   "rate": 0.2197,
+   "beta": -0.52,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-115",
+   "ident": null,
+   "mag": 24.82,
+   "rate": 0.1703,
+   "beta": 0.1,
+   "eps": 0.98
+  },
+  {
+   "name": "P1-116",
+   "ident": null,
+   "mag": 26.46,
+   "rate": 0.1789,
+   "beta": -0.07,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-117",
+   "ident": null,
+   "mag": 26.24,
+   "rate": 0.2145,
+   "beta": 0.06,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-118",
+   "ident": null,
+   "mag": 26.24,
+   "rate": 0.1851,
+   "beta": -0.41,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-119",
+   "ident": null,
+   "mag": 24.1,
+   "rate": 0.1588,
+   "beta": -0.68,
+   "eps": 0.919
+  },
+  {
+   "name": "P1-120",
+   "ident": null,
+   "mag": 25.61,
+   "rate": 0.4214,
+   "beta": -0.01,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-121",
+   "ident": null,
+   "mag": 25.64,
+   "rate": 0.1755,
+   "beta": -0.22,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-122",
+   "ident": null,
+   "mag": 26.31,
+   "rate": 0.1814,
+   "beta": 0.34,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-123",
+   "ident": null,
+   "mag": 25.91,
+   "rate": 0.121,
+   "beta": 0.12,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-124",
+   "ident": null,
+   "mag": 25.13,
+   "rate": 0.1188,
+   "beta": -0.5,
+   "eps": 0.976
+  },
+  {
+   "name": "P1-125",
+   "ident": null,
+   "mag": 26.14,
+   "rate": 0.1697,
+   "beta": -0.85,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-126",
+   "ident": null,
+   "mag": 25.45,
+   "rate": 0.0939,
+   "beta": -0.84,
+   "eps": 0.909
+  },
+  {
+   "name": "P1-127",
+   "ident": null,
+   "mag": 25.79,
+   "rate": 0.2061,
+   "beta": 0.0,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-128",
+   "ident": null,
+   "mag": 25.41,
+   "rate": 0.227,
+   "beta": -0.92,
+   "eps": 0.959
+  },
+  {
+   "name": "P1-129",
+   "ident": null,
+   "mag": 26.09,
+   "rate": 0.2284,
+   "beta": -0.4,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-130",
+   "ident": null,
+   "mag": 25.93,
+   "rate": 0.2113,
+   "beta": 0.83,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-131",
+   "ident": null,
+   "mag": 25.53,
+   "rate": 0.226,
+   "beta": 0.44,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-132",
+   "ident": null,
+   "mag": 24.32,
+   "rate": 0.2613,
+   "beta": 1.0,
+   "eps": 0.895
+  },
+  {
+   "name": "P1-134",
+   "ident": null,
+   "mag": 26.45,
+   "rate": 0.2019,
+   "beta": 0.29,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-135",
+   "ident": null,
+   "mag": 26.29,
+   "rate": 0.1895,
+   "beta": 0.33,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-136",
+   "ident": null,
+   "mag": 26.51,
+   "rate": 0.1542,
+   "beta": -0.56,
+   "eps": 0.023
+  },
+  {
+   "name": "P1-137",
+   "ident": null,
+   "mag": 26.07,
+   "rate": 0.0823,
+   "beta": 0.94,
+   "eps": 0.538
+  },
+  {
+   "name": "P1-138",
+   "ident": null,
+   "mag": 25.62,
+   "rate": 0.1535,
+   "beta": -0.54,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-139",
+   "ident": null,
+   "mag": 26.51,
+   "rate": 0.2423,
+   "beta": 0.34,
+   "eps": 0.048
+  },
+  {
+   "name": "P1-141",
+   "ident": null,
+   "mag": 25.31,
+   "rate": 0.3913,
+   "beta": 0.28,
+   "eps": 0.959
+  },
+  {
+   "name": "P1-142",
+   "ident": null,
+   "mag": 25.64,
+   "rate": 0.0252,
+   "beta": -0.89,
+   "eps": 0.545
+  },
+  {
+   "name": "P1-143",
+   "ident": null,
+   "mag": 26.23,
+   "rate": 0.1069,
+   "beta": -0.3,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-144",
+   "ident": null,
+   "mag": 26.14,
+   "rate": 0.2299,
+   "beta": 0.31,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-146",
+   "ident": null,
+   "mag": 26.48,
+   "rate": 0.1756,
+   "beta": -0.58,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-147",
+   "ident": null,
+   "mag": 26.16,
+   "rate": 0.2485,
+   "beta": -0.79,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-148",
+   "ident": null,
+   "mag": 25.62,
+   "rate": 0.226,
+   "beta": 0.94,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-149",
+   "ident": null,
+   "mag": 25.86,
+   "rate": 0.2154,
+   "beta": -0.83,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-150",
+   "ident": null,
+   "mag": 25.46,
+   "rate": 0.0293,
+   "beta": -0.48,
+   "eps": 0.789
+  },
+  {
+   "name": "P1-151",
+   "ident": null,
+   "mag": 26.39,
+   "rate": 0.1713,
+   "beta": 0.02,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-152",
+   "ident": null,
+   "mag": 24.99,
+   "rate": 0.1867,
+   "beta": -0.82,
+   "eps": 0.98
+  },
+  {
+   "name": "P1-153",
+   "ident": null,
+   "mag": 26.15,
+   "rate": 0.1521,
+   "beta": 0.64,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-154",
+   "ident": null,
+   "mag": 25.09,
+   "rate": 0.1453,
+   "beta": -0.85,
+   "eps": 0.976
+  },
+  {
+   "name": "P1-155",
+   "ident": null,
+   "mag": 25.29,
+   "rate": 0.1895,
+   "beta": -0.71,
+   "eps": 0.976
+  },
+  {
+   "name": "P1-156",
+   "ident": null,
+   "mag": 26.37,
+   "rate": 0.344,
+   "beta": -0.42,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-157",
+   "ident": null,
+   "mag": 26.06,
+   "rate": 0.2015,
+   "beta": -0.61,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-158",
+   "ident": null,
+   "mag": 26.3,
+   "rate": 0.1357,
+   "beta": 0.04,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-159",
+   "ident": null,
+   "mag": 25.98,
+   "rate": 0.3189,
+   "beta": -0.19,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-160",
+   "ident": null,
+   "mag": 25.85,
+   "rate": 0.1694,
+   "beta": -0.45,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-161",
+   "ident": null,
+   "mag": 25.54,
+   "rate": 0.1604,
+   "beta": 0.37,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-162",
+   "ident": null,
+   "mag": 25.67,
+   "rate": 0.149,
+   "beta": -0.81,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-163",
+   "ident": null,
+   "mag": 26.19,
+   "rate": 0.2197,
+   "beta": -0.13,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-164",
+   "ident": null,
+   "mag": 24.29,
+   "rate": 0.36,
+   "beta": 0.43,
+   "eps": 0.895
+  },
+  {
+   "name": "P1-165",
+   "ident": null,
+   "mag": 25.4,
+   "rate": 0.1477,
+   "beta": 0.83,
+   "eps": 0.976
+  },
+  {
+   "name": "P1-166",
+   "ident": null,
+   "mag": 25.76,
+   "rate": 0.185,
+   "beta": -0.84,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-167",
+   "ident": null,
+   "mag": 26.28,
+   "rate": 0.124,
+   "beta": 0.61,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-168",
+   "ident": null,
+   "mag": 25.5,
+   "rate": 0.2204,
+   "beta": 0.39,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-169",
+   "ident": null,
+   "mag": 25.49,
+   "rate": 0.1953,
+   "beta": -0.54,
+   "eps": 0.976
+  },
+  {
+   "name": "P1-170",
+   "ident": null,
+   "mag": 25.83,
+   "rate": 0.1827,
+   "beta": -0.71,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-171",
+   "ident": null,
+   "mag": 25.82,
+   "rate": 0.3969,
+   "beta": 0.42,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-172",
+   "ident": null,
+   "mag": 25.36,
+   "rate": 0.1498,
+   "beta": -0.99,
+   "eps": 0.976
+  },
+  {
+   "name": "P1-173",
+   "ident": null,
+   "mag": 25.64,
+   "rate": 0.2536,
+   "beta": -0.49,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-174",
+   "ident": null,
+   "mag": 24.57,
+   "rate": 0.248,
+   "beta": -0.57,
+   "eps": 0.949
+  },
+  {
+   "name": "P1-175",
+   "ident": null,
+   "mag": 25.66,
+   "rate": 0.1436,
+   "beta": 1.01,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-176",
+   "ident": null,
+   "mag": 24.94,
+   "rate": 0.2156,
+   "beta": -0.35,
+   "eps": 0.949
+  },
+  {
+   "name": "P1-177",
+   "ident": null,
+   "mag": 25.97,
+   "rate": 0.2763,
+   "beta": 0.27,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-179",
+   "ident": null,
+   "mag": 25.98,
+   "rate": 0.1549,
+   "beta": -0.78,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-180",
+   "ident": null,
+   "mag": 26.08,
+   "rate": 0.0256,
+   "beta": 0.18,
+   "eps": 0.143
+  },
+  {
+   "name": "P1-181",
+   "ident": null,
+   "mag": 25.34,
+   "rate": 0.2878,
+   "beta": 0.59,
+   "eps": 0.959
+  },
+  {
+   "name": "P1-182",
+   "ident": null,
+   "mag": 26.14,
+   "rate": 0.1757,
+   "beta": 0.72,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-183",
+   "ident": null,
+   "mag": 26.18,
+   "rate": 0.3197,
+   "beta": -0.49,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-184",
+   "ident": null,
+   "mag": 25.96,
+   "rate": 0.2356,
+   "beta": 0.96,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-185",
+   "ident": null,
+   "mag": 26.33,
+   "rate": 0.2889,
+   "beta": -0.73,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-187",
+   "ident": null,
+   "mag": 24.54,
+   "rate": 0.2434,
+   "beta": 1.04,
+   "eps": 0.949
+  },
+  {
+   "name": "P1-188",
+   "ident": null,
+   "mag": 25.77,
+   "rate": 0.1734,
+   "beta": -0.4,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-189",
+   "ident": null,
+   "mag": 25.06,
+   "rate": 0.2493,
+   "beta": -1.05,
+   "eps": 0.959
+  },
+  {
+   "name": "P1-190",
+   "ident": null,
+   "mag": 24.31,
+   "rate": 0.171,
+   "beta": 0.92,
+   "eps": 0.919
+  },
+  {
+   "name": "P1-191",
+   "ident": "2015 RZ277",
+   "mag": 25.51,
+   "rate": 0.0442,
+   "beta": 0.4,
+   "eps": 0.545
+  },
+  {
+   "name": "P1-192",
+   "ident": null,
+   "mag": 25.81,
+   "rate": 0.283,
+   "beta": 0.66,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-193",
+   "ident": null,
+   "mag": 26.04,
+   "rate": 0.2544,
+   "beta": 0.79,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-194",
+   "ident": null,
+   "mag": 23.98,
+   "rate": 0.1599,
+   "beta": 0.86,
+   "eps": 0.943
+  },
+  {
+   "name": "P1-195",
+   "ident": null,
+   "mag": 24.43,
+   "rate": 0.2783,
+   "beta": -0.5,
+   "eps": 0.895
+  },
+  {
+   "name": "P1-196",
+   "ident": null,
+   "mag": 25.25,
+   "rate": 0.1812,
+   "beta": 0.09,
+   "eps": 0.976
+  },
+  {
+   "name": "P1-197",
+   "ident": null,
+   "mag": 25.72,
+   "rate": 0.207,
+   "beta": 0.8,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-199",
+   "ident": null,
+   "mag": 26.3,
+   "rate": 0.1788,
+   "beta": -0.54,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-200",
+   "ident": null,
+   "mag": 26.57,
+   "rate": 0.2208,
+   "beta": 0.77,
+   "eps": 0.048
+  },
+  {
+   "name": "P1-201",
+   "ident": null,
+   "mag": 25.42,
+   "rate": 0.2672,
+   "beta": -0.66,
+   "eps": 0.959
+  },
+  {
+   "name": "P1-202",
+   "ident": null,
+   "mag": 24.96,
+   "rate": 0.1242,
+   "beta": -1.04,
+   "eps": 0.98
+  },
+  {
+   "name": "P1-203",
+   "ident": null,
+   "mag": 26.31,
+   "rate": 0.3604,
+   "beta": -0.92,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-204",
+   "ident": null,
+   "mag": 25.4,
+   "rate": 0.1433,
+   "beta": -0.41,
+   "eps": 0.976
+  },
+  {
+   "name": "P1-205",
+   "ident": null,
+   "mag": 24.59,
+   "rate": 0.2515,
+   "beta": -0.76,
+   "eps": 0.949
+  },
+  {
+   "name": "P1-206",
+   "ident": null,
+   "mag": 26.19,
+   "rate": 0.3503,
+   "beta": -0.43,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-207",
+   "ident": null,
+   "mag": 26.22,
+   "rate": 0.276,
+   "beta": 0.17,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-208",
+   "ident": null,
+   "mag": 25.55,
+   "rate": 0.2377,
+   "beta": 0.45,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-209",
+   "ident": null,
+   "mag": 25.43,
+   "rate": 0.1561,
+   "beta": -0.99,
+   "eps": 0.976
+  },
+  {
+   "name": "P1-210",
+   "ident": null,
+   "mag": 25.65,
+   "rate": 0.2899,
+   "beta": 0.45,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-211",
+   "ident": null,
+   "mag": 26.05,
+   "rate": 0.1799,
+   "beta": 0.33,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-212",
+   "ident": null,
+   "mag": 26.31,
+   "rate": 0.1971,
+   "beta": -0.42,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-213",
+   "ident": null,
+   "mag": 25.21,
+   "rate": 0.1644,
+   "beta": -0.67,
+   "eps": 0.976
+  },
+  {
+   "name": "P1-214",
+   "ident": null,
+   "mag": 26.1,
+   "rate": 0.1795,
+   "beta": 0.61,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-215",
+   "ident": null,
+   "mag": 25.76,
+   "rate": 0.1646,
+   "beta": 0.09,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-216",
+   "ident": "2013 SZ112",
+   "mag": 23.64,
+   "rate": 0.209,
+   "beta": 0.36,
+   "eps": 0.891
+  },
+  {
+   "name": "P1-218",
+   "ident": null,
+   "mag": 26.2,
+   "rate": 0.1325,
+   "beta": -0.73,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-219",
+   "ident": null,
+   "mag": 26.12,
+   "rate": 0.1869,
+   "beta": 0.38,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-220",
+   "ident": null,
+   "mag": 25.76,
+   "rate": 0.2079,
+   "beta": -0.97,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-221",
+   "ident": null,
+   "mag": 25.85,
+   "rate": 0.1703,
+   "beta": 0.17,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-223",
+   "ident": null,
+   "mag": 25.07,
+   "rate": 0.1656,
+   "beta": 0.91,
+   "eps": 0.976
+  },
+  {
+   "name": "P1-224",
+   "ident": null,
+   "mag": 26.14,
+   "rate": 0.2975,
+   "beta": 0.3,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-225",
+   "ident": null,
+   "mag": 26.47,
+   "rate": 0.1751,
+   "beta": 1.01,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-226",
+   "ident": null,
+   "mag": 26.21,
+   "rate": 0.1306,
+   "beta": -0.27,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-227",
+   "ident": null,
+   "mag": 24.93,
+   "rate": 0.1744,
+   "beta": 0.34,
+   "eps": 0.98
+  },
+  {
+   "name": "P1-228",
+   "ident": null,
+   "mag": 25.45,
+   "rate": 0.3147,
+   "beta": 0.03,
+   "eps": 0.959
+  },
+  {
+   "name": "P1-229",
+   "ident": null,
+   "mag": 24.54,
+   "rate": 0.207,
+   "beta": 0.33,
+   "eps": 0.949
+  },
+  {
+   "name": "P1-230",
+   "ident": null,
+   "mag": 25.8,
+   "rate": 0.1063,
+   "beta": 0.23,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-232",
+   "ident": null,
+   "mag": 24.37,
+   "rate": 0.2245,
+   "beta": -0.83,
+   "eps": 0.895
+  },
+  {
+   "name": "P1-233",
+   "ident": null,
+   "mag": 26.34,
+   "rate": 0.1629,
+   "beta": -0.29,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-234",
+   "ident": null,
+   "mag": 25.85,
+   "rate": 0.0675,
+   "beta": 0.09,
+   "eps": 0.806
+  },
+  {
+   "name": "P1-235",
+   "ident": null,
+   "mag": 24.85,
+   "rate": 0.2053,
+   "beta": -0.7,
+   "eps": 0.949
+  },
+  {
+   "name": "P1-236",
+   "ident": null,
+   "mag": 25.99,
+   "rate": 0.1697,
+   "beta": 0.99,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-237",
+   "ident": null,
+   "mag": 25.48,
+   "rate": 0.1703,
+   "beta": -0.44,
+   "eps": 0.976
+  },
+  {
+   "name": "P1-238",
+   "ident": null,
+   "mag": 25.29,
+   "rate": 0.133,
+   "beta": -0.27,
+   "eps": 0.976
+  },
+  {
+   "name": "P1-239",
+   "ident": null,
+   "mag": 24.86,
+   "rate": 0.1311,
+   "beta": -0.87,
+   "eps": 0.98
+  },
+  {
+   "name": "P1-240",
+   "ident": null,
+   "mag": 26.42,
+   "rate": 0.1823,
+   "beta": -0.54,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-241",
+   "ident": null,
+   "mag": 25.73,
+   "rate": 0.1691,
+   "beta": -0.7,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-242",
+   "ident": null,
+   "mag": 25.38,
+   "rate": 0.1733,
+   "beta": -0.46,
+   "eps": 0.976
+  },
+  {
+   "name": "P1-243",
+   "ident": null,
+   "mag": 26.13,
+   "rate": 0.2047,
+   "beta": -0.74,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-244",
+   "ident": null,
+   "mag": 26.12,
+   "rate": 0.1627,
+   "beta": -0.32,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-245",
+   "ident": null,
+   "mag": 25.7,
+   "rate": 0.2651,
+   "beta": 0.7,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-246",
+   "ident": null,
+   "mag": 25.93,
+   "rate": 0.1702,
+   "beta": -0.09,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-247",
+   "ident": null,
+   "mag": 26.43,
+   "rate": 0.1973,
+   "beta": -1.01,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-248",
+   "ident": null,
+   "mag": 25.48,
+   "rate": 0.2061,
+   "beta": 0.34,
+   "eps": 0.959
+  },
+  {
+   "name": "P1-249",
+   "ident": null,
+   "mag": 26.08,
+   "rate": 0.2044,
+   "beta": 0.04,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-250",
+   "ident": null,
+   "mag": 25.55,
+   "rate": 0.2769,
+   "beta": 0.43,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-251",
+   "ident": null,
+   "mag": 25.67,
+   "rate": 0.2044,
+   "beta": -0.99,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-252",
+   "ident": null,
+   "mag": 26.0,
+   "rate": 0.2184,
+   "beta": 0.85,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-253",
+   "ident": null,
+   "mag": 25.93,
+   "rate": 0.191,
+   "beta": -0.33,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-254",
+   "ident": null,
+   "mag": 26.12,
+   "rate": 0.1845,
+   "beta": -0.59,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-255",
+   "ident": null,
+   "mag": 25.89,
+   "rate": 0.1812,
+   "beta": -0.42,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-256",
+   "ident": null,
+   "mag": 25.33,
+   "rate": 0.0916,
+   "beta": -0.64,
+   "eps": 0.909
+  },
+  {
+   "name": "P1-257",
+   "ident": null,
+   "mag": 25.33,
+   "rate": 0.206,
+   "beta": -0.73,
+   "eps": 0.959
+  },
+  {
+   "name": "P1-258",
+   "ident": null,
+   "mag": 25.23,
+   "rate": 0.2159,
+   "beta": 0.84,
+   "eps": 0.959
+  },
+  {
+   "name": "P1-259",
+   "ident": null,
+   "mag": 25.54,
+   "rate": 0.1588,
+   "beta": 0.6,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-260",
+   "ident": "2013 TK228",
+   "mag": 24.11,
+   "rate": 0.1465,
+   "beta": 0.56,
+   "eps": 0.919
+  },
+  {
+   "name": "P1-261",
+   "ident": null,
+   "mag": 26.05,
+   "rate": 0.1842,
+   "beta": 0.41,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-262",
+   "ident": null,
+   "mag": 26.52,
+   "rate": 0.192,
+   "beta": -0.45,
+   "eps": 0.023
+  },
+  {
+   "name": "P1-263",
+   "ident": null,
+   "mag": 25.93,
+   "rate": 0.1969,
+   "beta": -0.39,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-264",
+   "ident": null,
+   "mag": 24.94,
+   "rate": 0.2379,
+   "beta": -0.48,
+   "eps": 0.949
+  },
+  {
+   "name": "P1-265",
+   "ident": null,
+   "mag": 26.02,
+   "rate": 0.1445,
+   "beta": -0.36,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-266",
+   "ident": null,
+   "mag": 25.04,
+   "rate": 0.1891,
+   "beta": -1.05,
+   "eps": 0.976
+  },
+  {
+   "name": "P1-267",
+   "ident": null,
+   "mag": 24.81,
+   "rate": 0.2291,
+   "beta": 0.28,
+   "eps": 0.949
+  },
+  {
+   "name": "P1-268",
+   "ident": null,
+   "mag": 25.91,
+   "rate": 0.2206,
+   "beta": -0.4,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-269",
+   "ident": null,
+   "mag": 26.36,
+   "rate": 0.0642,
+   "beta": -0.4,
+   "eps": 0.538
+  },
+  {
+   "name": "P1-270",
+   "ident": null,
+   "mag": 24.7,
+   "rate": 0.1841,
+   "beta": -0.31,
+   "eps": 0.98
+  },
+  {
+   "name": "P1-271",
+   "ident": "2015 RH278",
+   "mag": 25.17,
+   "rate": 0.0501,
+   "beta": -0.0,
+   "eps": 0.909
+  },
+  {
+   "name": "P1-272",
+   "ident": null,
+   "mag": 26.36,
+   "rate": 0.1664,
+   "beta": -0.54,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-273",
+   "ident": null,
+   "mag": 26.54,
+   "rate": 0.1113,
+   "beta": 0.5,
+   "eps": 0.023
+  },
+  {
+   "name": "P1-275",
+   "ident": null,
+   "mag": 25.63,
+   "rate": 0.1561,
+   "beta": -0.79,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-276",
+   "ident": null,
+   "mag": 26.08,
+   "rate": 0.2935,
+   "beta": 0.6,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-277",
+   "ident": null,
+   "mag": 25.51,
+   "rate": 0.1793,
+   "beta": -0.8,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-279",
+   "ident": null,
+   "mag": 26.02,
+   "rate": 0.1743,
+   "beta": -0.58,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-280",
+   "ident": null,
+   "mag": 25.68,
+   "rate": 0.1717,
+   "beta": 0.35,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-281",
+   "ident": null,
+   "mag": 25.51,
+   "rate": 0.4296,
+   "beta": 0.84,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-282",
+   "ident": null,
+   "mag": 24.57,
+   "rate": 0.2134,
+   "beta": -0.97,
+   "eps": 0.949
+  },
+  {
+   "name": "P1-283",
+   "ident": null,
+   "mag": 25.09,
+   "rate": 0.2142,
+   "beta": 0.9,
+   "eps": 0.959
+  },
+  {
+   "name": "P1-284",
+   "ident": null,
+   "mag": 23.81,
+   "rate": 0.197,
+   "beta": -0.66,
+   "eps": 0.943
+  },
+  {
+   "name": "P1-285",
+   "ident": null,
+   "mag": 26.36,
+   "rate": 0.1698,
+   "beta": -0.35,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-286",
+   "ident": null,
+   "mag": 24.82,
+   "rate": 0.2398,
+   "beta": -0.99,
+   "eps": 0.949
+  },
+  {
+   "name": "P1-287",
+   "ident": null,
+   "mag": 26.25,
+   "rate": 0.2403,
+   "beta": 0.19,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-288",
+   "ident": null,
+   "mag": 24.28,
+   "rate": 0.237,
+   "beta": -0.53,
+   "eps": 0.895
+  },
+  {
+   "name": "P1-289",
+   "ident": null,
+   "mag": 26.34,
+   "rate": 0.2035,
+   "beta": 0.21,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-290",
+   "ident": null,
+   "mag": 26.39,
+   "rate": 0.4573,
+   "beta": -0.07,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-291",
+   "ident": null,
+   "mag": 24.62,
+   "rate": 0.1804,
+   "beta": -0.1,
+   "eps": 0.98
+  },
+  {
+   "name": "P1-292",
+   "ident": null,
+   "mag": 25.54,
+   "rate": 0.1959,
+   "beta": -0.69,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-293",
+   "ident": null,
+   "mag": 25.94,
+   "rate": 0.209,
+   "beta": 0.03,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-294",
+   "ident": null,
+   "mag": 24.8,
+   "rate": 0.2023,
+   "beta": 0.98,
+   "eps": 0.949
+  },
+  {
+   "name": "P1-295",
+   "ident": null,
+   "mag": 26.16,
+   "rate": 0.2158,
+   "beta": 0.58,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-296",
+   "ident": null,
+   "mag": 24.56,
+   "rate": 0.2423,
+   "beta": -0.39,
+   "eps": 0.949
+  },
+  {
+   "name": "P1-297",
+   "ident": null,
+   "mag": 25.91,
+   "rate": 0.2422,
+   "beta": -0.54,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-298",
+   "ident": null,
+   "mag": 25.2,
+   "rate": 0.1618,
+   "beta": 0.54,
+   "eps": 0.976
+  },
+  {
+   "name": "P1-299",
+   "ident": null,
+   "mag": 25.91,
+   "rate": 0.2087,
+   "beta": 0.31,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-300",
+   "ident": null,
+   "mag": 25.75,
+   "rate": 0.2008,
+   "beta": -0.64,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-301",
+   "ident": null,
+   "mag": 25.95,
+   "rate": 0.212,
+   "beta": 0.4,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-302",
+   "ident": null,
+   "mag": 26.2,
+   "rate": 0.2874,
+   "beta": 0.25,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-303",
+   "ident": null,
+   "mag": 25.8,
+   "rate": 0.2076,
+   "beta": -0.04,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-304",
+   "ident": null,
+   "mag": 26.39,
+   "rate": 0.2991,
+   "beta": -0.62,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-305",
+   "ident": null,
+   "mag": 25.4,
+   "rate": 0.1846,
+   "beta": 0.98,
+   "eps": 0.976
+  },
+  {
+   "name": "P1-306",
+   "ident": null,
+   "mag": 25.2,
+   "rate": 0.1097,
+   "beta": -0.41,
+   "eps": 0.976
+  },
+  {
+   "name": "P1-307",
+   "ident": null,
+   "mag": 26.27,
+   "rate": 0.1851,
+   "beta": -0.72,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-308",
+   "ident": null,
+   "mag": 25.69,
+   "rate": 0.1782,
+   "beta": 0.99,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-309",
+   "ident": "2014 UP250",
+   "mag": 23.33,
+   "rate": 0.1502,
+   "beta": -0.01,
+   "eps": 1.0
+  },
+  {
+   "name": "P1-310",
+   "ident": null,
+   "mag": 25.02,
+   "rate": 0.17,
+   "beta": -0.82,
+   "eps": 0.976
+  },
+  {
+   "name": "P1-311",
+   "ident": null,
+   "mag": 24.33,
+   "rate": 0.1607,
+   "beta": -0.42,
+   "eps": 0.919
+  },
+  {
+   "name": "P1-312",
+   "ident": null,
+   "mag": 26.02,
+   "rate": 0.2759,
+   "beta": 0.18,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-313",
+   "ident": null,
+   "mag": 24.9,
+   "rate": 0.2095,
+   "beta": 0.7,
+   "eps": 0.949
+  },
+  {
+   "name": "P1-314",
+   "ident": null,
+   "mag": 26.25,
+   "rate": 0.2184,
+   "beta": -0.97,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-315",
+   "ident": null,
+   "mag": 25.96,
+   "rate": 0.2116,
+   "beta": -0.5,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-316",
+   "ident": null,
+   "mag": 25.92,
+   "rate": 0.2264,
+   "beta": 0.33,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-317",
+   "ident": null,
+   "mag": 26.22,
+   "rate": 0.2626,
+   "beta": 0.36,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-318",
+   "ident": null,
+   "mag": 26.24,
+   "rate": 0.0706,
+   "beta": 0.84,
+   "eps": 0.538
+  },
+  {
+   "name": "P1-319",
+   "ident": null,
+   "mag": 24.66,
+   "rate": 0.2267,
+   "beta": -0.48,
+   "eps": 0.949
+  },
+  {
+   "name": "P1-320",
+   "ident": null,
+   "mag": 25.1,
+   "rate": 0.2223,
+   "beta": 0.37,
+   "eps": 0.959
+  },
+  {
+   "name": "P1-321",
+   "ident": null,
+   "mag": 25.37,
+   "rate": 0.1371,
+   "beta": 0.02,
+   "eps": 0.976
+  },
+  {
+   "name": "P1-322",
+   "ident": null,
+   "mag": 24.93,
+   "rate": 0.265,
+   "beta": -0.75,
+   "eps": 0.949
+  },
+  {
+   "name": "P1-323",
+   "ident": null,
+   "mag": 26.44,
+   "rate": 0.2075,
+   "beta": -0.73,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-324",
+   "ident": null,
+   "mag": 24.67,
+   "rate": 0.1429,
+   "beta": -0.63,
+   "eps": 0.98
+  },
+  {
+   "name": "P1-325",
+   "ident": "2013 TM228",
+   "mag": 23.93,
+   "rate": 0.2342,
+   "beta": -0.41,
+   "eps": 0.891
+  },
+  {
+   "name": "P1-326",
+   "ident": null,
+   "mag": 26.38,
+   "rate": 0.1905,
+   "beta": -0.34,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-327",
+   "ident": null,
+   "mag": 25.6,
+   "rate": 0.2427,
+   "beta": 0.72,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-328",
+   "ident": null,
+   "mag": 26.09,
+   "rate": 0.2342,
+   "beta": -0.31,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-329",
+   "ident": null,
+   "mag": 25.55,
+   "rate": 0.1927,
+   "beta": -0.77,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-330",
+   "ident": null,
+   "mag": 25.11,
+   "rate": 0.1925,
+   "beta": -0.31,
+   "eps": 0.976
+  },
+  {
+   "name": "P1-331",
+   "ident": null,
+   "mag": 26.03,
+   "rate": 0.2219,
+   "beta": 0.68,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-332",
+   "ident": null,
+   "mag": 25.86,
+   "rate": 0.2179,
+   "beta": -0.28,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-333",
+   "ident": null,
+   "mag": 26.01,
+   "rate": 0.1765,
+   "beta": 0.01,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-334",
+   "ident": null,
+   "mag": 26.07,
+   "rate": 0.1255,
+   "beta": 0.28,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-335",
+   "ident": null,
+   "mag": 25.9,
+   "rate": 0.19,
+   "beta": 0.17,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-336",
+   "ident": null,
+   "mag": 26.21,
+   "rate": 0.1965,
+   "beta": -0.77,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-337",
+   "ident": null,
+   "mag": 26.28,
+   "rate": 0.3257,
+   "beta": -0.23,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-339",
+   "ident": null,
+   "mag": 25.22,
+   "rate": 0.2171,
+   "beta": -0.94,
+   "eps": 0.959
+  },
+  {
+   "name": "P1-340",
+   "ident": null,
+   "mag": 25.52,
+   "rate": 0.2109,
+   "beta": -1.02,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-341",
+   "ident": null,
+   "mag": 26.32,
+   "rate": 0.2393,
+   "beta": -0.46,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-342",
+   "ident": null,
+   "mag": 26.06,
+   "rate": 0.2332,
+   "beta": 0.41,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-343",
+   "ident": null,
+   "mag": 25.63,
+   "rate": 0.222,
+   "beta": -0.62,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-344",
+   "ident": null,
+   "mag": 25.51,
+   "rate": 0.2128,
+   "beta": -0.63,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-345",
+   "ident": null,
+   "mag": 25.9,
+   "rate": 0.1802,
+   "beta": -0.06,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-346",
+   "ident": null,
+   "mag": 23.65,
+   "rate": 0.17,
+   "beta": -0.83,
+   "eps": 0.943
+  },
+  {
+   "name": "P1-348",
+   "ident": null,
+   "mag": 25.34,
+   "rate": 0.1413,
+   "beta": 0.93,
+   "eps": 0.976
+  },
+  {
+   "name": "P1-349",
+   "ident": null,
+   "mag": 26.32,
+   "rate": 0.3049,
+   "beta": -0.34,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-350",
+   "ident": null,
+   "mag": 26.11,
+   "rate": 0.101,
+   "beta": 0.03,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-351",
+   "ident": null,
+   "mag": 26.35,
+   "rate": 0.2368,
+   "beta": -0.42,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-352",
+   "ident": null,
+   "mag": 24.46,
+   "rate": 0.1758,
+   "beta": 0.2,
+   "eps": 0.919
+  },
+  {
+   "name": "P1-353",
+   "ident": null,
+   "mag": 25.76,
+   "rate": 0.0697,
+   "beta": -0.75,
+   "eps": 0.806
+  },
+  {
+   "name": "P1-354",
+   "ident": null,
+   "mag": 26.11,
+   "rate": 0.1862,
+   "beta": 0.55,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-355",
+   "ident": null,
+   "mag": 24.71,
+   "rate": 0.1151,
+   "beta": -0.05,
+   "eps": 0.98
+  },
+  {
+   "name": "P1-357",
+   "ident": null,
+   "mag": 25.58,
+   "rate": 0.2182,
+   "beta": -0.82,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-358",
+   "ident": null,
+   "mag": 26.08,
+   "rate": 0.4171,
+   "beta": 1.04,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-359",
+   "ident": null,
+   "mag": 25.33,
+   "rate": 0.1677,
+   "beta": -0.55,
+   "eps": 0.976
+  },
+  {
+   "name": "P1-360",
+   "ident": null,
+   "mag": 26.0,
+   "rate": 0.2601,
+   "beta": 0.38,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-361",
+   "ident": null,
+   "mag": 25.91,
+   "rate": 0.2249,
+   "beta": -0.51,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-362",
+   "ident": null,
+   "mag": 25.16,
+   "rate": 0.2097,
+   "beta": 0.18,
+   "eps": 0.959
+  },
+  {
+   "name": "P1-363",
+   "ident": null,
+   "mag": 25.73,
+   "rate": 0.1679,
+   "beta": -0.23,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-364",
+   "ident": null,
+   "mag": 25.32,
+   "rate": 0.1713,
+   "beta": -0.37,
+   "eps": 0.976
+  },
+  {
+   "name": "P1-366",
+   "ident": null,
+   "mag": 25.43,
+   "rate": 0.1914,
+   "beta": -0.95,
+   "eps": 0.976
+  },
+  {
+   "name": "P1-367",
+   "ident": null,
+   "mag": 25.92,
+   "rate": 0.1686,
+   "beta": -0.66,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-368",
+   "ident": null,
+   "mag": 25.69,
+   "rate": 0.2077,
+   "beta": 0.66,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-369",
+   "ident": null,
+   "mag": 24.99,
+   "rate": 0.2116,
+   "beta": -0.64,
+   "eps": 0.949
+  },
+  {
+   "name": "P1-370",
+   "ident": null,
+   "mag": 25.5,
+   "rate": 0.1342,
+   "beta": -0.1,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-371",
+   "ident": null,
+   "mag": 25.95,
+   "rate": 0.2738,
+   "beta": -0.95,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-372",
+   "ident": null,
+   "mag": 25.66,
+   "rate": 0.1254,
+   "beta": -0.08,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-373",
+   "ident": null,
+   "mag": 25.63,
+   "rate": 0.1832,
+   "beta": -0.44,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-374",
+   "ident": null,
+   "mag": 26.07,
+   "rate": 0.2354,
+   "beta": 0.82,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-375",
+   "ident": null,
+   "mag": 26.08,
+   "rate": 0.1473,
+   "beta": 0.48,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-376",
+   "ident": null,
+   "mag": 25.6,
+   "rate": 0.1538,
+   "beta": -0.65,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-377",
+   "ident": null,
+   "mag": 25.25,
+   "rate": 0.1515,
+   "beta": -0.7,
+   "eps": 0.976
+  },
+  {
+   "name": "P1-378",
+   "ident": null,
+   "mag": 25.67,
+   "rate": 0.2593,
+   "beta": 1.01,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-379",
+   "ident": null,
+   "mag": 25.96,
+   "rate": 0.1465,
+   "beta": -0.24,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-381",
+   "ident": null,
+   "mag": 25.96,
+   "rate": 0.1755,
+   "beta": 0.25,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-382",
+   "ident": null,
+   "mag": 26.48,
+   "rate": 0.1585,
+   "beta": 0.12,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-383",
+   "ident": null,
+   "mag": 25.62,
+   "rate": 0.2249,
+   "beta": -0.85,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-385",
+   "ident": null,
+   "mag": 25.12,
+   "rate": 0.2304,
+   "beta": -0.89,
+   "eps": 0.959
+  },
+  {
+   "name": "P1-386",
+   "ident": null,
+   "mag": 25.27,
+   "rate": 0.1284,
+   "beta": 0.78,
+   "eps": 0.976
+  },
+  {
+   "name": "P1-387",
+   "ident": null,
+   "mag": 25.34,
+   "rate": 0.2845,
+   "beta": 0.49,
+   "eps": 0.959
+  },
+  {
+   "name": "P1-388",
+   "ident": null,
+   "mag": 26.47,
+   "rate": 0.2222,
+   "beta": 0.66,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-389",
+   "ident": null,
+   "mag": 26.02,
+   "rate": 0.267,
+   "beta": 0.84,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-390",
+   "ident": null,
+   "mag": 25.91,
+   "rate": 0.3719,
+   "beta": -0.35,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-391",
+   "ident": null,
+   "mag": 25.78,
+   "rate": 0.2298,
+   "beta": -0.36,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-392",
+   "ident": null,
+   "mag": 26.19,
+   "rate": 0.2515,
+   "beta": -0.25,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-393",
+   "ident": null,
+   "mag": 24.46,
+   "rate": 0.2495,
+   "beta": -0.97,
+   "eps": 0.895
+  },
+  {
+   "name": "P1-394",
+   "ident": null,
+   "mag": 24.91,
+   "rate": 0.2311,
+   "beta": -0.83,
+   "eps": 0.949
+  },
+  {
+   "name": "P1-395",
+   "ident": null,
+   "mag": 25.59,
+   "rate": 0.1696,
+   "beta": 1.04,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-396",
+   "ident": "2016 QB135",
+   "mag": 23.67,
+   "rate": 0.2898,
+   "beta": -0.3,
+   "eps": 0.891
+  },
+  {
+   "name": "P1-397",
+   "ident": null,
+   "mag": 25.58,
+   "rate": 0.174,
+   "beta": -1.04,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-398",
+   "ident": null,
+   "mag": 26.05,
+   "rate": 0.2407,
+   "beta": -1.03,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-399",
+   "ident": null,
+   "mag": 26.43,
+   "rate": 0.2291,
+   "beta": -0.49,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-400",
+   "ident": null,
+   "mag": 26.25,
+   "rate": 0.2144,
+   "beta": -0.49,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-401",
+   "ident": null,
+   "mag": 26.41,
+   "rate": 0.1344,
+   "beta": -0.03,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-402",
+   "ident": null,
+   "mag": 25.6,
+   "rate": 0.2331,
+   "beta": -0.47,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-403",
+   "ident": null,
+   "mag": 26.03,
+   "rate": 0.2121,
+   "beta": 0.06,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-404",
+   "ident": null,
+   "mag": 23.64,
+   "rate": 0.23,
+   "beta": -0.99,
+   "eps": 0.891
+  },
+  {
+   "name": "P1-405",
+   "ident": null,
+   "mag": 25.89,
+   "rate": 0.4234,
+   "beta": -0.97,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-406",
+   "ident": null,
+   "mag": 26.19,
+   "rate": 0.1602,
+   "beta": -0.93,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-407",
+   "ident": null,
+   "mag": 25.7,
+   "rate": 0.2145,
+   "beta": -0.57,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-410",
+   "ident": null,
+   "mag": 26.57,
+   "rate": 0.109,
+   "beta": 0.18,
+   "eps": 0.023
+  },
+  {
+   "name": "P1-411",
+   "ident": null,
+   "mag": 26.04,
+   "rate": 0.2488,
+   "beta": -0.02,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-412",
+   "ident": null,
+   "mag": 25.47,
+   "rate": 0.2048,
+   "beta": -0.55,
+   "eps": 0.959
+  },
+  {
+   "name": "P1-413",
+   "ident": null,
+   "mag": 26.37,
+   "rate": 0.2181,
+   "beta": -0.96,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-414",
+   "ident": null,
+   "mag": 25.14,
+   "rate": 0.1243,
+   "beta": -0.59,
+   "eps": 0.976
+  },
+  {
+   "name": "P1-415",
+   "ident": null,
+   "mag": 25.05,
+   "rate": 0.1626,
+   "beta": -0.32,
+   "eps": 0.976
+  },
+  {
+   "name": "P1-416",
+   "ident": null,
+   "mag": 24.71,
+   "rate": 0.2056,
+   "beta": -1.05,
+   "eps": 0.949
+  },
+  {
+   "name": "P1-417",
+   "ident": null,
+   "mag": 26.45,
+   "rate": 0.1184,
+   "beta": 0.23,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-418",
+   "ident": null,
+   "mag": 25.8,
+   "rate": 0.2123,
+   "beta": 0.06,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-419",
+   "ident": "2013 TX187",
+   "mag": 23.35,
+   "rate": 0.2004,
+   "beta": -0.26,
+   "eps": 0.949
+  },
+  {
+   "name": "P1-420",
+   "ident": null,
+   "mag": 26.1,
+   "rate": 0.2033,
+   "beta": -0.84,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-421",
+   "ident": null,
+   "mag": 25.85,
+   "rate": 0.2545,
+   "beta": 0.63,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-422",
+   "ident": null,
+   "mag": 25.63,
+   "rate": 0.2152,
+   "beta": -1.02,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-423",
+   "ident": null,
+   "mag": 25.86,
+   "rate": 0.2439,
+   "beta": -0.62,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-424",
+   "ident": null,
+   "mag": 26.21,
+   "rate": 0.1751,
+   "beta": 0.65,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-425",
+   "ident": null,
+   "mag": 26.44,
+   "rate": 0.2281,
+   "beta": -0.31,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-426",
+   "ident": null,
+   "mag": 23.91,
+   "rate": 0.1831,
+   "beta": -0.52,
+   "eps": 0.943
+  },
+  {
+   "name": "P1-427",
+   "ident": null,
+   "mag": 25.41,
+   "rate": 0.2123,
+   "beta": 0.79,
+   "eps": 0.959
+  },
+  {
+   "name": "P1-429",
+   "ident": null,
+   "mag": 25.03,
+   "rate": 0.1777,
+   "beta": -0.17,
+   "eps": 0.976
+  },
+  {
+   "name": "P1-430",
+   "ident": null,
+   "mag": 25.58,
+   "rate": 0.231,
+   "beta": -0.81,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-431",
+   "ident": null,
+   "mag": 25.89,
+   "rate": 0.1404,
+   "beta": -0.17,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-432",
+   "ident": null,
+   "mag": 25.42,
+   "rate": 0.2883,
+   "beta": -0.74,
+   "eps": 0.959
+  },
+  {
+   "name": "P1-433",
+   "ident": "2015 RR277",
+   "mag": 24.41,
+   "rate": 0.0855,
+   "beta": 0.76,
+   "eps": 0.97
+  },
+  {
+   "name": "P1-434",
+   "ident": null,
+   "mag": 26.01,
+   "rate": 0.1555,
+   "beta": 0.9,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-435",
+   "ident": null,
+   "mag": 25.99,
+   "rate": 0.2239,
+   "beta": 0.09,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-436",
+   "ident": null,
+   "mag": 26.04,
+   "rate": 0.2345,
+   "beta": 0.06,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-437",
+   "ident": null,
+   "mag": 25.04,
+   "rate": 0.1958,
+   "beta": 0.04,
+   "eps": 0.976
+  },
+  {
+   "name": "P1-438",
+   "ident": null,
+   "mag": 25.39,
+   "rate": 0.139,
+   "beta": 0.09,
+   "eps": 0.976
+  },
+  {
+   "name": "P1-439",
+   "ident": null,
+   "mag": 25.74,
+   "rate": 0.2085,
+   "beta": -0.74,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-440",
+   "ident": null,
+   "mag": 25.27,
+   "rate": 0.2367,
+   "beta": 0.06,
+   "eps": 0.959
+  },
+  {
+   "name": "P1-441",
+   "ident": null,
+   "mag": 25.62,
+   "rate": 0.2081,
+   "beta": 0.21,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-442",
+   "ident": null,
+   "mag": 25.8,
+   "rate": 0.1694,
+   "beta": -0.84,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-443",
+   "ident": null,
+   "mag": 26.39,
+   "rate": 0.2485,
+   "beta": -0.49,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-444",
+   "ident": null,
+   "mag": 25.75,
+   "rate": 0.2206,
+   "beta": 0.91,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-445",
+   "ident": null,
+   "mag": 25.95,
+   "rate": 0.2164,
+   "beta": -0.65,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-446",
+   "ident": null,
+   "mag": 25.61,
+   "rate": 0.1559,
+   "beta": -0.24,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-447",
+   "ident": null,
+   "mag": 25.93,
+   "rate": 0.0443,
+   "beta": -1.01,
+   "eps": 0.545
+  },
+  {
+   "name": "P1-448",
+   "ident": null,
+   "mag": 25.99,
+   "rate": 0.1968,
+   "beta": -1.01,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-449",
+   "ident": null,
+   "mag": 25.77,
+   "rate": 0.2045,
+   "beta": 0.53,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-451",
+   "ident": null,
+   "mag": 26.28,
+   "rate": 0.167,
+   "beta": 0.62,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-452",
+   "ident": null,
+   "mag": 26.28,
+   "rate": 0.1307,
+   "beta": -0.02,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-453",
+   "ident": null,
+   "mag": 25.62,
+   "rate": 0.2276,
+   "beta": 0.28,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-454",
+   "ident": null,
+   "mag": 24.85,
+   "rate": 0.3421,
+   "beta": -0.46,
+   "eps": 0.949
+  },
+  {
+   "name": "P1-455",
+   "ident": null,
+   "mag": 26.27,
+   "rate": 0.1331,
+   "beta": -0.52,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-456",
+   "ident": null,
+   "mag": 26.05,
+   "rate": 0.1776,
+   "beta": -0.88,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-458",
+   "ident": null,
+   "mag": 25.86,
+   "rate": 0.2901,
+   "beta": 0.36,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-459",
+   "ident": null,
+   "mag": 25.49,
+   "rate": 0.1326,
+   "beta": 0.18,
+   "eps": 0.976
+  },
+  {
+   "name": "P1-460",
+   "ident": null,
+   "mag": 25.39,
+   "rate": 0.2082,
+   "beta": -0.4,
+   "eps": 0.959
+  },
+  {
+   "name": "P1-461",
+   "ident": null,
+   "mag": 24.67,
+   "rate": 0.2097,
+   "beta": -0.33,
+   "eps": 0.949
+  },
+  {
+   "name": "P1-462",
+   "ident": null,
+   "mag": 25.56,
+   "rate": 0.1694,
+   "beta": -0.15,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-463",
+   "ident": null,
+   "mag": 26.23,
+   "rate": 0.3133,
+   "beta": -0.01,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-464",
+   "ident": null,
+   "mag": 25.29,
+   "rate": 0.2507,
+   "beta": -0.28,
+   "eps": 0.959
+  },
+  {
+   "name": "P1-465",
+   "ident": null,
+   "mag": 26.05,
+   "rate": 0.2605,
+   "beta": -0.9,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-466",
+   "ident": null,
+   "mag": 25.96,
+   "rate": 0.17,
+   "beta": -0.72,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-467",
+   "ident": null,
+   "mag": 26.29,
+   "rate": 0.1777,
+   "beta": 0.85,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-469",
+   "ident": null,
+   "mag": 26.13,
+   "rate": 0.1946,
+   "beta": -0.26,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-470",
+   "ident": null,
+   "mag": 25.52,
+   "rate": 0.1517,
+   "beta": -1.05,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-471",
+   "ident": null,
+   "mag": 25.11,
+   "rate": 0.2395,
+   "beta": 0.28,
+   "eps": 0.959
+  },
+  {
+   "name": "P1-472",
+   "ident": null,
+   "mag": 25.48,
+   "rate": 0.2866,
+   "beta": -0.65,
+   "eps": 0.959
+  },
+  {
+   "name": "P1-473",
+   "ident": null,
+   "mag": 24.93,
+   "rate": 0.2178,
+   "beta": 0.78,
+   "eps": 0.949
+  },
+  {
+   "name": "P1-475",
+   "ident": null,
+   "mag": 26.1,
+   "rate": 0.2091,
+   "beta": -0.23,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-476",
+   "ident": null,
+   "mag": 25.3,
+   "rate": 0.2561,
+   "beta": 0.48,
+   "eps": 0.959
+  },
+  {
+   "name": "P1-477",
+   "ident": null,
+   "mag": 25.62,
+   "rate": 0.1584,
+   "beta": 0.21,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-478",
+   "ident": null,
+   "mag": 26.13,
+   "rate": 0.2572,
+   "beta": 0.56,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-479",
+   "ident": null,
+   "mag": 25.99,
+   "rate": 0.1621,
+   "beta": 0.72,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-480",
+   "ident": null,
+   "mag": 25.81,
+   "rate": 0.2175,
+   "beta": -0.66,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-482",
+   "ident": null,
+   "mag": 26.12,
+   "rate": 0.224,
+   "beta": 0.32,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-483",
+   "ident": null,
+   "mag": 25.64,
+   "rate": 0.2296,
+   "beta": -0.85,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-484",
+   "ident": null,
+   "mag": 26.11,
+   "rate": 0.2506,
+   "beta": -0.88,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-485",
+   "ident": null,
+   "mag": 25.27,
+   "rate": 0.1612,
+   "beta": -0.45,
+   "eps": 0.976
+  },
+  {
+   "name": "P1-486",
+   "ident": null,
+   "mag": 26.37,
+   "rate": 0.2413,
+   "beta": 0.02,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-487",
+   "ident": null,
+   "mag": 24.35,
+   "rate": 0.2103,
+   "beta": 0.02,
+   "eps": 0.895
+  },
+  {
+   "name": "P1-488",
+   "ident": null,
+   "mag": 25.23,
+   "rate": 0.2863,
+   "beta": 0.08,
+   "eps": 0.959
+  },
+  {
+   "name": "P1-489",
+   "ident": null,
+   "mag": 26.28,
+   "rate": 0.1655,
+   "beta": 0.61,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-490",
+   "ident": null,
+   "mag": 24.98,
+   "rate": 0.1506,
+   "beta": -0.72,
+   "eps": 0.98
+  },
+  {
+   "name": "P1-491",
+   "ident": null,
+   "mag": 26.34,
+   "rate": 0.1909,
+   "beta": -0.78,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-492",
+   "ident": null,
+   "mag": 26.21,
+   "rate": 0.1882,
+   "beta": 0.38,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-494",
+   "ident": null,
+   "mag": 25.82,
+   "rate": 0.1722,
+   "beta": 0.21,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-495",
+   "ident": null,
+   "mag": 25.53,
+   "rate": 0.3123,
+   "beta": 0.51,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-496",
+   "ident": null,
+   "mag": 26.22,
+   "rate": 0.2856,
+   "beta": -0.11,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-497",
+   "ident": null,
+   "mag": 26.16,
+   "rate": 0.2715,
+   "beta": -0.02,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-498",
+   "ident": null,
+   "mag": 25.76,
+   "rate": 0.1728,
+   "beta": 0.06,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-499",
+   "ident": null,
+   "mag": 25.58,
+   "rate": 0.2327,
+   "beta": -0.52,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-500",
+   "ident": null,
+   "mag": 26.4,
+   "rate": 0.1534,
+   "beta": 0.99,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-502",
+   "ident": null,
+   "mag": 24.5,
+   "rate": 0.1386,
+   "beta": -0.74,
+   "eps": 0.919
+  },
+  {
+   "name": "P1-503",
+   "ident": null,
+   "mag": 24.38,
+   "rate": 0.1589,
+   "beta": -0.03,
+   "eps": 0.919
+  },
+  {
+   "name": "P1-504",
+   "ident": null,
+   "mag": 25.3,
+   "rate": 0.4425,
+   "beta": -0.34,
+   "eps": 0.959
+  },
+  {
+   "name": "P1-505",
+   "ident": "2013 SW112",
+   "mag": 23.71,
+   "rate": 0.2011,
+   "beta": 0.67,
+   "eps": 0.891
+  },
+  {
+   "name": "P1-506",
+   "ident": null,
+   "mag": 25.45,
+   "rate": 0.1898,
+   "beta": -0.88,
+   "eps": 0.976
+  },
+  {
+   "name": "P1-507",
+   "ident": null,
+   "mag": 25.55,
+   "rate": 0.1788,
+   "beta": -0.44,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-508",
+   "ident": null,
+   "mag": 23.85,
+   "rate": 0.1854,
+   "beta": 0.12,
+   "eps": 0.943
+  },
+  {
+   "name": "P1-510",
+   "ident": null,
+   "mag": 26.3,
+   "rate": 0.1741,
+   "beta": 0.58,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-511",
+   "ident": null,
+   "mag": 25.22,
+   "rate": 0.1788,
+   "beta": 0.37,
+   "eps": 0.976
+  },
+  {
+   "name": "P1-512",
+   "ident": null,
+   "mag": 26.29,
+   "rate": 0.096,
+   "beta": -0.44,
+   "eps": 0.538
+  },
+  {
+   "name": "P1-513",
+   "ident": null,
+   "mag": 26.3,
+   "rate": 0.1988,
+   "beta": -0.48,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-514",
+   "ident": null,
+   "mag": 25.79,
+   "rate": 0.2325,
+   "beta": 0.66,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-515",
+   "ident": null,
+   "mag": 26.07,
+   "rate": 0.1573,
+   "beta": -0.42,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-516",
+   "ident": null,
+   "mag": 24.84,
+   "rate": 0.2108,
+   "beta": -0.74,
+   "eps": 0.949
+  },
+  {
+   "name": "P1-517",
+   "ident": null,
+   "mag": 25.95,
+   "rate": 0.1933,
+   "beta": 1.06,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-518",
+   "ident": null,
+   "mag": 26.21,
+   "rate": 0.2119,
+   "beta": 0.36,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-519",
+   "ident": null,
+   "mag": 25.94,
+   "rate": 0.1526,
+   "beta": 0.07,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-520",
+   "ident": null,
+   "mag": 25.1,
+   "rate": 0.1631,
+   "beta": 0.47,
+   "eps": 0.976
+  },
+  {
+   "name": "P1-521",
+   "ident": null,
+   "mag": 25.74,
+   "rate": 0.2175,
+   "beta": -0.05,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-522",
+   "ident": null,
+   "mag": 26.43,
+   "rate": 0.1277,
+   "beta": -0.38,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-523",
+   "ident": null,
+   "mag": 25.84,
+   "rate": 0.1748,
+   "beta": -0.55,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-524",
+   "ident": null,
+   "mag": 25.67,
+   "rate": 0.1859,
+   "beta": -0.99,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-525",
+   "ident": null,
+   "mag": 26.27,
+   "rate": 0.1902,
+   "beta": -0.09,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-526",
+   "ident": null,
+   "mag": 26.1,
+   "rate": 0.2325,
+   "beta": 0.31,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-527",
+   "ident": null,
+   "mag": 25.92,
+   "rate": 0.1933,
+   "beta": 0.24,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-528",
+   "ident": null,
+   "mag": 25.47,
+   "rate": 0.2726,
+   "beta": 0.2,
+   "eps": 0.959
+  },
+  {
+   "name": "P1-529",
+   "ident": null,
+   "mag": 26.17,
+   "rate": 0.187,
+   "beta": -0.59,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-530",
+   "ident": null,
+   "mag": 26.33,
+   "rate": 0.217,
+   "beta": -1.0,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-531",
+   "ident": null,
+   "mag": 25.3,
+   "rate": 0.1982,
+   "beta": -0.82,
+   "eps": 0.976
+  },
+  {
+   "name": "P1-532",
+   "ident": null,
+   "mag": 25.79,
+   "rate": 0.2637,
+   "beta": 0.61,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-533",
+   "ident": null,
+   "mag": 25.98,
+   "rate": 0.2585,
+   "beta": 0.76,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-534",
+   "ident": null,
+   "mag": 25.95,
+   "rate": 0.2096,
+   "beta": 0.12,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-535",
+   "ident": null,
+   "mag": 25.31,
+   "rate": 0.1629,
+   "beta": -0.86,
+   "eps": 0.976
+  },
+  {
+   "name": "P1-536",
+   "ident": null,
+   "mag": 25.55,
+   "rate": 0.1768,
+   "beta": 0.83,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-537",
+   "ident": null,
+   "mag": 26.14,
+   "rate": 0.1734,
+   "beta": -0.33,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-538",
+   "ident": null,
+   "mag": 25.3,
+   "rate": 0.1839,
+   "beta": 0.17,
+   "eps": 0.976
+  },
+  {
+   "name": "P1-539",
+   "ident": null,
+   "mag": 25.4,
+   "rate": 0.1368,
+   "beta": -0.43,
+   "eps": 0.976
+  },
+  {
+   "name": "P1-540",
+   "ident": null,
+   "mag": 24.27,
+   "rate": 0.1676,
+   "beta": 0.86,
+   "eps": 0.919
+  },
+  {
+   "name": "P1-541",
+   "ident": null,
+   "mag": 26.29,
+   "rate": 0.2354,
+   "beta": -0.94,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-542",
+   "ident": null,
+   "mag": 25.82,
+   "rate": 0.2266,
+   "beta": -0.25,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-543",
+   "ident": null,
+   "mag": 25.93,
+   "rate": 0.2121,
+   "beta": 0.68,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-544",
+   "ident": "2013 RO109",
+   "mag": 23.09,
+   "rate": 0.2043,
+   "beta": -0.94,
+   "eps": 0.949
+  },
+  {
+   "name": "P1-545",
+   "ident": null,
+   "mag": 25.02,
+   "rate": 0.1078,
+   "beta": -0.97,
+   "eps": 0.976
+  },
+  {
+   "name": "P1-546",
+   "ident": null,
+   "mag": 25.27,
+   "rate": 0.1905,
+   "beta": 0.97,
+   "eps": 0.976
+  },
+  {
+   "name": "P1-547",
+   "ident": null,
+   "mag": 24.2,
+   "rate": 0.1482,
+   "beta": -0.98,
+   "eps": 0.919
+  },
+  {
+   "name": "P1-548",
+   "ident": null,
+   "mag": 26.0,
+   "rate": 0.1559,
+   "beta": -0.01,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-549",
+   "ident": null,
+   "mag": 26.06,
+   "rate": 0.2506,
+   "beta": 0.86,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-550",
+   "ident": null,
+   "mag": 25.29,
+   "rate": 0.2097,
+   "beta": 0.39,
+   "eps": 0.959
+  },
+  {
+   "name": "P1-551",
+   "ident": null,
+   "mag": 26.55,
+   "rate": 0.2924,
+   "beta": -0.37,
+   "eps": 0.048
+  },
+  {
+   "name": "P1-552",
+   "ident": null,
+   "mag": 26.25,
+   "rate": 0.2615,
+   "beta": -0.87,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-553",
+   "ident": null,
+   "mag": 25.3,
+   "rate": 0.2475,
+   "beta": -0.76,
+   "eps": 0.959
+  },
+  {
+   "name": "P1-554",
+   "ident": null,
+   "mag": 25.38,
+   "rate": 0.2158,
+   "beta": -0.84,
+   "eps": 0.959
+  },
+  {
+   "name": "P1-555",
+   "ident": null,
+   "mag": 25.26,
+   "rate": 0.3297,
+   "beta": -0.99,
+   "eps": 0.959
+  },
+  {
+   "name": "P1-556",
+   "ident": null,
+   "mag": 25.61,
+   "rate": 0.2301,
+   "beta": -0.85,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-557",
+   "ident": "2015 RM279",
+   "mag": 24.95,
+   "rate": 0.1474,
+   "beta": 0.01,
+   "eps": 0.98
+  },
+  {
+   "name": "P1-558",
+   "ident": null,
+   "mag": 25.0,
+   "rate": 0.2272,
+   "beta": -0.03,
+   "eps": 0.959
+  },
+  {
+   "name": "P1-559",
+   "ident": null,
+   "mag": 24.48,
+   "rate": 0.2566,
+   "beta": 0.88,
+   "eps": 0.895
+  },
+  {
+   "name": "P1-561",
+   "ident": null,
+   "mag": 25.27,
+   "rate": 0.0551,
+   "beta": 0.91,
+   "eps": 0.909
+  },
+  {
+   "name": "P1-562",
+   "ident": null,
+   "mag": 25.33,
+   "rate": 0.2563,
+   "beta": 0.32,
+   "eps": 0.959
+  },
+  {
+   "name": "P1-563",
+   "ident": null,
+   "mag": 26.07,
+   "rate": 0.2281,
+   "beta": 1.0,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-564",
+   "ident": null,
+   "mag": 26.11,
+   "rate": 0.1802,
+   "beta": -0.7,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-565",
+   "ident": null,
+   "mag": 26.18,
+   "rate": 0.2312,
+   "beta": -0.5,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-566",
+   "ident": null,
+   "mag": 26.23,
+   "rate": 0.2582,
+   "beta": 0.62,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-567",
+   "ident": null,
+   "mag": 25.8,
+   "rate": 0.1539,
+   "beta": 0.8,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-568",
+   "ident": null,
+   "mag": 25.55,
+   "rate": 0.155,
+   "beta": 0.78,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-569",
+   "ident": null,
+   "mag": 25.49,
+   "rate": 0.2046,
+   "beta": 1.0,
+   "eps": 0.959
+  },
+  {
+   "name": "P1-570",
+   "ident": "2013 SE106",
+   "mag": 23.55,
+   "rate": 0.195,
+   "beta": 0.05,
+   "eps": 0.943
+  },
+  {
+   "name": "P1-571",
+   "ident": null,
+   "mag": 24.94,
+   "rate": 0.1878,
+   "beta": -0.67,
+   "eps": 0.98
+  },
+  {
+   "name": "P1-572",
+   "ident": null,
+   "mag": 24.74,
+   "rate": 0.285,
+   "beta": -0.89,
+   "eps": 0.949
+  },
+  {
+   "name": "P1-573",
+   "ident": null,
+   "mag": 25.37,
+   "rate": 0.1854,
+   "beta": 0.32,
+   "eps": 0.976
+  },
+  {
+   "name": "P1-574",
+   "ident": null,
+   "mag": 24.21,
+   "rate": 0.1976,
+   "beta": 0.4,
+   "eps": 0.919
+  },
+  {
+   "name": "P1-575",
+   "ident": null,
+   "mag": 26.02,
+   "rate": 0.2043,
+   "beta": -0.09,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-576",
+   "ident": null,
+   "mag": 25.93,
+   "rate": 0.2173,
+   "beta": -0.3,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-577",
+   "ident": null,
+   "mag": 26.2,
+   "rate": 0.1665,
+   "beta": -0.72,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-578",
+   "ident": null,
+   "mag": 25.86,
+   "rate": 0.1958,
+   "beta": -0.59,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-579",
+   "ident": null,
+   "mag": 25.97,
+   "rate": 0.1565,
+   "beta": -0.84,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-580",
+   "ident": null,
+   "mag": 26.31,
+   "rate": 0.197,
+   "beta": -0.88,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-582",
+   "ident": null,
+   "mag": 26.03,
+   "rate": 0.1535,
+   "beta": -0.58,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-583",
+   "ident": null,
+   "mag": 24.47,
+   "rate": 0.4161,
+   "beta": 0.23,
+   "eps": 0.895
+  },
+  {
+   "name": "P1-584",
+   "ident": null,
+   "mag": 26.32,
+   "rate": 0.2267,
+   "beta": 0.3,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-585",
+   "ident": null,
+   "mag": 26.31,
+   "rate": 0.1906,
+   "beta": -0.86,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-586",
+   "ident": null,
+   "mag": 25.94,
+   "rate": 0.2763,
+   "beta": -0.92,
+   "eps": 0.936
+  },
+  {
+   "name": "P1-587",
+   "ident": null,
+   "mag": 26.03,
+   "rate": 0.1825,
+   "beta": -0.71,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-588",
+   "ident": null,
+   "mag": 26.08,
+   "rate": 0.2037,
+   "beta": -0.22,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-589",
+   "ident": null,
+   "mag": 24.79,
+   "rate": 0.1736,
+   "beta": 0.82,
+   "eps": 0.98
+  },
+  {
+   "name": "P1-590",
+   "ident": null,
+   "mag": 26.24,
+   "rate": 0.1153,
+   "beta": -0.79,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-591",
+   "ident": null,
+   "mag": 24.29,
+   "rate": 0.1757,
+   "beta": -0.62,
+   "eps": 0.919
+  },
+  {
+   "name": "P1-592",
+   "ident": "2015 RN280",
+   "mag": 24.65,
+   "rate": 0.1778,
+   "beta": -0.03,
+   "eps": 0.98
+  },
+  {
+   "name": "P1-593",
+   "ident": null,
+   "mag": 25.83,
+   "rate": 0.1956,
+   "beta": -0.76,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-595",
+   "ident": null,
+   "mag": 25.93,
+   "rate": 0.1924,
+   "beta": -0.27,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-596",
+   "ident": null,
+   "mag": 25.57,
+   "rate": 0.1356,
+   "beta": -0.65,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-597",
+   "ident": null,
+   "mag": 26.16,
+   "rate": 0.1533,
+   "beta": 0.34,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-599",
+   "ident": null,
+   "mag": 24.65,
+   "rate": 0.2464,
+   "beta": -0.04,
+   "eps": 0.949
+  },
+  {
+   "name": "P1-600",
+   "ident": null,
+   "mag": 26.52,
+   "rate": 0.2082,
+   "beta": -0.58,
+   "eps": 0.048
+  },
+  {
+   "name": "P1-601",
+   "ident": null,
+   "mag": 25.2,
+   "rate": 0.2099,
+   "beta": 0.24,
+   "eps": 0.959
+  },
+  {
+   "name": "P1-602",
+   "ident": null,
+   "mag": 24.84,
+   "rate": 0.2121,
+   "beta": -0.89,
+   "eps": 0.949
+  },
+  {
+   "name": "P1-603",
+   "ident": null,
+   "mag": 25.08,
+   "rate": 0.2285,
+   "beta": -0.36,
+   "eps": 0.959
+  },
+  {
+   "name": "P1-604",
+   "ident": null,
+   "mag": 26.41,
+   "rate": 0.1902,
+   "beta": 0.01,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-606",
+   "ident": null,
+   "mag": 25.73,
+   "rate": 0.1489,
+   "beta": 0.28,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-607",
+   "ident": null,
+   "mag": 25.86,
+   "rate": 0.1459,
+   "beta": -0.67,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-608",
+   "ident": null,
+   "mag": 26.02,
+   "rate": 0.3051,
+   "beta": 0.33,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-609",
+   "ident": null,
+   "mag": 26.28,
+   "rate": 0.1999,
+   "beta": -0.21,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-610",
+   "ident": null,
+   "mag": 26.17,
+   "rate": 0.1919,
+   "beta": -0.38,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-611",
+   "ident": null,
+   "mag": 26.08,
+   "rate": 0.1081,
+   "beta": -0.32,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-612",
+   "ident": null,
+   "mag": 26.21,
+   "rate": 0.1864,
+   "beta": -0.62,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-613",
+   "ident": "2015 RL279",
+   "mag": 25.32,
+   "rate": 0.0971,
+   "beta": 0.46,
+   "eps": 0.909
+  },
+  {
+   "name": "P1-614",
+   "ident": null,
+   "mag": 26.01,
+   "rate": 0.1874,
+   "beta": -0.42,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-615",
+   "ident": null,
+   "mag": 25.7,
+   "rate": 0.1718,
+   "beta": -0.86,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-616",
+   "ident": "2014 QM562",
+   "mag": 24.14,
+   "rate": 0.338,
+   "beta": -0.91,
+   "eps": 0.895
+  },
+  {
+   "name": "P1-617",
+   "ident": null,
+   "mag": 26.39,
+   "rate": 0.2317,
+   "beta": -0.47,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-618",
+   "ident": null,
+   "mag": 24.5,
+   "rate": 0.1466,
+   "beta": -0.53,
+   "eps": 0.98
+  },
+  {
+   "name": "P1-619",
+   "ident": null,
+   "mag": 25.21,
+   "rate": 0.1446,
+   "beta": -0.44,
+   "eps": 0.976
+  },
+  {
+   "name": "P1-620",
+   "ident": "2003 QT91",
+   "mag": 23.4,
+   "rate": 0.2104,
+   "beta": -0.15,
+   "eps": 0.949
+  },
+  {
+   "name": "P1-621",
+   "ident": null,
+   "mag": 24.7,
+   "rate": 0.086,
+   "beta": -0.98,
+   "eps": 0.975
+  },
+  {
+   "name": "P1-622",
+   "ident": null,
+   "mag": 24.89,
+   "rate": 0.2912,
+   "beta": -0.06,
+   "eps": 0.949
+  },
+  {
+   "name": "P1-623",
+   "ident": null,
+   "mag": 25.15,
+   "rate": 0.254,
+   "beta": -0.81,
+   "eps": 0.959
+  },
+  {
+   "name": "P1-624",
+   "ident": null,
+   "mag": 25.91,
+   "rate": 0.1819,
+   "beta": -0.66,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-625",
+   "ident": null,
+   "mag": 26.14,
+   "rate": 0.1605,
+   "beta": -0.46,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-626",
+   "ident": null,
+   "mag": 26.41,
+   "rate": 0.2304,
+   "beta": -0.38,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-627",
+   "ident": null,
+   "mag": 25.36,
+   "rate": 0.1516,
+   "beta": -0.01,
+   "eps": 0.976
+  },
+  {
+   "name": "P1-628",
+   "ident": null,
+   "mag": 26.11,
+   "rate": 0.1477,
+   "beta": -0.15,
+   "eps": 0.814
+  },
+  {
+   "name": "P1-629",
+   "ident": null,
+   "mag": 25.81,
+   "rate": 0.1915,
+   "beta": -0.9,
+   "eps": 0.894
+  },
+  {
+   "name": "P1-630",
+   "ident": null,
+   "mag": 26.41,
+   "rate": 0.241,
+   "beta": -0.61,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-631",
+   "ident": null,
+   "mag": 25.49,
+   "rate": 0.1646,
+   "beta": -0.66,
+   "eps": 0.976
+  },
+  {
+   "name": "P1-632",
+   "ident": null,
+   "mag": 26.2,
+   "rate": 0.2743,
+   "beta": -0.72,
+   "eps": 0.833
+  },
+  {
+   "name": "P1-633",
+   "ident": null,
+   "mag": 24.89,
+   "rate": 0.1608,
+   "beta": -0.71,
+   "eps": 0.98
+  }
+ ],
+ "density": {
+  "area_deg2_ge3": 16.008,
+  "all": [
+   {
+    "m": 22.5,
+    "n_raw": 0,
+    "n_corr": 0.0,
+    "per_deg2": 0.0,
+    "err": 0.0
+   },
+   {
+    "m": 23.0,
+    "n_raw": 0,
+    "n_corr": 0.0,
+    "per_deg2": 0.0,
+    "err": 0.0
+   },
+   {
+    "m": 23.5,
+    "n_raw": 6,
+    "n_corr": 6.27,
+    "per_deg2": 0.392,
+    "err": 0.16
+   },
+   {
+    "m": 24.0,
+    "n_raw": 18,
+    "n_corr": 19.3,
+    "per_deg2": 1.206,
+    "err": 0.284
+   },
+   {
+    "m": 24.5,
+    "n_raw": 43,
+    "n_corr": 46.8,
+    "per_deg2": 2.924,
+    "err": 0.446
+   },
+   {
+    "m": 25.0,
+    "n_raw": 101,
+    "n_corr": 107.26,
+    "per_deg2": 6.7,
+    "err": 0.667
+   },
+   {
+    "m": 25.5,
+    "n_raw": 198,
+    "n_corr": 208.03,
+    "per_deg2": 12.995,
+    "err": 0.924
+   },
+   {
+    "m": 26.0,
+    "n_raw": 387,
+    "n_corr": 416.75,
+    "per_deg2": 26.034,
+    "err": 1.327
+   },
+   {
+    "m": 26.5,
+    "n_raw": 576,
+    "n_corr": 654.46,
+    "per_deg2": 40.884,
+    "err": 1.75
+   },
+   {
+    "m": 27.0,
+    "n_raw": 586,
+    "n_corr": 956.38,
+    "per_deg2": 59.745,
+    "err": 6.836
+   }
+  ],
+  "by_beta": [
+   {
+    "beta": [
+     0.0,
+     0.5102347939976013
+    ],
+    "area_deg2": 8.004,
+    "n": 296,
+    "cum": [
+     {
+      "m": 22.5,
+      "n_raw": 0,
+      "n_corr": 0.0,
+      "per_deg2": 0.0,
+      "err": 0.0
+     },
+     {
+      "m": 23.0,
+      "n_raw": 0,
+      "n_corr": 0.0,
+      "per_deg2": 0.0,
+      "err": 0.0
+     },
+     {
+      "m": 23.5,
+      "n_raw": 3,
+      "n_corr": 3.11,
+      "per_deg2": 0.388,
+      "err": 0.224
+     },
+     {
+      "m": 24.0,
+      "n_raw": 9,
+      "n_corr": 9.66,
+      "per_deg2": 1.206,
+      "err": 0.402
+     },
+     {
+      "m": 24.5,
+      "n_raw": 19,
+      "n_corr": 20.68,
+      "per_deg2": 2.584,
+      "err": 0.593
+     },
+     {
+      "m": 25.0,
+      "n_raw": 46,
+      "n_corr": 48.83,
+      "per_deg2": 6.101,
+      "err": 0.9
+     },
+     {
+      "m": 25.5,
+      "n_raw": 95,
+      "n_corr": 99.81,
+      "per_deg2": 12.471,
+      "err": 1.28
+     },
+     {
+      "m": 26.0,
+      "n_raw": 182,
+      "n_corr": 195.4,
+      "per_deg2": 24.414,
+      "err": 1.813
+     },
+     {
+      "m": 26.5,
+      "n_raw": 289,
+      "n_corr": 332.12,
+      "per_deg2": 41.496,
+      "err": 2.558
+     },
+     {
+      "m": 27.0,
+      "n_raw": 296,
+      "n_corr": 548.9,
+      "per_deg2": 68.58,
+      "err": 11.754
+     }
+    ]
+   },
+   {
+    "beta": [
+     0.5102347939976013,
+     90.0
+    ],
+    "area_deg2": 8.004,
+    "n": 290,
+    "cum": [
+     {
+      "m": 22.5,
+      "n_raw": 0,
+      "n_corr": 0.0,
+      "per_deg2": 0.0,
+      "err": 0.0
+     },
+     {
+      "m": 23.0,
+      "n_raw": 0,
+      "n_corr": 0.0,
+      "per_deg2": 0.0,
+      "err": 0.0
+     },
+     {
+      "m": 23.5,
+      "n_raw": 3,
+      "n_corr": 3.16,
+      "per_deg2": 0.395,
+      "err": 0.228
+     },
+     {
+      "m": 24.0,
+      "n_raw": 9,
+      "n_corr": 9.65,
+      "per_deg2": 1.205,
+      "err": 0.402
+     },
+     {
+      "m": 24.5,
+      "n_raw": 24,
+      "n_corr": 26.12,
+      "per_deg2": 3.263,
+      "err": 0.666
+     },
+     {
+      "m": 25.0,
+      "n_raw": 55,
+      "n_corr": 58.42,
+      "per_deg2": 7.299,
+      "err": 0.985
+     },
+     {
+      "m": 25.5,
+      "n_raw": 103,
+      "n_corr": 108.21,
+      "per_deg2": 13.52,
+      "err": 1.333
+     },
+     {
+      "m": 26.0,
+      "n_raw": 205,
+      "n_corr": 221.35,
+      "per_deg2": 27.655,
+      "err": 1.937
+     },
+     {
+      "m": 26.5,
+      "n_raw": 287,
+      "n_corr": 322.33,
+      "per_deg2": 40.273,
+      "err": 2.389
+     },
+     {
+      "m": 27.0,
+      "n_raw": 290,
+      "n_corr": 407.48,
+      "per_deg2": 50.911,
+      "err": 6.983
+     }
+    ]
+   }
+  ],
+  "beta_split_deg": 0.51,
+  "vetting_completeness": {
+   "value": 0.9512,
+   "rule2_rejected": 29,
+   "tier1_tracks": 594,
+   "note": "divide per_deg2 by this to include the area lost around bright stars"
+  }
+ }
+}
