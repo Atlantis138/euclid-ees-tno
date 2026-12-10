@@ -237,7 +237,7 @@ def resample(c, cal, grid, rate, dt_h, step=16):
     yy, xx = np.mgrid[0:n, 0:n]
     cx = ndimage.map_coordinates(px, [yy / step, xx / step], order=1)
     cy = ndimage.map_coordinates(py, [yy / step, xx / step], order=1)
-    ny, nx = c["img"].shape
+    ny, nx = c["sub"].shape
     inside = (cx > 1) & (cx < nx - 2) & (cy > 1) & (cy < ny - 2)
     if not inside.any():
         return None, None
@@ -279,6 +279,22 @@ def stack(frames, grid, rate, t_ref, color_offset=None):
     with np.errstate(invalid="ignore", divide="ignore"):
         im = np.where(den > 0, num / den, 0.0)
     return im, den
+
+
+def accumulate(acc, e, cal, ccds, grid, rate, t_ref, color_offset=None):
+    """Add one exposure to a (num, den) accumulator; same weighting as stack()."""
+    num, den = acc
+    s = 10 ** (0.4 * (30 - cal["zp"]))
+    if color_offset and e["band"] in color_offset:
+        s *= 10 ** (-0.4 * color_offset[e["band"]])
+    dt_h = (cal["jd_mid"] - t_ref) * 24
+    for name, c in ccds.items():
+        img, ok = resample(c, cal["ccds"].get(name), grid, rate, dt_h)
+        if img is None:
+            continue
+        w = 1 / (c["rms"] * s) ** 2
+        num[ok] += w * s * img[ok]
+        den[ok] += w
 
 
 def psf_from_stack(im, den, grid, G, half=15):

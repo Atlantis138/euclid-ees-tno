@@ -32,19 +32,38 @@ CAL = json.load(open(os.path.join(X.D, "calib.json")))
 CCDS = json.load(open(os.path.join(X.D, "ccds.json")))
 
 
-def frames_for(n, bands, night="231231"):
+def exps_for(bands, night="231231"):
+    return [e for e in X.exposures() if e["band"] in bands and night in e["key"] and e["key"] in CAL]
+
+
+def t_ref_of(exps):
+    """Reference epoch: plain mean of the exposure mid-times (UTC JD)."""
+    return float(np.mean([CAL[e["key"]]["jd_mid"] for e in exps]))
+
+
+def stacks(n, grid, rate, t_ref, recipes):
+    """recipes: key -> (list of exposures, colour offsets). Each exposure is loaded once (only the CCDs
+    this target needs) and added to every stack that uses it. Returns key -> (im, den)."""
     need = set(CCDS["per_target"][str(n)])
-    out = []
-    for e in X.exposures():
-        if e["band"] in bands and night in e["key"] and e["key"] in CAL:
-            h0, ccds = X.prepare(e, CAL[e["key"]], need)
-            out.append((e, CAL[e["key"]], ccds))
+    acc = {k: [np.zeros((grid.n, grid.n)), np.zeros((grid.n, grid.n))] for k in recipes}
+    allx = {}
+    for k, (ex, col) in recipes.items():
+        for e in ex:
+            allx.setdefault(e["key"], (e, []))[1].append(k)
+    for key, (e, keys) in allx.items():
+        cal = CAL[key]
+        h0, ccds = X.prepare(e, cal, need)
+        for c in ccds.values():
+            c.pop("img", None)
+        for k in keys:
+            col = recipes[k][1]
+            X.accumulate(acc[k], e, cal, ccds, grid, rate, t_ref, col)
+        del ccds
+    out = {}
+    for k, (num, den) in acc.items():
+        with np.errstate(invalid="ignore", divide="ignore"):
+            out[k] = (np.where(den > 0, num / den, 0.0), den)
     return out
-
-
-def t_ref_of(frames):
-    w = [1 / (np.mean([c["rms"] for c in cc.values()]) * 10 ** (0.4 * (30 - cal["zp"]))) ** 2 for e, cal, cc in frames]
-    return float(np.average([cal["jd_mid"] for e, cal, cc in frames], weights=w))
 
 
 def line_model(n, t_ref, dmin, dmax, nfit=48):
@@ -101,11 +120,9 @@ class Ctx:
 
     def __init__(self, n, dmin, dmax, margin=135):
         self.n = n
-        fr_r = frames_for(n, "r")
-        fr_i = frames_for(n, "i")
-        fr_z = frames_for(n, "z")
-        self.t_ref = t_ref_of(fr_r + fr_i)
-        self.t_ref_r = t_ref_of(fr_r)
+        ex_r, ex_i, ex_z = exps_for("r"), exps_for("i"), exps_for("z")
+        ex30 = exps_for("r", night="231230")
+        self.t_ref = t_ref_of(ex_r + ex_i)
         self.L = line_model(n, self.t_ref, dmin, dmax)
         # grid: centre of the line, big enough for the line plus the fake-line shifts
         k40 = np.argmin(abs(1 / self.L["fit_inv"] - 40))
@@ -115,26 +132,25 @@ class Ctx:
         half = max(np.abs(lx).max(), np.abs(ly).max()) + margin
         self.grid = X.Grid(ra_c, de_c, int(2 * half / X.PIX) + 1)
         self.G = X.gaia(self.t_ref)
+        rec = {"ri": (ex_r + ex_i, {"i": R_I}), "r": (ex_r, None)}
+        if ex_z:
+            rec["riz"] = (ex_r + ex_i + ex_z, {"i": R_I, "z": R_Z})
+        S = stacks(n, self.grid, self.rate, self.t_ref, rec)
+        # 12-30 r, not shifted, for the static check
+        S30 = stacks(n, self.grid, (0.0, 0.0), t_ref_of(ex30), {"r30": (ex30, None)})["r30"]
         self.st = {}
-        for key, fr, col in (("ri", fr_r + fr_i, {"i": R_I}), ("r", fr_r, None),
-                             ("riz", fr_r + fr_i + fr_z, {"i": R_I, "z": R_Z})):
-            if not fr:
-                continue
-            im, den = X.stack(fr, self.grid, self.rate, self.t_ref, col)
+        for key, (im, den) in S.items():
             P, npsf = X.psf_from_stack(im, den, self.grid, self.G)
             flux, snr, scale, B = X.snr_map(im, den, P)
             self.st[key] = dict(im=im, den=den, P=P, npsf=npsf, flux=flux, snr=snr, scale=scale)
             self.st[key]["zp"] = self.flux_zp(key)
-        # 12-30 r (not shifted) for the static check
-        fr30 = frames_for(n, "r", night="231230")
-        im, den = X.stack(fr30, self.grid, (0.0, 0.0), t_ref_of(fr30))
+        im, den = S30
         P, _ = X.psf_from_stack(im, den, self.grid, self.G)
         if P is None:
             P = self.st["r"]["P"]
         _, snr, _, _ = X.snr_map(im, den, P)
-        self.st["r30"] = dict(im=im, den=den, snr=snr, n=len(fr30))
-        self.nz = len(fr_z)
-        del fr_r, fr_i, fr_z, fr30
+        self.st["r30"] = dict(im=im, den=den, snr=snr, n=len(ex30))
+        self.nz = len(ex_z)
         self.lx, self.ly = self.grid.sky2pix(self.L["ra"], self.L["dec"])
         P = self.st["ri"]["P"]
         yy, xx = np.mgrid[:P.shape[0], :P.shape[1]]

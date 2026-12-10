@@ -17,9 +17,21 @@ BC = os.path.join(WORK, "bc")
 FIG = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "figures")
 KNOWN = {0: "2013 SE106", 10: "2015 RM279", 14: "2015 RN280", 20: "2003 QT91"}
 CAND = [19, 9, 11, 3, 1, 2, 12, 13, 15, 16, 17, 18, 21, 22]
-BLUE, ORANGE, GRAY, INK, INK2 = "#257de0", "#f47230", "#9c9c9c", "#191919", "#666666"
-plt.rcParams.update({"font.size": 9, "axes.edgecolor": GRAY, "axes.labelcolor": INK, "xtick.color": INK2,
-                     "ytick.color": INK2, "axes.spines.top": False, "axes.spines.right": False})
+THEMES = {
+    "light": dict(BLUE="#257de0", ORANGE="#f47230", GRAY="#9c9c9c", INK="#191919", INK2="#666666", BG="#ffffff", CMAP="gray_r"),
+    "dark": dict(BLUE="#338ced", ORANGE="#e76624", GRAY="#5d6879", INK="#e8ecf2", INK2="#9aa5b5", BG="#0e1420", CMAP="gray"),
+}
+BLUE = ORANGE = GRAY = INK = INK2 = BG = CMAP = None
+
+
+def theme(name):
+    global BLUE, ORANGE, GRAY, INK, INK2, BG, CMAP
+    t = THEMES[name]
+    BLUE, ORANGE, GRAY, INK, INK2, BG, CMAP = (t[k] for k in ("BLUE", "ORANGE", "GRAY", "INK", "INK2", "BG", "CMAP"))
+    plt.rcParams.update({"font.size": 9, "axes.edgecolor": GRAY, "axes.labelcolor": INK, "xtick.color": INK2,
+                         "ytick.color": INK2, "axes.spines.top": False, "axes.spines.right": False,
+                         "figure.facecolor": BG, "axes.facecolor": BG, "savefig.facecolor": BG, "text.color": INK,
+                         "font.sans-serif": ["Noto Sans CJK SC", "WenQuanYi Zen Hei", "DejaVu Sans"]})
 
 
 def jl(p):
@@ -148,7 +160,7 @@ def fig_distance(B):
     ax.set_title("已知 TNO：只用 Euclid 轨迹 + DECam 位置测出的距离", fontsize=9.5, color=INK)
     ax.spines["left"].set_visible(False)
     fig.tight_layout()
-    fig.savefig(os.path.join(FIG, "ext_fig2_distance.png"), dpi=200)
+    fig.savefig(OUTP("ext_fig2_distance.png"), dpi=200)
     plt.close(fig)
 
 
@@ -181,7 +193,7 @@ def fig_profiles(B, C):
     axs[len(items) // 2].set_ylabel("r+i 叠加图沿视差线的 S/N")
     axs[0].set_title("沿视差线的 S/N（× = 静止源剔除，● = 取用的峰，虚线 S/N=4，点线 Horizons 距离）", fontsize=8.5, color=INK)
     fig.tight_layout()
-    fig.savefig(os.path.join(FIG, "ext_fig1_parallax_lines.png"), dpi=200)
+    fig.savefig(OUTP("ext_fig1_parallax_lines.png"), dpi=200)
     plt.close(fig)
 
 
@@ -204,14 +216,14 @@ def fig_stamps(B, C):
         h = z.shape[0] // 2
         s = z[h - 30:h + 31, h - 30:h + 31]
         v = np.percentile(s, [5, 99.5])
-        a2.imshow(s, origin="lower", cmap="gray_r", vmin=v[0], vmax=v[1])
+        a2.imshow(s, origin="lower", cmap=CMAP, vmin=v[0], vmax=v[1])
         a2.plot([30], [30], marker="o", mfc="none", mec=ORANGE, ms=14, mew=1)
         a2.set_title(f"DECam r+i 12″（视差线上的峰）", fontsize=7)
         for a in (a1, a2):
             a.set_xticks([])
             a.set_yticks([])
     fig.tight_layout()
-    fig.savefig(os.path.join(FIG, "ext_fig3_stamps.png"), dpi=200)
+    fig.savefig(OUTP("ext_fig3_stamps.png"), dpi=200)
     plt.close(fig)
 
 
@@ -246,9 +258,13 @@ def main():
                           A=None if A is None else dict(n_sbdb=A["n_sbdb"], n_horizons=A["n_horizons"], itf_in_window_box=A["itf_in_window_box"],
                                                         status={x["n"]: x["status"] for x in A["tracks"]}),
                           decam_exposures=ast, B=B, C=C, D=Dd, final_status=final))
-    fig_distance(B)
-    fig_profiles(B, C)
-    fig_stamps(B, C)
+    global OUTP
+    for th, d in (("light", FIG), ("dark", os.path.join(os.path.dirname(FIG), "img"))):
+        theme(th)
+        OUTP = lambda f, d=d: os.path.join(d, f)   # noqa: E731
+        fig_distance(B)
+        fig_profiles(B, C)
+        fig_stamps(B, C)
     log("B pass", B["n_pass"], "C p_false", C["p_false"])
     for k, v in final.items():
         log(k, v)
