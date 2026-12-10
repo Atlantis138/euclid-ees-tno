@@ -86,7 +86,9 @@ def main():
                          eps=None if not np.isfinite(e) else round(float(e), 3)))
     # area with >= 3 observations, total and per ecliptic-latitude band
     z = np.load(os.path.join(WORK, "coverage.npz"))
-    depth = z["masks"].sum(0)
+    has_stack = {o["id"] for o in load("inventory.json")["obs"] if o["stk"] and o["wgt"]}     # D9
+    keep = np.array([str(k) in has_stack for k in z["ids"]])
+    depth = z["masks"][keep].sum(0)
     GX, GY = np.meshgrid(z["gx"], z["gy"])
     sel = depth >= 3
     ra, de = untan(GX.ravel()[sel], GY.ravel()[sel])

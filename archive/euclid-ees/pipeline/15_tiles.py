@@ -41,13 +41,15 @@ def ra_extent(o):
 
 
 def tiles(inv):
+    """Observations without a DR1 VIS stack (D9) take no part; the tile edges still use all 149."""
     lo = min(ra_extent(o)[0] for o in inv)
     hi = max(ra_extent(o)[1] for o in inv)
     a0 = np.floor(lo * 10) / 10
     edges = np.round(np.arange(a0, hi + TILE_W, TILE_W), 4)
     out = []
     for n, (a, b) in enumerate(zip(edges[:-1], edges[1:])):
-        obs = [o["id"] for o in inv if ra_extent(o)[0] < b + MARGIN and ra_extent(o)[1] > a - MARGIN]
+        obs = [o["id"] for o in inv if o["stk"] and o["wgt"]
+               and ra_extent(o)[0] < b + MARGIN and ra_extent(o)[1] > a - MARGIN]
         out.append(dict(n=n, ra_a=float(a), ra_b=float(b), obs=obs))
     return out
 
