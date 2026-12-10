@@ -184,6 +184,31 @@
    "extract_s": 294,
    "astrometry_s": 14,
    "t": "05:04:14"
+  },
+  "66242": {
+   "extract_s": 290,
+   "astrometry_s": 13,
+   "t": "05:09:17"
+  },
+  "66243": {
+   "extract_s": 270,
+   "astrometry_s": 12,
+   "t": "05:13:58"
+  },
+  "66244": {
+   "extract_s": 265,
+   "astrometry_s": 13,
+   "t": "05:18:37"
+  },
+  "66245": {
+   "extract_s": 265,
+   "astrometry_s": 12,
+   "t": "05:23:13"
+  },
+  "66246": {
+   "extract_s": 276,
+   "astrometry_s": 12,
+   "t": "05:28:01"
   }
  },
  "failed": {
