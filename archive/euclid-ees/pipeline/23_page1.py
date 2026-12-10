@@ -70,6 +70,37 @@ def nisp_track(nisp, name):
     return res
 
 
+def nisp_summary(nisp, P, V):
+    """Detection fractions by VIS and colours. Colours are medians of the flux ratio over all tracks in a bin,
+    with no S/N cut: cutting on S/N in the NISP band picks upward fluctuations and makes faint bins look red."""
+    rows = []
+    for t in P["tracks"]:
+        st = "known" if t.get("ident") else V[t["name"]]
+        if st == "rejected":
+            continue
+        ns = nisp_track(nisp, t["ident"]["name"] if t.get("ident") else t["name"])
+        rows.append((st, float(np.mean(t["mags"])), ns))
+
+    def colour(g):
+        out = {}
+        for b in "YJH":
+            f = [10 ** (-0.4 * (ns[b]["mag"] - vis)) for _, vis, ns in g if b in ns and ns[b]["mag"] is not None]
+            out[b] = round(float(2.5 * np.log10(np.median(f))), 2) if f else None     # VIS - band
+        return out
+    by = []
+    for lo, hi in ((23.5, 24.5), (24.5, 25.0), (25.0, 25.5), (25.5, 26.0), (26.0, 26.6)):
+        g = [r for r in rows if r[0] == "kept" and lo <= r[1] < hi and r[2]]
+        by.append(dict(lo=lo, hi=hi, n=len(g), n_sn5=sum(1 for r in g if max(x["snr"] for x in r[2].values()) >= 5),
+                       vis_minus=colour(g)))
+    kn = [r for r in rows if r[0] == "known" and r[2]]
+    kept = [r for r in rows if r[0] == "kept"]
+    return dict(n_kept=len(kept), n_kept_with_data=sum(1 for r in kept if r[2]),
+                n_kept_sn5=sum(1 for r in kept if r[2] and max(x["snr"] for x in r[2].values()) >= 5),
+                n_known_with_data=len(kn), n_known_sn5=sum(1 for r in kn if max(x["snr"] for x in r[2].values()) >= 5),
+                known_vis_minus=colour(kn), by_vis=by, stars_vis_minus={b: round(v["median_vis_minus_band"], 2)
+                                                                       for b, v in nisp["band_checks"].items()})
+
+
 def stamps(t):
     ep = sorted(t["dets"], key=lambda d: d["jd"])
     ra_m = float(np.mean([d["ra"] for d in ep]))
@@ -131,7 +162,7 @@ def main(argv):
             row["nexp"] = sg["fit"]["n"]
             if sg.get("horizons_delta_au"):
                 row["dist_true"] = round(sg["horizons_delta_au"], 2)
-        ns = nisp_track(nisp, t["name"])
+        ns = nisp_track(nisp, t["ident"]["name"] if t.get("ident") else t["name"])   # known: labelled by name
         if ns:
             row["nisp"] = {b: [x["snr"], x["mag"]] for b, x in ns.items()}
         ey = v.get("eye", {}).get("why", "")
@@ -193,7 +224,7 @@ def main(argv):
                                  k_pull_pval=R["single"]["summary"]["k_pull_pval"],
                                  n_known=len(R["single"]["known"]), A1=R["single"]["error_model"]["A1_mas"],
                                  B1=R["single"]["error_model"]["B1_mas"]),
-                     itf=R["itf"]),
+                     itf=R["itf"], nisp=nisp_summary(nisp, P, {k: v["verdict"] for k, v in V.items()}) if nisp else None),
         tracks=tracks, showcase=showcase, known=known,
         density=dict(area=dens["area_deg2_ge3"], factor=cf_, rows=[dict(m=r["m"], n=r["n_raw"], v=r["per_deg2_final"],
                                                                        e=r["err_final"]) for r in dens["all"] if r["per_deg2_final"]],

@@ -167,7 +167,7 @@ footer{margin-top:60px;font-size:12px;color:var(--faint);line-height:1.7}
 </section>
 
 <section id="qc">
-<h2><span class="no">C</span>可信度：零假设、假天体、已知天体</h2>
+<h2><span class="no">C</span>可信度：零假设、假天体、已知天体、近红外</h2>
 <h3>零假设：随机连线几乎连不出来</h3>
 <p>把第 k 张叠加图平移 k×S（S = 150/300/450/600″），真实轨迹被打乱、源的密度不变，再搜一遍。4 次一共连出 <b id="q-null"></b> 条"假轨迹"：主搜索（第一层）只有 1 条，其余 5 条来自"慢速第二层"。真实搜索里第二层的 15 条后来也全被判为静止残留，所以<b>结论只用第一层</b>。按第一层的假轨迹率，565 条候选里纯属偶然连线的期望约 0.25 条。</p>
 <h3>假天体：真有东西就能找到</h3>
@@ -178,6 +178,10 @@ footer{margin-top:60px;font-size:12px;color:var(--faint);line-height:1.7}
 <h3>已知 TNO：28 个都在星表里，21 个连成了轨迹</h3>
 <p>预报误差在 60″ 以内的 28 个已知天体，每个都至少在一张叠加图里测到（V &lt; 24 的找回率 93.9%，及格线 70%）。没连成轨迹的 7 个，原因逐个查明，见下表。其中 3 个落在"相对权重 wrel &lt; 0.5"的低覆盖区，被事先登记的筛选去掉了——假天体测试当初没有经过这一关，所以效率略有高估（约 4%，已改正，D13）。即便如此，搜索范围内的已知天体连上了 20/24（83%），比假天体给出的预期（约 94%）略低，偶然发生的概率约 6%：<b>亮端的真实效率可能还要再低几个百分点</b>。</p>
 <div class="panel scroll"><table id="q-known"></table></div>
+<h3>近红外：另一台仪器、另一个时刻也看到了</h3>
+<p>NISP 的近红外曝光和 VIS 不在同一时刻。沿每条 VIS 轨迹推算 NISP 每一帧时的位置去测光：有 NISP 数据的 <span id="q-nn"></span> 条候选中，<b id="q-n5"></b> 条在至少一个波段 S/N ≥ 5，VIS 25 等以亮的全部测到。更关键的是颜色：每个亮度档里候选的"VIS 减近红外"都和已知 TNO 一样，而和视场里的恒星明显不同——如果测到的只是附近静止源的污染，颜色会偏向恒星、并随亮度变化。</p>
+<div class="panel scroll"><table id="q-nisp"></table></div>
+<p class="note">颜色是每档内 NISP 与 VIS 流量比的中位数，不做 S/N 筛选。若只挑 NISP S/N ≥ 10 的来算，最暗一档会"变红"到 +1.4——那是筛选挑中了向上涨落的测量，不是天体本身红。</p>
 </section>
 
 <section id="qd">
@@ -718,6 +722,17 @@ Promise.all([fetch("data/page1.json").then(r => r.json()), fetch("data/page.json
       rows.map(k => `<tr><td>${k.name}</td><td>${fmt(k.V, 2)}</td><td>${fmt(k.unc3, 1)}″</td><td>${k.n_cov} / ${k.n_found}</td>` +
         `<td class="l">${k.track ? `<span class="pill ok">${k.track}</span>` : `<span class="pill no">否</span>`}</td>` +
         `<td>${k.oc ? fmt(k.oc[0], 2) + ", " + fmt(k.oc[1], 2) : "—"}</td><td class="l">${k.why || ""}</td></tr>`).join("");
+  }
+
+  /* C: NISP */
+  if (S.nisp) {
+    const N = S.nisp, f = v => (v >= 0 ? "+" : "") + fmt(v, 2);
+    $("#q-nn").textContent = N.n_kept_with_data;
+    $("#q-n5").textContent = `${N.n_kept_sn5}（${fmt(100 * N.n_kept_sn5 / N.n_kept_with_data)}%）`;
+    $("#q-nisp").innerHTML = `<tr><th>样本</th><th>条数</th><th>至少一个波段 S/N ≥ 5</th><th>VIS−Y</th><th>VIS−J</th><th>VIS−H</th></tr>` +
+      `<tr><td>已知 TNO</td><td>${N.n_known_with_data}</td><td>${N.n_known_sn5}</td><td>${f(N.known_vis_minus.Y)}</td><td>${f(N.known_vis_minus.J)}</td><td>${f(N.known_vis_minus.H)}</td></tr>` +
+      N.by_vis.map(b => `<tr><td>候选 VIS ${b.lo}–${b.hi}</td><td>${b.n}</td><td>${b.n_sn5}（${fmt(100 * b.n_sn5 / b.n)}%）</td><td>${f(b.vis_minus.Y)}</td><td>${f(b.vis_minus.J)}</td><td>${f(b.vis_minus.H)}</td></tr>`).join("") +
+      `<tr><td style="color:var(--muted)">视场里的恒星（对照）</td><td>—</td><td>—</td><td>${f(N.stars_vis_minus.Y)}</td><td>${f(N.stars_vis_minus.J)}</td><td>${f(N.stars_vis_minus.H)}</td></tr>`;
   }
 
   /* D: showcase blink cards */

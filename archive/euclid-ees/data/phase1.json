@@ -5351,6 +5351,80 @@
   "n_in_strip": 3,
   "n_tracks_with_match": 0
  },
+ "nisp": {
+  "n_kept": 565,
+  "n_kept_with_data": 561,
+  "n_kept_sn5": 399,
+  "n_known_with_data": 20,
+  "n_known_sn5": 20,
+  "known_vis_minus": {
+   "Y": 0.36,
+   "J": 0.39,
+   "H": 0.1
+  },
+  "by_vis": [
+   {
+    "lo": 23.5,
+    "hi": 24.5,
+    "n": 28,
+    "n_sn5": 28,
+    "vis_minus": {
+     "Y": 0.36,
+     "J": 0.37,
+     "H": 0.09
+    }
+   },
+   {
+    "lo": 24.5,
+    "hi": 25.0,
+    "n": 54,
+    "n_sn5": 54,
+    "vis_minus": {
+     "Y": 0.42,
+     "J": 0.43,
+     "H": 0.12
+    }
+   },
+   {
+    "lo": 25.0,
+    "hi": 25.5,
+    "n": 96,
+    "n_sn5": 95,
+    "vis_minus": {
+     "Y": 0.38,
+     "J": 0.43,
+     "H": 0.09
+    }
+   },
+   {
+    "lo": 25.5,
+    "hi": 26.0,
+    "n": 187,
+    "n_sn5": 146,
+    "vis_minus": {
+     "Y": 0.44,
+     "J": 0.41,
+     "H": 0.11
+    }
+   },
+   {
+    "lo": 26.0,
+    "hi": 26.6,
+    "n": 196,
+    "n_sn5": 76,
+    "vis_minus": {
+     "Y": 0.4,
+     "J": 0.38,
+     "H": 0.08
+    }
+   }
+  ],
+  "stars_vis_minus": {
+   "J": 0.93,
+   "H": 0.85,
+   "Y": 0.83
+  }
+ },
  "density": {
   "area_deg2_ge3": 16.008,
   "all": [
@@ -5378,8 +5452,8 @@
     "n_corr": 6.27,
     "per_deg2": 0.392,
     "err": 0.16,
-    "per_deg2_final": 0.425,
-    "err_final": 0.173
+    "per_deg2_final": 0.428,
+    "err_final": 0.175
    },
    {
     "m": 24.0,
@@ -5387,8 +5461,8 @@
     "n_corr": 19.3,
     "per_deg2": 1.206,
     "err": 0.284,
-    "per_deg2_final": 1.307,
-    "err_final": 0.308
+    "per_deg2_final": 1.316,
+    "err_final": 0.31
    },
    {
     "m": 24.5,
@@ -5396,8 +5470,8 @@
     "n_corr": 46.8,
     "per_deg2": 2.924,
     "err": 0.446,
-    "per_deg2_final": 3.168,
-    "err_final": 0.483
+    "per_deg2_final": 3.191,
+    "err_final": 0.487
    },
    {
     "m": 25.0,
@@ -5405,8 +5479,8 @@
     "n_corr": 103.07,
     "per_deg2": 6.439,
     "err": 0.654,
-    "per_deg2_final": 6.977,
-    "err_final": 0.709
+    "per_deg2_final": 7.027,
+    "err_final": 0.714
    },
    {
     "m": 25.5,
@@ -5414,8 +5488,8 @@
     "n_corr": 200.68,
     "per_deg2": 12.536,
     "err": 0.908,
-    "per_deg2_final": 13.584,
-    "err_final": 0.984
+    "per_deg2_final": 13.681,
+    "err_final": 0.991
    },
    {
     "m": 26.0,
@@ -5423,8 +5497,8 @@
     "n_corr": 403.81,
     "per_deg2": 25.226,
     "err": 1.306,
-    "per_deg2_final": 27.335,
-    "err_final": 1.415
+    "per_deg2_final": 27.531,
+    "err_final": 1.425
    },
    {
     "m": 26.5,
@@ -5432,8 +5506,8 @@
     "n_corr": 635.46,
     "per_deg2": 39.697,
     "err": 1.726,
-    "per_deg2_final": 43.015,
-    "err_final": 1.87
+    "per_deg2_final": 43.324,
+    "err_final": 1.884
    },
    {
     "m": 27.0,
@@ -5441,8 +5515,8 @@
     "n_corr": 937.38,
     "per_deg2": 58.558,
     "err": 6.83,
-    "per_deg2_final": 63.453,
-    "err_final": 7.401
+    "per_deg2_final": 63.908,
+    "err_final": 7.454
    }
   ],
   "by_beta": [
@@ -5614,6 +5688,82 @@
    "tier1_tracks": 594,
    "note": "divide per_deg2 by this to include the area lost around bright stars"
   },
+  "excluding_dev": {
+   "area_deg2": 13.726,
+   "n": 501,
+   "cum": [
+    {
+     "m": 22.5,
+     "n_raw": 0,
+     "n_corr": 0.0,
+     "per_deg2": 0.0,
+     "err": 0.0
+    },
+    {
+     "m": 23.0,
+     "n_raw": 0,
+     "n_corr": 0.0,
+     "per_deg2": 0.0,
+     "err": 0.0
+    },
+    {
+     "m": 23.5,
+     "n_raw": 5,
+     "n_corr": 5.21,
+     "per_deg2": 0.38,
+     "err": 0.17
+    },
+    {
+     "m": 24.0,
+     "n_raw": 15,
+     "n_corr": 16.07,
+     "per_deg2": 1.171,
+     "err": 0.302
+    },
+    {
+     "m": 24.5,
+     "n_raw": 37,
+     "n_corr": 40.33,
+     "per_deg2": 2.938,
+     "err": 0.483
+    },
+    {
+     "m": 25.0,
+     "n_raw": 86,
+     "n_corr": 91.4,
+     "per_deg2": 6.659,
+     "err": 0.718
+    },
+    {
+     "m": 25.5,
+     "n_raw": 166,
+     "n_corr": 174.51,
+     "per_deg2": 12.714,
+     "err": 0.987
+    },
+    {
+     "m": 26.0,
+     "n_raw": 333,
+     "n_corr": 359.23,
+     "per_deg2": 26.172,
+     "err": 1.438
+    },
+    {
+     "m": 26.5,
+     "n_raw": 492,
+     "n_corr": 560.58,
+     "per_deg2": 40.842,
+     "err": 1.899
+    },
+    {
+     "m": 27.0,
+     "n_raw": 501,
+     "n_corr": 841.68,
+     "per_deg2": 61.322,
+     "err": 7.791
+    }
+   ]
+  },
   "outside_area": {
    "n": 17,
    "names": [
@@ -5638,53 +5788,54 @@
    "note": "identified or kept tracks whose earliest detection is outside the searched area; not counted (D13)"
   },
   "wrel_completeness": {
-   "value": 0.9702,
+   "value": 0.9633,
    "n_fakes": 1890,
    "n_found": 1431,
-   "frac_covered_slots_with_wrel_gt_0p5": 0.9726,
-   "n_found_fakes_losing_track": 42.6,
+   "frac_covered_slots_with_wrel_gt_0p5": 0.9607,
+   "n_lookup_empty": 13,
+   "n_found_fakes_losing_track": 52.5,
    "by_mag": [
     {
      "lo": 23.0,
      "hi": 23.5,
      "n_found": 227,
-     "factor": 0.9785
+     "factor": 0.9768
     },
     {
      "lo": 23.5,
      "hi": 24.0,
      "n_found": 207,
-     "factor": 0.9746
+     "factor": 0.9655
     },
     {
      "lo": 24.0,
      "hi": 24.5,
      "n_found": 209,
-     "factor": 0.9728
+     "factor": 0.9711
     },
     {
      "lo": 24.5,
      "hi": 25.0,
      "n_found": 238,
-     "factor": 0.9526
+     "factor": 0.9413
     },
     {
      "lo": 25.0,
      "hi": 25.5,
      "n_found": 218,
-     "factor": 0.9799
+     "factor": 0.9732
     },
     {
      "lo": 25.5,
      "hi": 26.0,
      "n_found": 171,
-     "factor": 0.9731
+     "factor": 0.9583
     },
     {
      "lo": 26.0,
      "hi": 26.5,
      "n_found": 145,
-     "factor": 0.9661
+     "factor": 0.9618
     },
     {
      "lo": 26.5,
@@ -5695,7 +5846,7 @@
    ],
    "note": "multiply eps by this (divide per_deg2 by it): the fakes ignored the wrel > 0.5 cut (D13)"
   },
-  "combined_completeness": 0.9229
+  "combined_completeness": 0.9163
  },
  "sanity": {
   "null_ok": true,

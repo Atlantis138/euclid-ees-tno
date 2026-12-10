@@ -172,12 +172,16 @@ def main():
         itf_s = dict(n_lines=itf["n_lines"], n_tracklets=itf["n_tracklets"], n_in_strip=itf["n_in_strip"],
                      n_tracks_with_match=sum(1 for t in itf["tracks"] if t["matches"]))
 
+    nisp_s = None
+    if nisp:
+        PG = importlib.import_module("23_page1")
+        nisp_s = PG.nisp_summary(nisp, {"tracks": tr}, {k: v["verdict"] for k, v in vet.items()})
     out = dict(processing=proc, depth=depth, search=dict(summary=S, area3=area3, null=n_null, null_rate=round(null_rate, 3),
                                                        null_ul95=round(float(null_ul95), 3)),
                null_by_tier=null_by_tier,
                fakes=fakes, verdicts=verdicts, rejected_by_rule=rej_rules, n_kept=len(kept),
                rule3_literal_would_reject=rule3_literal,
-               low_confidence_tier2=lowconf, rule1_untestable=untestable, known=known, single=sing, itf=itf_s,
+               low_confidence_tier2=lowconf, rule1_untestable=untestable, known=known, single=sing, itf=itf_s, nisp=nisp_s,
                density=dens["density"] if dens else None,
                sanity=dict(null_ok=null_rate <= 1.0,
                            known_ok=None if not known else known["frac_v24"] >= 0.7,
@@ -297,12 +301,16 @@ def main():
         plt.close(fig)
     # candidates table
     with open(os.path.join(FIG, "p1_candidates.md"), "w") as fh:
-        fh.write("| name | tier | n | VIS | rate \"/h | dist (AU, 1σ) | NISP Y/J/H S/N | note |\n|---|---|---|---|---|---|---|---|\n")
+        fh.write("| 名称 | 层 | 历元 | VIS | 速度 \"/h | 距离 AU（1σ；弯曲 <3σ 只给下限） | NISP Y/J/H S/N | 备注 |\n|---|---|---|---|---|---|---|---|\n")
         for t in kept:
             d = (sing or {}).get("tracks", {}).get(t["name"]) or {}
             dist = d.get("dist") or t.get("dist") or {}
-            ds = (f"{dist['au']} ({dist['lo']}–{dist['hi']})" if dist.get("au") else
-                  (f">{dist['lo']}" if dist.get("lo") else "—"))
+            src = "" if d else "（叠加图）"
+            if (dist.get("k_sig") or 0) >= 3 and dist.get("au"):     # acceleration >= 3 sigma: an estimate
+                ds = f"{dist['au']:.0f} ({dist['lo']:.0f}–{dist['hi']:.0f})" if dist.get("hi") else f"{dist['au']:.0f} (>{dist['lo']:.0f})"
+            else:                                                     # otherwise only the 1-sigma lower bound
+                ds = f">{dist['lo']:.0f}" if dist.get("lo") else "—"
+            ds += src if ds != "—" else ""
             note = []
             if t.get("tentative_ident"):
                 note.append("可能对应 " + t["tentative_ident"]["name"] + "（未确认）")
