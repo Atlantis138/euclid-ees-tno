@@ -27,6 +27,15 @@ plt.rcParams.update({"font.size": 9, "axes.edgecolor": INK2, "axes.labelcolor": 
                      "axes.grid": True, "grid.color": "#e6e6e6", "grid.linewidth": 0.6, "lines.linewidth": 2})
 
 
+def rate_ticks(axis, ticks=(0.02, 0.03, 0.05, 0.1, 0.2, 0.3, 0.5)):
+    """Plain-number ticks on a log axis (the default 3x10^-2 labels collide)."""
+    from matplotlib.ticker import FixedLocator, NullFormatter, NullLocator, FormatStrFormatter
+    axis.set_major_locator(FixedLocator(ticks))
+    axis.set_major_formatter(FormatStrFormatter("%g"))
+    axis.set_minor_locator(NullLocator())
+    axis.set_minor_formatter(NullFormatter())
+
+
 def binfrac(x, ok, edges):
     out = []
     for lo, hi in zip(edges[:-1], edges[1:]):
@@ -209,6 +218,7 @@ def main():
         a.set_xlabel(xl)
         a.set_ylabel("linked fraction (fakes in >= 3 stacks)")
     ax[1].set_xscale("log")
+    rate_ticks(ax[1].xaxis)
     for o, v in inj.items():
         c = v["completeness"]
         ax[2].plot([q["mag"] for q in c], [q["frac"] for q in c], lw=1.2, color=ORANGE if o == "66306" else BLUE,
@@ -227,6 +237,7 @@ def main():
             ax.scatter([np.mean(t["mags"]) for t in sel], [t["rate"] for t in sel], s=14, color=c,
                        label=f"{st} ({len(sel)})", edgecolor="white", linewidth=0.4)
     ax.set_yscale("log")
+    rate_ticks(ax.yaxis)
     ax.set_xlabel("mean VIS (AB)")
     ax.set_ylabel("rate (\"/h)")
     ax.legend(frameon=False, fontsize=8)
@@ -236,19 +247,52 @@ def main():
     if dens:
         D = dens["density"]
         fig, ax = plt.subplots(figsize=(5.4, 3.6))
+        cf = D.get("combined_completeness") or 1.0      # D13: vetting and wrel losses the fakes do not contain
         a = [r for r in D["all"] if r["per_deg2"]]
-        ax.errorbar([r["m"] for r in a], [r["per_deg2"] for r in a], yerr=[r["err"] for r in a], color=BLUE, marker="o",
-                    ms=4, label=f"all ({D['area_deg2_ge3']} deg²)")
+        ax.errorbar([r["m"] for r in a], [r["per_deg2"] / cf for r in a], yerr=[r["err"] / cf for r in a], color=BLUE,
+                    marker="o", ms=4, label=f"all ({D['area_deg2_ge3']} deg²)")
         for g, c in zip(D["by_beta"], (ORANGE, GREEN)):
             b = [r for r in g["cum"] if r["per_deg2"]]
             if b:
-                ax.errorbar([r["m"] + 0.04 for r in b], [r["per_deg2"] for r in b], yerr=[r["err"] for r in b], color=c,
-                            marker="s", ms=3, lw=1.2, label=f"|β| {g['beta'][0]:.2f}–{min(g['beta'][1], 9):.2f}°")
+                ax.errorbar([r["m"] + 0.04 for r in b], [r["per_deg2"] / cf for r in b], yerr=[r["err"] / cf for r in b],
+                            color=c,
+                            marker="s", ms=3, lw=1.2, label=(f"|β| < {g['beta'][1]:.2f}° ({g['area_deg2']} deg²)" if g["beta"][0] == 0
+                                   else f"|β| > {g['beta'][0]:.2f}° ({g['area_deg2']} deg²)"))
         ax.set_yscale("log")
         ax.set_xlabel("VIS limit m")
-        ax.set_ylabel("N(<m) per deg² (efficiency-corrected)")
+        ax.set_ylabel("N(<m) per deg² (all corrections)")
         ax.legend(frameon=False, fontsize=8)
         fig.savefig(os.path.join(FIG, "p1_fig4_density.png"), dpi=150, bbox_inches="tight")
+        plt.close(fig)
+    # fig 5: distances from the single-exposure fits (observer-acceleration parallax)
+    if single:
+        fig, ax = plt.subplots(1, 2, figsize=(10, 3.6))
+        kn = [R for R in single["tracks"] if R.get("known") and (R["fit"].get("dist") or {}).get("hi")]
+        h = np.array([R["horizons_delta_au"] for R in kn])
+        f = np.array([R["fit"]["dist"]["au"] for R in kn])
+        lo = np.array([R["fit"]["dist"]["lo"] for R in kn])
+        hi = np.array([R["fit"]["dist"]["hi"] for R in kn])
+        ax[0].errorbar(h, f, yerr=[f - lo, hi - f], fmt="o", ms=4, color=BLUE, lw=1.2, capsize=0)
+        ax[0].plot([25, 80], [25, 80], color=GREY, lw=1, zorder=0)
+        ax[0].set_xlim(25, 80)
+        ax[0].set_ylim(15, 120)
+        ax[0].set_xlabel("Horizons distance from Euclid (AU)")
+        ax[0].set_ylabel("fitted distance, 1σ (AU)")
+        ax[0].set_title(f"{len(kn)} known objects", fontsize=8)
+        c3 = [R for R in single["tracks"] if not R.get("known") and R["fit"].get("status") == "ok"
+              and (R["fit"].get("dist") or {}).get("k_sig", 0) >= 3]
+        dd = [R["fit"]["dist"]["au"] for R in c3]
+        bins = np.arange(20, 66, 2.5)
+        ax[1].hist(dd, bins=bins, color=ORANGE, edgecolor="white", linewidth=1)
+        ax[1].hist([R["fit"]["dist"]["au"] for R in kn if R["fit"]["dist"].get("k_sig", 0) >= 3], bins=bins,
+                   histtype="step", color=BLUE, lw=1.5)
+        ax[1].set_xlabel("fitted distance (AU)")
+        ax[1].set_ylabel("tracks")
+        from matplotlib.ticker import MaxNLocator
+        ax[1].yaxis.set_major_locator(MaxNLocator(integer=True))
+        ax[1].set_title(f"unidentified, acceleration ≥ 3σ: {len(dd)} (orange); known ≥ 3σ (blue outline)", fontsize=8)
+        fig.tight_layout()
+        fig.savefig(os.path.join(FIG, "p1_fig5_distance.png"), dpi=150, bbox_inches="tight")
         plt.close(fig)
     # candidates table
     with open(os.path.join(FIG, "p1_candidates.md"), "w") as fh:

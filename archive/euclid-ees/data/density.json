@@ -207,14 +207,6 @@
    "eps": 0.98
   },
   {
-   "name": "P1-007",
-   "ident": null,
-   "mag": 24.61,
-   "rate": 0.2073,
-   "beta": -0.28,
-   "eps": 0.949
-  },
-  {
    "name": "P1-008",
    "ident": null,
    "mag": 24.3,
@@ -495,14 +487,6 @@
    "eps": 0.833
   },
   {
-   "name": "P1-048",
-   "ident": null,
-   "mag": 25.91,
-   "rate": 0.1956,
-   "beta": 1.04,
-   "eps": 0.894
-  },
-  {
    "name": "P1-050",
    "ident": null,
    "mag": 25.71,
@@ -655,14 +639,6 @@
    "eps": 0.894
   },
   {
-   "name": "P1-071",
-   "ident": null,
-   "mag": 25.95,
-   "rate": 0.1398,
-   "beta": -1.02,
-   "eps": 0.894
-  },
-  {
    "name": "P1-072",
    "ident": null,
    "mag": 26.14,
@@ -700,14 +676,6 @@
    "mag": 26.42,
    "rate": 0.1486,
    "beta": -0.99,
-   "eps": 0.814
-  },
-  {
-   "name": "P1-077",
-   "ident": null,
-   "mag": 26.03,
-   "rate": 0.1674,
-   "beta": -1.02,
    "eps": 0.814
   },
   {
@@ -1503,28 +1471,12 @@
    "eps": 0.833
   },
   {
-   "name": "P1-187",
-   "ident": null,
-   "mag": 24.54,
-   "rate": 0.2434,
-   "beta": 1.04,
-   "eps": 0.949
-  },
-  {
    "name": "P1-188",
    "ident": null,
    "mag": 25.77,
    "rate": 0.1734,
    "beta": -0.4,
    "eps": 0.894
-  },
-  {
-   "name": "P1-189",
-   "ident": null,
-   "mag": 25.06,
-   "rate": 0.2493,
-   "beta": -1.05,
-   "eps": 0.959
   },
   {
    "name": "P1-190",
@@ -1613,14 +1565,6 @@
    "rate": 0.2672,
    "beta": -0.66,
    "eps": 0.959
-  },
-  {
-   "name": "P1-202",
-   "ident": null,
-   "mag": 24.96,
-   "rate": 0.1242,
-   "beta": -1.04,
-   "eps": 0.98
   },
   {
    "name": "P1-203",
@@ -1951,14 +1895,6 @@
    "eps": 0.894
   },
   {
-   "name": "P1-247",
-   "ident": null,
-   "mag": 26.43,
-   "rate": 0.1973,
-   "beta": -1.01,
-   "eps": 0.814
-  },
-  {
    "name": "P1-248",
    "ident": null,
    "mag": 25.48,
@@ -2101,14 +2037,6 @@
    "rate": 0.1445,
    "beta": -0.36,
    "eps": 0.814
-  },
-  {
-   "name": "P1-266",
-   "ident": null,
-   "mag": 25.04,
-   "rate": 0.1891,
-   "beta": -1.05,
-   "eps": 0.976
   },
   {
    "name": "P1-267",
@@ -2799,14 +2727,6 @@
    "eps": 0.936
   },
   {
-   "name": "P1-358",
-   "ident": null,
-   "mag": 26.08,
-   "rate": 0.4171,
-   "beta": 1.04,
-   "eps": 0.833
-  },
-  {
    "name": "P1-359",
    "ident": null,
    "mag": 25.33,
@@ -3087,22 +3007,6 @@
    "eps": 0.891
   },
   {
-   "name": "P1-397",
-   "ident": null,
-   "mag": 25.58,
-   "rate": 0.174,
-   "beta": -1.04,
-   "eps": 0.894
-  },
-  {
-   "name": "P1-398",
-   "ident": null,
-   "mag": 26.05,
-   "rate": 0.2407,
-   "beta": -1.03,
-   "eps": 0.833
-  },
-  {
    "name": "P1-399",
    "ident": null,
    "mag": 26.43,
@@ -3221,14 +3125,6 @@
    "rate": 0.1626,
    "beta": -0.32,
    "eps": 0.976
-  },
-  {
-   "name": "P1-416",
-   "ident": null,
-   "mag": 24.71,
-   "rate": 0.2056,
-   "beta": -1.05,
-   "eps": 0.949
   },
   {
    "name": "P1-417",
@@ -3623,14 +3519,6 @@
    "eps": 0.814
   },
   {
-   "name": "P1-470",
-   "ident": null,
-   "mag": 25.52,
-   "rate": 0.1517,
-   "beta": -1.05,
-   "eps": 0.894
-  },
-  {
    "name": "P1-471",
    "ident": null,
    "mag": 25.11,
@@ -3959,14 +3847,6 @@
    "eps": 0.949
   },
   {
-   "name": "P1-517",
-   "ident": null,
-   "mag": 25.95,
-   "rate": 0.1933,
-   "beta": 1.06,
-   "eps": 0.894
-  },
-  {
    "name": "P1-518",
    "ident": null,
    "mag": 26.21,
@@ -4061,14 +3941,6 @@
    "rate": 0.187,
    "beta": -0.59,
    "eps": 0.814
-  },
-  {
-   "name": "P1-530",
-   "ident": null,
-   "mag": 26.33,
-   "rate": 0.217,
-   "beta": -1.0,
-   "eps": 0.833
   },
   {
    "name": "P1-531",
@@ -4687,14 +4559,6 @@
    "eps": 0.814
   },
   {
-   "name": "P1-613",
-   "ident": "2015 RL279",
-   "mag": 25.32,
-   "rate": 0.0971,
-   "beta": 0.46,
-   "eps": 0.909
-  },
-  {
    "name": "P1-614",
    "ident": null,
    "mag": 26.01,
@@ -4863,70 +4727,90 @@
     "n_raw": 0,
     "n_corr": 0.0,
     "per_deg2": 0.0,
-    "err": 0.0
+    "err": 0.0,
+    "per_deg2_final": null,
+    "err_final": null
    },
    {
     "m": 23.0,
     "n_raw": 0,
     "n_corr": 0.0,
     "per_deg2": 0.0,
-    "err": 0.0
+    "err": 0.0,
+    "per_deg2_final": null,
+    "err_final": null
    },
    {
     "m": 23.5,
     "n_raw": 6,
     "n_corr": 6.27,
     "per_deg2": 0.392,
-    "err": 0.16
+    "err": 0.16,
+    "per_deg2_final": 0.425,
+    "err_final": 0.173
    },
    {
     "m": 24.0,
     "n_raw": 18,
     "n_corr": 19.3,
     "per_deg2": 1.206,
-    "err": 0.284
+    "err": 0.284,
+    "per_deg2_final": 1.307,
+    "err_final": 0.308
    },
    {
     "m": 24.5,
     "n_raw": 43,
     "n_corr": 46.8,
     "per_deg2": 2.924,
-    "err": 0.446
+    "err": 0.446,
+    "per_deg2_final": 3.168,
+    "err_final": 0.483
    },
    {
     "m": 25.0,
-    "n_raw": 101,
-    "n_corr": 107.26,
-    "per_deg2": 6.7,
-    "err": 0.667
+    "n_raw": 97,
+    "n_corr": 103.07,
+    "per_deg2": 6.439,
+    "err": 0.654,
+    "per_deg2_final": 6.977,
+    "err_final": 0.709
    },
    {
     "m": 25.5,
-    "n_raw": 198,
-    "n_corr": 208.03,
-    "per_deg2": 12.995,
-    "err": 0.924
+    "n_raw": 191,
+    "n_corr": 200.68,
+    "per_deg2": 12.536,
+    "err": 0.908,
+    "per_deg2_final": 13.584,
+    "err_final": 0.984
    },
    {
     "m": 26.0,
-    "n_raw": 387,
-    "n_corr": 416.75,
-    "per_deg2": 26.034,
-    "err": 1.327
+    "n_raw": 375,
+    "n_corr": 403.81,
+    "per_deg2": 25.226,
+    "err": 1.306,
+    "per_deg2_final": 27.335,
+    "err_final": 1.415
    },
    {
     "m": 26.5,
-    "n_raw": 576,
-    "n_corr": 654.46,
-    "per_deg2": 40.884,
-    "err": 1.75
+    "n_raw": 559,
+    "n_corr": 635.46,
+    "per_deg2": 39.697,
+    "err": 1.726,
+    "per_deg2_final": 43.015,
+    "err_final": 1.87
    },
    {
     "m": 27.0,
-    "n_raw": 586,
-    "n_corr": 956.38,
-    "per_deg2": 59.745,
-    "err": 6.836
+    "n_raw": 569,
+    "n_corr": 937.38,
+    "per_deg2": 58.558,
+    "err": 6.83,
+    "per_deg2_final": 63.453,
+    "err_final": 7.401
    }
   ],
   "by_beta": [
@@ -4936,7 +4820,7 @@
      0.5102347939976013
     ],
     "area_deg2": 8.004,
-    "n": 296,
+    "n": 294,
     "cum": [
      {
       "m": 22.5,
@@ -4975,38 +4859,38 @@
      },
      {
       "m": 25.0,
-      "n_raw": 46,
-      "n_corr": 48.83,
-      "per_deg2": 6.101,
-      "err": 0.9
+      "n_raw": 45,
+      "n_corr": 47.78,
+      "per_deg2": 5.97,
+      "err": 0.89
      },
      {
       "m": 25.5,
-      "n_raw": 95,
-      "n_corr": 99.81,
-      "per_deg2": 12.471,
-      "err": 1.28
+      "n_raw": 93,
+      "n_corr": 97.66,
+      "per_deg2": 12.202,
+      "err": 1.266
      },
      {
       "m": 26.0,
-      "n_raw": 182,
-      "n_corr": 195.4,
-      "per_deg2": 24.414,
-      "err": 1.813
+      "n_raw": 180,
+      "n_corr": 193.25,
+      "per_deg2": 24.145,
+      "err": 1.803
      },
      {
       "m": 26.5,
-      "n_raw": 289,
-      "n_corr": 332.12,
-      "per_deg2": 41.496,
-      "err": 2.558
+      "n_raw": 287,
+      "n_corr": 329.97,
+      "per_deg2": 41.226,
+      "err": 2.551
      },
      {
       "m": 27.0,
-      "n_raw": 296,
-      "n_corr": 548.9,
-      "per_deg2": 68.58,
-      "err": 11.754
+      "n_raw": 294,
+      "n_corr": 546.75,
+      "per_deg2": 68.311,
+      "err": 11.752
      }
     ]
    },
@@ -5016,7 +4900,7 @@
      90.0
     ],
     "area_deg2": 8.004,
-    "n": 290,
+    "n": 275,
     "cum": [
      {
       "m": 22.5,
@@ -5055,38 +4939,38 @@
      },
      {
       "m": 25.0,
-      "n_raw": 55,
-      "n_corr": 58.42,
-      "per_deg2": 7.299,
-      "err": 0.985
+      "n_raw": 52,
+      "n_corr": 55.29,
+      "per_deg2": 6.909,
+      "err": 0.958
      },
      {
       "m": 25.5,
-      "n_raw": 103,
-      "n_corr": 108.21,
-      "per_deg2": 13.52,
-      "err": 1.333
+      "n_raw": 98,
+      "n_corr": 103.02,
+      "per_deg2": 12.871,
+      "err": 1.301
      },
      {
       "m": 26.0,
-      "n_raw": 205,
-      "n_corr": 221.35,
-      "per_deg2": 27.655,
-      "err": 1.937
+      "n_raw": 195,
+      "n_corr": 210.56,
+      "per_deg2": 26.307,
+      "err": 1.89
      },
      {
       "m": 26.5,
-      "n_raw": 287,
-      "n_corr": 322.33,
-      "per_deg2": 40.273,
-      "err": 2.389
+      "n_raw": 272,
+      "n_corr": 305.49,
+      "per_deg2": 38.168,
+      "err": 2.326
      },
      {
       "m": 27.0,
-      "n_raw": 290,
-      "n_corr": 407.48,
-      "per_deg2": 50.911,
-      "err": 6.983
+      "n_raw": 275,
+      "n_corr": 390.63,
+      "per_deg2": 48.806,
+      "err": 6.962
      }
     ]
    }
@@ -5097,6 +4981,88 @@
    "rule2_rejected": 29,
    "tier1_tracks": 594,
    "note": "divide per_deg2 by this to include the area lost around bright stars"
-  }
+  },
+  "outside_area": {
+   "n": 17,
+   "names": [
+    "P1-007",
+    "P1-048",
+    "P1-071",
+    "P1-077",
+    "P1-187",
+    "P1-189",
+    "P1-202",
+    "P1-247",
+    "P1-266",
+    "P1-358",
+    "P1-397",
+    "P1-398",
+    "P1-416",
+    "P1-470",
+    "P1-517",
+    "P1-530",
+    "P1-613"
+   ],
+   "note": "identified or kept tracks whose earliest detection is outside the searched area; not counted (D13)"
+  },
+  "wrel_completeness": {
+   "value": 0.9702,
+   "n_fakes": 1890,
+   "n_found": 1431,
+   "frac_covered_slots_with_wrel_gt_0p5": 0.9726,
+   "n_found_fakes_losing_track": 42.6,
+   "by_mag": [
+    {
+     "lo": 23.0,
+     "hi": 23.5,
+     "n_found": 227,
+     "factor": 0.9785
+    },
+    {
+     "lo": 23.5,
+     "hi": 24.0,
+     "n_found": 207,
+     "factor": 0.9746
+    },
+    {
+     "lo": 24.0,
+     "hi": 24.5,
+     "n_found": 209,
+     "factor": 0.9728
+    },
+    {
+     "lo": 24.5,
+     "hi": 25.0,
+     "n_found": 238,
+     "factor": 0.9526
+    },
+    {
+     "lo": 25.0,
+     "hi": 25.5,
+     "n_found": 218,
+     "factor": 0.9799
+    },
+    {
+     "lo": 25.5,
+     "hi": 26.0,
+     "n_found": 171,
+     "factor": 0.9731
+    },
+    {
+     "lo": 26.0,
+     "hi": 26.5,
+     "n_found": 145,
+     "factor": 0.9661
+    },
+    {
+     "lo": 26.5,
+     "hi": 27.0,
+     "n_found": 16,
+     "factor": 0.8989
+    }
+   ],
+   "note": "multiply eps by this (divide per_deg2 by it): the fakes ignored the wrel > 0.5 cut (D13)"
+  },
+  "combined_completeness": 0.9229
  }
 }

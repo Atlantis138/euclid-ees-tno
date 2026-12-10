@@ -38,7 +38,9 @@ def nir_index(oid, name):
         return pickle.load(open(p, "rb"))
     e = fits_index(s3_url(oid, name, "NIR"))
     idx = [(x["hdu"], x["header"].tostring(), x["hdr_start"], x["data_start"], x["data_bytes"]) for x in e]
-    pickle.dump(idx, open(p, "wb"))
+    with open(p + ".tmp", "wb") as fh:     # atomic: an interrupted run never leaves a truncated index
+        pickle.dump(idx, fh)
+    os.replace(p + ".tmp", p)
     return idx
 
 
@@ -141,18 +143,14 @@ def targets(phase1=False):
 
 
 def main(argv=()):
+    import concurrent.futures as cf
     phase1 = "--phase1" in argv
     T, inv = targets(phase1)
     vis_cache, ac_cache = {}, {}
     out = {}
+    # aperture correction per band from the first observation that has the band
     for label, oid, pos in T:
-        o = inv[oid]
-        meas = []
-        for f in o["nisp"]:
-            jd = f["mjd"] + 2400000.5 + f["exp"] / 2 / 86400
-            p = pos(jd)
-            if p is None:
-                continue
+        for f in inv[oid]["nisp"]:
             band = f["band"]
             if band not in ac_cache:
                 if oid not in vis_cache:          # only for the aperture correction (first use of a band)
@@ -160,52 +158,90 @@ def main(argv=()):
                 ac_cache[band] = apcor_band(oid, f, vis_cache[oid])
                 log("band", band, "apcor %.3f  median VIS-%s %.2f from %d stars (%d for apcor)" % (
                     ac_cache[band][0], band, ac_cache[band][1] or np.nan, ac_cache[band][2], ac_cache[band][3]))
-            idx = nir_index(oid, f["file"])
-            loc = locate(idx, *p)
-            if loc is None:
-                meas.append(dict(band=band, jd=jd, status="off detector / gap"))
-                continue
-            k, h, x, y = loc
-            yi, xi = int(round(y)), int(round(x))
-            sci = rows(oid, f["file"], idx[k], yi - HALF, yi + HALF + 1)[:, xi - HALF:xi + HALF + 1]
-            rms = rows(oid, f["file"], idx[k + 1], yi - HALF, yi + HALF + 1)[:, xi - HALF:xi + HALF + 1]
-            cx, cy = x - (xi - HALF), y - (yi - HALF)
-            yy, xx = np.mgrid[:sci.shape[0], :sci.shape[1]]
-            r = np.hypot(xx - cx, yy - cy)
-            ann = sci[(r > 6) & (r < 15) & np.isfinite(sci)]
-            for _ in range(3):
-                mu, sd = np.median(ann), 1.4826 * np.median(np.abs(ann - np.median(ann)))
-                ann = ann[np.abs(ann - mu) < 3 * sd]
-            bg, sd = float(np.median(ann)), float(1.4826 * np.median(np.abs(ann - np.median(ann))))
-            img = np.ascontiguousarray(np.nan_to_num(sci - bg), dtype=np.float32)
-            er = np.ascontiguousarray(np.nan_to_num(rms, nan=1e6), dtype=np.float32)
-            fl, fe, _ = sep.sum_circle(img, [cx], [cy], R_AP, err=er, subpix=7)
-            npx = np.pi * R_AP ** 2
-            fe_bg = sd * np.sqrt(npx)       # empirical sky noise in the aperture
-            ac = ac_cache[band][0]
-            F, E = float(fl[0] * ac), float(max(fe[0], fe_bg) * ac)
-            meas.append(dict(band=band, jd=round(jd, 6), det=h["EXTNAME"], flux_e=round(F, 2), err_e=round(E, 2),
-                             snr=round(F / E, 2), zpab=round(float(h["ZPAB"]), 4)))
-        res = {}
-        for band in ("Y", "J", "H"):
-            ms = [q for q in meas if q["band"] == band and "flux_e" in q]
-            if not ms:
-                continue
-            w = np.array([1 / q["err_e"] ** 2 for q in ms])
-            F = float((w * [q["flux_e"] for q in ms]).sum() / w.sum())
-            E = float(1 / np.sqrt(w.sum()))
-            zp = float(np.mean([q["zpab"] for q in ms]))
-            res[band] = dict(n=len(ms), snr=round(F / E, 2),
-                             mag=round(zp - 2.5 * np.log10(F), 3) if F > 0 else None,
-                             magerr=round(1.0857 * E / F, 3) if F > 0 else None,
-                             mag_limit_3sig=round(zp - 2.5 * np.log10(3 * E), 3))
-        out.setdefault(label, {})[oid] = dict(per_frame=meas, combined=res)
-        log(label, oid, {b: (v["mag"], v["snr"]) for b, v in res.items()})
+    # header indexes of every NISP file needed, in parallel (the slow part: one per file, cached on disk)
+    files = sorted({(oid, f["file"]) for _, oid, _ in T for f in inv[oid]["nisp"]})
+    log(len(T), "target-observations;", len(files), "NISP files to index")
+    with cf.ThreadPoolExecutor(int(os.environ.get("NISP_INDEX_THREADS", 48))) as ex:
+        for n, _ in enumerate(ex.map(lambda a: nir_index(*a), files)):
+            if n % 100 == 0:
+                log("indexed", n, "of", len(files))
+
+    def one(item):
+        label, oid, pos = item
+        return label, oid, measure(label, oid, pos, inv[oid], ac_cache)
+    with cf.ThreadPoolExecutor(int(os.environ.get("NISP_MEASURE_THREADS", 24))) as ex:
+        for label, oid, r in ex.map(one, T):
+            out.setdefault(label, {})[oid] = r
+            log(label, oid, {b: (v["mag"], v["snr"]) for b, v in r["combined"].items()})
     save("nisp_phase1.json" if phase1 else "nisp.json", dict(note="AB magnitudes; aperture 0.45\" corrected to 1.8\"; mag_limit_3sig = 3-sigma "
                                 "upper limit of the combined measurement",
                            band_checks={b: dict(apcor=v[0], median_vis_minus_band=v[1], n_color_stars=v[2],
                                                 n_apcor_stars=v[3]) for b, v in ac_cache.items()},
                            targets=out))
+
+
+def measure(label, oid, pos, o, ac_cache):
+    """Forced photometry of one target in every NISP frame of one observation; per-band combination."""
+    meas = []
+    for f in o["nisp"]:
+        jd = f["mjd"] + 2400000.5 + f["exp"] / 2 / 86400
+        p = pos(jd)
+        if p is None:
+            continue
+        band = f["band"]
+        idx = nir_index(oid, f["file"])
+        loc = locate(idx, *p)
+        if loc is None:
+            meas.append(dict(band=band, jd=jd, status="off detector / gap"))
+            continue
+        k, h, x, y = loc
+        yi, xi = int(round(y)), int(round(x))
+        sci = rows(oid, f["file"], idx[k], yi - HALF, yi + HALF + 1)[:, xi - HALF:xi + HALF + 1]
+        rms = rows(oid, f["file"], idx[k + 1], yi - HALF, yi + HALF + 1)[:, xi - HALF:xi + HALF + 1]
+        cx, cy = x - (xi - HALF), y - (yi - HALF)
+        yy, xx = np.mgrid[:sci.shape[0], :sci.shape[1]]
+        r = np.hypot(xx - cx, yy - cy)
+        ann = sci[(r > 6) & (r < 15) & np.isfinite(sci)]
+        for _ in range(3):
+            mu, sd = np.median(ann), 1.4826 * np.median(np.abs(ann - np.median(ann)))
+            ann = ann[np.abs(ann - mu) < 3 * sd]
+        bg, sd = float(np.median(ann)), float(1.4826 * np.median(np.abs(ann - np.median(ann))))
+        img = np.ascontiguousarray(np.nan_to_num(sci - bg), dtype=np.float32)
+        er = np.ascontiguousarray(np.nan_to_num(rms, nan=1e6), dtype=np.float32)
+        fl, fe, _ = sep.sum_circle(img, [cx], [cy], R_AP, err=er, subpix=7)
+        npx = np.pi * R_AP ** 2
+        fe_bg = sd * np.sqrt(npx)       # empirical sky noise in the aperture
+        ac = ac_cache[band][0]
+        F, E = float(fl[0] * ac), float(max(fe[0], fe_bg) * ac)
+        meas.append(dict(band=band, jd=round(jd, 6), det=h["EXTNAME"], flux_e=round(F, 2), err_e=round(E, 2),
+                         snr=round(F / E, 2), zpab=round(float(h["ZPAB"]), 4)))
+    return dict(per_frame=meas, combined=combine(meas))
+
+
+def combine(meas):
+    """Per band, inverse-variance mean of the frames. PHASE1_PLAN 7: frames more than 1 mag from the band's
+    median frame flux are dropped (blends, cosmic rays, persistence), when the median is a detection
+    (median flux > 2 x median error) and the band has >= 3 frames."""
+    res = {}
+    for band in ("Y", "J", "H"):
+        ms = [q for q in meas if q["band"] == band and "flux_e" in q]
+        if not ms:
+            continue
+        n_all = len(ms)
+        if len(ms) >= 3:
+            fl = np.array([q["flux_e"] for q in ms])
+            med, mede = float(np.median(fl)), float(np.median([q["err_e"] for q in ms]))
+            if med > 2 * mede:
+                ms = [q for q in ms if med / 2.512 <= q["flux_e"] <= med * 2.512]
+        w = np.array([1 / q["err_e"] ** 2 for q in ms])
+        F = float((w * [q["flux_e"] for q in ms]).sum() / w.sum())
+        E = float(1 / np.sqrt(w.sum()))
+        zp = float(np.mean([q["zpab"] for q in ms]))
+        res[band] = dict(n=len(ms), n_rejected=n_all - len(ms), snr=round(F / E, 2),
+                         mag=round(zp - 2.5 * np.log10(F), 3) if F > 0 else None,
+                         magerr=round(1.0857 * E / F, 3) if F > 0 else None,
+                         mag_limit_3sig=round(zp - 2.5 * np.log10(3 * E), 3))
+    return res
 
 
 if __name__ == "__main__":

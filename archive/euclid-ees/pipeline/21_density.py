@@ -8,6 +8,9 @@
   full-depth stacks, the search's own coverage test, where the fakes were placed);
   error from Poisson statistics of the weighted counts, sqrt(sum 1/eps^2).
 * Also split by ecliptic latitude into two bands at the area-median |beta| (the strip covers |beta| < 1.1 deg).
+* D13: only tracks whose earliest detection lies in the searched area are counted; two completeness factors the
+  fakes do not contain are measured and applied in per_deg2_final: vetting (rule 2, bright stars) and wrel
+  (the wrel > 0.5 cut, which the fakes skipped).
 
 usage: python3 euclid-ees/pipeline/21_density.py
 Output: data/density.json
@@ -95,6 +98,71 @@ def searched_grid(step=20.0):
     return np.concatenate(ras), np.concatenate(des), st * st
 
 
+def wrel_completeness():
+    """D13. The fakes were given wrel = 1, but the search only uses detections with wrel > 0.5, and the frame
+    polygons (used to place the fakes and to measure the area) do not see the low-weight regions inside the
+    footprint. Re-weight every fake by the chance that it still has >= 3 usable detections once the real local
+    wrel is applied: at each stack epoch whose polygons cover the fake, look up wrel of the nearest real
+    source (within 3"); n_cov covering stacks, n_good of them with wrel > 0.5; with p = p(m) from the image
+    injection test, weight = P(Bin(n_good, p) >= 3) / P(Bin(n_cov, p) >= 3)."""
+    from matplotlib.path import Path
+    from scipy.spatial import cKDTree
+    from scipy.stats import binom
+    M = importlib.import_module("08_motion")
+    inv = {o["id"]: o for o in load("inventory.json")["obs"]}
+    comp = load("inject_66306.json")["completeness"]
+    cm = np.array([c["mag"] for c in comp])
+    cf = np.array([c["frac"] for c in comp])
+    rows = []
+    for p in sorted(glob.glob(os.path.join(DATA, "tiles", "tile_*.json"))):
+        T = json.load(open(p))
+        if T.get("skipped") or not T.get("fakes"):
+            continue
+        a, b = T["ra_a"], T["ra_b"]
+        S = []
+        for st in T["stacks"]:
+            c = np.load(os.path.join(WORK, "cat", st["id"] + ".npz"))
+            ra = c["ra_c"]
+            sel = (ra >= a - 0.05) & (ra < b + 0.05)
+            S.append(dict(t=st["jd"], tree=cKDTree(M.unitvec(ra[sel], c["dec_c"][sel])), wrel=c["wrel"][sel],
+                          paths=[Path(np.array(f["poly"])) for f in inv[st["id"]]["vis"]], nfr=len(inv[st["id"]]["vis"])))
+        tref = np.median([s["t"] for s in S])
+        for f in T["fakes"]:
+            ex, ey, C, _ = M.accel_dir(f["ra"], f["dec"], tref)
+            kk = C / f["dist_au"]
+            n_cov = n_good = 0
+            for s in S:
+                dt = (s["t"] - tref) * 24
+                dx = f["rate"] * dt * np.sin(np.radians(f["pa"])) + 0.5 * kk * ex * dt ** 2
+                dy = f["rate"] * dt * np.cos(np.radians(f["pa"])) + 0.5 * kk * ey * dt ** 2
+                ra = f["ra"] + dx / 3600 / np.cos(np.radians(f["dec"]))
+                de = f["dec"] + dy / 3600
+                if not M.covered(s, [ra], [de])[0]:
+                    continue
+                n_cov += 1
+                d, k = s["tree"].query(M.unitvec([ra], [de])[0], distance_upper_bound=M.chord(3.0))
+                if not np.isfinite(d) or s["wrel"][k] > 0.5:
+                    n_good += 1
+            pm = float(np.interp(f["mag"], cm, cf))
+            den = binom.sf(2, n_cov, pm)
+            w = float(binom.sf(2, n_good, pm) / den) if den > 0 else 1.0
+            rows.append((f["mag"], bool(f["found_tier"]), w, n_cov, n_good))
+    m = np.array([r[0] for r in rows])
+    ok = np.array([r[1] for r in rows])
+    w = np.array([r[2] for r in rows])
+    frac_slots = float(sum(r[4] for r in rows) / max(1, sum(r[3] for r in rows)))
+    by_mag = []
+    for lo, hi in zip(MBINS[:-1], MBINS[1:]):
+        s = (m >= lo) & (m < hi) & ok
+        if s.sum():
+            by_mag.append(dict(lo=round(float(lo), 2), hi=round(float(hi), 2), n_found=int(s.sum()),
+                               factor=round(float(w[s].mean()), 4)))
+    return dict(value=round(float(w[ok].mean()), 4), n_fakes=len(rows), n_found=int(ok.sum()),
+                frac_covered_slots_with_wrel_gt_0p5=round(frac_slots, 4),
+                n_found_fakes_losing_track=round(float((1 - w[ok]).sum()), 1), by_mag=by_mag,
+                note="multiply eps by this (divide per_deg2 by it): the fakes ignored the wrel > 0.5 cut (D13)")
+
+
 def main():
     P = load("phase1_tracks.json")
     vet = {r["name"]: r["verdict"] for r in load("phase1_vet.json")["tracks"]}
@@ -102,9 +170,20 @@ def main():
     for p in sorted(glob.glob(os.path.join(DATA, "tiles", "tile_*.json"))):
         fk += json.load(open(p)).get("fakes", [])
     E, N = efficiency(fk)
-    objs = []
+    # D13: count only tracks whose earliest detection lies in the searched area (>= 3 full-depth stacks, the
+    # same test that placed the fakes and measures the area)
+    from matplotlib.path import Path
+    M = importlib.import_module("08_motion")
+    inv = {o["id"]: o for o in load("inventory.json")["obs"]}
+    SP = [dict(paths=[Path(np.array(f["poly"])) for f in o["vis"]], nfr=len(o["vis"])) for o in inv.values()
+          if o["stk"] and o["wgt"]]
+    objs, outside = [], []
     for t in P["tracks"]:
         if not (t.get("ident") or vet.get(t["name"]) == "kept"):
+            continue
+        d0 = min(t["dets"], key=lambda d: d["jd"])
+        if sum(int(M.covered(s, [d0["ra"]], [d0["dec"]])[0]) for s in SP) < 3:
+            outside.append(t["name"])
             continue
         m = float(np.mean(t["mags"]))
         d0 = min(t["dets"], key=lambda d: d["jd"])
@@ -144,6 +223,15 @@ def main():
     n2 = sum(1 for r in t1 if "2" in r.get("reasons", []))
     res["vetting_completeness"] = dict(value=round(1 - n2 / len(t1), 4), rule2_rejected=n2, tier1_tracks=len(t1),
                                        note="divide per_deg2 by this to include the area lost around bright stars")
+    res["outside_area"] = dict(n=len(outside), names=outside,
+                               note="identified or kept tracks whose earliest detection is outside the searched "
+                                    "area; not counted (D13)")
+    res["wrel_completeness"] = wrel_completeness()
+    f = res["vetting_completeness"]["value"] * res["wrel_completeness"]["value"]
+    res["combined_completeness"] = round(f, 4)
+    for r in res["all"]:
+        r["per_deg2_final"] = round(r["per_deg2"] / f, 3) if r["per_deg2"] else None
+        r["err_final"] = round(r["err"] / f, 3) if r["err"] else None
     log("area >=3 obs", round(area_tot, 2), "deg2;", len(objs), "objects;",
         [(r["m"], r["n_raw"], r["per_deg2"]) for r in res["all"]])
     save("density.json", dict(note="N(<m) per deg2 of TNO-like slow movers (<= 1\"/h), efficiency-corrected with "
