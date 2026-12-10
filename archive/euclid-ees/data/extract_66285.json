@@ -1,0 +1,15 @@
+{
+ "obs": "66285",
+ "n": 538633,
+ "n_snr5": 169158,
+ "n_snr10": 101823,
+ "apcor": 1.1701,
+ "apcor_nstars": 3133,
+ "apcor_scatter": 0.0606,
+ "psf_model_fwhm_px": 3.604,
+ "fr_median_stars": 1.12,
+ "median_rms": 0.0023847506381571293,
+ "mag_at_snr5": 26.500479158474896,
+ "mag_at_snr10": 25.78793620765088,
+ "seconds": 359.4
+}
