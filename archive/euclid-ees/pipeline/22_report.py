@@ -92,6 +92,11 @@ def main():
     tot = sum(n_null.values())
     null_rate = tot / (len(nulls) * area3)
     null_ul95 = (3.0 if tot == 0 else tot + 2 * np.sqrt(tot)) / (len(nulls) * area3)
+    null_tracks = [x for t in tiles for v in t.get("null", {}).values() for x in v]
+    n_null_t1 = sum(1 for x in null_tracks if x["tier"] == 1)
+    null_by_tier = dict(tier1=n_null_t1, tier2=len(null_tracks) - n_null_t1,
+                        tier1_rate=round(n_null_t1 / (len(nulls) * area3), 4),
+                        mags=[x["mags"] for x in null_tracks])
     F = [f for t in tiles for f in t.get("fakes", [])]
     E = [f for f in F if f["n_det"] >= 3]
     fm = np.array([f["mag"] for f in E])
@@ -121,6 +126,9 @@ def main():
         me = np.array([d["magerr"] for d in t["dets"]])
         t["_mag_consistent"] = bool(np.ptp(mg) <= 0.5 + 3 * np.sqrt(np.max(me) ** 2 * 2))
     lowconf = [t["name"] for t in kept if t["tier"] == 2 and not t["_mag_consistent"]]
+    # rule 1 cannot test tracks that move < 0.4" in the whole arc: static sources with jitter look the same
+    untestable = [t["name"] for t in kept if vet[t["name"]].get("static_test", "").startswith("untestable")]
+    rule3_literal = sum(1 for r in vet.values() if r["verdict"] != "identified" and r.get("rule3_literal"))
 
     # ---------------- known-object recovery (plan 8: V < 24, unc3 <= 60": >= 70 %)
     known = None
@@ -136,8 +144,19 @@ def main():
     # ---------------- single-exposure astrometry, NISP, ITF, density
     sing = None
     if single:
-        sing = dict(summary=single["summary"], error_model=single["error_model"],
-                    tracks={R["name"]: R["fit"] for R in single["tracks"]})
+        fits = {R["name"]: R["fit"] for R in single["tracks"]}
+        adopted = (single["summary"].get("k_pull_pval") or 0) >= 0.01      # PHASE1_PLAN 7
+        cand = [R for R in single["tracks"] if not R.get("known") and R["fit"].get("status") == "ok"]
+        bounded = [R["name"] for R in cand if (R["fit"].get("dist") or {}).get("hi")]
+        lower_only = [R["name"] for R in cand if (R["fit"].get("dist") or {}).get("lo")
+                      and not (R["fit"].get("dist") or {}).get("hi")]
+        sing = dict(summary=single["summary"], error_model=single["error_model"], adopted=adopted,
+                    n_candidates=len([R for R in single["tracks"] if not R.get("known")]), n_candidates_fit=len(cand),
+                    n_bounded=len(bounded), n_lower_only=len(lower_only),
+                    known={R["known"]: dict(track=R["name"], dist=R["fit"].get("dist"), k_pull=R["fit"].get("k_pull"),
+                                            delta_au=R.get("horizons_delta_au"), rms_mas=R["fit"].get("rms_mas"))
+                           for R in single["tracks"] if R.get("known")},
+                    tracks=fits)
     itf_s = None
     if itf:
         itf_s = dict(n_lines=itf["n_lines"], n_tracklets=itf["n_tracklets"], n_in_strip=itf["n_in_strip"],
@@ -145,8 +164,10 @@ def main():
 
     out = dict(processing=proc, depth=depth, search=dict(summary=S, area3=area3, null=n_null, null_rate=round(null_rate, 3),
                                                        null_ul95=round(float(null_ul95), 3)),
+               null_by_tier=null_by_tier,
                fakes=fakes, verdicts=verdicts, rejected_by_rule=rej_rules, n_kept=len(kept),
-               low_confidence_tier2=lowconf, known=known, single=sing, itf=itf_s,
+               rule3_literal_would_reject=rule3_literal,
+               low_confidence_tier2=lowconf, rule1_untestable=untestable, known=known, single=sing, itf=itf_s,
                density=dens["density"] if dens else None,
                sanity=dict(null_ok=null_rate <= 1.0,
                            known_ok=None if not known else known["frac_v24"] >= 0.7,
@@ -242,6 +263,11 @@ def main():
                 note.append("possible " + t["tentative_ident"]["name"])
             if t["name"] in lowconf:
                 note.append("tier 2, magnitudes inconsistent")
+            if t["name"] in untestable:
+                note.append("moves < 0.4\" in the arc: static test impossible, low confidence")
+            ey = vet[t["name"]].get("eye", {}).get("why", "")
+            if ey and not ey.startswith("point-like in every epoch"):
+                note.append(ey)
             nis = ""
             if nisp and t["name"] in nisp["targets"]:
                 bands = {}

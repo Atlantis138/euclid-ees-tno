@@ -1,4 +1,4 @@
-# Euclid EES 阶段 0 流水线
+# Euclid EES 流水线（阶段 0 与阶段 1）
 
 依次运行即可，每一步只读上一步写进 `../data/` 或 `work/` 的文件。下载和中间产物放在 `work/`，该目录不进 git。
 需要的 Python 包：numpy、scipy、astropy、sep、matplotlib。网络访问：ESA TAP、IRSA 的 S3 存储桶、JPL Horizons、SkyBoT、Gaia TAP。
@@ -26,3 +26,28 @@
 - 曝光中点是开始时间 + EXPTIME/2 + 9.3 秒。
 - 叠加图的历元按曝光时长加权。
 - `known.json` 里的 `rate_arcsec_h` 是 12 月 27 日的瞬时值，那时很多 TNO 接近留点，速度不代表整个 EES 期间。
+
+## 阶段 1（全部 149 个观测，计划见 `PHASE1_PLAN.md`，改动见 `DECISIONS.md` D7–D12）
+
+| 步骤 | 脚本 | 做什么 | 产出 |
+|---|---|---|---|
+| P1 | `14_survey.py` | 逐个观测下载、提取、Gaia 定标，用完删掉大图；可断点续跑 | `work/cat/OBS.npz`、`data/extract_OBS.json`、`data/survey_status.json` |
+| P1 | `17_inject_set.py` | 事先选定的 8 个观测上做注入测试（缺大图时重新下载） | `data/inject_OBS.json` |
+| P2 | `15_tiles.py` | 沿赤经分 0.3° 的块搜索；每块同时做零假设（时间平移 150/300/450/600）和 70 个假天体 | `data/tiles/tile_NN.json` |
+| P3 | `18_collect.py` | 合并各块；块内行号换算成整表行号（D11）；认证复查（D10）；冻结 | `data/phase1_tracks.json` |
+| P5 | `19_reveal.py` | 冻结后才运行：截图、自动剔除规则 1–3（D11、D12）、合并人工审核；`--rule3-scan` 记录权重图零值区 | `work/look/p1_*.png`、`data/phase1_vet.json`、`data/phase1_wgt_holes.json` |
+| P5 | `19b_sheets.py` | 人工审核用的拼图（同一比例尺） | `work/look/sheet_NN.png` |
+| P6 | `07_recover.py --all` | 全部观测上的已知天体找回 | `data/recover_all.json` |
+| P6 | `16_single.py --phase1` | 单次曝光（DET）天体测量与带加速度的距离拟合，先在已知 TNO 上验证（D8） | `data/single_phase1.json` |
+| P6 | `11_nisp.py --phase1` | NISP Y/J/H 强制测光 | `data/nisp_phase1.json` |
+| P7 | `20_mpc.py` | 与 MPC ITF 未归属观测比对 | `data/mpc_itf.json` |
+| P7 | `21_density.py` | 效率改正的面密度 N(<m)，按黄纬分组 | `data/density.json` |
+| P8 | `22_report.py` | 汇总全部数字并作图 | `data/phase1.json`、`figures/p1_*` |
+
+**阶段 1 新增的注意事项：**
+
+- 块搜索里检出的行号 `i` 是该块赤经窗口子表的行号；要查整张星表，先用 `18_collect.global_rows` 换算（D11）。
+- 静止残留检验按拟合轨迹预言的位移判断"是否已移开"，不按检出点本身（D11）。
+- 叠加图权重图在单次覆盖区有很多宇宙线小洞；"边缘或缺口"只认截断或延伸到截图边上的大片零权重区（D12）。
+- 面密度用的面积必须与假天体的放置条件一致：≥3 个满深度叠加图覆盖（16.01 平方度），不是清单网格的 17.25 平方度。
+
