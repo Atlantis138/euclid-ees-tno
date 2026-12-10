@@ -1,0 +1,524 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Euclid 黄道巡天：海王星外天体搜索·阶段 0</title>
+<meta name="description" content="用 Euclid DR1 公开的黄道巡天数据彩排一次海王星外天体搜索：10 个观测、23 条运动轨迹、18 个未登记候选，以及它们有多可信。">
+<style>
+:root{
+  --bg:#070b14;--card:#0e1420;--card2:#121a28;--ink:#e8ecf2;--muted:#9aa5b5;--faint:#5d6879;--line:#1f2938;--grid:#1a2331;--axis:#3a4657;
+  --accent:#f2c46d;
+  --s1:#338ced;--s2:#e76624;--s3:#00a888;--s4:#d28e05;--s5:#e24d8b;--gray:#6b7686;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 "PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",system-ui,sans-serif}
+main{max-width:960px;margin:0 auto;padding:40px 18px 90px}
+a{color:var(--s1)}
+.back{font-size:14px;color:var(--muted);text-decoration:none}
+.back:hover{color:var(--accent)}
+h1{font-family:"Songti SC","STSong","Noto Serif CJK SC","Noto Serif SC",serif;font-size:clamp(30px,5.6vw,46px);margin:18px 0 2px;letter-spacing:.05em;line-height:1.3}
+.en{color:var(--muted);font-style:italic;margin:0}
+.lead{margin:18px 0 8px}
+.note{color:var(--muted);font-size:14px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:10px;margin:22px 0 10px}
+.fact{border:1px solid var(--line);border-radius:10px;padding:12px 14px;background:var(--card)}
+.fact b{display:block;font-size:23px;color:var(--accent);line-height:1.3}
+.fact span{font-size:13px;color:var(--muted)}
+nav.toc{margin:26px 0 8px;display:flex;flex-wrap:wrap;gap:6px}
+nav.toc a{font-size:13px;color:var(--muted);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:2px 11px}
+nav.toc a:hover{color:var(--accent);border-color:var(--accent)}
+section{margin-top:54px}
+h2{font-size:24px;margin:0 0 6px;display:flex;gap:12px;align-items:baseline}
+h2 .no{font-family:"Songti SC","STSong","Noto Serif CJK SC",serif;color:var(--accent);font-size:30px;line-height:1}
+h3{font-size:17px;margin:26px 0 6px}
+p{margin:10px 0}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:16px 0}
+.cap{font-size:13.5px;color:var(--muted);margin:8px 2px 0}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+@media (max-width:760px){.two{grid-template-columns:1fr}}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{padding:5px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th{color:var(--muted);font-weight:normal}
+td:first-child,th:first-child{text-align:left}
+td.l,th.l{text-align:left}
+td{font-variant-numeric:tabular-nums}
+.scroll{overflow-x:auto}
+code{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:.92em}
+.btn{background:var(--card2);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:4px 12px;font:inherit;font-size:13.5px;cursor:pointer}
+.btn:hover{border-color:var(--accent)}
+.btn[aria-pressed=true]{border-color:var(--accent);color:var(--accent)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--muted);margin:6px 2px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.legend i.ring{background:none;border:2px solid}
+.legend i.bar{border-radius:2px}
+svg{display:block;width:100%;height:auto}
+svg text{fill:var(--muted);font-size:11.5px}
+svg .tick{font-variant-numeric:tabular-nums}
+svg .lab{fill:var(--ink);font-size:12px}
+.tip{position:fixed;pointer-events:none;background:#0b111c;border:1px solid var(--axis);border-radius:8px;padding:7px 10px;font-size:12.5px;line-height:1.55;color:var(--ink);z-index:9;max-width:300px;opacity:0;transition:opacity .1s}
+.funnel{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(130px,100%),1fr));gap:8px}
+.funnel div{background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.funnel b{display:block;font-size:20px}
+.funnel span{font-size:12.5px;color:var(--muted);line-height:1.5;display:block}
+.blinkbox{position:relative;width:min(100%,460px);aspect-ratio:1;margin:0 auto;background:#000;border-radius:8px;overflow:hidden}
+.blinkbox img{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated}
+.blinkbox svg{position:absolute;inset:0;width:100%;height:100%}
+.blinkbox .lab{position:absolute;left:10px;top:8px;font:12.5px/1.4 ui-monospace,Menlo,monospace;color:#cfd8e3;text-shadow:0 0 3px #000}
+.strip{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px;margin-top:12px}
+.strip figure{margin:0;text-align:center}
+.strip img{width:100%;aspect-ratio:1;image-rendering:pixelated;border-radius:4px;background:#000;display:block}
+.strip figcaption{font-size:12px;color:var(--muted)}
+.strip .empty{width:100%;aspect-ratio:1;border:1px dashed var(--line);border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:11px;color:var(--faint)}
+@media (max-width:600px){.strip{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.mult{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(170px,100%),1fr));gap:10px}
+.mult .cell{background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:8px}
+.mult .cell h4{margin:0 0 2px;font-size:13.5px;font-weight:normal;display:flex;align-items:center;gap:6px}
+.mult .cell h4 i{display:inline-block;width:9px;height:9px;border-radius:50%}
+.reveal{border:1px solid var(--accent);border-radius:14px;padding:18px 20px;background:linear-gradient(180deg,#141b27,#0e1420)}
+.reveal .big{font-family:"Songti SC","STSong","Noto Serif CJK SC",serif;font-size:clamp(24px,4.2vw,34px);color:var(--accent);letter-spacing:.03em;line-height:1.35}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:10px;margin-top:14px}
+.card{background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:14px;line-height:1.65}
+.card h4{margin:0 0 4px;font-size:16px;display:flex;align-items:center;gap:8px}
+.card h4 i{display:inline-block;width:10px;height:10px;border-radius:50%}
+.card .sub{color:var(--muted);font-size:13px}
+.timeline{list-style:none;padding:0;margin:10px 0;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:4px 0 10px 18px;font-size:14.5px}
+.timeline li::before{content:"";position:absolute;left:-6px;top:12px;width:10px;height:10px;border-radius:50%;background:var(--card);border:2px solid var(--axis)}
+.timeline li.key::before{border-color:var(--accent)}
+.timeline time{font-family:ui-monospace,Menlo,monospace;color:var(--muted);font-size:12.5px;margin-right:8px}
+.pill{display:inline-block;font-size:12px;border-radius:999px;padding:0 8px;border:1px solid var(--line);color:var(--muted)}
+.pill.ok{border-color:var(--s3);color:#5fd3b9}
+.pill.no{border-color:var(--s2);color:#f19a6c}
+.stage{display:flex;gap:2px}
+.stage span{flex:1;height:8px;border-radius:2px;background:var(--line)}
+.stage span.on{background:var(--s1)}
+.stage span.cut{background:var(--s2)}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:2px 14px;font-size:14px}
+.kv dt{color:var(--muted)}
+.kv dd{margin:0}
+footer{margin-top:60px;font-size:12px;color:var(--faint);line-height:1.7}
+.fieldwrap{position:relative;max-width:620px;margin:0 auto}
+.fieldwrap img{width:100%;display:block;border-radius:8px}
+.fieldwrap svg{position:absolute;inset:0;width:100%;height:100%}
+.fieldwrap svg circle{cursor:pointer}
+.bgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(200px,100%),1fr));gap:10px;margin-top:12px}
+.bcard{background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:8px;font-size:13px;line-height:1.55;scroll-margin-top:20px}
+.bcard.hl{border-color:var(--accent)}
+.bcard h4{margin:2px 2px 6px;font-size:14px;font-weight:normal;display:flex;gap:8px;align-items:center}
+.bcard h4 i{display:inline-block;width:9px;height:9px;border-radius:2px}
+.bcard .blinkbox{width:100%}
+.bcard .meta{color:var(--muted);margin:6px 2px 0;font-size:12.5px}
+.bcard .blinkbox .lab{font-size:11px;left:4px;top:4px;padding:1px 6px;border-radius:4px;background:rgba(8,12,20,.78);text-shadow:none}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr));gap:8px}
+.steps div{background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:9px 12px;font-size:13.5px;line-height:1.6}
+.steps b{color:var(--accent);font-family:ui-monospace,Menlo,monospace;font-weight:normal;margin-right:6px}
+.qa{border-left:3px solid var(--accent);padding:4px 0 4px 14px;margin:14px 0}
+.qa b{color:var(--ink)}
+.cbar{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--muted)}
+.cbar span.g{width:160px;height:10px;border-radius:3px}
+</style>
+</head>
+<body>
+<main>
+<a class="back" href="../">← My Pages</a>
+<h1>Euclid 黄道巡天：阶段 0 彩排</h1>
+<p class="en">A dress rehearsal for a trans-Neptunian search in Euclid DR1's Ecliptic Survey</p>
+<p class="lead">欧洲空间局的 Euclid 望远镜在 2023 年 12 月底，用 9 天沿黄道拍了一条约 19 平方度的带，称为"黄道巡天"（EES）。这批数据已随 DR1 公开。我想知道：在这么深的图像里（单点能看到 26.5 等），<b>能不能自己找出那些一小时只挪零点几角秒、离太阳 40 AU 上下的海王星外天体（TNO）</b>？阶段 0 是一次彩排：先只用全部 149 个观测里的 10 个，把从下载、测量、搜索到检验的整条流程完整跑通，同时量出每一步的可信度。</p>
+<p class="note">这一页汇总阶段 0 的结果。图像都是 Euclid 原始叠加图的局部，是写这页时从公开存储桶现取的；数字来自仓库里的 <code>data/phase0.json</code>。完整的技术报告见 <a href="PHASE0_REPORT.md">PHASE0_REPORT.md</a>，执行方案见 <a href="PHASE0_PLAN.md">PHASE0_PLAN.md</a>，过程中的每个决定见 <a href="DECISIONS.md">DECISIONS.md</a>。</p>
+
+<div class="facts">
+  <div class="fact"><b>10 / 149</b><span>阶段 0 用到的观测（obsID）数 / EES 全部</span></div>
+  <div class="fact"><b>26.5 等</b><span>VIS 点源 50% 完整度（注入测试）</span></div>
+  <div class="fact"><b>6–8 mas</b><span>对 Gaia DR3 的位置精度（每个坐标）</span></div>
+  <div class="fact"><b>23 条</b><span>运动轨迹：5 个已知 TNO + 18 个未登记候选</span></div>
+  <div class="fact"><b>0 条</b><span>4 次零假设测试里出现的假轨迹</span></div>
+  <div class="fact"><b>94.6%</b><span>假天体测试的关联成功率</span></div>
+</div>
+
+<nav class="toc">
+  <a href="#s1">1 数据：EES 与 obsID</a><a href="#s2">2 一张叠加图</a><a href="#s3">3 流程</a><a href="#s4">4 精度与深度</a><a href="#s5">5 已知 TNO</a><a href="#s6">6 未登记候选</a><a href="#s7">7 可信吗</a><a href="#s8">8 距离</a><a href="#s9">9 下一步</a>
+</nav>
+
+<section id="s1">
+<h2><span class="no">1</span>数据：EES 与 obsID</h2>
+<p><b>obsID 是 Euclid 一次"观测"的编号</b>，比如 66338。望远镜对准一块约 0.6 平方度的天区，可见光相机 VIS 拍 7 张曝光（4 张 560 秒、3 张 89 秒，中间稍微挪动位置，即"抖动"），近红外相机 NISP 穿插拍 Y、J、H 三个波段。官方流水线把 7 张 VIS 合成一张"叠加图"，总曝光约 42 分钟、跨约 1 小时；我们搜索用的就是它。</p>
+<p>EES 一共有 <b>149 个观测</b>。它们彼此的区别<b>既在天区，也在时间</b>：望远镜沿黄道一块块往前铺，同一块天区会在约 3.7 小时的间隔内被拍 3–4 次，正是这几次重复让"会动的东西"现出原形。下图每个多边形是一个观测的覆盖范围，颜色表示拍摄日期；金色描边的是阶段 0 用到的 10 个。</p>
+<div class="panel">
+  <svg id="skymap" viewBox="0 0 900 560" role="img" aria-label="EES 149 个观测的天区覆盖图"></svg>
+  <div class="row" style="justify-content:space-between;margin-top:6px">
+    <div class="cbar">12-23 <span class="g" id="cbar"></span> 12-31（拍摄日期，2023 年）</div>
+    <div class="legend"><span><i class="ring" style="border-color:var(--accent)"></i>阶段 0 用到的 10 个观测</span></div>
+  </div>
+  <p class="cap">横轴为赤经（向左增大，与天空中看到的方向一致），纵轴为赤纬。鼠标移到多边形上可看 obsID 和时间。实测：<b>没有任何一块天区的两次访问相隔超过 1 天</b>，所以 EES 单独给出的弧段最长约半天，这一点在第 8、9 节很重要。</p>
+</div>
+<p>阶段 0 的 10 个观测分两组：12 月 29 日赤经约 11° 处的 66306、66309、66312（另加一个单独的 66324），以及 12 月 30–31 日赤经约 12.5–13.3° 处的 66332 到 66350。它们是按事先写下的规则选的（覆盖足够多已知 TNO、每处至少 3 次重复），选定并提交之后才开始下载。</p>
+</section>
+
+<section id="s2">
+<h2><span class="no">2</span>一张叠加图长什么样</h2>
+<p>下面是 obsID 66338 的整张 VIS 叠加图（原图 26265 × 31419 像素，每像素 0.1″，单个文件 3.3 GB），这里每 32×32 像素合成一点。圆圈标出这张图里出现的轨迹：<span style="color:var(--s1)">蓝色</span>为已知 TNO，<span style="color:var(--s2)">橙色</span>为未登记候选；点一下会跳到它的动图。在这个缩小比例下它们都只是一个像素，肉眼看不出来——这正是要靠程序搜索的原因。</p>
+<div class="panel">
+  <div class="fieldwrap"><img src="img/field_66338.png" alt="obsID 66338 整张 VIS 叠加图的缩略图" width="820" height="981"><svg id="fieldsvg" viewBox="0 0 820 981"></svg></div>
+  <p class="cap">图按探测器方向显示，没有转成北朝上；左上角箭头标出北（N）和东（E）。亮星的十字形是望远镜支架造成的衍射芒；边缘的缺口是 7 张曝光抖动后覆盖不到的地方。</p>
+</div>
+</section>
+
+<section id="s3">
+<h2><span class="no">3</span>流程：从 149 个观测到 23 条轨迹</h2>
+<div class="steps">
+  <div><b>S1</b>列出 EES 全部曝光与文件，算出每个观测的覆盖和彼此的重叠</div>
+  <div><b>S2</b>预报已知 TNO 在每张图里的位置（以 Euclid 为观测点，与地心相差约 58″），按规则选子区</div>
+  <div><b>S3</b>分段并行下载，每个观测 6.6 GB、约 45 秒；处理完即删</div>
+  <div><b>S4</b>源提取：每张叠加图约 50 万个源，5–7 分钟</div>
+  <div><b>S5</b>时间校准：用主带小行星的拖尾测出，真实曝光中点比头文件晚 9.3 秒</div>
+  <div><b>S6</b>天体测量：对 Gaia DR3 校准，每个坐标 6–8 毫角秒</div>
+  <div><b>S7</b>在预报位置附近找回已知 TNO，逐个记录找不到的原因</div>
+  <div><b>S8</b>注入 3200 个假点源，量出完整度和位置误差</div>
+  <div><b>S9</b>运动搜索：去掉静止源，三个时刻连线，带观测者加速度拟合；做零假设和假天体检验；逐个截图</div>
+  <div><b>S10</b>在 NISP 近红外单次曝光里，沿轨迹做 Y/J/H 测光</div>
+  <div><b>S11</b>汇总数字、作图、写报告</div>
+</div>
+<p class="note">每一步是 <code>pipeline/</code> 里的一个脚本。实际处理用时约 3 小时；原先估计 1–1.5 天，快在数据下载很快、几处预想中的难点一两次修正就解决了，以及只用了 10 个观测。</p>
+</section>
+
+<section id="s4">
+<h2><span class="no">4</span>精度与深度</h2>
+<div class="two">
+  <div class="panel">
+    <h3 style="margin-top:0">能看多暗：注入测试</h3>
+    <svg id="compl" viewBox="0 0 440 280"></svg>
+    <p class="cap">往 66306 里注入 3200 个已知亮度的假点源，看能找回多少。50% 完整度在 VIS <b id="m50"></b> 等；亮端约 9% 的损失主要是与邻近源混在一起。</p>
+  </div>
+  <div class="panel">
+    <h3 style="margin-top:0">位置准不准：与 Gaia DR3 比较</h3>
+    <svg id="astro" viewBox="0 0 440 280"></svg>
+    <p class="cap">10 张叠加图里星的位置与 Gaia DR3 之差，每个坐标的散布 5.7–7.5 毫角秒，计划里的及格线是 30。运动天体会差一些（约 10–15 毫角秒），因为它在一小时的叠加时间里拖了约 2 个像素。</p>
+  </div>
+</div>
+</section>
+
+<section id="s5">
+<h2><span class="no">5</span>已知 TNO：找回来了吗</h2>
+<p>子区里有 8 个已知 TNO 落在图上（预报误差在 60″ 以内）。下表是逐个的结果，"偏差"是实测位置与预报之差——有几个偏了 1–4″，说明这些数据本身就能改进它们的轨道。</p>
+<div class="panel scroll"><table id="rectab"></table></div>
+<p>2015 VS207 是唯一没找到的：三张图里预报位置都空空如也（那里没有比 27 等更亮的东西），20′ 内也没有速度相符的轨迹。最可能是它的轨道误差远大于给出的值，但没有证实。其余 5 个被运动搜索独立找到，下面是它们的动图：</p>
+<div class="row" style="margin-top:6px"><button class="btn" id="play" aria-pressed="true">暂停闪烁</button><span class="note">每帧是同一块 9″×9″ 天区在不同时刻的样子，圆圈标出天体当时的位置；小点是它在其他时刻的位置。</span></div>
+<div class="bgrid" id="known"></div>
+</section>
+
+<section id="s6">
+<h2><span class="no">6</span>18 个未登记候选</h2>
+<p>运动搜索一共找到 23 条轨迹。除了上面 5 个已知 TNO，另外 18 条在已知天体表（SkyBoT，按位置和速度同时比对）里找不到对应。下图是它们的速度和亮度：候选比已知的普遍暗 1–3 等，速度却和已知 TNO 落在同一范围。</p>
+<div class="panel">
+  <svg id="ratemag" viewBox="0 0 900 330"></svg>
+  <div class="legend"><span><i style="background:var(--s1)"></i>已知 TNO（5）</span><span><i style="background:var(--s2)"></i>未登记候选（18）</span></div>
+</div>
+<div class="bgrid" id="cands"></div>
+</section>
+
+<section id="s7">
+<h2><span class="no">7</span>它们可信吗</h2>
+<p>要回答两个不同的问题：<b>它们是不是真实存在、在移动的天体</b>？以及<b>它们是不是没人发现过的新天体</b>？</p>
+<h3>证据一：零假设测试——随机连线连不出来</h3>
+<p>把第 k 张图人为平移 k×150″（以及 300″、450″、600″），真实天体的轨迹就被打乱了，但图上"非静止源"的数量和分布不变。再跑一遍同样的搜索，看能"凭空"连出多少条：<b>4 次都是 0 条</b>（速度 1″/h 以内）。换算成每平方度不到 0.86 条（95% 上限），而真实数据里是每平方度约 26 条。</p>
+<h3>证据二：假天体测试——真有东西就能找到</h3>
+<div class="two">
+  <div class="panel"><svg id="effm" viewBox="0 0 440 250"></svg><p class="cap">按亮度：25.5 等以亮约 98%，最暗的一档约 87%。</p></div>
+  <div class="panel"><svg id="effr" viewBox="0 0 440 250"></svg><p class="cap">按速度：太慢（&lt;0.035″/h）的会被误当成静止源，降到约 72%。</p></div>
+</div>
+<p>在源表里加入 400 个带真实弯曲的假运动天体，能被搜索连上的占 94.6%（297/314）。加入它们之后，其余的真实轨迹仍是那 23 条，没有多出来。</p>
+<h3>证据三：另一台仪器也看到了</h3>
+<p>NISP 近红外曝光和 VIS 曝光不在同一时刻。沿着 VIS 轨迹推算的位置去 NISP 图里测光，18 个候选中有 <b>12 个在至少一个波段 S/N ≥ 5</b>，颜色和已知 TNO 相近；测不到的 5 个都是最暗的（VIS ≥ 25.9），和 NISP 的深度相符。每张卡片底部的"NISP S/N"就是这项结果。</p>
+<h3>我的判断</h3>
+<div class="qa"><b>是真实的运动天体吗？</b>大多数是，把握较高。我主观估计（不是测量）18 个中至少 12–15 个是真实的太阳系天体；最暗的几个（#16、#18、#22）证据最弱。零假设测试排除的是"随机巧合"，排除不了会"自己动"的仪器效应——截图和 NISP 检验部分弥补了这一点。</div>
+<div class="qa"><b>是新发现吗？</b>还不能说。它们暗到 25–26.5 等，多数地面巡天拍不到，所以很可能有不少确实没登记过；但还没和小行星中心（MPC）的全部记录比对，而且按惯例，新天体要有不同夜晚的观测、能定出轨道才算"发现"。现在每个候选只有约半天的弧段，阶段 0 也按计划没有向 MPC 提交任何东西。</div>
+</section>
+
+<section id="s8">
+<h2><span class="no">8</span>半天的弧段也能量距离</h2>
+<p>这是阶段 0 最意外的收获，也更正了我此前"一天的弧段定不出距离"的说法。拍摄时太阳距角约 85°，Euclid 正绕太阳转圈，它的向心加速度让远处天体在天上的路径<b>微微弯曲</b>：42 AU 处的 TNO 在 11 小时里偏离直线约 0.15″，而且越远弯得越少。把这个弯曲量测出来，就能反推距离。</p>
+<div class="two">
+  <div class="panel"><svg id="distk" viewBox="0 0 440 300"></svg><p class="cap">假天体的真实距离与由弯曲推出的距离。橙色是弯曲 &gt; 3σ 的；它们系统偏小——只挑"显著"的，会挑到向上涨落的。蓝色方块是 5 个已知 TNO。</p></div>
+  <div class="panel"><table id="ktab"></table><p class="cap">已知 TNO：4 个时刻的 2013 SE106 测得 44 AU（实际 42.4）；只有 3 个时刻的轨迹大多只能给下限，RM279 甚至差了 2.4σ。所以第 6 节卡片上的距离，3 个时刻的只当下限看。</p></div>
+</div>
+</section>
+
+<section id="s9">
+<h2><span class="no">9</span>下一步：阶段 1</h2>
+<p>阶段 0 量出的数字全部达到事先写下的及格线（天体测量、已知天体找回、假候选、处理速度）。阶段 1 是正式版：</p>
+<ul>
+  <li><b>跑全部 149 个观测</b>，串行约 20 小时（估算）。按面积粗略外推，可能会有 300–450 条轨迹，这个数随黄纬变化，误差可能是一倍。</li>
+  <li><b>规则先冻结、再看结果</b>：阶段 0 有几条规则是看过结果后才加的（都已登记），正式版里不允许。</li>
+  <li><b>较亮的候选改用单次曝光测位置</b>：3 个观测就有约 21 个时刻，没有叠加拖尾，距离会测得准很多。</li>
+  <li><b>与 MPC 比对</b>已知轨道和"未归属观测"，再决定是否提交。</li>
+</ul>
+<p>阶段 1 能把"它们是真实的、大约在多远"做扎实，但 EES 本身没有跨天的重复，所以<b>定不出轨道</b>；要真正确认为新天体，需要大望远镜后续观测，或 Euclid、鲁宾天文台以后的数据。</p>
+</section>
+
+<footer>
+<p>数据：ESA Euclid 任务 DR1（经 ESA 科学数据中心与 NASA/IPAC IRSA 获取）、Gaia DR3、JPL Horizons、IMCCE SkyBoT。处理在云端容器中完成，图像为写这页时从 IRSA 公开存储桶按需截取；脚本在 <code>pipeline/</code>，本页数据在 <code>data/page.json</code>。本页的候选均未经确认，也没有提交给 MPC。</p>
+<p>2026-12-10</p>
+</footer>
+</main>
+<div class="tip" id="tip"></div>
+
+<script>
+"use strict";
+const $ = s => document.querySelector(s);
+const NS = "http://www.w3.org/2000/svg";
+function el(tag, attrs = {}, parent) {
+  const e = document.createElementNS(NS, tag);
+  for (const k in attrs) e.setAttribute(k, attrs[k]);
+  if (parent) parent.appendChild(e);
+  return e;
+}
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const C = { s1: css("--s1"), s2: css("--s2"), gray: css("--gray"), grid: css("--grid"), axis: css("--axis"), muted: css("--muted"), ink: css("--ink"), accent: css("--accent"), card: css("--card"), line: css("--line"), bg: css("--bg") };
+const fmt = (x, d = 0) => x == null || isNaN(x) ? "—" : Number(x).toFixed(d);
+const tip = $("#tip");
+function showTip(ev, html) { tip.innerHTML = html; tip.style.opacity = 1; moveTip(ev); }
+function moveTip(ev) {
+  const x = ev.clientX + 14, y = ev.clientY + 14, w = tip.offsetWidth, h = tip.offsetHeight;
+  tip.style.left = Math.min(x, innerWidth - w - 8) + "px";
+  tip.style.top = (y + h > innerHeight - 8 ? ev.clientY - h - 10 : y) + "px";
+}
+function hideTip() { tip.style.opacity = 0; }
+function hover(e, html) {
+  e.addEventListener("mouseenter", ev => showTip(ev, typeof html === "function" ? html() : html));
+  e.addEventListener("mousemove", moveTip);
+  e.addEventListener("mouseleave", hideTip);
+}
+const mjdDay = m => new Date((m + 2400000.5 - 2440587.5) * 86400000);
+const fmtUT = m => { const d = mjdDay(m); return d.toISOString().slice(5, 16).replace("T", " ") + " UTC"; };
+const HDIST = { "2013 SE106": 42.445, "2015 RR277": 47.784, "2015 RM279": 46.663, "2015 RN280": 46.403, "2003 QT91": 41.81 };
+
+/* generic axes: returns {x, y, g} */
+function axes(svg, o) {
+  const W = +svg.getAttribute("viewBox").split(" ")[2], H = +svg.getAttribute("viewBox").split(" ")[3];
+  const m = Object.assign({ l: 52, r: 14, t: 14, b: 42 }, o.margin || {});
+  const tx = o.logx ? Math.log10 : (v => v), ty = o.logy ? Math.log10 : (v => v);
+  const x = v => m.l + (tx(v) - tx(o.x[0])) / (tx(o.x[1]) - tx(o.x[0])) * (W - m.l - m.r);
+  const y = v => H - m.b - (ty(v) - ty(o.y[0])) / (ty(o.y[1]) - ty(o.y[0])) * (H - m.t - m.b);
+  const g = el("g", {}, svg);
+  for (const v of o.yt) {
+    el("line", { x1: m.l, x2: W - m.r, y1: y(v), y2: y(v), stroke: C.grid }, g);
+    el("text", { x: m.l - 6, y: y(v) + 4, "text-anchor": "end", class: "tick" }, g).textContent = o.yf ? o.yf(v) : v;
+  }
+  for (const v of o.xt) {
+    el("line", { x1: x(v), x2: x(v), y1: H - m.b, y2: H - m.b + 4, stroke: C.axis }, g);
+    el("text", { x: x(v), y: H - m.b + 17, "text-anchor": "middle", class: "tick" }, g).textContent = o.xf ? o.xf(v) : v;
+  }
+  el("line", { x1: m.l, x2: W - m.r, y1: H - m.b, y2: H - m.b, stroke: C.axis }, g);
+  el("text", { x: (m.l + W - m.r) / 2, y: H - 6, "text-anchor": "middle" }, g).textContent = o.xl;
+  const yl = el("text", { x: 13, y: (m.t + H - m.b) / 2, "text-anchor": "middle", transform: `rotate(-90 13 ${(m.t + H - m.b) / 2})` }, g);
+  yl.textContent = o.yl;
+  return { x, y, g, W, H, m };
+}
+
+/* blink cards */
+const players = [];
+let playing = true;
+function blinkCard(t, parent, color, P) {
+  const card = document.createElement("div");
+  card.className = "bcard";
+  card.id = "trk-" + t.n;
+  const name = t.ident || `候选 #${t.n}`;
+  const t0 = t.epochs[0].jd;
+  card.innerHTML = `<h4><i style="background:${color}"></i>${name}</h4>`;
+  const box = document.createElement("div");
+  box.className = "blinkbox";
+  const imgs = t.epochs.map(e => {
+    const im = document.createElement("img");
+    im.src = e.img; im.alt = `${name}，obsID ${e.obs}`; im.loading = "lazy"; im.style.opacity = 0;
+    box.appendChild(im); return im;
+  });
+  const S = t.stamp_px;
+  const sv = el("svg", { viewBox: `0 0 ${S} ${S}` });
+  const dots = t.epochs.map(e => el("circle", { cx: e.px + .5, cy: S - 1 - e.py + .5, r: 1.1, fill: color, opacity: .8 }, sv));
+  const ring = el("circle", { r: 6, fill: "none", stroke: color, "stroke-width": 1.2 }, sv);
+  // compass (all stacks share orientation)
+  const cp = P.compass["66338"];
+  const cg = el("g", { transform: `translate(${S - 12},12)` }, sv);
+  for (const [k, v] of Object.entries(cp)) {
+    el("line", { x1: 0, y1: 0, x2: v[0] * 8, y2: v[1] * 8, stroke: "#cfd8e3", "stroke-width": .7 }, cg);
+    const tx = el("text", { x: v[0] * 11, y: v[1] * 11 + 2, "text-anchor": "middle", style: "font-size:4.5px;fill:#cfd8e3" }, cg); tx.textContent = k;
+  }
+  box.appendChild(sv);
+  const lab = document.createElement("div"); lab.className = "lab"; box.appendChild(lab);
+  card.appendChild(box);
+  const d = (t.n_det >= 4 && t.dist_au != null) ? `约 ${fmt(t.dist_au)} AU（1σ ${fmt(t.dist_lo)}–${t.dist_hi ? fmt(t.dist_hi) : "∞"}）`
+    : (t.dist_lo ? `&gt;${fmt(t.dist_lo)} AU（3 个时刻，只当下限）` : "—");
+  const sn = ["Y", "J", "H"].map(b => t.nisp[b] ? t.nisp[b].snr : null);
+  const odd = sn.filter(v => v != null && v >= 5).length === 1 && sn.filter(v => v != null && v < 3).length === 2;
+  const ns = sn.map(v => v == null ? "–" : fmt(v)).join("/") + (odd ? "（只有单个波段，可能受污染，不计入）" : "");
+  card.insertAdjacentHTML("beforeend", `<div class="meta">${fmt(t.rate, 3)}″/h · VIS ${fmt(t.vis, 2)} · ${t.n_det} 个时刻<br>距离 ${d}<br>NISP Y/J/H S/N ${ns}</div>`);
+  parent.appendChild(card);
+  let k = 0;
+  function show() {
+    imgs.forEach((im, i) => im.style.opacity = i === k ? 1 : 0);
+    const e = t.epochs[k];
+    ring.setAttribute("cx", e.px + .5); ring.setAttribute("cy", S - 1 - e.py + .5);
+    lab.textContent = `${e.obs}  +${((e.jd - t0) * 24).toFixed(1)} h  ${e.mag.toFixed(2)}`;
+  }
+  show();
+  players.push(() => { k = (k + 1) % imgs.length; show(); });
+}
+setInterval(() => { if (playing) players.forEach(f => f()); }, 750);
+$("#play").addEventListener("click", ev => {
+  playing = !playing; ev.target.setAttribute("aria-pressed", playing); ev.target.textContent = playing ? "暂停闪烁" : "继续闪烁";
+});
+
+fetch("data/page.json").then(r => r.json()).then(P => {
+  const T = P.tracks;
+  /* sky map */
+  {
+    const svg = $("#skymap");
+    const ra0 = 14.2, ra1 = 5.6, de0 = 1.3, de1 = 7.0;
+    const cosd = Math.cos(4.2 * Math.PI / 180);
+    const W = 900, H = 560, m = { l: 44, r: 10, t: 10, b: 36 };
+    const sc = Math.min((W - m.l - m.r) / ((ra0 - ra1) * cosd), (H - m.t - m.b) / (de1 - de0));
+    const x = r => m.l + (ra0 - r) * cosd * sc, y = d => H - m.b - (d - de0) * sc;
+    for (let r = 6; r <= 14; r++) {
+      el("line", { x1: x(r), x2: x(r), y1: y(de0), y2: y(de1), stroke: C.grid }, svg);
+      el("text", { x: x(r), y: H - m.b + 16, "text-anchor": "middle", class: "tick" }, svg).textContent = r + "°";
+    }
+    for (let d = 2; d <= 7; d++) {
+      el("line", { x1: x(ra0), x2: x(ra1), y1: y(d), y2: y(d), stroke: C.grid }, svg);
+      el("text", { x: m.l - 6, y: y(d) + 4, "text-anchor": "end", class: "tick" }, svg).textContent = d + "°";
+    }
+    el("text", { x: W / 2, y: H - 4, "text-anchor": "middle" }, svg).textContent = "赤经";
+    el("text", { x: 12, y: (H - m.b) / 2, "text-anchor": "middle", transform: `rotate(-90 12 ${(H - m.b) / 2})` }, svg).textContent = "赤纬";
+    const mj0 = 60301.0, mj1 = 60310.0;
+    const col = mj => `hsl(212 ${55 + 20 * (mj - mj0) / (mj1 - mj0)}% ${78 - 48 * (mj - mj0) / (mj1 - mj0)}%)`;
+    $("#cbar").style.background = `linear-gradient(90deg,${col(mj0)},${col(mj1)})`;
+    const fps = [...P.footprints].sort((a, b) => a.used - b.used);
+    for (const f of fps) {
+      const pts = f.poly.map(p => `${x(p[0]).toFixed(1)},${y(p[1]).toFixed(1)}`).join(" ");
+      const pg = el("polygon", { points: pts, fill: col(f.mjd), "fill-opacity": f.used ? .8 : .32, stroke: f.used ? C.accent : col(f.mjd), "stroke-width": f.used ? 1.8 : .6 }, svg);
+      hover(pg, `<b>obsID ${f.id}</b>${f.used ? "（阶段 0 用到）" : ""}<br>${fmtUT(f.mjd)}`);
+    }
+  }
+  /* field preview */
+  {
+    const svg = $("#fieldsvg");
+    for (const mk of P.field.marks) {
+      const c = mk.ident ? C.s1 : C.s2;
+      const ci = el("circle", { cx: mk.fx, cy: mk.fy, r: 13, fill: "none", stroke: c, "stroke-width": 2.5 }, svg);
+      const left = mk.fx > 640;
+      el("text", { x: mk.fx + (left ? -16 : 16), y: mk.fy + 5, "text-anchor": left ? "end" : "start", style: `fill:${c};font-size:15px;font-weight:bold;paint-order:stroke;stroke:#fff;stroke-width:3px` }, svg).textContent = mk.ident ? mk.ident : "#" + mk.n;
+      hover(ci, `${mk.ident || "候选 #" + mk.n}<br><span style="color:var(--muted)">点击跳到动图</span>`);
+      ci.addEventListener("click", () => {
+        const c = document.getElementById("trk-" + mk.n);
+        if (c) { c.scrollIntoView({ behavior: "smooth", block: "center" }); c.classList.add("hl"); setTimeout(() => c.classList.remove("hl"), 2500); }
+      });
+    }
+    const cp = P.compass["66338"], g = el("g", { transform: "translate(60,60)" }, svg);
+    for (const [k, v] of Object.entries(cp)) {
+      el("line", { x1: 0, y1: 0, x2: v[0] * 40, y2: v[1] * 40, stroke: "#111", "stroke-width": 3 }, g);
+      el("text", { x: v[0] * 52, y: v[1] * 52 + 6, "text-anchor": "middle", style: "fill:#111;font-size:18px;font-weight:bold" }, g).textContent = k;
+    }
+  }
+  /* completeness */
+  {
+    const a = axes($("#compl"), { x: [22, 27], y: [0, 1], xt: [22, 23, 24, 25, 26, 27], yt: [0, .25, .5, .75, 1], yf: v => (v * 100) + "%", xl: "注入的 VIS 星等", yl: "找回比例" });
+    const pts = P.completeness.map(c => `${a.x(c.mag)},${a.y(c.frac)}`).join(" ");
+    el("polyline", { points: pts, fill: "none", stroke: C.s1, "stroke-width": 2 }, a.g);
+    el("line", { x1: a.x(P.m50), x2: a.x(P.m50), y1: a.y(0), y2: a.y(1), stroke: C.accent, "stroke-dasharray": "4 3" }, a.g);
+    el("text", { x: a.x(P.m50) - 6, y: a.y(.55), "text-anchor": "end", class: "lab" }, a.g).textContent = "50%：" + P.m50.toFixed(2);
+    for (const c of P.completeness) {
+      const h = el("circle", { cx: a.x(c.mag), cy: a.y(c.frac), r: 8, fill: "transparent" }, a.g);
+      hover(h, `VIS ${c.mag.toFixed(2)}：找回 ${(c.frac * 100).toFixed(0)}%<br>位置误差 ${c.pos ?? "—"} mas`);
+    }
+    $("#m50").textContent = P.m50.toFixed(2);
+  }
+  /* astrometry */
+  {
+    const st = P.summary.astrometry.per_stack, ids = Object.keys(st);
+    const a = axes($("#astro"), { x: [-.5, ids.length - .5], y: [0, 32], xt: [], yt: [0, 10, 20, 30], xl: "obsID", yl: "与 Gaia 之差的散布（毫角秒）" });
+    el("line", { x1: a.x(-.5), x2: a.x(ids.length - .5), y1: a.y(30), y2: a.y(30), stroke: C.accent, "stroke-dasharray": "4 3" }, a.g);
+    el("text", { x: a.x(ids.length - .6), y: a.y(30) - 5, "text-anchor": "end", class: "lab" }, a.g).textContent = "及格线 30";
+    ids.forEach((id, i) => {
+      el("text", { x: a.x(i), y: a.H - a.m.b + 16, "text-anchor": "middle", class: "tick", style: "font-size:9.5px" }, a.g).textContent = id.slice(2);
+      const [rx, ry] = st[id].rms_fit_mas;
+      el("circle", { cx: a.x(i) - 4, cy: a.y(rx), r: 4.5, fill: C.s1, stroke: C.card, "stroke-width": 1.5 }, a.g);
+      el("circle", { cx: a.x(i) + 4, cy: a.y(ry), r: 4.5, fill: C.s2, stroke: C.card, "stroke-width": 1.5 }, a.g);
+      const h = el("rect", { x: a.x(i) - 14, y: a.y(32), width: 28, height: a.y(0) - a.y(32), fill: "transparent" }, a.g);
+      hover(h, `obsID ${id}<br>赤经方向 ${rx} mas，赤纬方向 ${ry} mas<br>参与的 Gaia 星 ${st[id].n_used} 颗`);
+    });
+    el("circle", { cx: a.x(0), cy: a.y(24), r: 4.5, fill: C.s1 }, a.g);
+    el("text", { x: a.x(0) + 9, y: a.y(24) + 4, class: "lab" }, a.g).textContent = "赤经";
+    el("circle", { cx: a.x(1.4), cy: a.y(24), r: 4.5, fill: C.s2 }, a.g);
+    el("text", { x: a.x(1.4) + 9, y: a.y(24) + 4, class: "lab" }, a.g).textContent = "赤纬";
+  }
+  /* recovery table */
+  {
+    const rows = P.recover.map(r => {
+      const ok = r.n_found === r.n_obs, none = r.n_found === 0;
+      const off = r.offset ? Math.hypot(r.offset[0], r.offset[1]).toFixed(2) + "″" : "—";
+      return `<tr><td class="l">${r.name}</td><td>${r.V.toFixed(2)}</td><td>${r.unc3.toFixed(1)}″</td><td>${r.n_found} / ${r.n_obs}</td><td>${off}</td><td class="l"><span class="pill ${none ? "no" : "ok"}">${none ? "未找到" : ok ? "全部找到" : "部分找到"}</span>${none ? ` <span class="note">${r.reasons.join("；") === "below detection threshold or lost in stack" ? "预报位置为空" : r.reasons.join("；")}</span>` : ""}</td></tr>`;
+    }).join("");
+    $("#rectab").innerHTML = `<tr><th class="l">天体</th><th>预报 V 星等</th><th>预报误差（3σ）</th><th>找到 / 所在图数</th><th>实测−预报</th><th class="l">结果</th></tr>${rows}`;
+  }
+  /* blink cards */
+  T.filter(t => t.ident).forEach(t => blinkCard(t, $("#known"), C.s1, P));
+  T.filter(t => !t.ident).forEach(t => blinkCard(t, $("#cands"), C.s2, P));
+  /* rate vs mag */
+  {
+    const a = axes($("#ratemag"), { x: [23, 26.8], y: [0, .32], xt: [23, 23.5, 24, 24.5, 25, 25.5, 26, 26.5], yt: [0, .1, .2, .3], xl: "VIS 星等（各时刻中位数）", yl: "速度（″/h）" });
+    for (const t of T) {
+      const c = t.ident ? C.s1 : C.s2;
+      const p = t.ident ? el("rect", { x: a.x(t.vis) - 6, y: a.y(t.rate) - 6, width: 12, height: 12, rx: 2, fill: c, stroke: C.card, "stroke-width": 2 }, a.g)
+        : el("circle", { cx: a.x(t.vis), cy: a.y(t.rate), r: 6, fill: c, stroke: C.card, "stroke-width": 2 }, a.g);
+      p.style.cursor = "pointer";
+      if (t.ident) el("text", { x: a.x(t.vis) + 10, y: a.y(t.rate) + (t.ident === "2013 SE106" ? 14 : -6), class: "lab" }, a.g).textContent = t.ident;
+      hover(p, `<b>${t.ident || "候选 #" + t.n}</b><br>${t.rate.toFixed(3)}″/h，VIS ${t.vis.toFixed(2)}<br>${t.n_det} 个时刻，χ² ${t.chi2}/${t.dof}`);
+      p.addEventListener("click", () => document.getElementById("trk-" + t.n).scrollIntoView({ behavior: "smooth", block: "center" }));
+    }
+  }
+  /* fake efficiency */
+  function eff(svgId, key, edges, log, xl, xt) {
+    const F = P.fakes;
+    const a = axes($(svgId), { x: [edges[0], edges[edges.length - 1]], logx: log, y: [0, 1], xt, yt: [0, .5, 1], yf: v => (v * 100) + "%", xl, yl: "关联成功率" });
+    const pts = [];
+    for (let i = 0; i < edges.length - 1; i++) {
+      const s = F.filter(f => f[key] >= edges[i] && f[key] < edges[i + 1]);
+      if (!s.length) continue;
+      const p = s.filter(f => f.ok).length / s.length, e = Math.sqrt(p * (1 - p) / s.length);
+      const xc = log ? Math.sqrt(edges[i] * edges[i + 1]) : (edges[i] + edges[i + 1]) / 2;
+      pts.push([xc, p]);
+      el("line", { x1: a.x(xc), x2: a.x(xc), y1: a.y(Math.max(0, p - e)), y2: a.y(Math.min(1, p + e)), stroke: C.s1, "stroke-width": 2 }, a.g);
+      const c = el("circle", { cx: a.x(xc), cy: a.y(p), r: 5, fill: C.s1, stroke: C.card, "stroke-width": 2 }, a.g);
+      hover(c, `${edges[i]}–${edges[i + 1]}：${s.filter(f => f.ok).length} / ${s.length}（${(p * 100).toFixed(0)}%）`);
+    }
+    el("polyline", { points: pts.map(q => `${a.x(q[0])},${a.y(q[1])}`).join(" "), fill: "none", stroke: C.s1, "stroke-width": 2, opacity: .6 }, a.g);
+  }
+  eff("#effm", "m", [23, 24, 25, 25.5, 26, 26.5], false, "VIS 星等", [23, 24, 25, 26]);
+  eff("#effr", "r", [0.02, 0.035, 0.05, 0.1, 0.3, 1.0], true, "速度（″/h）", [0.02, 0.05, 0.1, 0.3, 1]);
+  /* distance */
+  {
+    const a = axes($("#distk"), { x: [15, 90], y: [5, 600], logx: true, logy: true, xt: [20, 30, 40, 60, 80], yt: [10, 30, 100, 300], xl: "真实距离（AU）", yl: "由弯曲推出的距离（AU）" });
+    el("line", { x1: a.x(15), y1: a.y(15), x2: a.x(90), y2: a.y(90), stroke: C.muted, "stroke-dasharray": "3 3" }, a.g);
+    for (const f of P.fakes) {
+      if (!f.ok || !f.fd) continue;
+      const strong = f.ks > 3;
+      el("circle", { cx: a.x(f.d), cy: a.y(Math.min(580, Math.max(5.5, f.fd))), r: strong ? 3.6 : 2.4, fill: strong ? C.s2 : C.gray, opacity: strong ? .95 : .6 }, a.g);
+    }
+    for (const t of T.filter(t => t.ident && t.dist_au)) {
+      const r = el("rect", { x: a.x(HDIST[t.ident]) - 6, y: a.y(t.dist_au) - 6, width: 12, height: 12, rx: 2, fill: C.s1, stroke: C.card, "stroke-width": 2 }, a.g);
+      hover(r, `<b>${t.ident}</b><br>由弯曲：${fmt(t.dist_au)} AU（${fmt(t.dist_lo)}–${t.dist_hi ? fmt(t.dist_hi) : "∞"}）<br>Horizons：${HDIST[t.ident]} AU`);
+    }
+    const lg = el("g", { transform: `translate(${a.m.l + 10},${a.m.t + 10})` }, a.g);
+    [["弯曲 ≤ 3σ 的假天体", C.gray], ["弯曲 > 3σ 的假天体", C.s2], ["已知 TNO", C.s1]].forEach(([t, c], i) => {
+      el("circle", { cx: 4, cy: i * 16, r: 4, fill: c }, lg);
+      el("text", { x: 13, y: i * 16 + 4, class: "lab", style: "font-size:11px" }, lg).textContent = t;
+    });
+    const rows = T.filter(t => t.ident).map(t => `<tr><td class="l">${t.ident}</td><td>${t.n_det}</td><td>${t.dist_au ? fmt(t.dist_au) : "—"}</td><td>${fmt(t.dist_lo)}–${t.dist_hi ? fmt(t.dist_hi) : "∞"}</td><td>${HDIST[t.ident].toFixed(1)}</td></tr>`).join("");
+    $("#ktab").innerHTML = `<tr><th class="l">天体</th><th>时刻数</th><th>由弯曲（AU）</th><th>1σ 区间</th><th>Horizons</th></tr>${rows}`;
+  }
+});
+</script>
+</body>
+</html>
