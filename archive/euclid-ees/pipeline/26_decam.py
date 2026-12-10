@@ -302,7 +302,7 @@ def calib(key, extname):
     return sub, float(bkg.globalrms), w, dx, dy, zp, fw, nm, float(hl[0].header.get("MJD-OBS", 0))
 
 
-def frames_for(o, gw, npx, night="N1"):
+def frames_for(o, gw, npx, night="N1", need_fn=None):
     from scipy.ndimage import map_coordinates
     from astropy.io import fits
     yy, xx = np.mgrid[:npx, :npx]
@@ -315,7 +315,7 @@ def frames_for(o, gw, npx, night="N1"):
         if not os.path.exists(p):
             continue
         have = {h.name for h in fits.open(p)[1:]}
-        need = set(needed_ccds(o, e["key"]))
+        need = set(need_fn(e["key"]) if need_fn else needed_ccds(o, e["key"]))
         names = [nm for k, nm, *_ in ccd_wcs(e["key"]) if k in need and nm in have]
         img = np.full((npx, npx), np.nan, np.float32)
         info = None
@@ -551,6 +551,78 @@ def cmd_run(only=None):
             log(i, r)
 
 
+# ----------------------------------------------------------------------------------------------- A5 two nights
+def twonight_one(args):
+    o, delta = args
+    E0 = [e for e in exposures() if e["field"] == o["field"] and e["night"] == "N0"
+          and os.path.exists(os.path.join(D, e["key"] + ".fits"))]
+    if not E0:
+        return o["name"], dict(status="no N0 data")
+    t0 = float(np.mean([jd_of(e["dateobs"]) for e in E0]))
+    TR = {t["name"]: t for t in load("phase1_tracks.json")["tracks"]}
+    ep = [dict(jd=d["jd"], ra=d["ra"], dec=d["dec"], mag=d["mag"]) for d in TR[o["name"]]["dets"]]
+    O = Observers()
+    b, pp, cov, chi2, dof = fit_track(O, dict(epochs=ep), delta)
+    ra, de, cv = predict(b, pp, cov, "w84", t0)
+    ra, de = float(ra[0]), float(de[0])
+    sig = float(np.sqrt(np.max(np.linalg.eigvalsh(cv[0]))))
+    npx = int(2 * 60 / PIX) | 1
+    gw = P1.grid_wcs(ra, de, npx)
+    g = np.linspace(0, npx - 1, 5)
+    xx, yy = np.meshgrid(g, g)
+    cr, cd_ = gw.all_pix2world(xx.ravel(), yy.ravel(), 0)
+
+    def need(key):
+        out = []
+        for k, nm, w, nx, ny in ccd_wcs(key):
+            x, y = w.all_world2pix(cr, cd_, 0)
+            if np.any((x >= 0) & (x < nx) & (y >= 0) & (y < ny)):
+                out.append(k)
+        return out
+    fr = frames_for(o, gw, npx, night="N0", need_fn=need)
+    if not fr:
+        return o["name"], dict(status="not on N0 CCDs")
+    st = combine(fr)
+    fwhm = float(np.median([f[1]["fwhm"] for f in fr]))
+    snr, flux = P1.snr_map(st, fwhm)
+    c = (npx - 1) / 2
+    r_ = max(3, int(np.ceil(3 * np.hypot(sig, 0.1) / PIX)))
+    v, px, py = P1.local_max(snr, c, c, r=r_)
+    try:
+        lsn = {bb: P1.snr_map(ls_cutout_sized(ra, de, npx, bb), 1.3)[0] for bb in ("r", "i")}
+        static = bool(np.isfinite(v) and P1.is_static(lsn, px, py))
+    except Exception:       # noqa: BLE001
+        static = None
+    rng = np.random.default_rng([SEED_BLANK + 1, int(o["name"][3:])])
+    bl = []
+    for _ in range(200):
+        rr, aa = rng.uniform(12, 50) / PIX, rng.uniform(0, 2 * np.pi)
+        bv, _, _ = P1.local_max(snr, c + rr * np.cos(aa), c + rr * np.sin(aa), r=r_)
+        bl.append(float(bv) if np.isfinite(bv) else -np.inf)
+    bl = np.array(bl)
+    np.save(os.path.join(D, f"stackN0_{o['name']}.npy"), st)
+    return o["name"], dict(status="ok", t0=t0, pred=[ra, de], pred_sig=sig, n_frames=len(fr),
+                           exptime=[f[1]["key"] for f in fr], snr=float(v) if np.isfinite(v) else None,
+                           off_pred_arcsec=float(np.hypot(px - c, py - c) * PIX), static=static,
+                           fap=float(np.mean(bl >= v)) if np.isfinite(v) else None,
+                           lim3=float(30 - 2.5 * np.log10(3 * 1.4826 * np.nanmedian(np.abs(flux - np.nanmedian(flux))))))
+
+
+def cmd_twonight():
+    T = targets_full()
+    S = load("decam_phase2.json")
+    todo = [(T[r["name"]], r["delta"]) for r in S["rows"]
+            if r["field"] in ("P3", "P4", "P5") and r["verdict"] in ("再发现", "存疑")]
+    log(len(todo), "targets for the two-night check")
+    out = {}
+    with cf.ProcessPoolExecutor(4) as ex:
+        for n, r in ex.map(twonight_one, todo):
+            out[n] = r
+            log(n, r.get("status"), r.get("snr"), r.get("off_pred_arcsec"), r.get("fap"), r.get("static"))
+    S["twonight"] = out
+    save("decam_phase2.json", S)
+
+
 # ----------------------------------------------------------------------------------------------- verdicts (A4, A6)
 def verdict(r):
     lim5 = r["lim3"] - 2.5 * np.log10(5 / 3)
@@ -615,6 +687,9 @@ def cmd_summary():
 
 if __name__ == "__main__":
     a = sys.argv[1]
+    if a == "twonight":
+        cmd_twonight()
+        sys.exit()
     if a == "summary":
         cmd_summary()
         sys.exit()
