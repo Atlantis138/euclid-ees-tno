@@ -189,7 +189,8 @@ def run_tile(T, inv_by, K, cfg):
     # ---- fakes
     S = load_tile(inv_by, T["obs"], a, b)
     fakes = M.inject_fakes(S, N_FAKE, seed=1000 + T["n"], mag_range=(23.0, 27.0), dist_range=(20.0, 100.0),
-                           ra_range=(a, b))
+                           ra_range=(a, b), max_tries=20000)
+    out["fakes_requested"] = N_FAKE
     M.static_flags(S)
     ft = M.tier1(S) + M.tier2(S)
     byid = {s["id"]: s for s in S}

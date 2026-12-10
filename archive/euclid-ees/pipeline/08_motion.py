@@ -433,7 +433,7 @@ def overlap_area(S, need=3):
 
 
 def inject_fakes(S, nfake, seed=11, mag_range=(23.0, 26.5), dist_range=(20.0, 80.0), ra_range=None,
-                 comp_file="inject_66306.json"):
+                 comp_file="inject_66306.json", max_tries=None):
     """Catalogue-level synthetic movers: detection probability p(m) from S8 (inject_66306.json),
     position noise sigma1(snr), magnitude noise 1.0857/snr; snr from the measured mag at S/N 10."""
     rng = np.random.default_rng(seed)
@@ -445,7 +445,11 @@ def inject_fakes(S, nfake, seed=11, mag_range=(23.0, 26.5), dist_range=(20.0, 80
     de_all = np.concatenate([s["c"]["dec_c"][::500] for s in S])
     tref = np.median([s["t"] for s in S])
     fakes, add = [], {s["id"]: [] for s in S}
+    tries = 0
     while len(fakes) < nfake:
+        tries += 1
+        if max_tries is not None and tries > max_tries:      # too little area covered >= 3 times (strip ends)
+            break
         ra0 = rng.uniform(*(ra_range or (ra_all.min(), ra_all.max())))
         de0 = rng.uniform(de_all.min(), de_all.max())
         ncov = sum(covered(s, [ra0], [de0])[0] for s in S)
