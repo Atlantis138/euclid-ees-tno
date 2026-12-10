@@ -67,6 +67,14 @@ def part_b():
                         horizons_au=round(d["delta_horizons"], 4), horizons_sigma=round(d["delta_horizons_sigma"], 4),
                         z=round(z, 2) if z is not None else None, phase0_curvature_au=tracks()[n]["dist_au"],
                         passed=passed))
+    ref = jl(os.path.join(BC, "known_20_vetoed_peaks.json"))
+    if ref:
+        # reference only (not counted): the static-vetoed peak of 2003 QT91 that lies at the predicted spot
+        o = [x for x in out if x["n"] == 20][0]
+        pk = min(ref, key=lambda v: abs(v["perp"]))
+        o["vetoed_peak_reference"] = dict(line_snr=round(pk["line_snr"], 1), perp_arcsec=round(pk["perp"], 3),
+                                          delta_au=round(pk["delta"], 3), sigma=round(pk["sigma"], 3),
+                                          note="blended with a static source; not counted in B")
     return dict(objects=out, n_pass=ok, passed=ok >= 3)
 
 
@@ -93,7 +101,13 @@ def part_c(b_passed):
         b = d["line_ri"]["best"]
         item = dict(n=n, vis=vis, priority=n in (19, 9, 11, 3), fake_hits=r["fake_hits"], fake_n=r["fake_n"],
                     coverage=round(d["line_ri"]["coverage"], 3), lim3_r_mag=round(d["line_ri"]["lim3_mag"], 2) if d["line_ri"]["lim3_mag"] else None,
-                    max_line_snr=round(d["line_ri"]["max_line_snr"], 1), n_static_vetoed=len(d["line_ri"]["vetoed"]))
+                    max_line_snr=round(d["line_ri"]["max_line_snr"], 1), n_static_vetoed=len(d["line_ri"]["vetoed"]),
+                    r_only_snr=round(d["line_r"]["best"]["line_snr"], 2) if d["line_r"]["best"] else None,
+                    riz_snr=round(d["line_riz"]["best"]["line_snr"], 2) if d.get("line_riz") and d["line_riz"]["best"] else None,
+                    riz_delta_au=round(d["parallax_riz"]["delta_tref"], 2) if d.get("parallax_riz") else None,
+                    riz_delta_sigma=round(d["parallax_riz"]["sigma"], 2) if d.get("parallax_riz") else None,
+                    riz_mag_r=round(d["mag_r_at_riz"], 2) if d.get("mag_r_at_riz") else None,
+                    phase0_dist=tracks()[n]["dist_au"], phase0_dist_lo=tracks()[n]["dist_lo"], phase0_dist_hi=tracks()[n]["dist_hi"])
         if b:
             m = d.get("mag_r")
             item.update(snr=round(b["line_snr"], 2), snr2d=round(b["snr2d"], 2), perp_arcsec=round(b["perp_arcsec"], 3),
@@ -143,10 +157,17 @@ def part_d():
 
 
 def fig_distance(B):
-    obs = [o for o in B["objects"] if o.get("parallax_au")]
+    obs = [o for o in B["objects"] if o.get("parallax_au") or o.get("vetoed_peak_reference")]
     fig, ax = plt.subplots(figsize=(5.2, 2.8))
     for k, o in enumerate(obs):
         y = len(obs) - 1 - k
+        ref = o.get("vetoed_peak_reference")
+        if ref:
+            ax.errorbar(ref["delta_au"] - o["horizons_au"], y, xerr=ref["sigma"], fmt="o", mfc="none", color=GRAY, ms=5, lw=1.2,
+                        capsize=0)
+            ax.text(0, y + 0.28, f"{o['name']}  Horizons {o['horizons_au']:.2f} AU   与静止源混合、不计入（空心）"
+                    f" {ref['delta_au']:.2f} ± {ref['sigma']:.2f}", ha="center", fontsize=7.5, color=INK2)
+            continue
         ax.errorbar(o["parallax_au"] - o["horizons_au"], y, xerr=o["parallax_sigma"], fmt="o", color=BLUE, ms=5, lw=1.5,
                     capsize=0)
         ax.text(ax.get_xlim()[0] if False else 0, y + 0.28, f"{o['name']}  Horizons {o['horizons_au']:.2f} AU   "
@@ -154,7 +175,7 @@ def fig_distance(B):
     ax.axvline(0, color=GRAY, lw=1)
     ax.set_yticks([])
     ax.set_ylim(-0.6, len(obs) - 0.2)
-    lim = max(0.3, max(abs(o["parallax_au"] - o["horizons_au"]) + 2.5 * o["parallax_sigma"] for o in obs))
+    lim = 0.4
     ax.set_xlim(-lim, lim)
     ax.set_xlabel("视差距离 − Horizons 距离（AU），误差棒为 1σ")
     ax.set_title("已知 TNO：只用 Euclid 轨迹 + DECam 位置测出的距离", fontsize=9.5, color=INK)
