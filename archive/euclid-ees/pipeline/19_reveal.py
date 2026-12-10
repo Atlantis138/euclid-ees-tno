@@ -10,7 +10,9 @@ four pre-registered rejection rules:
      them -> reject. (Too slow to move 0.4": untestable, noted.)
   2. bright star: a Gaia G < 17 star or a catalogue source with VIS < 17 within 20" of any detection ->
      reject. Diffraction spikes and ghosts: by eye from the stamps.
-  3. edge / gap: a zero-weight pixel within 2" of any detection (WGT stamp) -> reject.
+  3. edge / gap: the stamp clipped by the stack border, or a zero-weight region within 2" of a detection
+     that reaches the 6" stamp border and spans >= 40 px (D12; smaller interior zero-weight holes, i.e.
+     masked cosmic rays, are noted for the eye check; the literal any-zero hits are kept as rule3_literal).
   4. not point-like: by eye (cosmic-ray residue, part of a galaxy); fr is listed as an aid.
 Rules 2 (spikes/ghosts) and 4 are decided by eye and recorded in data/phase1_vet_eye.json as
 {name: {"reject": bool, "rule": "2"|"4"|null, "why": "..."}}; this script merges them when present.
@@ -184,6 +186,8 @@ def main(argv):
     eye_p = os.path.join(DATA, "phase1_vet_eye.json")
     eye = load("phase1_vet_eye.json") if os.path.exists(eye_p) else {}
     old = {r["name"]: r for r in load("phase1_vet.json")["tracks"]} if os.path.exists(os.path.join(DATA, "phase1_vet.json")) else {}
+    holes_p = os.path.join(DATA, "phase1_wgt_holes.json")
+    holes = load("phase1_wgt_holes.json")["tracks"] if os.path.exists(holes_p) else None
     out = []
     todo = [t for t in P["tracks"] if "--stamps-only" in argv or t["name"] not in old]
     fresh = {}
@@ -196,6 +200,21 @@ def main(argv):
     for t in P["tracks"]:
         rec = fresh.get(t["name"]) or old.get(t["name"])
         rec = {k: v for k, v in rec.items() if k not in ("eye", "verdict", "reasons")}
+        if holes is not None and t["name"] in holes:
+            # D12: rule 3 = edge or gap only (stamp clipped by the stack border, or a zero-weight region within
+            # 2" that reaches the 6" stamp border and spans >= 40 px); small interior holes (masked cosmic rays)
+            # are noted for the eye check. The literal "any zero weight within 2"" hits are kept for the record.
+            if "rule3_literal" not in rec:   # first pass over a record made by vet_track
+                rec["rule3_literal"] = sorted({a["obs"] for a in rec["auto_reject"] if a["rule"] == "3"})
+            rec["auto_reject"] = [a for a in rec["auto_reject"] if a["rule"] != "3"]
+            small = []
+            for e in holes[t["name"]]:
+                big = [h for h in e["holes"] if h["border"] and h["extent"] >= 40]
+                if e["clipped"] or big:
+                    rec["auto_reject"].append(dict(rule="3", obs=e["obs"], why="stack border or gap within 2\" (D12)"))
+                elif e["holes"]:
+                    small.append(dict(obs=e["obs"], holes=e["holes"]))
+            rec["small_holes"] = small
         ey = eye.get(t["name"])
         if ey is not None:
             rec["eye"] = ey
@@ -214,6 +233,8 @@ def main(argv):
     for r in out:
         cnt[r["verdict"]] = cnt.get(r["verdict"], 0) + 1
     log("verdicts", cnt)
+    lit = sum(1 for r in out if r["verdict"] != "identified" and r.get("rule3_literal"))
+    log("rule 3 literal (any zero weight within 2\") would reject", lit, "unidentified tracks")
     save("phase1_vet.json", dict(note="PHASE1_PLAN 6 rejection rules: 1 static residue, 2 bright star / spike / ghost, "
                                       "3 edge or gap, 4 not point-like. Rules 1-3 (bright stars) automatic; spikes, "
                                       "ghosts and rule 4 by eye (phase1_vet_eye.json).",
