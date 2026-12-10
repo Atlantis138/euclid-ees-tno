@@ -378,16 +378,48 @@ def fine_line(o, gw, d0=10.0, d1=200.0, n=4000):
     return dl[k], x[k], y[k], sg[k]
 
 
+RULE = os.environ.get("DECAM_RULE", "A3")     # A3 = pre-registered; D16 = post-hoc flux-excess static test
+NM = 10 ** (0.4 * (30 - 22.5))                 # Legacy Survey nanomaggy -> our zp-30 units
+
+
+class VisStaticMag(P1.VisStatic):
+    """As P1.VisStatic, but also returns the brightest VIS magnitude within the radius (99 if none)."""
+
+    def __init__(self, track_dets):
+        from scipy.spatial import cKDTree
+        ra, de, mg = [], [], []
+        for ob in sorted({d["obs"] for d in track_dets}):
+            c = np.load(os.path.join(WORK, "cat", ob + ".npz"))
+            m = (c["mag"] < 26.0) & (c["flux"] > 5 * c["fluxerr"])
+            ra.append(c["ra_c"][m]); de.append(c["dec_c"][m]); mg.append(c["mag"][m])
+        ra, de, mg = np.concatenate(ra), np.concatenate(de), np.concatenate(mg)
+        self.cd = np.cos(np.radians(np.mean(de)))
+        own = cKDTree(np.c_[[d["ra"] * self.cd for d in track_dets], [d["dec"] for d in track_dets]])
+        far = np.isinf(own.query(np.c_[ra * self.cd, de], distance_upper_bound=3 / 3600)[0])
+        self.tree = cKDTree(np.c_[ra[far] * self.cd, de[far]])
+        self.mag = mg[far]
+
+    def mag_near(self, ra, dec, r_arcsec=1.2):
+        ii = self.tree.query_ball_point([ra * self.cd, dec], r_arcsec / 3600)
+        return float(np.min(self.mag[ii])) if ii else 99.0
+
+
 def search_one(o):
     TR = {t["name"]: t for t in load("phase1_tracks.json")["tracks"]}
     ra0, de0, npx = grid_of(o)
     gw = P1.grid_wcs(ra0, de0, npx)
-    fr = frames_for(o, gw, npx)
-    if not fr:
-        return dict(name=o["name"], status="no data")
-    st = combine(fr)
+    sp = os.path.join(D, f"stack_{o['name']}.npy")
+    if RULE == "D16" and os.path.exists(sp):
+        old = json.load(open(os.path.join(D, f"res_{o['name']}.json")))
+        st = np.load(sp)
+        fr = [(None, f) for f in old["frames"]]
+    else:
+        fr = frames_for(o, gw, npx)
+        if not fr:
+            return dict(name=o["name"], status="no data")
+        st = combine(fr)
+        np.save(sp, st)
     fwhm = float(np.median([f[1]["fwhm"] for f in fr]))
-    np.save(os.path.join(D, f"stack_{o['name']}.npy"), st)
     snr, flux = P1.snr_map(st, fwhm)
     good = np.isfinite(st)
     from scipy.ndimage import convolve
@@ -404,6 +436,19 @@ def search_one(o):
         except Exception as ex:     # noqa: BLE001
             log("LS failed", o["name"], b, ex)
     vis = P1.VisStatic(TR[o["name"]]["dets"])
+    raw_snr, raw_flux = snr, flux
+    extra = {}
+    if RULE == "D16":
+        # D16: a peak is static only if the Legacy Survey r flux at that spot (scaled to DECam with field stars)
+        # makes >= half of the DECam flux, or a VIS source bright enough to make it sits there and LS sees nothing.
+        from scipy.ndimage import maximum_filter
+        visM = VisStaticMag(TR[o["name"]]["dets"])
+        lsn_m, lsf = P1.snr_map(ls_cutout_sized(ra0, de0, npx, "r"), fwhm)
+        lsf = lsf * NM
+        pk = (raw_snr == maximum_filter(np.nan_to_num(raw_snr), 7)) & (raw_snr > 15) & (raw_snr < 200) & (lsn_m > 15)
+        kk = float(np.median(raw_flux[pk] / lsf[pk])) if pk.sum() >= 10 else 1.0
+        blended = np.nan_to_num(lsf * kk) >= 0.5 * np.clip(raw_flux, 1e-9, None)
+        extra = dict(ls_scale=kk, n_scale_stars=int(pk.sum()))
     rmag = lambda x, y: (30 - 2.5 * np.log10(flux[int(round(y)), int(round(x))])
                          if 0 <= int(round(y)) < npx and 0 <= int(round(x)) < npx and flux[int(round(y)), int(round(x))] > 0 else 99.0)
     dl, lx, ly, sg = fine_line(o, gw)
@@ -422,7 +467,13 @@ def search_one(o):
                 continue
             if abs(rmag(px, py) - o["vis"]) >= 0.75:
                 continue
-            if P1.is_static(lsn, px, py, vis=vis, gw=gw):
+            if RULE == "D16":
+                if blended[int(py), int(px)]:
+                    continue
+                pra, pde = gw.all_pix2world(px, py, 0)
+                if visM.mag_near(float(pra), float(pde)) <= rmag(px, py) + 1.0 and lsn_m[int(py), int(px)] < 3:
+                    continue
+            elif P1.is_static(lsn, px, py, vis=vis, gw=gw):
                 continue
             best = (v, px, py)
         return best
@@ -433,7 +484,7 @@ def search_one(o):
         prof.append([round(float(dl[i]), 3), None if not np.isfinite(v) else round(float(v), 2)])
     res = dict(name=o["name"], field=o["field"], st=o["st"], ident=o["ident"], vis=o["vis"], window=o["window"],
                dist=o["dist"], dist_true=o["dist_true"], pilot=o["pilot"], n_frames=len(fr), fwhm=fwhm, lim3=lim3,
-               frames=[f[1] for f in fr], centre=[ra0, de0], npx=npx, profile=prof, peak=None,
+               frames=[f[1] for f in fr], centre=[ra0, de0], npx=npx, profile=prof, peak=None, rule=RULE, **extra,
                line_coverage=float(np.mean([np.isfinite(st[int(round(y)), int(round(x))]) if 0 <= int(round(y)) < npx
                                             and 0 <= int(round(x)) < npx else False for x, y in zip(lx[inw], ly[inw])])))
     pk = valid_peak(lx[inw], ly[inw])
@@ -478,7 +529,15 @@ def search_one(o):
             h = res["horizons"]
             res["peak"]["off_horizons_arcsec"] = float(np.hypot((res["peak"]["ra"] - h["ra"]) * np.cos(np.radians(h["dec"])),
                                                                 res["peak"]["dec"] - h["dec"]) * 3600)
-    json.dump(res, open(os.path.join(D, f"res_{o['name']}.json"), "w"))
+    if RULE == "D16":
+        # blended: strongest raw peak (S/N >= 5) in the window sits where the static source makes >= half the flux
+        bl = []
+        for x, y in zip(lx[inw], ly[inw]):
+            v, px, py = P1.local_max(raw_snr, x, y, r=2)
+            if np.isfinite(v) and v >= 5 and blended[int(py), int(px)]:
+                bl.append(v)
+        res["blended_peak_snr"] = float(max(bl)) if bl else None
+    json.dump(res, open(os.path.join(D, f"{RES}_{o['name']}.json"), "w"))
     return dict(name=o["name"], st=o["st"], vis=o["vis"], snr=res["peak"] and res["peak"]["snr"], fap=res.get("fap"))
 
 
@@ -515,8 +574,11 @@ def ls_cutout_sized(ra0, de0, npx, band):
     return map_coordinates(np.squeeze(h.data).astype(np.float32), [y, x], order=1, cval=np.nan)
 
 
+RES = "res" if RULE == "A3" else "res16"
+
+
 def _run_one(o):
-    p = os.path.join(D, f"res_{o['name']}.json")
+    p = os.path.join(D, f"{RES}_{o['name']}.json")
     if os.path.exists(p):
         r = json.load(open(p))
         return dict(name=o["name"], st=o["st"], vis=o["vis"], snr=r["peak"] and r["peak"]["snr"], fap=r.get("fap"))
@@ -605,7 +667,7 @@ def twonight_one(args):
                            exptime=[f[1]["key"] for f in fr], snr=float(v) if np.isfinite(v) else None,
                            off_pred_arcsec=float(np.hypot(px - c, py - c) * PIX), static=static,
                            fap=float(np.mean(bl >= v)) if np.isfinite(v) else None,
-                           lim3=float(30 - 2.5 * np.log10(3 * 1.4826 * np.nanmedian(np.abs(flux - np.nanmedian(flux))))))
+                           lim3=float(30 - 2.5 * np.log10(3 * 1.4826 * np.median(np.abs(flux[np.isfinite(st)] - np.median(flux[np.isfinite(st)]))))))
 
 
 def cmd_twonight():
@@ -685,8 +747,123 @@ def cmd_summary():
             log("  cand", r["name"], r["vis"], r["verdict"], r.get("snr"), r.get("delta"), r.get("fap"), r.get("off_line"))
 
 
+# ----------------------------------------------------------------------------------------------- figures
+def cmd_plot():
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    from matplotlib.lines import Line2D
+    S = load("decam_phase2.json")
+    T = targets_full()
+    rows = S["rows"]
+    FIG = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "figures")
+    COL = {"再发现": "#d9480f", "存疑": "#f59f00", "应可见但未见": "#1971c2", "太暗": "#adb5bd", "无覆盖": "#adb5bd"}
+    LAB = {"再发现": "rediscovered", "存疑": "doubtful", "应可见但未见": "should be visible, not seen",
+           "太暗": "too faint / no coverage"}
+    # ---- fig 1: overview, VIS vs local depth
+    fig, ax = plt.subplots(figsize=(8, 5.2))
+    for r in sorted(rows, key=lambda r: ["太暗", "无覆盖", "应可见但未见", "存疑", "再发现"].index(r["verdict"])):
+        kn = r["st"] == "known"
+        ax.scatter(r["vis"], r["lim3"], s=70 if kn else 22, marker="^" if kn else "o", color=COL[r["verdict"]],
+                   edgecolor="white", linewidth=0.8 if kn else 0.4, zorder=3 if r["verdict"] != "太暗" else 2)
+        if r["verdict"] in ("再发现", "存疑") or (kn and r["verdict"] == "应可见但未见"):
+            lab = r["ident"] if kn else r["name"]
+            ax.annotate(lab, (r["vis"], r["lim3"]), xytext=(5, 3), textcoords="offset points", fontsize=7.5, color="0.25")
+    x = np.linspace(22.8, 26.6, 2)
+    ax.plot(x, x + 0.3, color="0.5", lw=1, ls="--", zorder=1)
+    ax.text(25.15, 25.5, "VIS = depth − 0.3", fontsize=8, color="0.4", ha="right")
+    ax.set_xlim(22.8, 26.6); ax.set_ylim(23.6, 25.6)
+    ax.set_xlabel("Euclid VIS magnitude of the track")
+    ax.set_ylabel("DECam local 3σ depth (r, 2023-12-31)")
+    h = [Line2D([], [], marker="o", ls="", color=COL[k], label=LAB[k]) for k in ("再发现", "存疑", "应可见但未见", "太暗")]
+    h += [Line2D([], [], marker="^", ls="", color="0.4", label="known TNO"), Line2D([], [], marker="o", ls="", color="0.4", label="candidate track")]
+    ax.legend(handles=h, fontsize=8, loc="lower right", frameon=False, ncol=2)
+    ax.set_title(f"DECam check of {len(rows)} Euclid tracks (pre-registered rule)", fontsize=11)
+    for sp in ("top", "right"):
+        ax.spines[sp].set_visible(False)
+    ax.grid(alpha=0.25)
+    fig.tight_layout(); fig.savefig(os.path.join(FIG, "p2_decam_overview.png"), dpi=150); plt.close(fig)
+    # ---- fig 2: stamps
+    sel = [r for r in rows if r["verdict"] in ("再发现", "存疑")] + \
+          [r for r in rows if r["st"] == "known" and r["vis"] <= r["lim5"] and r["verdict"] != "再发现"]
+    sel = sorted(sel, key=lambda r: (r["st"] != "known", r["verdict"] != "再发现", r["name"]))
+    nc = 4
+    nr = int(np.ceil(len(sel) / nc))
+    fig, axs = plt.subplots(nr * 2, nc, figsize=(3.0 * nc, 3.1 * nr * 2))
+    BOX = 10.0
+    for i, r in enumerate(sel):
+        o = T[r["name"]]
+        R = json.load(open(os.path.join(D, f"res_{r['name']}.json")))
+        ra0, de0, npx = grid_of(o)
+        gw = P1.grid_wcs(ra0, de0, npx)
+        if R["peak"]:
+            cx, cy = R["peak"]["x"], R["peak"]["y"]
+        elif R.get("horizons"):
+            cx, cy = [float(q) for q in gw.all_world2pix(R["horizons"]["ra"], R["horizons"]["dec"], 0)]
+        else:
+            cx = cy = (npx - 1) / 2
+        st = np.load(os.path.join(D, f"stack_{r['name']}.npy"))
+        ls = ls_cutout_sized(ra0, de0, npx, "r")
+        hb = BOX / PIX
+        L = o["line"]
+        lx, ly = gw.all_world2pix([q["ra"] for q in L], [q["dec"] for q in L], 0)
+        for j, (im, lab) in enumerate(((st, "DECam"), (ls, "Legacy Survey r"))):
+            ax = axs[(i // nc) * 2 + j, i % nc]
+            cut = im[int(cy - hb):int(cy + hb), int(cx - hb):int(cx + hb)]
+            med = np.nanmedian(cut); sd = 1.4826 * np.nanmedian(np.abs(cut - med))
+            ax.imshow(im, origin="lower", cmap="gray_r", vmin=med - 2 * sd, vmax=med + 8 * sd)
+            ax.plot(lx, ly, color="#1971c2", lw=0.8, alpha=0.6)
+            ax.set_xlim(cx - hb, cx + hb); ax.set_ylim(cy - hb, cy + hb)
+            ax.add_patch(plt.Circle((cx, cy), 2.0 / PIX, fill=False, color=COL[r["verdict"]], lw=1.5))
+            if R.get("horizons"):
+                hx, hy = gw.all_world2pix(R["horizons"]["ra"], R["horizons"]["dec"], 0)
+                ax.plot(hx, hy, "+", color="#c92a2a", ms=12, mew=1.2)
+            ax.set_xticks([]); ax.set_yticks([])
+            if j == 0:
+                nm = f"{r['ident']}" if r["st"] == "known" else f"{r['name']} (candidate)"
+                sn = f"S/N {r['snr']:.1f}, {r['delta']:.1f} AU" if r.get("snr") else "no accepted peak"
+                ax.set_title(f"{nm}\nVIS {r['vis']:.2f} · {LAB[r['verdict']]}\n{sn}", fontsize=8.5)
+            ax.text(0.03, 0.04, lab, transform=ax.transAxes, fontsize=7, color="0.3",
+                    bbox=dict(facecolor="white", alpha=0.7, lw=0, pad=1))
+    for k in range(len(sel), nr * nc):
+        axs[(k // nc) * 2, k % nc].axis("off"); axs[(k // nc) * 2 + 1, k % nc].axis("off")
+    fig.suptitle("20\" stamps: DECam stack (top) and Legacy Survey DR10 r static sky (bottom); "
+                 "blue = Euclid parallax line, red + = JPL position", fontsize=9.5)
+    fig.tight_layout(rect=(0, 0, 1, 0.98)); fig.savefig(os.path.join(FIG, "p2_decam_stamps.png"), dpi=130); plt.close(fig)
+    # ---- fig 3: distances
+    dd = [r for r in rows if r["verdict"] in ("再发现", "存疑")]
+    dd = sorted(dd, key=lambda r: (r["st"] != "known", r["name"]))
+    fig, ax = plt.subplots(figsize=(8, 0.55 * len(dd) + 1.3))
+    for k, r in enumerate(dd):
+        y = len(dd) - k
+        de = r.get("dist_euclid")
+        if de and de[3] is not None and de[3] >= 3:
+            ax.plot([de[1], de[2]], [y, y], color="#74c0fc", lw=6, solid_capstyle="butt", alpha=0.7)
+        else:
+            ax.plot(r["window"], [y, y], color="#74c0fc", lw=1.5, ls=":")
+        ax.errorbar(r["delta"], y, xerr=3 * r["delta_err"], fmt="o", color=COL[r["verdict"]], ms=6, capsize=3)
+        if r.get("delta_horizons"):
+            ax.plot(r["delta_horizons"], y, "|", color="#c92a2a", ms=16, mew=2)
+        lab = r["ident"] if r["st"] == "known" else r["name"]
+        ax.text(14, y, lab, ha="right", va="center", fontsize=8.5)
+    ax.set_yticks([]); ax.set_xlim(14, 85)
+    ax.set_xlabel("distance from Earth (AU)")
+    h = [Line2D([], [], color="#74c0fc", lw=6, alpha=0.7, label="Euclid alone (1σ)"),
+         Line2D([], [], color="#74c0fc", lw=1.5, ls=":", label="Euclid search window (no constraint)"),
+         Line2D([], [], marker="o", color="#d9480f", ls="", label="Euclid + DECam (±3σ)"),
+         Line2D([], [], marker="|", color="#c92a2a", ls="", ms=12, mew=2, label="JPL Horizons")]
+    ax.legend(handles=h, fontsize=8, loc="upper right", frameon=False)
+    for sp in ("top", "right", "left"):
+        ax.spines[sp].set_visible(False)
+    ax.grid(axis="x", alpha=0.25)
+    fig.tight_layout(); fig.savefig(os.path.join(FIG, "p2_decam_dist.png"), dpi=150); plt.close(fig)
+
+
 if __name__ == "__main__":
     a = sys.argv[1]
+    if a == "plot":
+        cmd_plot()
+        sys.exit()
     if a == "twonight":
         cmd_twonight()
         sys.exit()
