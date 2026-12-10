@@ -183,5 +183,378 @@ def cmd_targets():
             sum(o["vis"] < 24.5 for o in sel), " <25:", sum(o["vis"] < 25 for o in sel))
 
 
+# ----------------------------------------------------------------------------------------------- geometry per target
+def targets_full():
+    return json.load(open(os.path.join(D, "targets_full.json")))
+
+
+def seg_points(o, n=40):
+    w = o["window"]
+    return [line_at(o["line"], d) for d in np.geomspace(w[0], w[1], n)]
+
+
+def grid_of(o):
+    """Tangent grid centred on the middle of the window segment, covering it plus MARGIN."""
+    pts = np.array(seg_points(o))
+    ra0, de0 = line_at(o["line"], float(np.sqrt(o["window"][0] * o["window"][1])))
+    dx = (pts[:, 0] - ra0) * np.cos(np.radians(de0)) * 3600
+    dy = (pts[:, 1] - de0) * 3600
+    half = float(np.max(np.hypot(dx, dy))) + MARGIN
+    npx = int(2 * half / PIX) | 1
+    return ra0, de0, npx
+
+
+def needed_ccds(o, key):
+    from astropy.wcs import WCS  # noqa: F401
+    ra0, de0, npx = grid_of(o)
+    gw = P1.grid_wcs(ra0, de0, npx)
+    g = np.linspace(0, npx - 1, 9)
+    xx, yy = np.meshgrid(g, g)
+    r, d = gw.all_pix2world(xx.ravel(), yy.ravel(), 0)
+    pts = list(zip(r, d)) + seg_points(o, 20)
+    hits = set()
+    for k, name, w, nx, ny in ccd_wcs(key):
+        x, y = w.all_world2pix([p[0] for p in pts], [p[1] for p in pts], 0)
+        if np.any((x >= 0) & (x < nx) & (y >= 0) & (y < ny)):
+            hits.add(k)
+    return sorted(hits)
+
+
+def cmd_fetch(night="N1"):
+    T = targets_full()
+    E = [e for e in exposures() if e["night"] == night]
+    plan = {}
+    for e in E:
+        hd = set()
+        for o in T.values():
+            if o["field"] == e["field"]:
+                hd |= set(needed_ccds(o, e["key"]))
+        plan[e["key"]] = (e, sorted(hd))
+    log("CCDs to fetch:", sum(len(v[1]) for v in plan.values()), "over", len(plan), "exposures")
+
+    def one(item):
+        key, (e, hd) = item
+        p = os.path.join(D, key + ".fits")
+        if os.path.exists(p):
+            return key, "cached"
+        url = f"https://astroarchive.noirlab.edu/api/retrieve/{e['md5']}/?hdus=" + ",".join(str(h) for h in [0] + hd)
+        for k in range(5):
+            try:
+                raw = urllib.request.urlopen(url, timeout=900).read()
+                open(p + ".tmp", "wb").write(raw)
+                os.replace(p + ".tmp", p)
+                return key, len(raw)
+            except Exception as ex:      # noqa: BLE001
+                log("retry", k, key, ex)
+        return key, None
+    with cf.ThreadPoolExecutor(4) as ex:
+        for k, n in ex.map(one, plan.items()):
+            log("fetched", k, n)
+
+
+# ----------------------------------------------------------------------------------------------- calibration
+def gaia_region(ra, dec, r_deg):
+    p = os.path.join(D, f"gaia_{ra:.3f}_{dec:.3f}.json")
+    if os.path.exists(p):
+        return json.load(open(p))
+    from common import tap
+    q = (f"SELECT ra, dec, pmra, pmdec FROM gaiadr3.gaia_source WHERE "
+         f"1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',{ra},{dec},{r_deg})) AND phot_g_mean_mag < 20.5")
+    rows = tap(q, url="https://gea.esac.esa.int/tap-server/tap/sync")
+    f = lambda v: float(v) if v not in ("", None) else 0.0
+    out = [[f(r["ra"]) + f(r["pmra"]) / 3.6e6 / np.cos(np.radians(f(r["dec"]))) * 7.99,
+            f(r["dec"]) + f(r["pmdec"]) / 3.6e6 * 7.99] for r in rows]
+    json.dump(out, open(p, "w"))
+    return out
+
+
+@lru_cache(maxsize=14)
+def calib(key, extname):
+    """Background-subtracted CCD (float32), global rms, WCS with a Gaia shift applied, ZP, FWHM (arcsec)."""
+    import sep
+    from astropy.io import fits
+    from astropy.wcs import WCS
+    from scipy.spatial import cKDTree
+    hl = fits.open(os.path.join(D, key + ".fits"))
+    h = hl[extname]
+    data = np.ascontiguousarray(h.data.astype(np.float32))
+    bkg = sep.Background(data)
+    sub = data - bkg.back()
+    w = WCS(h.header)
+    ny, nx = sub.shape
+    rc, dc = w.all_pix2world(nx / 2, ny / 2, 0)
+    G = np.array(gaia_region(round(float(rc), 3), round(float(dc), 3), 0.16))
+    obj = sep.extract(sub, 10, err=bkg.globalrms, minarea=8)
+    ora, ode = w.all_pix2world(obj["x"], obj["y"], 0)
+    dx = dy = 0.0
+    nm = 0
+    if len(G) > 3 and len(obj) > 3:
+        cd = np.cos(np.radians(float(dc)))
+        tr = cKDTree(np.c_[G[:, 0] * cd, G[:, 1]])
+        dd, ii = tr.query(np.c_[ora * cd, ode], distance_upper_bound=1.5 / 3600)
+        m = np.isfinite(dd)
+        nm = int(m.sum())
+        if nm >= 3:
+            dx = float(np.median(G[ii[m], 0] - ora[m]))
+            dy = float(np.median(G[ii[m], 1] - ode[m]))
+    zp = float(hl[0].header.get("MAGZERO") or h.header.get("MAGZERO"))
+    fw = float(h.header.get("FWHM", 4.5)) * PIX
+    return sub, float(bkg.globalrms), w, dx, dy, zp, fw, nm, float(hl[0].header.get("MJD-OBS", 0))
+
+
+def frames_for(o, gw, npx, night="N1"):
+    from scipy.ndimage import map_coordinates
+    from astropy.io import fits
+    yy, xx = np.mgrid[:npx, :npx]
+    ra, dec = gw.all_pix2world(xx, yy, 0)
+    out = []
+    for e in exposures():
+        if e["field"] != o["field"] or e["night"] != night:
+            continue
+        p = os.path.join(D, e["key"] + ".fits")
+        if not os.path.exists(p):
+            continue
+        names = [h.name for h in fits.open(p)[1:]]
+        img = np.full((npx, npx), np.nan, np.float32)
+        info = None
+        for nm in names:
+            sub, rms, w, dx, dy, zp, fw, ng, mjd = calib(e["key"], nm)
+            x, y = w.all_world2pix((ra - dx).ravel(), (dec - dy).ravel(), 0)
+            ny_, nx_ = sub.shape
+            ok = (x > 0) & (x < nx_ - 1) & (y > 0) & (y < ny_ - 1)
+            if not ok.any():
+                continue
+            scale = 10 ** (-0.4 * (zp - 30.0)) * (10 ** (-0.4 * 0.25) if e["band"] == "i" else 1.0)
+            v = np.full(x.shape, np.nan, np.float32)
+            v[ok] = map_coordinates(sub, [y[ok], x[ok]], order=1) * scale
+            v = v.reshape(npx, npx)
+            fill = np.isnan(img) & np.isfinite(v)
+            img[fill] = v[fill]
+            info = dict(key=e["key"], band=e["band"], rms=rms * scale, fwhm=fw, n_gaia=ng,
+                        shift_mas=[round(dx * 3.6e6 * np.cos(np.radians(dec[0, 0])), 1), round(dy * 3.6e6, 1)])
+        if info:
+            out.append((img, info))
+    return out
+
+
+def combine(frames):
+    cube = np.array([f[0] for f in frames])
+    rms = np.array([f[1]["rms"] for f in frames], np.float32)[:, None, None]
+    w8 = 1 / rms ** 2
+    if len(frames) >= 4:
+        med = np.nanmedian(cube, 0)
+        cube = np.where(np.abs(cube - med) > 4 * rms, np.nan, cube)
+    elif len(frames) == 2:
+        a, b = cube
+        bad = np.abs(a - b) > 5 * np.sqrt(rms[0] ** 2 + rms[1] ** 2)
+        lo = np.fmin(a, b)
+        cube = np.array([np.where(bad, lo, a), np.where(bad, lo, b)])
+    wc = np.where(np.isfinite(cube), w8, 0.0)
+    den = wc.sum(0)
+    return (np.nansum(cube * wc, 0) / np.where(den > 0, den, np.nan)).astype(np.float32)
+
+
+# ----------------------------------------------------------------------------------------------- search
+@lru_cache(maxsize=64)
+def vis_tree(obs_tuple):
+    return obs_tuple
+
+
+def fine_line(o, gw, d0=10.0, d1=200.0, n=4000):
+    dl = np.geomspace(d0, d1, n)
+    lg = np.log([q["delta"] for q in o["line"]])
+    ra = np.interp(np.log(dl), lg, [q["ra"] for q in o["line"]])
+    de = np.interp(np.log(dl), lg, [q["dec"] for q in o["line"]])
+    sg = np.interp(np.log(dl), lg, [q["sig"] for q in o["line"]])
+    x, y = gw.all_world2pix(ra, de, 0)
+    # thin to ~1 px spacing
+    keep = [0]
+    for i in range(1, n):
+        if np.hypot(x[i] - x[keep[-1]], y[i] - y[keep[-1]]) >= 1.0:
+            keep.append(i)
+    k = np.array(keep)
+    return dl[k], x[k], y[k], sg[k]
+
+
+def search_one(o):
+    TR = {t["name"]: t for t in load("phase1_tracks.json")["tracks"]}
+    ra0, de0, npx = grid_of(o)
+    gw = P1.grid_wcs(ra0, de0, npx)
+    fr = frames_for(o, gw, npx)
+    if not fr:
+        return dict(name=o["name"], status="no data")
+    st = combine(fr)
+    fwhm = float(np.median([f[1]["fwhm"] for f in fr]))
+    np.save(os.path.join(D, f"stack_{o['name']}.npy"), st)
+    snr, flux = P1.snr_map(st, fwhm)
+    good = np.isfinite(st)
+    from scipy.ndimage import convolve
+    sgm = fwhm / 2.3548 / PIX
+    r_ = int(np.ceil(3 * sgm))
+    yy, xx = np.mgrid[-r_:r_ + 1, -r_:r_ + 1]
+    k = np.exp(-(xx ** 2 + yy ** 2) / (2 * sgm * sgm)); k /= k.sum()
+    fsd = 1.4826 * np.nanmedian(np.abs(flux[good] - np.nanmedian(flux[good])))
+    lim3 = float(30 - 2.5 * np.log10(3 * fsd))
+    lsn = {}
+    for b in ("r", "i"):
+        try:
+            lsn[b] = P1.snr_map(ls_cutout_sized(ra0, de0, npx, b), 1.3)[0]
+        except Exception as ex:     # noqa: BLE001
+            log("LS failed", o["name"], b, ex)
+    vis = P1.VisStatic(TR[o["name"]]["dets"])
+    rmag = lambda x, y: (30 - 2.5 * np.log10(flux[int(round(y)), int(round(x))])
+                         if 0 <= int(round(y)) < npx and 0 <= int(round(x)) < npx and flux[int(round(y)), int(round(x))] > 0 else 99.0)
+    dl, lx, ly, sg = fine_line(o, gw)
+    w0, w1 = o["window"]
+    inw = (dl >= w0) & (dl <= w1)
+
+    def valid_peak(xs, ys, exclude=None):
+        best = None
+        for x, y in zip(xs, ys):
+            v, px, py = P1.local_max(snr, x, y, r=2)
+            if not np.isfinite(v):
+                continue
+            if exclude is not None and np.hypot(px - exclude[0], py - exclude[1]) < 5 / PIX:
+                continue
+            if best is not None and v <= best[0]:
+                continue
+            if abs(rmag(px, py) - o["vis"]) >= 0.75:
+                continue
+            if P1.is_static(lsn, px, py, vis=vis, gw=gw):
+                continue
+            best = (v, px, py)
+        return best
+    # profile for plots (every 4th point, whole line)
+    prof = []
+    for i in range(0, len(dl), 4):
+        v, px, py = P1.local_max(snr, lx[i], ly[i], r=2)
+        prof.append([round(float(dl[i]), 3), None if not np.isfinite(v) else round(float(v), 2)])
+    res = dict(name=o["name"], field=o["field"], st=o["st"], ident=o["ident"], vis=o["vis"], window=o["window"],
+               dist=o["dist"], dist_true=o["dist_true"], pilot=o["pilot"], n_frames=len(fr), fwhm=fwhm, lim3=lim3,
+               frames=[f[1] for f in fr], centre=[ra0, de0], npx=npx, profile=prof, peak=None,
+               line_coverage=float(np.mean([np.isfinite(st[int(round(y)), int(round(x))]) if 0 <= int(round(y)) < npx
+                                            and 0 <= int(round(x)) < npx else False for x, y in zip(lx[inw], ly[inw])])))
+    pk = valid_peak(lx[inw], ly[inw])
+    if pk:
+        v, px, py = pk
+        xi_, yi_ = int(px), int(py)
+        box = snr[yi_ - 2:yi_ + 3, xi_ - 2:xi_ + 3]
+        wb = np.clip(np.nan_to_num(box), 0, None)
+        yy_, xx_ = np.mgrid[-2:3, -2:3]
+        cx, cy = xi_ + (wb * xx_).sum() / wb.sum(), yi_ + (wb * yy_).sum() / wb.sum()
+        # continuous distance on a fine line
+        dlf = np.geomspace(10, 200, 40000)
+        lg = np.log([q["delta"] for q in o["line"]])
+        fra = np.interp(np.log(dlf), lg, [q["ra"] for q in o["line"]])
+        fde = np.interp(np.log(dlf), lg, [q["dec"] for q in o["line"]])
+        fx, fy = gw.all_world2pix(fra, fde, 0)
+        j = int(np.argmin(np.hypot(fx - cx, fy - cy)))
+        jj = min(j + 100, len(dlf) - 1)
+        slope = np.hypot(fx[jj] - fx[j], fy[jj] - fy[j]) * PIX / (dlf[jj] - dlf[j])
+        sig_line = float(np.interp(np.log(dlf[j]), lg, [q["sig"] for q in o["line"]]))
+        e_pos = float(np.sqrt((fwhm / 2.3548 / v) ** 2 + 0.03 ** 2 + sig_line ** 2))
+        pra, pde = gw.all_pix2world(cx, cy, 0)
+        res["peak"] = dict(snr=float(v), x=float(cx), y=float(cy), ra=float(pra), dec=float(pde), delta=float(dlf[j]),
+                           delta_err=float(e_pos / slope), off_line_arcsec=float(np.hypot(fx[j] - cx, fy[j] - cy) * PIX),
+                           pos_err_arcsec=e_pos, r_mag=float(rmag(px, py)))
+    # blanks
+    rng = np.random.default_rng([SEED_BLANK, int(o["name"][3:])])
+    ex_ = (res["peak"]["x"], res["peak"]["y"]) if res["peak"] else None
+    blanks = []
+    for _ in range(200):
+        rr, aa = rng.uniform(20, 70) / PIX, rng.uniform(0, 2 * np.pi)
+        b = valid_peak(lx[inw] + rr * np.cos(aa), ly[inw] + rr * np.sin(aa), exclude=ex_)
+        blanks.append(None if b is None else round(float(b[0]), 2))
+    res["blanks"] = blanks
+    bv = np.array([b if b is not None else -np.inf for b in blanks])
+    res["blank_ge5"] = float(np.mean(bv >= 5))
+    if res["peak"]:
+        res["fap"] = float(np.mean(bv >= res["peak"]["snr"]))
+    if o["st"] == "known":
+        res["horizons"] = horizons_at(o)
+        if res["peak"] and res["horizons"]:
+            h = res["horizons"]
+            res["peak"]["off_horizons_arcsec"] = float(np.hypot((res["peak"]["ra"] - h["ra"]) * np.cos(np.radians(h["dec"])),
+                                                                res["peak"]["dec"] - h["dec"]) * 3600)
+    json.dump(res, open(os.path.join(D, f"res_{o['name']}.json"), "w"))
+    return dict(name=o["name"], st=o["st"], vis=o["vis"], snr=res["peak"] and res["peak"]["snr"], fap=res.get("fap"))
+
+
+def horizons_at(o):
+    try:
+        w, e = P1.horizons_w84(o["ident"], o["t_ref"])
+        return dict(ra=float(w["R.A.___(ICRF)"]), dec=float(w["DEC____(ICRF)"]), delta=float(e["delta"]),
+                    smaa3=float(w["SMAA_3sig"]) if w.get("SMAA_3sig") not in (None, "n.a.") else None)
+    except Exception as ex:      # noqa: BLE001
+        log("horizons failed", o["ident"], ex)
+        return None
+
+
+def ls_cutout_sized(ra0, de0, npx, band):
+    """Legacy Survey cutout (<= 3000 px) resampled onto the grid; cached by centre."""
+    from astropy.io import fits
+    from astropy.wcs import WCS
+    from scipy.ndimage import map_coordinates
+    p = os.path.join(D, f"ls_{ra0:.5f}_{de0:.5f}_{band}.fits")
+    if not os.path.exists(p):
+        size = min(3000, int(npx * PIX / 0.262) + 40)
+        url = (f"https://www.legacysurvey.org/viewer/fits-cutout?ra={ra0:.6f}&dec={de0:.6f}&layer=ls-dr10"
+               f"&pixscale=0.262&bands={band}&size={size}")
+        from common import get
+        raw = get(url, timeout=600)
+        open(p + ".tmp", "wb").write(raw)
+        os.replace(p + ".tmp", p)
+    h = fits.open(p)[0]
+    w = WCS(h.header).celestial
+    gw = P1.grid_wcs(ra0, de0, npx)
+    yy, xx = np.mgrid[:npx, :npx]
+    r, d = gw.all_pix2world(xx, yy, 0)
+    x, y = w.all_world2pix(r, d, 0)
+    return map_coordinates(np.squeeze(h.data).astype(np.float32), [y, x], order=1, cval=np.nan)
+
+
+def _run_one(o):
+    p = os.path.join(D, f"res_{o['name']}.json")
+    if os.path.exists(p):
+        r = json.load(open(p))
+        return dict(name=o["name"], st=o["st"], vis=o["vis"], snr=r["peak"] and r["peak"]["snr"], fap=r.get("fap"))
+    try:
+        return search_one(o)
+    except Exception as ex:     # noqa: BLE001
+        import traceback
+        log("FAILED", o["name"], ex, traceback.format_exc()[-800:])
+        return dict(name=o["name"], status="failed")
+
+
+def cmd_run(only=None):
+    T = targets_full()
+    todo = sorted(T.values(), key=lambda o: (o["field"], o["ccd"], o["name"]))
+    if only:
+        todo = [o for o in todo if o["name"] in only]
+    # LS cutouts first, in threads (network bound)
+    def ls(o):
+        ra0, de0, npx = grid_of(o)
+        for b in ("r", "i"):
+            try:
+                ls_cutout_sized(ra0, de0, npx, b)
+            except Exception as ex:     # noqa: BLE001
+                log("LS prefetch failed", o["name"], b, ex)
+        return o["name"]
+    with cf.ThreadPoolExecutor(8) as ex:
+        for i, n in enumerate(ex.map(ls, todo)):
+            if i % 50 == 0:
+                log("LS", i, len(todo))
+    with cf.ProcessPoolExecutor(4) as ex:
+        for i, r in enumerate(ex.map(_run_one, todo, chunksize=6)):
+            log(i, r)
+
+
 if __name__ == "__main__":
-    dict(headers=cmd_headers, targets=cmd_targets)[sys.argv[1]]()
+    a = sys.argv[1]
+    if a == "run":
+        cmd_run(sys.argv[2:] or None)
+        sys.exit()
+    if a == "fetch":
+        cmd_fetch(sys.argv[2] if len(sys.argv) > 2 else "N1")
+    else:
+        dict(headers=cmd_headers, targets=cmd_targets)[a]()
