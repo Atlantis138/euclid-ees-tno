@@ -314,7 +314,9 @@ def frames_for(o, gw, npx, night="N1"):
         p = os.path.join(D, e["key"] + ".fits")
         if not os.path.exists(p):
             continue
-        names = [h.name for h in fits.open(p)[1:]]
+        have = {h.name for h in fits.open(p)[1:]}
+        need = set(needed_ccds(o, e["key"]))
+        names = [nm for k, nm, *_ in ccd_wcs(e["key"]) if k in need and nm in have]
         img = np.full((npx, npx), np.nan, np.float32)
         info = None
         for nm in names:
