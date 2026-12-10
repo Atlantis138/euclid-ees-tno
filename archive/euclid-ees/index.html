@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Euclid 黄道巡天：海王星外天体搜索·阶段 0</title>
-<meta name="description" content="用 Euclid DR1 公开的黄道巡天数据彩排一次海王星外天体搜索：10 个观测、23 条运动轨迹、18 个未登记候选，以及它们有多可信。">
+<title>Euclid 黄道巡天：海王星外天体搜索</title>
+<meta name="description" content="用 Euclid DR1 公开的黄道巡天数据搜索海王星外天体：阶段 1 跑完全部 144 个观测，找到 633 条运动轨迹、565 个未确认的候选，并测出距离和每平方度的数目；附阶段 0 彩排。">
 <style>
 :root{
   --bg:#070b14;--card:#0e1420;--card2:#121a28;--ink:#e8ecf2;--muted:#9aa5b5;--faint:#5d6879;--line:#1f2938;--grid:#1a2331;--axis:#3a4657;
@@ -124,23 +124,120 @@ footer{margin-top:60px;font-size:12px;color:var(--faint);line-height:1.7}
 <body>
 <main>
 <a class="back" href="../">← My Pages</a>
-<h1>Euclid 黄道巡天：阶段 0 彩排</h1>
-<p class="en">A dress rehearsal for a trans-Neptunian search in Euclid DR1's Ecliptic Survey</p>
-<p class="lead">欧洲空间局的 Euclid 望远镜在 2023 年 12 月底，用 9 天沿黄道拍了一条约 19 平方度的带，称为"黄道巡天"（EES）。这批数据已随 DR1 公开。我想知道：在这么深的图像里（单点能看到 26.5 等），<b>能不能自己找出那些一小时只挪零点几角秒、离太阳 40 AU 上下的海王星外天体（TNO）</b>？阶段 0 是一次彩排：先只用全部 149 个观测里的 10 个，把从下载、测量、搜索到检验的整条流程完整跑通，同时量出每一步的可信度。</p>
-<p class="note">这一页汇总阶段 0 的结果。图像都是 Euclid 原始叠加图的局部，是写这页时从公开存储桶现取的；数字来自仓库里的 <code>data/phase0.json</code>。完整的技术报告见 <a href="PHASE0_REPORT.md">PHASE0_REPORT.md</a>，执行方案见 <a href="PHASE0_PLAN.md">PHASE0_PLAN.md</a>，过程中的每个决定见 <a href="DECISIONS.md">DECISIONS.md</a>。</p>
+<h1>Euclid 黄道巡天：找海王星外天体</h1>
+<p class="en">A trans-Neptunian search in Euclid DR1's Ecliptic Survey — phase 1 (the full survey) and phase 0 (the rehearsal)</p>
+<p class="lead">欧洲空间局的 Euclid 望远镜在 2023 年 12 月底，用 9 天沿黄道拍了一条约 19 平方度的带，称为"黄道巡天"（EES），数据已随 DR1 公开。我想知道：在这么深的图像里（单点能看到 26.5 等），<b>能不能自己找出那些一小时只挪零点几角秒、离太阳 40 AU 上下的海王星外天体（TNO）</b>？12 月 9 日先用 10 个观测做了一次彩排（阶段 0，页面下半部分），12 月 10 日按事先提交的方案跑完了全部数据（阶段 1，紧接着的 A–H 节）。</p>
+<p class="note">完整的技术报告见 <a href="PHASE1_REPORT.md">PHASE1_REPORT.md</a>（阶段 1）和 <a href="PHASE0_REPORT.md">PHASE0_REPORT.md</a>（阶段 0），执行方案见 <a href="PHASE1_PLAN.md">PHASE1_PLAN.md</a>，过程中的每个决定见 <a href="DECISIONS.md">DECISIONS.md</a>。图像是 Euclid 原始叠加图的局部，写这页时从公开存储桶现取；数字来自 <code>data/page1.json</code> 和 <code>data/page.json</code>。<b>页面上所有候选都未经确认，也没有提交给小行星中心。</b></p>
 
 <div class="facts">
-  <div class="fact"><b>10 / 149</b><span>阶段 0 用到的观测（obsID）数 / EES 全部</span></div>
-  <div class="fact"><b>26.5 等</b><span>VIS 点源 50% 完整度（注入测试）</span></div>
-  <div class="fact"><b>6–8 mas</b><span>对 Gaia DR3 的位置精度（每个坐标）</span></div>
-  <div class="fact"><b>23 条</b><span>运动轨迹：5 个已知 TNO + 18 个未登记候选</span></div>
-  <div class="fact"><b>0 条</b><span>4 次零假设测试里出现的假轨迹</span></div>
-  <div class="fact"><b>94.6%</b><span>假天体测试的关联成功率</span></div>
+  <div class="fact"><b>144 / 149</b><span>阶段 1 处理的观测（5 个 DR1 没有叠加图）</span></div>
+  <div class="fact"><b>16.0 平方度</b><span>至少被 3 张叠加图覆盖、真正能搜的面积</span></div>
+  <div class="fact"><b>633 条</b><span>运动轨迹：21 个已知 TNO + 612 条未认证</span></div>
+  <div class="fact"><b>565 个</b><span>审核后保留的候选，VIS 23.6–26.6 等（未确认）</span></div>
+  <div class="fact"><b>86 个</b><span>由轨迹弯曲测出距离的候选，24–59 AU</span></div>
+  <div class="fact"><b>27.5 ± 1.4</b><span>每平方度比 VIS 26 等亮的 TNO 个数</span></div>
 </div>
 
 <nav class="toc">
-  <a href="#s1">1 数据：EES 与 obsID</a><a href="#s2">2 一张叠加图</a><a href="#s3">3 流程</a><a href="#s4">4 精度与深度</a><a href="#s5">5 已知 TNO</a><a href="#s6">6 未登记候选</a><a href="#s7">7 可信吗</a><a href="#s8">8 距离</a><a href="#s9">9 下一步</a>
+  <a href="#qa">A 全巡天</a><a href="#qb">B 审核</a><a href="#qc">C 可信度</a><a href="#qd">D 最亮的候选</a><a href="#qe">E 距离</a><a href="#qf">F 面密度</a><a href="#qg">G 全部候选</a><a href="#qh">H 更正与下一步</a>
 </nav>
+<nav class="toc" style="margin-top:0">
+  <span class="note" style="margin-right:4px">阶段 0：</span><a href="#s1">1 数据：EES 与 obsID</a><a href="#s2">2 一张叠加图</a><a href="#s3">3 流程</a><a href="#s4">4 精度与深度</a><a href="#s5">5 已知 TNO</a><a href="#s6">6 未登记候选</a><a href="#s7">7 可信吗</a><a href="#s8">8 距离</a><a href="#s9">9 下一步</a>
+</nav>
+
+<section id="qa">
+<h2><span class="no">A</span>阶段 1：全部 EES 跑完了</h2>
+<p>12 月 10 日，按事先提交的方案把 EES 全部 149 个观测过了一遍：144 个有叠加图，另 5 个 DR1 根本没发布叠加图，只好跳过。每个观测下载约 6.6 GB、测量约 5 分钟，处理完就删，前后共下载约 0.95 TB。在 <b id="q-area"></b> 平方度（至少被 3 张叠加图覆盖的部分）里，一共找到 <b id="q-ntr"></b> 条"每小时移动不到 1″"的轨迹。</p>
+<div class="panel">
+  <svg id="qsky" viewBox="0 0 900 470" role="img" aria-label="全部轨迹在 EES 天区里的位置"></svg>
+  <div class="row" style="justify-content:space-between;margin-top:4px">
+    <div class="legend" id="q-skyleg"></div>
+    <div class="row" id="q-skybtn"></div>
+  </div>
+  <p class="cap">每个点是一条轨迹的首个位置；灰色多边形是 144 个观测的覆盖范围。点的大小随亮度变化（越亮越大）。鼠标移到点上可看名称、亮度、速度、距离和 NISP 结果。</p>
+</div>
+</section>
+
+<section id="qb">
+<h2><span class="no">B</span>从 633 条到 565 条：揭晓与审核</h2>
+<p>按计划，所有块搜索完、检验做完、轨迹表提交冻结之前，<b>一张候选截图都没看</b>。揭晓后对每条未认证的轨迹按事先写下的四条规则审核：</p>
+<div class="funnel" id="q-funnel"></div>
+<div class="qa"><b>一个差点溜走的错误。</b>第一次揭晓时，自动规则剔除了 612 条里的 481 条——看起来像是"大多数候选都是假象"。可是拿 21 条已认证的真 TNO 当对照，19 条也被剔除了，这说明错的是程序，不是候选。查下去发现：分块搜索记录的是每块子表里的行号，汇总时却拿去查整张星表，逐点的位置和亮度全都取错了行（轨迹本身没受影响）。修正后重新冻结了轨迹表，第一次揭晓生成的截图没有打开就删了（DECISIONS D11）。教训：任何自动审核，都先在已知的真天体上跑一遍。</div>
+<p class="note">规则 3（"离图像边缘或缺口 &lt; 2″"）原本的写法会把宇宙线屏蔽的小洞也算进去，对真天体和候选都随机剔除约 5%（各 1/21 和 30/612）；改为只认真正的边缘，两个数目都报告（D12）。规则 2 也会去掉亮星旁的真天体（21 个已知 TNO 中有 1 个），这部分损失（约 5%）在计算面密度时补回。</p>
+</section>
+
+<section id="qc">
+<h2><span class="no">C</span>可信度：零假设、假天体、已知天体</h2>
+<h3>零假设：随机连线几乎连不出来</h3>
+<p>把第 k 张叠加图平移 k×S（S = 150/300/450/600″），真实轨迹被打乱、源的密度不变，再搜一遍。4 次一共连出 <b id="q-null"></b> 条"假轨迹"：主搜索（第一层）只有 1 条，其余 5 条来自"慢速第二层"。真实搜索里第二层的 15 条后来也全被判为静止残留，所以<b>结论只用第一层</b>。按第一层的假轨迹率，565 条候选里纯属偶然连线的期望约 0.25 条。</p>
+<h3>假天体：真有东西就能找到</h3>
+<div class="two">
+  <div class="panel"><svg id="q-effm" viewBox="0 0 440 250"></svg><p class="cap">按亮度。29 块里共注入 1890 个带真实弯曲的假天体；在 ≥3 张图里被探测到的 1522 个中，94.0% 被连成了轨迹。</p></div>
+  <div class="panel"><svg id="q-effr" viewBox="0 0 440 250"></svg><p class="cap">按速度。比 0.035″/h 还慢的，两个时刻之间挪得太少，会被当成静止源。</p></div>
+</div>
+<h3>已知 TNO：28 个都在星表里，21 个连成了轨迹</h3>
+<p>预报误差在 60″ 以内的 28 个已知天体，每个都至少在一张叠加图里测到（V &lt; 24 的找回率 93.9%，及格线 70%）。没连成轨迹的 7 个，原因逐个查明，见下表。其中 3 个落在"相对权重 wrel &lt; 0.5"的低覆盖区，被事先登记的筛选去掉了——假天体测试当初没有经过这一关，所以效率略有高估（约 4%，已改正，D13）。即便如此，搜索范围内的已知天体连上了 20/24（83%），比假天体给出的预期（约 94%）略低，偶然发生的概率约 6%：<b>亮端的真实效率可能还要再低几个百分点</b>。</p>
+<div class="panel scroll"><table id="q-known"></table></div>
+</section>
+
+<section id="qd">
+<h2><span class="no">D</span>最亮的候选，和几条有代表性的</h2>
+<p>下面每张卡片是同一块 9″ 见方的天区在不同时刻的样子（按探测器方向显示，北和东见右上角箭头），圆圈是程序测到的位置，小点是其他时刻的位置。前 6 张是最亮的未登记候选（VIS 23.6–24.0），接着是距离测得最近和最远的各 2 条、一条极慢的"低可信度"轨迹，最后一张是已知 TNO 2013 SZ112，供对照。</p>
+<div class="row"><button class="btn" id="play1" aria-pressed="true">暂停闪烁</button></div>
+<div class="bgrid" id="q-show"></div>
+</section>
+
+<section id="qe">
+<h2><span class="no">E</span>距离：从不到一天的弯曲里量出来</h2>
+<p>阶段 0 发现，Euclid 绕太阳运动的加速度会让 TNO 的视路径微微弯曲，弯曲量与距离成反比。阶段 1 对 179 条较亮的候选（VIS ≤ 25.5）改用<b>单次曝光</b>测位置：每条中位数 10 次曝光，没有叠加拖尾。方法先在 21 个已知 TNO 上验证（事先规定的检验：p = <span id="q-kp"></span>，通过），然后才用于候选。</p>
+<div class="two">
+  <div class="panel"><svg id="q-dk" viewBox="0 0 440 320"></svg><p class="cap">已知 TNO：拟合距离（1σ）对 Horizons 给出的真实距离。灰线为相等。偏差都在 ±1.9σ 以内，误差估计偏保守。</p></div>
+  <div class="panel"><svg id="q-dc" viewBox="0 0 440 320"></svg><p class="cap">弯曲 ≥ 3σ 的 <span id="q-n3"></span> 条候选：距离 24–59 AU，中位数 40 AU，典型 1σ 区间 ±25%。只挑"弯曲显著"的会偏向较近的距离，所以这不是距离分布。</p></div>
+</div>
+</section>
+
+<section id="qf">
+<h2><span class="no">F</span>有多少个：每平方度的 TNO</h2>
+<p>把每个天体按它的亮度和速度，用假天体测出的效率加权，再除以搜索面积，就得到"比 m 等亮的 TNO 每平方度有多少个"。下图同时画出文献的结果（Fraser 等 2008：斜率 0.65，R = 23.42 等时每平方度 1 个），换到 VIS 时假设 VIS ≈ R + 0.4（±0.2 等，阴影）——这个颜色换算是估计。</p>
+<div class="panel">
+  <svg id="q-dens" viewBox="0 0 900 360"></svg>
+  <div class="legend"><span><i style="background:var(--s1)"></i>本文（效率、审核、wrel 都已改正）</span><span><i class="bar" style="background:var(--gray)"></i>Fraser 等 2008，按 VIS ≈ R + 0.4 ± 0.2 换算</span></div>
+  <p class="cap">24–26 等之间两者相符，斜率都是约 0.65；26.5 等处本文低约 20%，这与文献中"暗端变平"的报告一致，但也可能是本文在极限附近的效率被高估了，这里分不开。按黄纬分两半、去掉阶段 0 的子区，结果都在误差内不变。</p>
+</div>
+</section>
+
+<section id="qg">
+<h2><span class="no">G</span>全部 565 条候选</h2>
+<p class="note">都是<b>未确认</b>的：每条只有一个不到一天的弧段，定不出轨道。距离一栏：弯曲 ≥ 3σ 的给出估计和 1σ 区间，其余只给下限。NISP 一栏是 Y/J/H 三个波段合并后的 S/N。点表头可排序。</p>
+<div class="row" style="margin:8px 0">
+  <input id="q-find" class="btn" placeholder="按名称查找，如 P1-404" style="width:200px">
+  <label class="note"><input type="checkbox" id="q-onlyd"> 只看有距离估计的</label>
+  <label class="note"><input type="checkbox" id="q-onlyn"> 只看 NISP 某波段 S/N ≥ 5 的</label>
+  <span class="note" id="q-count"></span>
+</div>
+<div class="panel scroll" style="max-height:520px;overflow-y:auto;padding:6px 10px"><table id="q-all"></table></div>
+</section>
+
+<section id="qh">
+<h2><span class="no">H</span>更正、局限与下一步</h2>
+<h3>更正阶段 0：2015 VS207 一直都在</h3>
+<p>阶段 0 说它"预报位置空空如也，最可能是轨道误差很大"。阶段 1 有它全部 5 个历元，查明它就在预报位置旁 1.8″，S/N 35–40；中间 3 个历元星表漏检，是因为它正好穿过一颗亮星的长衍射芒（下图斜线）。这也说明衍射芒会让真实天体丢失，而假天体测试没有包括这一项。</p>
+<div class="panel" style="background:#fff"><img src="figures/p1_vs207.png" alt="2015 VS207 五个历元的截图，中间三个压在衍射芒上" style="width:100%;display:block"></div>
+<h3>局限</h3>
+<ul>
+  <li><b>没有轨道。</b>EES 同一块天区只在约 18 小时内被拍 3–5 次，没有跨天的重复；距离也只到 ±25%，预报不了一年后的位置。</li>
+  <li><b>效率的系统误差。</b>已知天体的连接率提示，亮端效率可能比假天体给出的低几个百分点（衍射芒、低覆盖区）。</li>
+  <li><b>最慢的 3 条</b>（P1-142、P1-150、P1-180，约 0.03″/h）在弧段里移动不到 0.4″，规则 1 检验不了，可信度低。</li>
+</ul>
+<h3>要不要提交给小行星中心（MPC）</h3>
+<p>与 MPC 的"未归属观测"比对，0 条相符——地面巡天在这个亮度基本看不到它们。是否提交、提交哪些，由你决定。我的建议是先联系 Euclid 太阳系天体工作组（他们很可能有自己的 EES 处理），再提交测得最好的一部分（例如有距离估计的 86 条）。单夜的观测不会马上得到编号，它们的价值在于：将来鲁宾天文台等巡天发现同一天体时，可以把弧段往前延长到 2023 年。</p>
+</section>
+
+<div style="margin-top:70px;border-top:1px solid var(--line);padding-top:26px">
+<p class="en" style="font-size:14px">Phase 0 · 2026-12-09</p>
+<h2 style="font-family:'Songti SC','STSong','Noto Serif CJK SC',serif;font-size:28px">阶段 0 彩排：10 个观测</h2>
+<p class="note">以下是阶段 0 的页面，原样保留，只在第 5 节更正了 2015 VS207 一处。阶段 0 的 23 条轨迹在阶段 1 全部被独立重新找到（位置差 ≤ 0.12″）；其中 2 个候选（#2、#4）这次因为离亮星太近被规则 2 剔除。</p>
+</div>
 
 <section id="s1">
 <h2><span class="no">1</span>数据：EES 与 obsID</h2>
@@ -204,7 +301,7 @@ footer{margin-top:60px;font-size:12px;color:var(--faint);line-height:1.7}
 <h2><span class="no">5</span>已知 TNO：找回来了吗</h2>
 <p>子区里有 8 个已知 TNO 落在图上（预报误差在 60″ 以内）。下表是逐个的结果，"偏差"是实测位置与预报之差——有几个偏了 1–4″，说明这些数据本身就能改进它们的轨道。</p>
 <div class="panel scroll"><table id="rectab"></table></div>
-<p>2015 VS207 是唯一没找到的：三张图里预报位置都空空如也（那里没有比 27 等更亮的东西），20′ 内也没有速度相符的轨迹。最可能是它的轨道误差远大于给出的值，但没有证实。其余 5 个被运动搜索独立找到，下面是它们的动图：</p>
+<p>2015 VS207 是唯一没找到的。<b>阶段 0 当时的判断（"预报位置空空如也，最可能是轨道误差很大"）是错的</b>：阶段 1 查明它就在预报位置旁 1.8″，只是这三个历元正好压在一条长衍射芒上，星表漏检了（见上面 H 节）。其余 5 个被运动搜索独立找到，下面是它们的动图：</p>
 <div class="row" style="margin-top:6px"><button class="btn" id="play" aria-pressed="true">暂停闪烁</button><span class="note">每帧是同一块 9″×9″ 天区在不同时刻的样子，圆圈标出天体当时的位置；小点是它在其他时刻的位置。</span></div>
 <div class="bgrid" id="known"></div>
 </section>
@@ -248,6 +345,7 @@ footer{margin-top:60px;font-size:12px;color:var(--faint);line-height:1.7}
 
 <section id="s9">
 <h2><span class="no">9</span>下一步：阶段 1</h2>
+<p class="note">（写于阶段 0 结束时。阶段 1 已经完成，结果见本页上半部分。）</p>
 <p>阶段 0 量出的数字全部达到事先写下的及格线（天体测量、已知天体找回、假候选、处理速度）。阶段 1 是正式版：</p>
 <ul>
   <li><b>跑全部 149 个观测</b>，串行约 20 小时（估算）。按面积粗略外推，可能会有 300–450 条轨迹，这个数随黄纬变化，误差可能是一倍。</li>
@@ -259,8 +357,8 @@ footer{margin-top:60px;font-size:12px;color:var(--faint);line-height:1.7}
 </section>
 
 <footer>
-<p>数据：ESA Euclid 任务 DR1（经 ESA 科学数据中心与 NASA/IPAC IRSA 获取）、Gaia DR3、JPL Horizons、IMCCE SkyBoT。处理在云端容器中完成，图像为写这页时从 IRSA 公开存储桶按需截取；脚本在 <code>pipeline/</code>，本页数据在 <code>data/page.json</code>。本页的候选均未经确认，也没有提交给 MPC。</p>
-<p>2026-12-10</p>
+<p>数据：ESA Euclid 任务 DR1（经 ESA 科学数据中心与 NASA/IPAC IRSA 获取）、Gaia DR3、JPL Horizons、IMCCE SkyBoT、小行星中心（MPC）。处理在云端容器中完成，图像为写这页时从 IRSA 公开存储桶按需截取；脚本在 <code>pipeline/</code>，本页数据在 <code>data/page1.json</code>（阶段 1）和 <code>data/page.json</code>（阶段 0）。文献：Fraser et al. 2008, arXiv:0802.2285。本页的候选均未经确认，也没有提交给 MPC。</p>
+<p>阶段 0：2026-12-09；阶段 1：2026-12-10</p>
 </footer>
 </main>
 <div class="tip" id="tip"></div>
@@ -367,9 +465,7 @@ function blinkCard(t, parent, color, P) {
   players.push(() => { k = (k + 1) % imgs.length; show(); });
 }
 setInterval(() => { if (playing) players.forEach(f => f()); }, 750);
-$("#play").addEventListener("click", ev => {
-  playing = !playing; ev.target.setAttribute("aria-pressed", playing); ev.target.textContent = playing ? "暂停闪烁" : "继续闪烁";
-});
+$("#play").addEventListener("click", () => { playing = !playing; syncPlay(); });
 
 fetch("data/page.json").then(r => r.json()).then(P => {
   const T = P.tracks;
@@ -517,6 +613,216 @@ fetch("data/page.json").then(r => r.json()).then(P => {
     });
     const rows = T.filter(t => t.ident).map(t => `<tr><td class="l">${t.ident}</td><td>${t.n_det}</td><td>${t.dist_au ? fmt(t.dist_au) : "—"}</td><td>${fmt(t.dist_lo)}–${t.dist_hi ? fmt(t.dist_hi) : "∞"}</td><td>${HDIST[t.ident].toFixed(1)}</td></tr>`).join("");
     $("#ktab").innerHTML = `<tr><th class="l">天体</th><th>时刻数</th><th>由弯曲（AU）</th><th>1σ 区间</th><th>Horizons</th></tr>${rows}`;
+  }
+});
+
+/* ---------------- phase 1 ---------------- */
+function syncPlay() {
+  for (const b of ["#play", "#play1"]) { const e = $(b); if (e) { e.setAttribute("aria-pressed", playing); e.textContent = playing ? "暂停闪烁" : "继续闪烁"; } }
+}
+$("#play1").addEventListener("click", () => { playing = !playing; syncPlay(); });
+
+Promise.all([fetch("data/page1.json").then(r => r.json()), fetch("data/page.json").then(r => r.json())]).then(([Q, P0]) => {
+  const T = Q.tracks, S = Q.summary;
+  const col = { known: C.s1, kept: C.s2, rejected: C.gray };
+  const stName = { known: "已知 TNO", kept: "候选", rejected: "已剔除" };
+  const ruleName = { "1": "静止残留", "2": "亮星旁", "3": "边缘", "4": "非点源" };
+  const distTxt = t => !t.dist ? "—" : (t.dist[3] >= 3 ? `${fmt(t.dist[0])} AU（1σ ${fmt(t.dist[1])}–${t.dist[2] ? fmt(t.dist[2]) : "∞"}）`
+    : (t.dist[1] ? `&gt; ${fmt(t.dist[1])} AU（下限）` : "—"));
+  const nispTxt = t => t.nisp ? ["Y", "J", "H"].map(b => t.nisp[b] ? fmt(t.nisp[b][0]) : "–").join(" / ") : "—";
+  const tipHtml = t => `<b>${t.ident || t.name}</b>${t.ident ? `（${t.name}）` : ""} · ${stName[t.st]}` +
+    `<br>VIS ${fmt(t.vis, 2)} · ${fmt(t.rate, 3)}″/h · ${t.n} 个历元，弧段 ${fmt(t.arc_h, 1)} 小时` +
+    `<br>距离 ${distTxt(t)}${t.dist_true ? `；Horizons ${fmt(t.dist_true, 1)} AU` : ""}` +
+    `<br>NISP Y/J/H S/N ${nispTxt(t)}` +
+    (t.why ? `<br>剔除原因：规则 ${t.why.map(r => r + " " + ruleName[r]).join("、")}` : "") +
+    (t.maybe ? `<br>可能对应 ${t.maybe}（轨道已丢失，未确认）` : "");
+  $("#q-area").textContent = fmt(S.area, 1);
+  $("#q-ntr").textContent = S.n_tracks;
+  $("#q-null").textContent = Object.values(S.null).reduce((a, b) => a + b, 0);
+  $("#q-kp").textContent = fmt(S.single.k_pull_pval, 2);
+  $("#q-n3").textContent = S.n_dist3;
+
+  /* A: sky map */
+  {
+    const svg = $("#qsky");
+    const ra0 = 14.2, ra1 = 5.6, de0 = 1.3, de1 = 7.0, cosd = Math.cos(4.2 * Math.PI / 180);
+    const W = 900, H = 470, m = { l: 44, r: 10, t: 8, b: 34 };
+    const sc = Math.min((W - m.l - m.r) / ((ra0 - ra1) * cosd), (H - m.t - m.b) / (de1 - de0));
+    const x = r => m.l + (ra0 - r) * cosd * sc, y = d => H - m.b - (d - de0) * sc;
+    for (let r = 6; r <= 14; r++) {
+      el("line", { x1: x(r), x2: x(r), y1: y(de0), y2: y(de1), stroke: C.grid }, svg);
+      el("text", { x: x(r), y: H - m.b + 16, "text-anchor": "middle", class: "tick" }, svg).textContent = r + "°";
+    }
+    for (let d = 2; d <= 7; d++) {
+      el("line", { x1: x(ra0), x2: x(ra1), y1: y(d), y2: y(d), stroke: C.grid }, svg);
+      el("text", { x: m.l - 6, y: y(d) + 4, "text-anchor": "end", class: "tick" }, svg).textContent = d + "°";
+    }
+    el("text", { x: W / 2, y: H - 3, "text-anchor": "middle" }, svg).textContent = "赤经";
+    el("text", { x: 12, y: (H - m.b) / 2, "text-anchor": "middle", transform: `rotate(-90 12 ${(H - m.b) / 2})` }, svg).textContent = "赤纬";
+    for (const f of P0.footprints) {
+      el("polygon", { points: f.poly.map(p => `${x(p[0]).toFixed(1)},${y(p[1]).toFixed(1)}`).join(" "), fill: "#8fa3bd", "fill-opacity": .05, stroke: "#8fa3bd", "stroke-opacity": .22, "stroke-width": .6 }, svg);
+    }
+    const layer = { known: el("g", {}, svg), kept: el("g", {}, svg), rejected: el("g", {}, svg) };
+    svg.appendChild(layer.kept); svg.appendChild(layer.known);       // known on top
+    const order = [...T].sort((a, b) => b.vis - a.vis);
+    for (const t of order) {
+      const r = Math.max(2.2, 6.5 - 1.6 * (t.vis - 23.2));
+      const c = el("circle", { cx: x(t.ra), cy: y(t.dec), r: r, fill: col[t.st], stroke: C.bg, "stroke-width": 1.2 }, layer[t.st]);
+      const hit = el("circle", { cx: x(t.ra), cy: y(t.dec), r: Math.max(r, 6), fill: "transparent" }, layer[t.st]);
+      hover(hit, () => tipHtml(t));
+    }
+    const n = k => T.filter(t => t.st === k).length;
+    $("#q-skyleg").innerHTML = ["kept", "known", "rejected"].map(k => `<span><i style="background:${col[k]}"></i>${stName[k]}（${n(k)}）</span>`).join("");
+    const btns = $("#q-skybtn");
+    for (const k of ["kept", "known", "rejected"]) {
+      const b = document.createElement("button"); b.className = "btn"; b.setAttribute("aria-pressed", "true"); b.textContent = stName[k];
+      b.addEventListener("click", () => { const on = b.getAttribute("aria-pressed") !== "true"; b.setAttribute("aria-pressed", on); layer[k].style.display = on ? "" : "none"; });
+      btns.appendChild(b);
+    }
+  }
+
+  /* B: funnel */
+  {
+    const R = S.rejected_by_rule;
+    const box = (n, t, cls = "") => `<div${cls ? ` style="border-color:${cls}"` : ""}><b>${n}</b><span>${t}</span></div>`;
+    $("#q-funnel").innerHTML =
+      box(S.n_tracks, "条轨迹（≥3 个历元）") +
+      box(S.n_known, "对上已知 TNO（位置、速度都相符）", C.s1) +
+      box(S.n_tracks - S.n_known, "未认证，进入审核") +
+      box("−" + (R["1"] || 0), "规则 1：首历元位置后来仍有源（静止残留）；含慢速第二层的全部 15 条") +
+      box("−" + (R["2"] || 0), "规则 2：亮星 20″ 内、衍射芒或鬼像") +
+      box(R["3"] ? "−" + R["3"] : "0", `规则 3：图像边缘或缺口（原写法会 −${S.rule3_literal}）`) +
+      box("0", "规则 4：人工逐个看，都是点源") +
+      box(S.n_kept, "保留的候选（未确认）", C.s2);
+  }
+
+  /* C: efficiency */
+  function eff(sel, rows, logx, xl, xt, xr) {
+    const a = axes($(sel), { x: xr, y: [0, 1.02], logx, xt, yt: [0, .25, .5, .75, 1], yf: v => Math.round(v * 100) + "%", xl, yl: "连成轨迹的比例" });
+    const pts = rows.map(b => [logx ? Math.sqrt(b.lo * b.hi) : (b.lo + b.hi) / 2, b.frac, b.err, b]);
+    el("polyline", { points: pts.map(p => `${a.x(p[0])},${a.y(p[1])}`).join(" "), fill: "none", stroke: C.s1, "stroke-width": 2 }, a.g);
+    for (const p of pts) {
+      el("line", { x1: a.x(p[0]), x2: a.x(p[0]), y1: a.y(Math.min(1, p[1] + p[2])), y2: a.y(p[1] - p[2]), stroke: C.s1, "stroke-width": 1.5 }, a.g);
+      el("circle", { cx: a.x(p[0]), cy: a.y(p[1]), r: 4.5, fill: C.s1, stroke: C.card, "stroke-width": 2 }, a.g);
+      hover(el("circle", { cx: a.x(p[0]), cy: a.y(p[1]), r: 12, fill: "transparent" }, a.g),
+        `${p[3].lo}–${p[3].hi}：${fmt(p[1] * 100, 1)}% ± ${fmt(p[2] * 100, 1)}%<br>${p[3].n} 个假天体`);
+    }
+  }
+  eff("#q-effm", S.fakes.by_mag, false, "VIS 星等", [23, 24, 25, 26, 27], [23, 27]);
+  eff("#q-effr", S.fakes.by_rate, true, "速度（″/h）", [0.02, 0.05, 0.1, 0.3, 1], [0.02, 1]);
+
+  /* C: known table */
+  {
+    const rows = [...Q.known].sort((a, b) => a.V - b.V);
+    $("#q-known").innerHTML = `<tr><th>天体</th><th>V</th><th>预报 3σ</th><th>覆盖 / 找到</th><th class="l">连成轨迹</th><th>偏差（″）</th><th class="l">没连上的原因</th></tr>` +
+      rows.map(k => `<tr><td>${k.name}</td><td>${fmt(k.V, 2)}</td><td>${fmt(k.unc3, 1)}″</td><td>${k.n_cov} / ${k.n_found}</td>` +
+        `<td class="l">${k.track ? `<span class="pill ok">${k.track}</span>` : `<span class="pill no">否</span>`}</td>` +
+        `<td>${k.oc ? fmt(k.oc[0], 2) + ", " + fmt(k.oc[1], 2) : "—"}</td><td class="l">${k.why || ""}</td></tr>`).join("");
+  }
+
+  /* D: showcase blink cards */
+  {
+    const byn = Object.fromEntries(T.map(t => [t.name, t]));
+    for (const a of Q.showcase) {
+      const t = byn[a.name], color = col[t.st];
+      const card = document.createElement("div"); card.className = "bcard";
+      const title = t.ident ? `${t.ident}（已知）` : (a.name === "P1-142" ? `${a.name}（低可信度）` : a.name);
+      card.innerHTML = `<h4><i style="background:${color}"></i>${title}</h4>`;
+      const box = document.createElement("div"); box.className = "blinkbox";
+      const imgs = a.epochs.map(e => { const im = document.createElement("img"); im.src = e.img; im.alt = `${a.name}，obsID ${e.obs}`; im.loading = "lazy"; im.style.opacity = 0; box.appendChild(im); return im; });
+      const Sx = a.stamp_px, sv = el("svg", { viewBox: `0 0 ${Sx} ${Sx}` });
+      a.epochs.forEach(e => el("circle", { cx: e.px + .5, cy: Sx - 1 - e.py + .5, r: 1.1, fill: color, opacity: .8 }, sv));
+      const ring = el("circle", { r: 6, fill: "none", stroke: color, "stroke-width": 1.2 }, sv);
+      const cg = el("g", { transform: `translate(${Sx - 12},12)` }, sv);
+      for (const [k, v] of Object.entries(a.compass)) {
+        el("line", { x1: 0, y1: 0, x2: v[0] * 8, y2: v[1] * 8, stroke: "#334", "stroke-width": .7 }, cg);
+        el("text", { x: v[0] * 11, y: v[1] * 11 + 2, "text-anchor": "middle", style: "font-size:4.5px;fill:#334" }, cg).textContent = k;
+      }
+      box.appendChild(sv);
+      const lab = document.createElement("div"); lab.className = "lab"; box.appendChild(lab);
+      card.appendChild(box);
+      card.insertAdjacentHTML("beforeend", `<div class="meta">${fmt(t.rate, 3)}″/h · VIS ${fmt(t.vis, 2)} · ${t.n} 个历元<br>距离 ${distTxt(t)}${t.dist_true ? `<br>Horizons ${fmt(t.dist_true, 1)} AU` : ""}<br>NISP Y/J/H S/N ${nispTxt(t)}</div>`);
+      $("#q-show").appendChild(card);
+      const t0 = a.epochs[0].jd;
+      let k = 0;
+      const show = () => {
+        imgs.forEach((im, i) => im.style.opacity = i === k ? 1 : 0);
+        const e = a.epochs[k];
+        ring.setAttribute("cx", e.px + .5); ring.setAttribute("cy", Sx - 1 - e.py + .5);
+        lab.textContent = `${e.obs}  +${((e.jd - t0) * 24).toFixed(1)} h  ${e.mag.toFixed(2)}`;
+      };
+      show();
+      players.push(() => { k = (k + 1) % imgs.length; show(); });
+    }
+  }
+
+  /* E: distances */
+  {
+    const K = T.filter(t => t.st === "known" && t.dist && t.dist[2] && t.dist_true);
+    const a = axes($("#q-dk"), { x: [30, 70], y: [15, 110], xt: [30, 40, 50, 60, 70], yt: [20, 40, 60, 80, 100], xl: "Horizons 距离（AU）", yl: "拟合距离（AU，1σ）" });
+    el("line", { x1: a.x(30), y1: a.y(30), x2: a.x(70), y2: a.y(70), stroke: C.gray, "stroke-width": 1.2 }, a.g);
+    for (const t of K) {
+      el("line", { x1: a.x(t.dist_true), x2: a.x(t.dist_true), y1: a.y(Math.min(110, t.dist[2])), y2: a.y(t.dist[1]), stroke: C.s1, "stroke-width": 1.5 }, a.g);
+      el("circle", { cx: a.x(t.dist_true), cy: a.y(Math.min(110, t.dist[0])), r: 4.5, fill: C.s1, stroke: C.card, "stroke-width": 2 }, a.g);
+      hover(el("circle", { cx: a.x(t.dist_true), cy: a.y(Math.min(110, t.dist[0])), r: 10, fill: "transparent" }, a.g), () => tipHtml(t));
+    }
+    const D3 = T.filter(t => t.st === "kept" && t.dist && t.dist[3] >= 3);
+    const b = axes($("#q-dc"), { x: [23.4, 25.6], y: [15, 110], xt: [23.5, 24, 24.5, 25, 25.5], yt: [20, 40, 60, 80, 100], xl: "VIS 星等", yl: "拟合距离（AU，1σ）" });
+    for (const t of D3) {
+      el("line", { x1: b.x(t.vis), x2: b.x(t.vis), y1: b.y(Math.min(110, t.dist[2] || 110)), y2: b.y(Math.max(15, t.dist[1])), stroke: C.s2, "stroke-width": 1.2, opacity: .55 }, b.g);
+      el("circle", { cx: b.x(t.vis), cy: b.y(t.dist[0]), r: 3.8, fill: C.s2, stroke: C.card, "stroke-width": 1.5 }, b.g);
+      hover(el("circle", { cx: b.x(t.vis), cy: b.y(t.dist[0]), r: 8, fill: "transparent" }, b.g), () => tipHtml(t));
+    }
+  }
+
+  /* F: density */
+  {
+    const D = Q.density;
+    const a = axes($("#q-dens"), { x: [23, 27.2], y: [0.2, 120], logy: true, xt: [23, 23.5, 24, 24.5, 25, 25.5, 26, 26.5, 27], yt: [0.3, 1, 3, 10, 30, 100], xl: "VIS 星等上限 m", yl: "比 m 亮的个数 / 平方度", margin: { l: 56 } });
+    const L = D.lit;
+    el("polygon", { points: L.map(p => `${a.x(p.m)},${a.y(p.hi)}`).concat([...L].reverse().map(p => `${a.x(p.m)},${a.y(p.lo)}`)).join(" "), fill: C.gray, "fill-opacity": .22 }, a.g);
+    el("polyline", { points: L.map(p => `${a.x(p.m)},${a.y(p.n)}`).join(" "), fill: "none", stroke: C.gray, "stroke-width": 1.5, "stroke-dasharray": "5 4" }, a.g);
+    const R = D.rows.filter(r => r.m <= 26.5);
+    el("polyline", { points: R.map(r => `${a.x(r.m)},${a.y(r.v)}`).join(" "), fill: "none", stroke: C.s1, "stroke-width": 2 }, a.g);
+    for (const r of D.rows) {
+      const faint = r.m > 26.5;
+      el("line", { x1: a.x(r.m), x2: a.x(r.m), y1: a.y(r.v + r.e), y2: a.y(Math.max(0.21, r.v - r.e)), stroke: C.s1, "stroke-width": 1.5, opacity: faint ? .4 : 1 }, a.g);
+      el("circle", { cx: a.x(r.m), cy: a.y(r.v), r: 4.5, fill: faint ? C.card : C.s1, stroke: faint ? C.s1 : C.card, "stroke-width": 2 }, a.g);
+      const lit = L.find(p => Math.abs(p.m - r.m) < 1e-6);
+      hover(el("circle", { cx: a.x(r.m), cy: a.y(r.v), r: 12, fill: "transparent" }, a.g),
+        `VIS &lt; ${r.m}：${fmt(r.v, r.v < 10 ? 2 : 1)} ± ${fmt(r.e, r.e < 1 ? 2 : 1)} 个/平方度<br>${r.n} 个天体${lit ? `<br>文献换算：${fmt(lit.n, lit.n < 10 ? 1 : 0)}（${fmt(lit.lo, 1)}–${fmt(lit.hi, 1)}）` : ""}${faint ? "<br>效率已很低，不可靠" : ""}`);
+    }
+    el("text", { x: a.x(26.95), y: a.y(D.rows[D.rows.length - 1].v) - 12, "text-anchor": "middle", style: "font-size:11px" }, a.g).textContent = "不可靠";
+  }
+
+  /* G: all candidates */
+  {
+    const tab = $("#q-all");
+    const cols = [
+      ["name", "名称", t => t.name, true], ["vis", "VIS", t => fmt(t.vis, 2)], ["rate", "速度 ″/h", t => fmt(t.rate, 3)],
+      ["n", "历元", t => t.n], ["arc_h", "弧段 h", t => fmt(t.arc_h, 1)],
+      ["d", "距离 AU", t => !t.dist ? "—" : (t.dist[3] >= 3 ? `${fmt(t.dist[0])}（${fmt(t.dist[1])}–${t.dist[2] ? fmt(t.dist[2]) : "∞"}）` : (t.dist[1] ? `&gt;${fmt(t.dist[1])}` : "—"))],
+      ["ns", "NISP S/N", nispTxt], ["ra", "RA", t => fmt(t.ra, 4)], ["dec", "Dec", t => fmt(t.dec, 4)],
+      ["note", "备注", t => [t.maybe ? `可能是 ${t.maybe}` : "", t.note || ""].filter(Boolean).join("；"), true]];
+    const key = { vis: t => t.vis, rate: t => t.rate, n: t => t.n, arc_h: t => t.arc_h, d: t => (t.dist && t.dist[3] >= 3) ? t.dist[0] : 1e9, name: t => t.name, ra: t => t.ra, dec: t => t.dec,
+      ns: t => -Math.max(0, ...Object.values(t.nisp || {}).map(v => v[0] || 0)), note: t => (t.note ? 0 : 1) };
+    let sortBy = "vis", dir = 1;
+    const K = T.filter(t => t.st === "kept");
+    function render() {
+      const q = $("#q-find").value.trim().toUpperCase();
+      const onlyd = $("#q-onlyd").checked, onlyn = $("#q-onlyn").checked;
+      let rows = K.filter(t => (!q || t.name.toUpperCase().includes(q)) && (!onlyd || (t.dist && t.dist[3] >= 3)) &&
+        (!onlyn || Object.values(t.nisp || {}).some(v => v[0] >= 5)));
+      rows.sort((a, b) => { const x = key[sortBy](a), y = key[sortBy](b); return (x < y ? -1 : x > y ? 1 : 0) * dir; });
+      $("#q-count").textContent = `${rows.length} 条`;
+      tab.innerHTML = `<thead><tr>${cols.map(c => `<th class="${c[3] ? "l" : ""}" data-k="${c[0]}" style="cursor:pointer;position:sticky;top:0;background:var(--card)">${c[1]}${sortBy === c[0] ? (dir > 0 ? " ▲" : " ▼") : ""}</th>`).join("")}</tr></thead>` +
+        `<tbody>${rows.map(t => `<tr>${cols.map(c => `<td class="${c[3] ? "l" : ""}" ${c[0] === "note" ? 'style="white-space:normal;min-width:220px"' : ""}>${c[2](t)}</td>`).join("")}</tr>`).join("")}</tbody>`;
+      tab.querySelectorAll("th").forEach(th => th.addEventListener("click", () => {
+        const k = th.dataset.k; if (k === sortBy) dir = -dir; else { sortBy = k; dir = 1; } render();
+      }));
+    }
+    for (const id of ["#q-find", "#q-onlyd", "#q-onlyn"]) $(id).addEventListener("input", render);
+    render();
   }
 });
 </script>

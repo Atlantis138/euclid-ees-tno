@@ -9,6 +9,7 @@ Reads only euclid-ees/data/*.json (no network). Writes
   figures/p1_candidates.md              table of kept candidates
 """
 import glob
+import importlib
 import json
 import os
 
@@ -296,7 +297,7 @@ def main():
         plt.close(fig)
     # candidates table
     with open(os.path.join(FIG, "p1_candidates.md"), "w") as fh:
-        fh.write("| name | tier | n | VIS | rate \"/h | dist (AU, 1σ) | NISP | note |\n|---|---|---|---|---|---|---|---|\n")
+        fh.write("| name | tier | n | VIS | rate \"/h | dist (AU, 1σ) | NISP Y/J/H S/N | note |\n|---|---|---|---|---|---|---|---|\n")
         for t in kept:
             d = (sing or {}).get("tracks", {}).get(t["name"]) or {}
             dist = d.get("dist") or t.get("dist") or {}
@@ -304,22 +305,18 @@ def main():
                   (f">{dist['lo']}" if dist.get("lo") else "—"))
             note = []
             if t.get("tentative_ident"):
-                note.append("possible " + t["tentative_ident"]["name"])
+                note.append("可能对应 " + t["tentative_ident"]["name"] + "（未确认）")
             if t["name"] in lowconf:
-                note.append("tier 2, magnitudes inconsistent")
+                note.append("第二层，各历元亮度不一致")
             if t["name"] in untestable:
-                note.append("moves < 0.4\" in the arc: static test impossible, low confidence")
+                note.append("弧段内移动 < 0.4″，规则 1 无法检验，低可信度")
             ey = vet[t["name"]].get("eye", {}).get("why", "")
-            if ey and not ey.startswith("point-like in every epoch"):
-                note.append(ey)
+            if ey and not ey.startswith("point-like in every epoch") and t["name"] not in untestable:
+                note.append(importlib.import_module("23_page1").NOTE_ZH.get(t["name"], ey))
             nis = ""
-            if nisp and t["name"] in nisp["targets"]:
-                bands = {}
-                for v in nisp["targets"][t["name"]].values():
-                    for b, x in v["combined"].items():
-                        if x.get("snr") and x["snr"] > 3 and x.get("mag"):
-                            bands.setdefault(b, []).append(x["mag"])
-                nis = " ".join(f"{b} {np.median(v):.1f}" for b, v in bands.items())
+            if nisp and t["name"] in nisp["targets"]:      # S/N per band, all observations combined
+                ns = importlib.import_module("23_page1").nisp_track(nisp, t["name"])
+                nis = "/".join(f"{ns[b]['snr']:.0f}" if b in ns else "–" for b in "YJH")
             fh.write(f"| {t['name']} | {t['tier']} | {len(t['dets'])} | {np.mean(t['mags']):.2f} | {t['rate']:.3f} | {ds} | "
                      f"{nis or '—'} | {'; '.join(note)} |\n")
 

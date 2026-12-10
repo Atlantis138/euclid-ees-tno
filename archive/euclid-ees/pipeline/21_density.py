@@ -70,14 +70,17 @@ def eps_of(E, m, v):
     return E[i, j]
 
 
-def searched_grid(step=20.0):
+DEV = ("66306", "66309", "66312", "66324", "66332", "66335", "66338", "66341", "66347", "66350")   # phase-0 obs
+
+
+def searched_grid(step=20.0, dev_flag=False):
     """Points of a step" grid in each tile's core RA range covered by >= 3 full-depth stacks (D9: only
     observations with stacks). Returns ra, dec of the points and the cell area in deg2."""
     from matplotlib.path import Path
     M = importlib.import_module("08_motion")
     inv = {o["id"]: o for o in load("inventory.json")["obs"]}
     st = step / 3600
-    ras, des = [], []
+    ras, des, devs = [], [], []
     for p in sorted(glob.glob(os.path.join(DATA, "tiles", "tile_*.json"))):
         T = json.load(open(p))
         if T.get("skipped"):
@@ -91,10 +94,17 @@ def searched_grid(step=20.0):
         g = np.mgrid[de_all.min():de_all.max():st, T["ra_a"]:T["ra_b"]:st / np.cos(dmid)]
         pts = np.column_stack([g[1].ravel(), g[0].ravel()])
         n = np.zeros(len(pts), int)
-        for s in S:
-            n += M.covered(s, pts[:, 0], pts[:, 1])
+        dv = np.zeros(len(pts), bool)
+        for s, o in zip(S, [o for o in T["obs"] if inv[o]["stk"] and inv[o]["wgt"]]):
+            c = M.covered(s, pts[:, 0], pts[:, 1])
+            n += c
+            if o in DEV:
+                dv |= c
         ras.append(pts[n >= 3, 0])
         des.append(pts[n >= 3, 1])
+        devs.append(dv[n >= 3])
+    if dev_flag:
+        return np.concatenate(ras), np.concatenate(des), st * st, np.concatenate(devs)
     return np.concatenate(ras), np.concatenate(des), st * st
 
 
@@ -103,7 +113,7 @@ def wrel_completeness():
     polygons (used to place the fakes and to measure the area) do not see the low-weight regions inside the
     footprint. Re-weight every fake by the chance that it still has >= 3 usable detections once the real local
     wrel is applied: at each stack epoch whose polygons cover the fake, look up wrel of the nearest real
-    source (within 3"); n_cov covering stacks, n_good of them with wrel > 0.5; with p = p(m) from the image
+    source (within 10"); n_cov covering stacks, n_good of them with wrel > 0.5; with p = p(m) from the image
     injection test, weight = P(Bin(n_good, p) >= 3) / P(Bin(n_cov, p) >= 3)."""
     from matplotlib.path import Path
     from scipy.spatial import cKDTree
@@ -114,6 +124,7 @@ def wrel_completeness():
     cm = np.array([c["mag"] for c in comp])
     cf = np.array([c["frac"] for c in comp])
     rows = []
+    n_miss = 0
     for p in sorted(glob.glob(os.path.join(DATA, "tiles", "tile_*.json"))):
         T = json.load(open(p))
         if T.get("skipped") or not T.get("fakes"):
@@ -140,7 +151,10 @@ def wrel_completeness():
                 if not M.covered(s, [ra], [de])[0]:
                     continue
                 n_cov += 1
-                d, k = s["tree"].query(M.unitvec([ra], [de])[0], distance_upper_bound=M.chord(3.0))
+                # nearest real source within 10" (a 3" radius is empty ~16% of the time, more often in the
+                # shallow low-weight regions themselves, which would bias the estimate)
+                d, k = s["tree"].query(M.unitvec([ra], [de])[0], distance_upper_bound=M.chord(10.0))
+                n_miss += not np.isfinite(d)
                 if not np.isfinite(d) or s["wrel"][k] > 0.5:
                     n_good += 1
             pm = float(np.interp(f["mag"], cm, cf))
@@ -158,7 +172,7 @@ def wrel_completeness():
             by_mag.append(dict(lo=round(float(lo), 2), hi=round(float(hi), 2), n_found=int(s.sum()),
                                factor=round(float(w[s].mean()), 4)))
     return dict(value=round(float(w[ok].mean()), 4), n_fakes=len(rows), n_found=int(ok.sum()),
-                frac_covered_slots_with_wrel_gt_0p5=round(frac_slots, 4),
+                frac_covered_slots_with_wrel_gt_0p5=round(frac_slots, 4), n_lookup_empty=int(n_miss),
                 n_found_fakes_losing_track=round(float((1 - w[ok]).sum()), 1), by_mag=by_mag,
                 note="multiply eps by this (divide per_deg2 by it): the fakes ignored the wrel > 0.5 cut (D13)")
 
@@ -177,6 +191,7 @@ def main():
     inv = {o["id"]: o for o in load("inventory.json")["obs"]}
     SP = [dict(paths=[Path(np.array(f["poly"])) for f in o["vis"]], nfr=len(o["vis"])) for o in inv.values()
           if o["stk"] and o["wgt"]]
+    SPD = [dict(paths=[Path(np.array(f["poly"])) for f in inv[o]["vis"]], nfr=len(inv[o]["vis"])) for o in DEV]
     objs, outside = [], []
     for t in P["tracks"]:
         if not (t.get("ident") or vet.get(t["name"]) == "kept"):
@@ -188,13 +203,15 @@ def main():
         m = float(np.mean(t["mags"]))
         d0 = min(t["dets"], key=lambda d: d["jd"])
         e = eps_of(E, m, t["rate"])
+        in_dev = any(M.covered(s, [d0["ra"]], [d0["dec"]])[0] for s in SPD)
         objs.append(dict(name=t["name"], ident=(t.get("ident") or {}).get("name"), mag=round(m, 2), rate=t["rate"],
+                         in_dev=bool(in_dev),
                          beta=round(float(ecl_lat(d0["ra"], d0["dec"])[0]), 2),
                          eps=None if not np.isfinite(e) else round(float(e), 3)))
     # area searched: covered by >= 3 stacks at full depth, with the search's own test (08_motion.covered, as in
     # 15_tiles.core_area, where the fakes were also placed), tile by tile over each tile's core RA range; the
     # inventory coverage grid counts any frame overlap and gives a larger, inconsistent area (17.25 deg2)
-    ra, de, cell = searched_grid()
+    ra, de, cell, dev = searched_grid(dev_flag=True)
     beta = ecl_lat(ra, de)
     area_tot = float(len(ra) * cell)
 
@@ -223,6 +240,10 @@ def main():
     n2 = sum(1 for r in t1 if "2" in r.get("reasons", []))
     res["vetting_completeness"] = dict(value=round(1 - n2 / len(t1), 4), rule2_rejected=n2, tier1_tracks=len(t1),
                                        note="divide per_deg2 by this to include the area lost around bright stars")
+    # PHASE1_PLAN 1: the same statistics without the phase-0 development set (sky covered by any of its 10 stacks)
+    a_nd = float((~dev).sum() * cell)
+    res["excluding_dev"] = dict(area_deg2=round(a_nd, 3), n=sum(1 for o in objs if not o["in_dev"]),
+                                cum=nlt([o for o in objs if not o["in_dev"]], a_nd))
     res["outside_area"] = dict(n=len(outside), names=outside,
                                note="identified or kept tracks whose earliest detection is outside the searched "
                                     "area; not counted (D13)")
