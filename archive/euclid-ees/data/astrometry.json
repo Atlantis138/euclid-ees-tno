@@ -1369,6 +1369,43 @@
      "gaia_err_mas": 6.92
     }
    }
+  },
+  "66231": {
+   "epoch_jd": 2460303.8874142,
+   "n_match": 1772,
+   "n_used": 539,
+   "median_offset_mas": [
+    -0.17,
+    0.92
+   ],
+   "rms_raw_mas": [
+    8.1,
+    6.2
+   ],
+   "rms_fit_mas": [
+    7.92,
+    5.73
+   ],
+   "cv_total_raw": 10.18,
+   "cv_total_fit": 10.25,
+   "correction_applied": false,
+   "by_G": {
+    "17-19": {
+     "n": 69,
+     "rms_mas": 4.79,
+     "gaia_err_mas": 2.14
+    },
+    "19-20": {
+     "n": 247,
+     "rms_mas": 6.58,
+     "gaia_err_mas": 3.45
+    },
+    "20-20.7": {
+     "n": 223,
+     "rms_mas": 9.64,
+     "gaia_err_mas": 7.09
+    }
+   }
   }
  }
 }
