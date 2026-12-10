@@ -304,6 +304,31 @@
    "extract_s": 316,
    "astrometry_s": 10,
    "t": "07:04:39"
+  },
+  "66266": {
+   "extract_s": 363,
+   "astrometry_s": 20,
+   "t": "07:11:02"
+  },
+  "66267": {
+   "extract_s": 304,
+   "astrometry_s": 13,
+   "t": "07:16:20"
+  },
+  "66268": {
+   "extract_s": 299,
+   "astrometry_s": 13,
+   "t": "07:21:32"
+  },
+  "66269": {
+   "extract_s": 297,
+   "astrometry_s": 15,
+   "t": "07:26:43"
+  },
+  "66270": {
+   "extract_s": 317,
+   "astrometry_s": 20,
+   "t": "07:32:20"
   }
  },
  "failed": {
