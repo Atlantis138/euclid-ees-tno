@@ -100,22 +100,47 @@ def forced_flux(k, oid, ra, de):
     return float(f[0] * apcor), float(fe[0] * apcor)
 
 
-def main():
+CAT_KEYS = ("ra_c", "dec_c", "flux", "fluxerr", "mag", "magerr", "fr", "flag", "a", "b", "epoch_jd")
+
+
+class Cats(dict):
+    """Catalogues loaded on first use (only the columns used here); in --all mode only the observations
+    of the current object are kept in memory."""
+
+    def load(self, oid):
+        if oid not in self:
+            p = os.path.join(WORK, "cat", oid + ".npz")
+            if not os.path.exists(p):
+                return None
+            z = np.load(p)
+            if "ra_c" not in z.files:
+                return None
+            self[oid] = {k: z[k] for k in CAT_KEYS}
+        return self[oid]
+
+
+def main(argv=()):
+    """Phase 0: the subset (data/recover.json). --all (phase 1): every processed observation
+    (data/recover_all.json)."""
     inv = {o["id"]: o for o in load("inventory.json")["obs"]}
-    sub = load("subset.json")["obs"]
-    cats = {}
-    for oid in sub:
-        p = os.path.join(WORK, "cat", oid + ".npz")
-        if os.path.exists(p):
-            c = dict(np.load(p))
-            if "ra_c" in c:
-                cats[oid] = c
+    all_mode = "--all" in argv
+    sub = sorted(inv) if all_mode else load("subset.json")["obs"]
+    cats = Cats()
+    if not all_mode:                       # phase 0: all subset catalogues at once (as before)
+        for oid in sub:
+            cats.load(oid)
     K = [k for k in load("known.json")["objects"] if k.get("target")]
     out = []
     for k in K:
         obs = [o for o in sub if o in k["vis_obs"]]
         if not obs:
             continue
+        if all_mode:
+            for o in list(cats):
+                if o not in obs:
+                    del cats[o]
+        for o in obs:
+            cats.load(o)
         R = float(np.clip(1.2 * k["unc3_arcsec"], 1.0, 40.0))
         per = {}
         for oid in obs:
@@ -193,9 +218,9 @@ def main():
         rec["n_found"] = sum(1 for s in rec["stacks"].values() if s.get("found"))
         out.append(rec)
         log(f"{k['name']:<11} V={k['V']:5.2f} found {rec['n_found']}/{len(obs)} offset {off}")
-    save("recover.json", dict(note="O-C = measured minus Horizons(500@-680) at stack epoch, arcsec (dRA*cosDec, dDec). "
+    save("recover_all.json" if all_mode else "recover.json", dict(note="O-C = measured minus Horizons(500@-680) at stack epoch, arcsec (dRA*cosDec, dDec). "
                                    "mag: VIS AB, aperture 0.3\" corrected to 1.2\".", objects=out))
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    sys.exit(main(sys.argv[1:]))
