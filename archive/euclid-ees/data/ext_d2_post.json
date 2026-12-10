@@ -1,0 +1,30 @@
+{
+ "note": "POST-HOC (D11). Blank tracks kept only if Legacy Survey DR10 r,i matched-filter S/N < 3 within 1\" of every epoch position.",
+ "n_fake": 180,
+ "n_fake_ls_empty": 147,
+ "p_any_band_snr5_all": 0.3111111111111111,
+ "p_any_band_snr5_ls_empty": 0.29931972789115646,
+ "n_fake_ls_empty_hits": 44,
+ "real_ls_empty": {
+  "1": true,
+  "2": true,
+  "3": true,
+  "4": true,
+  "5": true,
+  "6": true,
+  "8": true,
+  "9": true,
+  "11": true,
+  "12": false,
+  "13": true,
+  "15": true,
+  "16": true,
+  "17": true,
+  "18": true,
+  "19": true,
+  "21": true,
+  "22": true
+ },
+ "n_real_hits": 13,
+ "binom_p_ge_12_of_18_ls_empty": 0.001398485748025033
+}
