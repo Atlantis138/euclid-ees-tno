@@ -94,12 +94,14 @@ def apcor_band(oid, f, vis_cat):
     return ac, float(np.median(col)) if m.sum() else None, int(m.sum()), int(good.sum())
 
 
-def targets():
-    """(label, obs, function t_jd -> (ra, dec)) for recovered known TNOs and motion candidates."""
+def targets(phase1=False):
+    """(label, obs, function t_jd -> (ra, dec)) for recovered known TNOs and motion candidates.
+    phase1: known bodies from recover_all.json, tracks from phase1_tracks.json (unidentified tracks that
+    survived vetting, phase1_vet.json)."""
     inv = {o["id"]: o for o in load("inventory.json")["obs"]}
     K = {k["name"]: k for k in load("known.json")["objects"]}
     T = []
-    for r in load("recover.json")["objects"]:
+    for r in load("recover_all.json" if phase1 else "recover.json")["objects"]:
         off = r.get("offset_arcsec")
         if not off:
             continue
@@ -116,10 +118,14 @@ def targets():
                 ra, de = hs[0]["ra"], hs[0]["dec"]
                 return ra + off[0] / 3600 / np.cos(np.radians(de)), de + off[1] / 3600
             T.append((r["name"], oid, pos))
-    m = load("motion.json")
-    for n, t in enumerate(m["tier1"] + m["tier2"]):
-        if t.get("ident"):
-            continue
+    if phase1:
+        verdict = {r["name"]: r["verdict"] for r in load("phase1_vet.json")["tracks"]}
+        cand = [(t["name"], t) for t in load("phase1_tracks.json")["tracks"]
+                if not t.get("ident") and verdict.get(t["name"]) == "kept"]
+    else:
+        m = load("motion.json")
+        cand = [(f"cand{n}", t) for n, t in enumerate(m["tier1"] + m["tier2"]) if not t.get("ident")]
+    for label, t in cand:
         pts = []
         for d in t["dets"]:
             c = np.load(os.path.join(WORK, "cat", d["obs"] + ".npz"))
@@ -130,18 +136,17 @@ def targets():
         for d in t["dets"]:
             def pos(jd, pr=pr, pd=pd, t0=pts[0, 0]):
                 return float(np.polyval(pr, jd - t0)), float(np.polyval(pd, jd - t0))
-            T.append((f"cand{n}", d["obs"], pos))
+            T.append((label, d["obs"], pos))
     return T, inv
 
 
-def main():
-    T, inv = targets()
+def main(argv=()):
+    phase1 = "--phase1" in argv
+    T, inv = targets(phase1)
     vis_cache, ac_cache = {}, {}
     out = {}
     for label, oid, pos in T:
         o = inv[oid]
-        if oid not in vis_cache:
-            vis_cache[oid] = dict(np.load(os.path.join(WORK, "cat", oid + ".npz")))
         meas = []
         for f in o["nisp"]:
             jd = f["mjd"] + 2400000.5 + f["exp"] / 2 / 86400
@@ -150,6 +155,8 @@ def main():
                 continue
             band = f["band"]
             if band not in ac_cache:
+                if oid not in vis_cache:          # only for the aperture correction (first use of a band)
+                    vis_cache[oid] = dict(np.load(os.path.join(WORK, "cat", oid + ".npz")))
                 ac_cache[band] = apcor_band(oid, f, vis_cache[oid])
                 log("band", band, "apcor %.3f  median VIS-%s %.2f from %d stars (%d for apcor)" % (
                     ac_cache[band][0], band, ac_cache[band][1] or np.nan, ac_cache[band][2], ac_cache[band][3]))
@@ -194,7 +201,7 @@ def main():
                              mag_limit_3sig=round(zp - 2.5 * np.log10(3 * E), 3))
         out.setdefault(label, {})[oid] = dict(per_frame=meas, combined=res)
         log(label, oid, {b: (v["mag"], v["snr"]) for b, v in res.items()})
-    save("nisp.json", dict(note="AB magnitudes; aperture 0.45\" corrected to 1.8\"; mag_limit_3sig = 3-sigma "
+    save("nisp_phase1.json" if phase1 else "nisp.json", dict(note="AB magnitudes; aperture 0.45\" corrected to 1.8\"; mag_limit_3sig = 3-sigma "
                                 "upper limit of the combined measurement",
                            band_checks={b: dict(apcor=v[0], median_vis_minus_band=v[1], n_color_stars=v[2],
                                                 n_apcor_stars=v[3]) for b, v in ac_cache.items()},
@@ -202,4 +209,4 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    sys.exit(main(sys.argv[1:]))
