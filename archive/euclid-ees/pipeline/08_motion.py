@@ -38,6 +38,7 @@ SNR_MIN = 5.0
 VMIN, VMAX = 0.02, 1.0             # arcsec/h (tier 1). Ceiling: a stack spans ~1.05 h, so >1"/h smears >1" and is no longer point-like (D5)
 TOL_EXTRA = 0.05                   # arcsec added to the 4-sigma linking tolerance
 MAG_TOL = 0.5                      # mag, plus 3 sigma, between detections of one track
+STATIC_RULE = "A"                  # "A" phase 0; "B" time-scaled radius (PHASE1_PLAN 4.1); set by --static
 
 
 SIG_SYS_MAS = 13.0   # extra per-stack error of a MOVING point source (smear + clipped-mean stacking), DECISIONS D5
@@ -104,6 +105,7 @@ def static_flags(S):
         st = np.zeros(len(idx), bool)
         ncov = np.zeros(len(idx), int)
         r = np.maximum(5 * np.sqrt(2) * sigma1(s["snr"][idx]), 0.05)
+        rmin = 3 * np.sqrt(2) * sigma1(s["snr"][idx])
         U = unitvec(c["ra_c"][idx], c["dec_c"][idx])
         for j, s2 in enumerate(S):
             if j == i or abs(s2["t"] - s["t"]) < 1 / 24:
@@ -111,7 +113,12 @@ def static_flags(S):
             cv = covered(s2, c["ra_c"][idx], c["dec_c"][idx])
             ncov += cv
             d, _ = s2["tree"].query(U, distance_upper_bound=chord(0.6))
-            st |= cv & (d <= chord(r))
+            if STATIC_RULE == "B":       # PHASE1_PLAN 4.1: shrink the radius for pairs close in time
+                dt_h = abs(s2["t"] - s["t"]) * 24
+                rp = np.minimum(r, np.maximum(0.6 * VMIN * dt_h, rmin))
+            else:
+                rp = r
+            st |= cv & (d <= chord(rp))
         s["static"] = np.zeros(len(c["ra"]), bool)
         s["static"][idx] = st
         s["ncov_other"] = np.zeros(len(c["ra"]), int)
@@ -425,11 +432,12 @@ def overlap_area(S, need=3):
     return {k: round(float((n >= k).sum() * cell), 4) for k in (1, 2, 3, 4)}
 
 
-def inject_fakes(S, nfake, seed=11):
+def inject_fakes(S, nfake, seed=11, mag_range=(23.0, 26.5), dist_range=(20.0, 80.0), ra_range=None,
+                 comp_file="inject_66306.json"):
     """Catalogue-level synthetic movers: detection probability p(m) from S8 (inject_66306.json),
     position noise sigma1(snr), magnitude noise 1.0857/snr; snr from the measured mag at S/N 10."""
     rng = np.random.default_rng(seed)
-    comp = load("inject_66306.json")["completeness"]
+    comp = load(comp_file)["completeness"]
     cm = np.array([c["mag"] for c in comp])
     cf = np.array([c["frac"] for c in comp])
     m10 = np.mean([load(f"extract_{s['id']}.json")["mag_at_snr10"] for s in S])
@@ -438,16 +446,16 @@ def inject_fakes(S, nfake, seed=11):
     tref = np.median([s["t"] for s in S])
     fakes, add = [], {s["id"]: [] for s in S}
     while len(fakes) < nfake:
-        ra0 = rng.uniform(ra_all.min(), ra_all.max())
+        ra0 = rng.uniform(*(ra_range or (ra_all.min(), ra_all.max())))
         de0 = rng.uniform(de_all.min(), de_all.max())
         ncov = sum(covered(s, [ra0], [de0])[0] for s in S)
         if ncov < 3:
             continue
         rate = 10 ** rng.uniform(np.log10(0.02), np.log10(1.0))
         pa = rng.uniform(0, 360)
-        mag = rng.uniform(23.0, 26.5)
+        mag = rng.uniform(*mag_range)
         snr = 10 * 10 ** (-0.4 * (mag - m10))
-        dist = rng.uniform(20.0, 80.0)            # AU; sets the observer-acceleration curvature
+        dist = rng.uniform(*dist_range)           # AU; sets the observer-acceleration curvature
         ex, ey, C, _ = accel_dir(ra0, de0, tref)
         kk = C / dist
         f = dict(id=len(fakes), ra=ra0, dec=de0, rate=rate, pa=pa, mag=mag, snr=snr, dist_au=dist, dets=[])
@@ -461,10 +469,11 @@ def inject_fakes(S, nfake, seed=11):
                 continue
             if rng.uniform() > np.interp(mag, cm, cf):
                 continue
-            sg = sigma_mov(snr)
+            snr_d = max(SNR_MIN, snr + rng.normal())      # a detection that passed the S/N >= 5 cut
+            sg = sigma_mov(snr_d)
             ra += rng.normal(0, sg) / 3600 / np.cos(np.radians(de))
             de += rng.normal(0, sg) / 3600
-            add[s["id"]].append((ra, de, mag + rng.normal(0, 1.0857 / snr), snr, f["id"]))
+            add[s["id"]].append((ra, de, mag + rng.normal(0, 1.0857 / snr_d), snr_d, f["id"]))
             f["dets"].append(s["id"])
         fakes.append(f)
     for s in S:
@@ -499,7 +508,15 @@ def inject_fakes(S, nfake, seed=11):
     return fakes
 
 
+def TAG():
+    return "" if STATIC_RULE == "A" and "--tag" not in sys.argv else "_" + (
+        sys.argv[sys.argv.index("--tag") + 1] if "--tag" in sys.argv else STATIC_RULE)
+
+
 def main():
+    global STATIC_RULE
+    if "--static" in sys.argv:
+        STATIC_RULE = sys.argv[sys.argv.index("--static") + 1]
     inv = {o["id"]: o for o in load("inventory.json")["obs"]}
     S = load_stacks(inv, load("subset.json")["obs"])
     fakes = None
@@ -550,13 +567,13 @@ def main():
         n_fake_tracks = len(got)
         n_other = len(t1) + len(t2) - sum(1 for t in t1 + t2
                                           if int(byid[t["dets"][0]["obs"]]["fake_of"][t["dets"][0]["i"]]) >= 0)
-        save("motion_fake.json", dict(fakes=fakes, n_found=n_fake_tracks, n_other_tracks=n_other,
+        save(f"motion_fake{TAG()}.json", dict(fakes=fakes, n_found=n_fake_tracks, n_other_tracks=n_other,
                                       eligible=sum(len(f["dets"]) >= 3 for f in fakes)))
         log("fakes eligible", sum(len(f["dets"]) >= 3 for f in fakes), "found", n_fake_tracks)
         return
     if null is not None:
         res["null_shift_arcsec"] = null
-        save(f"motion_null_{int(null)}.json", res)
+        save(f"motion_null_{int(null)}{TAG()}.json", res)
         return
     save("motion.json", res)
     for t in t1 + t2:

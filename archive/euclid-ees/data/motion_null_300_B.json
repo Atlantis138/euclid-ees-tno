@@ -1,0 +1,86 @@
+{
+ "error_model": {
+  "A_mas": 120.0,
+  "B_mas": 4.8,
+  "note": "per-coordinate sigma of one stack position, point sources; from the 66306-66309 comparison (S9 notes in PHASE0_REPORT)"
+ },
+ "cuts": {
+  "snr_min": 5.0,
+  "fr_max": 1.45,
+  "vmin": 0.02,
+  "vmax": 1.0,
+  "mag_tol": 0.5
+ },
+ "stacks": [
+  {
+   "id": "66306",
+   "jd": 2460307.7832545843,
+   "used": 47240,
+   "nonstatic": 3595
+  },
+  {
+   "id": "66309",
+   "jd": 2460307.9390881136,
+   "used": 47633,
+   "nonstatic": 5062
+  },
+  {
+   "id": "66312",
+   "jd": 2460308.094921731,
+   "used": 48503,
+   "nonstatic": 4138
+  },
+  {
+   "id": "66324",
+   "jd": 2460308.718244611,
+   "used": 48068,
+   "nonstatic": 677
+  },
+  {
+   "id": "66332",
+   "jd": 2460309.133870346,
+   "used": 47707,
+   "nonstatic": 3305
+  },
+  {
+   "id": "66335",
+   "jd": 2460309.289703958,
+   "used": 47265,
+   "nonstatic": 3723
+  },
+  {
+   "id": "66338",
+   "jd": 2460309.4455375676,
+   "used": 46803,
+   "nonstatic": 2737
+  },
+  {
+   "id": "66341",
+   "jd": 2460309.60137118,
+   "used": 46418,
+   "nonstatic": 2717
+  },
+  {
+   "id": "66347",
+   "jd": 2460309.9125360865,
+   "used": 45257,
+   "nonstatic": 4451
+  },
+  {
+   "id": "66350",
+   "jd": 2460310.0683696996,
+   "used": 44862,
+   "nonstatic": 3530
+  }
+ ],
+ "area_deg2_by_depth": {
+  "1": 2.8055,
+  "2": 1.5967,
+  "3": 0.7039,
+  "4": 0.0615
+ },
+ "tier1": [],
+ "tier2": [],
+ "n_known_in_skybot": 0,
+ "null_shift_arcsec": 300.0
+}
