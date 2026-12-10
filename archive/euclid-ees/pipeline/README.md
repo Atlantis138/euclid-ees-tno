@@ -27,7 +27,7 @@
 - 叠加图的历元按曝光时长加权。
 - `known.json` 里的 `rate_arcsec_h` 是 12 月 27 日的瞬时值，那时很多 TNO 接近留点，速度不代表整个 EES 期间。
 
-## 阶段 1（全部 149 个观测，计划见 `PHASE1_PLAN.md`，改动见 `DECISIONS.md` D7–D13）
+## 阶段 1（全部 149 个观测，计划见 `PHASE1_PLAN.md`，改动见 `DECISIONS.md` D7–D14）
 
 | 步骤 | 脚本 | 做什么 | 产出 |
 |---|---|---|---|
@@ -44,6 +44,7 @@
 | P7 | `21_density.py` | 效率改正的面密度 N(<m)，按黄纬分组，另给去掉阶段 0 开发集的版本；规则 2 和 wrel 两个完整度因子（D13） | `data/density.json` |
 | P8 | `22_report.py` | 汇总全部数字并作图 | `data/phase1.json`、`figures/p1_*` |
 | P8 | `23_page1.py` | 网页阶段 1 部分的数据和展示截图（截图只取一次，缓存在 `work/`） | `data/page1.json`、`img/p1/` |
+| D14 | `24_nisp_blank_pilot.py`、`24b_nisp_robust.py` | NISP 空白对照试跑（80 条候选 × 2 条平移）；对称剔除离群帧、两波段判据的探索性比较 | `data/nisp_blank_pilot.json` |
 
 **阶段 1 新增的注意事项：**
 

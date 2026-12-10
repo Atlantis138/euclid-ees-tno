@@ -179,10 +179,16 @@ footer{margin-top:60px;font-size:12px;color:var(--faint);line-height:1.7}
 <h3>已知 TNO：28 个都在星表里，21 个连成了轨迹</h3>
 <p>预报误差在 60″ 以内的 28 个已知天体，每个都至少在一张叠加图里测到（V &lt; 24 的找回率 93.9%，及格线 70%）。没连成轨迹的 7 个，原因逐个查明，见下表。其中 3 个落在"相对权重 wrel &lt; 0.5"的低覆盖区，被事先登记的筛选去掉了——假天体测试当初没有经过这一关，所以效率略有高估（约 4%，已改正，D13）。即便如此，搜索范围内的已知天体连上了 20/24（83%），比假天体给出的预期（约 94%）略低，偶然发生的概率约 6%：<b>亮端的真实效率可能还要再低几个百分点</b>。</p>
 <div class="panel scroll"><table id="q-known"></table></div>
-<h3>近红外：另一台仪器、另一个时刻也看到了</h3>
-<p>NISP 的近红外曝光和 VIS 不在同一时刻。沿每条 VIS 轨迹推算 NISP 每一帧时的位置去测光：有 NISP 数据的 <span id="q-nn"></span> 条候选中，<b id="q-n5"></b> 条在至少一个波段 S/N ≥ 5，VIS 25 等以亮的全部测到。更关键的是颜色：每个亮度档里候选的"VIS 减近红外"都和已知 TNO 一样，而和视场里的恒星明显不同——如果测到的只是附近静止源的污染，颜色会偏向恒星、并随亮度变化。</p>
+<h3>近红外：曾当作旁证，现在要打折扣</h3>
+<p>沿每条 VIS 轨迹推算 NISP 每一帧时的位置去测光：有 NISP 数据的 <span id="q-nn"></span> 条候选中，<b id="q-n5"></b> 条在至少一个波段 S/N ≥ 5。这一版页面起初把它当作"独立确认"。<b>这个说法撤回</b>（D14）：</p>
+<ul>
+  <li><b>空白处也能"测到"。</b>把 80 条候选的轨迹各平移到旁边的空白处两次，用同样的流程测，160 条里有 41 条（26%）也"至少一个波段 S/N ≥ 5"。阶段 0 的外部核实（第 10 节）得到的是 31%。</li>
+  <li><b>原因查到了：</b>单帧测光的噪声本身正常，但约 2.7% 的单帧有宇宙线、坏像素一类的离群值，一帧就能把合并后的 S/N 推过 5。原来的剔除规则只在天体本身已被明确测到时才启用，挡不住这种情况。</li>
+  <li><b>也证明不了"在动"。</b>NISP 帧和同一次观测的 VIS 只差不到 40 分钟，天体只挪了约 0.1″。</li>
+</ul>
+<p>换成"同一观测内对称剔除离群帧，并要求两个波段 S/N ≥ 4"（看过试跑后定的，尚待预注册后全量重做），空白只有 4% 通过，候选则是：VIS &lt; 25.5 的 23/23，25.5–26 的 21/29，26 等以暗的 4/28（与空白分不开）。所以 NISP 对 26 等以亮的候选仍是有用的旁证，对最暗一档没有分辨力；下表的颜色只在群体层面有意义。</p>
 <div class="panel scroll"><table id="q-nisp"></table></div>
-<p class="note">颜色是每档内 NISP 与 VIS 流量比的中位数，不做 S/N 筛选。若只挑 NISP S/N ≥ 10 的来算，最暗一档会"变红"到 +1.4——那是筛选挑中了向上涨落的测量，不是天体本身红。</p>
+<p class="note">表中"至少一个波段 S/N ≥ 5"一栏是原判据，空白处也有约 26% 通过，不能逐条当证据。颜色是每档内 NISP 与 VIS 流量比的中位数，不做 S/N 筛选，不受少数离群帧影响。若只挑 NISP S/N ≥ 10 的来算，最暗一档会"变红"到 +1.4——那是筛选挑中了向上涨落的测量，不是天体本身红。</p>
 </section>
 
 <section id="qd">
@@ -213,11 +219,11 @@ footer{margin-top:60px;font-size:12px;color:var(--faint);line-height:1.7}
 
 <section id="qg">
 <h2><span class="no">G</span>全部 565 条候选</h2>
-<p class="note">都是<b>未确认</b>的：每条只有一个不到一天的弧段，定不出轨道。距离一栏：弯曲 ≥ 3σ 的给出估计和 1σ 区间，其余只给下限。NISP 一栏是 Y/J/H 三个波段合并后的 S/N。点表头可排序。</p>
+<p class="note">都是<b>未确认</b>的：每条只有一个不到一天的弧段，定不出轨道。距离一栏：弯曲 ≥ 3σ 的给出估计和 1σ 区间，其余只给下限。NISP 一栏是 Y/J/H 三个波段合并后的 S/N（原流程，空白处也常有单个波段 S/N ≥ 5，不能逐条当证据，见 C 节）。点表头可排序。</p>
 <div class="row" style="margin:8px 0">
   <input id="q-find" class="btn" placeholder="按名称查找，如 P1-404" style="width:200px">
   <label class="note"><input type="checkbox" id="q-onlyd"> 只看有距离估计的</label>
-  <label class="note"><input type="checkbox" id="q-onlyn"> 只看 NISP 某波段 S/N ≥ 5 的</label>
+  <label class="note"><input type="checkbox" id="q-onlyn"> 只看 NISP 某波段 S/N ≥ 5 的（原判据）</label>
   <span class="note" id="q-count"></span>
 </div>
 <div class="panel scroll" style="max-height:520px;overflow-y:auto;padding:6px 10px"><table id="q-all"></table></div>
@@ -241,7 +247,7 @@ footer{margin-top:60px;font-size:12px;color:var(--faint);line-height:1.7}
 <div style="margin-top:70px;border-top:1px solid var(--line);padding-top:26px">
 <p class="en" style="font-size:14px">Phase 0 · 2026-12-09</p>
 <h2 style="font-family:'Songti SC','STSong','Noto Serif CJK SC',serif;font-size:28px">阶段 0 彩排：10 个观测</h2>
-<p class="note">以下是阶段 0 的页面，原样保留，只在第 5 节更正了 2015 VS207 一处。阶段 0 的 23 条轨迹在阶段 1 全部被独立重新找到（位置差 ≤ 0.12″）；其中 2 个候选（#2、#4）这次因为离亮星太近被规则 2 剔除。</p>
+<p class="note">以下是阶段 0 的页面。第 1–9 节原样保留，只在第 5 节更正了 2015 VS207 一处；第 7 节的 NISP 旁证已经撤回（见第 10 节和上面 C 节）。第 10 节是之后另做的外部核实。阶段 0 的 23 条轨迹在阶段 1 全部被独立重新找到（位置差 ≤ 0.12″）；其中 2 个候选（#2、#4）这次因为离亮星太近被规则 2 剔除。</p>
 </div>
 
 <section id="s1">
