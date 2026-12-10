@@ -34,7 +34,17 @@
   "n_fit": 5,
   "chi2_total": 45.53,
   "dof_total": 71,
-  "pval_total": 0.9919592686097134
+  "pval_total": 0.9919592686097134,
+  "k_pulls": [
+   1.664,
+   0.04,
+   0.476,
+   0.462,
+   -1.274
+  ],
+  "k_pull_chi2": 4.834,
+  "k_pull_pval": 0.4365247432121728,
+  "validation": "PHASE1_PLAN 7: adopt for candidates only if k_pull_pval >= 0.01"
  },
  "tracks": [
   {
@@ -1756,8 +1766,10 @@
      "hi": 36.09,
      "k_sig": 5.44
     },
+    "C": 0.10653958973898105,
     "elong": 84.48,
-    "rms_mas": 19.6
+    "rms_mas": 19.6,
+    "k_pull": 1.664
    },
    "horizons": {
     "mean_offset_arcsec": [
@@ -3395,8 +3407,10 @@
      "hi": 107.23,
      "k_sig": 1.77
     },
+    "C": 0.10652192117372986,
     "elong": 84.38,
-    "rms_mas": 4.3
+    "rms_mas": 4.3,
+    "k_pull": 0.04
    },
    "horizons": {
     "mean_offset_arcsec": [
@@ -4904,8 +4918,10 @@
      "hi": 88.7,
      "k_sig": 1.58
     },
+    "C": 0.10658044205560696,
     "elong": 84.71,
-    "rms_mas": 8.7
+    "rms_mas": 8.7,
+    "k_pull": 0.476
    },
    "horizons": {
     "mean_offset_arcsec": [
@@ -5912,8 +5928,10 @@
      "hi": 72.65,
      "k_sig": 1.95
     },
+    "C": 0.10653424266361114,
     "elong": 84.45,
-    "rms_mas": 5.3
+    "rms_mas": 5.3,
+    "k_pull": 0.462
    },
    "horizons": {
     "mean_offset_arcsec": [
@@ -7667,8 +7685,10 @@
      "hi": 93.34,
      "k_sig": 2.84
     },
+    "C": 0.10651804185962939,
     "elong": 84.36,
-    "rms_mas": 9.9
+    "rms_mas": 9.9,
+    "k_pull": -1.274
    },
    "horizons": {
     "mean_offset_arcsec": [

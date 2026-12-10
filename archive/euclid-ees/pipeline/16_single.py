@@ -292,7 +292,7 @@ def refit(R, A1, B1, snr_min=4.0, clip=4.0):
     R["fit"] = dict(status="ok", n=len(keep), n_dropped=len(dropped), jd0=jd0, ra0=ra0, dec0=de0,
                     chi2=round(f["chi2"], 2), dof=f["dof"], pval=pval,
                     rate=round(float(np.hypot(f["vx"], f["vy"])), 4), k=f["k"], ek=f["ek"], dist=f["dist"],
-                    elong=round(acc[3], 2), rms_mas=round(float(np.sqrt(np.mean(np.square(f["res"])) / 2)) * 1000, 1))
+                    C=acc[2], elong=round(acc[3], 2), rms_mas=round(float(np.sqrt(np.mean(np.square(f["res"])) / 2)) * 1000, 1))
     return R
 
 
@@ -347,13 +347,22 @@ def main(argv):
         if R["name"] in K and R["fit"].get("status") == "ok":
             R["horizons"] = horizons_check(R, K[R["name"]])
             R["horizons_delta_au"] = K[R["name"]]["delta_au"]
+            F = R["fit"]
+            if F.get("k") is not None:
+                k_true = F["C"] / R["horizons_delta_au"]
+                F["k_pull"] = round((F["k"] - k_true) / F["ek"], 3)      # PHASE1_PLAN 7: validation statistic
         log(R["name"], {k: R["fit"].get(k) for k in ("n", "n_dropped", "chi2", "dof", "pval", "rate", "dist", "rms_mas")},
-            "Horizons:", R.get("horizons_delta_au"), R.get("horizons"))
+            "k_pull", R["fit"].get("k_pull"), "Horizons:", R.get("horizons_delta_au"), R.get("horizons"))
         del R["_A1"], R["_B1"]
     fits_ok = [R["fit"] for R in results if R["fit"].get("status") == "ok"]
     chi, dof = sum(f["chi2"] for f in fits_ok), sum(f["dof"] for f in fits_ok)
+    pulls = [R["fit"]["k_pull"] for R in results if R["fit"].get("k_pull") is not None]
+    kchi = float(np.sum(np.square(pulls))) if pulls else None
     summary = dict(n_tracks=len(results), n_fit=len(fits_ok), chi2_total=round(chi, 2), dof_total=dof,
-                   pval_total=float(C2.sf(chi, dof)) if dof else None)
+                   pval_total=float(C2.sf(chi, dof)) if dof else None,
+                   k_pulls=pulls, k_pull_chi2=round(kchi, 3) if pulls else None,
+                   k_pull_pval=float(C2.sf(kchi, len(pulls))) if pulls else None,
+                   validation="PHASE1_PLAN 7: adopt for candidates only if k_pull_pval >= 0.01")
     log("summary", summary)
     save(f"single_{tag}.json", dict(error_model=dict(A1_mas=round(A1 * 1000, 2), B1_mas=round(B1 * 1000, 3), bins=cal),
                                     summary=summary, tracks=results))
