@@ -15,13 +15,14 @@ four pre-registered rejection rules:
 Rules 2 (spikes/ghosts) and 4 are decided by eye and recorded in data/phase1_vet_eye.json as
 {name: {"reject": bool, "rule": "2"|"4"|null, "why": "..."}}; this script merges them when present.
 
-usage: python3 euclid-ees/pipeline/19_reveal.py [--stamps-only]
+usage: python3 euclid-ees/pipeline/19_reveal.py [--stamps-only | --rule3-scan]
 Output: work/look/p1_<name>.png, data/phase1_vet.json
 """
 import os
 import subprocess
 import sys
 import warnings
+from multiprocessing import Pool
 
 import numpy as np
 import matplotlib
@@ -56,6 +57,8 @@ def ap_sn(img, cx, cy, r=2.5):
 def bright_near(oid, ra, dec, radius=20.0):
     out = []
     g = os.path.join(WORK, "gaia", oid + ".npz")
+    if not os.path.exists(g):
+        g = os.path.join(WORK, "gaia.npz")   # phase-0 subset: one shared Gaia box (06_astrometry)
     if os.path.exists(g):
         z = np.load(g)
         d = np.hypot((z["ra"] - ra) * np.cos(np.radians(dec)), z["dec"] - dec) * 3600
@@ -68,6 +71,35 @@ def bright_near(oid, ra, dec, radius=20.0):
     m = (d < radius) & (mg < 17)
     out += [dict(src="VIS", mag=round(float(a), 2), sep=round(float(b), 1)) for a, b in zip(mg[m], d[m])]
     return out
+
+
+def wgt_holes(obs, ra, dec):
+    """Zero-weight structure within 2" of a position in the stack weight map (D11): whether the 6" stamp is
+    clipped by the stack border, and each zero-weight connected region that reaches within 2" (area in px,
+    largest extent in px, whether it reaches the stamp border)."""
+    from scipy import ndimage
+    w = stack_cutout(obs, ra, dec, HALF, kind="wgt")
+    if w is None:
+        return dict(clipped=True, holes=[])
+    wi, x0, y0, _, xf, yf = w
+    cx, cy = xf - x0, yf - y0
+    clipped = wi.shape != (2 * HALF + 1, 2 * HALF + 1)
+    yy, xx = np.mgrid[:wi.shape[0], :wi.shape[1]]
+    near = np.hypot(xx - cx, yy - cy) <= 20
+    z = wi <= 0
+    lab, _ = ndimage.label(z)
+    holes = []
+    for lb in sorted(set(lab[near & z].ravel()) - {0}):
+        ys, xs = np.nonzero(lab == lb)
+        holes.append(dict(area=int(ys.size), extent=int(max(np.ptp(ys), np.ptp(xs)) + 1),
+                          border=bool(ys.min() == 0 or xs.min() == 0 or ys.max() == wi.shape[0] - 1
+                                      or xs.max() == wi.shape[1] - 1)))
+    return dict(clipped=bool(clipped), holes=holes)
+
+
+def recheck_rule3(t):
+    """WGT-only pass (D11): zero-weight structure near every detection of a track."""
+    return t["name"], [dict(obs=d["obs"], **wgt_holes(d["obs"], d["ra"], d["dec"])) for d in sorted(t["dets"], key=lambda d: d["jd"])]
 
 
 def vet_track(t, draw=True):
@@ -136,15 +168,31 @@ def main(argv):
         log("data/phase1_tracks.json is not committed (or has changed): refusing to reveal")
         return 1
     P = load("phase1_tracks.json")
+    if "--rule3-scan" in argv:   # D11: zero-weight structure near every detection, weight maps only
+        res = {}
+        with Pool(6) as pool:
+            for name, eps in pool.imap_unordered(recheck_rule3, P["tracks"], chunksize=2):
+                res[name] = eps
+        log("zero-weight scan done:", len(res), "tracks")
+        save("phase1_wgt_holes.json", dict(note="D11: zero-weight connected regions reaching within 2\" of each "
+                                                "detection in the stack weight map (area px, extent px, reaches "
+                                                "the 6\" stamp border); clipped = stamp cut by the stack border.",
+                                           tracks=res))
+        return 0
     eye_p = os.path.join(DATA, "phase1_vet_eye.json")
     eye = load("phase1_vet_eye.json") if os.path.exists(eye_p) else {}
     old = {r["name"]: r for r in load("phase1_vet.json")["tracks"]} if os.path.exists(os.path.join(DATA, "phase1_vet.json")) else {}
     out = []
+    todo = [t for t in P["tracks"] if "--stamps-only" in argv or t["name"] not in old]
+    fresh = {}
+    if todo:
+        log(len(todo), "tracks to vet")
+        with Pool(6) as pool:  # remote range reads: I/O bound
+            for rec in pool.imap_unordered(vet_track, todo, chunksize=2):
+                fresh[rec["name"]] = rec
+                log(rec["name"], rec["static_test"], [r["rule"] for r in rec["auto_reject"]])
     for t in P["tracks"]:
-        rec = old.get(t["name"]) if "--stamps-only" not in argv and t["name"] in old else None
-        if rec is None:
-            rec = vet_track(t)
-            log(rec["name"], rec["static_test"], [r["rule"] for r in rec["auto_reject"]])
+        rec = fresh.get(t["name"]) or old.get(t["name"])
         rec = {k: v for k, v in rec.items() if k not in ("eye", "verdict", "reasons")}
         ey = eye.get(t["name"])
         if ey is not None:
