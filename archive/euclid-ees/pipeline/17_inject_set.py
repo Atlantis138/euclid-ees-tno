@@ -44,7 +44,11 @@ def main(argv):
             t0 = time.time()
             d = DL.obs_dir(oid)
             try:
-                if not os.path.exists(os.path.join(d, "downloaded")):
+                # the extraction deleted the images but left the download markers: clear them and fetch again
+                if not (os.path.exists(os.path.join(d, "STK.fits")) and os.path.exists(os.path.join(d, "WGT.fits"))):
+                    for k in os.listdir(d):
+                        if k.endswith(".done") or k in ("downloaded", "extracted"):
+                            os.remove(os.path.join(d, k))
                     DL.download_obs(byid[oid])
                 r = subprocess.run([sys.executable, os.path.join(HERE, "10_inject.py"), oid],
                                    capture_output=True, text=True)
@@ -53,7 +57,9 @@ def main(argv):
                     return 1
                 log(f"injection done {oid} in {time.time() - t0:.0f} s")
             finally:
-                shutil.rmtree(d, ignore_errors=True)
+                for k in ("STK.fits", "WGT.fits"):          # keep the directory and PSF, as the survey does
+                    if os.path.exists(os.path.join(d, k)):
+                        os.remove(os.path.join(d, k))
                 for k in os.listdir(os.path.join(WORK, "stk")):
                     if k.startswith(f"fake_{oid}") or k.startswith(f"inj_{oid}"):
                         shutil.rmtree(os.path.join(WORK, "stk", k), ignore_errors=True)
