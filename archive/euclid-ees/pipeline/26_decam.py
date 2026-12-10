@@ -549,8 +549,73 @@ def cmd_run(only=None):
             log(i, r)
 
 
+# ----------------------------------------------------------------------------------------------- verdicts (A4, A6)
+def verdict(r):
+    lim5 = r["lim3"] - 2.5 * np.log10(5 / 3)
+    pk = r.get("peak")
+    if pk:
+        on_line = pk["off_line_arcsec"] <= 3 * pk["pos_err_arcsec"] + 0.1
+        fap = r.get("fap", 1.0)
+        if pk["snr"] >= 5 and on_line and fap < 0.01:
+            return "再发现", lim5
+        if pk["snr"] >= 4 and on_line and fap < 0.05:
+            return "存疑", lim5
+    if r.get("line_coverage", 0) < 0.5:
+        return "无覆盖", lim5
+    return ("应可见但未见" if r["vis"] <= r["lim3"] - 0.3 else "太暗"), lim5
+
+
+def cmd_summary():
+    T = targets_full()
+    rows = []
+    for o in T.values():
+        p = os.path.join(D, f"res_{o['name']}.json")
+        if not os.path.exists(p):
+            continue
+        r = json.load(open(p))
+        v, lim5 = verdict(r)
+        pk = r.get("peak") or {}
+        row = dict(name=r["name"], field=r["field"], st=r["st"], ident=r["ident"], vis=r["vis"], pilot=r["pilot"],
+                   window=r["window"], dist_euclid=r["dist"], n_frames=r["n_frames"], lim3=round(r["lim3"], 2),
+                   lim5=round(lim5, 2), coverage=round(r["line_coverage"], 2), verdict=v,
+                   blank_ge5=r["blank_ge5"], fap=r.get("fap"))
+        if pk:
+            row.update(snr=round(pk["snr"], 2), delta=round(pk["delta"], 3), delta_err=round(pk["delta_err"], 3),
+                       off_line=round(pk["off_line_arcsec"], 3), pos_err=round(pk["pos_err_arcsec"], 3),
+                       r_mag=round(pk["r_mag"], 2), ra=pk["ra"], dec=pk["dec"])
+        if r.get("horizons"):
+            h = r["horizons"]
+            row["delta_horizons"] = h["delta"]
+            if pk:
+                row["off_horizons"] = round(pk.get("off_horizons_arcsec", np.nan), 3)
+                e = np.hypot(pk["delta_err"], 0.005 * h["delta"])
+                row["dist_ok"] = bool(abs(pk["delta"] - h["delta"]) <= 3 * e)
+        rows.append(row)
+    known = [r for r in rows if r["st"] == "known" and r["vis"] <= r["lim5"]]
+    ok = [r for r in known if r["verdict"] == "再发现" and r.get("dist_ok")]
+    gate = dict(n_known_reachable=len(known), n_ok=len(ok),
+                frac=round(len(ok) / len(known), 3) if known else None,
+                passed=bool(known) and len(ok) / len(known) >= 0.8,
+                detail=[(r["name"], r["ident"], r["vis"], r["lim5"], r["verdict"], r.get("delta"), r.get("delta_horizons"))
+                        for r in known])
+    from collections import Counter
+    cnt = {st: dict(Counter(r["verdict"] for r in rows if r["st"] == st)) for st in ("known", "kept")}
+    out = dict(gate=gate, counts=cnt, rows=sorted(rows, key=lambda r: (r["field"], r["name"])))
+    save("decam_phase2.json", out)
+    log("gate", {k: v for k, v in gate.items() if k != "detail"})
+    for d in gate["detail"]:
+        log("  known", d)
+    log("counts", cnt)
+    for r in rows:
+        if r["st"] == "kept" and r["verdict"] in ("再发现", "存疑"):
+            log("  cand", r["name"], r["vis"], r["verdict"], r.get("snr"), r.get("delta"), r.get("fap"), r.get("off_line"))
+
+
 if __name__ == "__main__":
     a = sys.argv[1]
+    if a == "summary":
+        cmd_summary()
+        sys.exit()
     if a == "run":
         cmd_run(sys.argv[2:] or None)
         sys.exit()
