@@ -45,6 +45,7 @@ td:first-child,th:first-child{text-align:left}
 td.l,th.l{text-align:left}
 td{font-variant-numeric:tabular-nums}
 .scroll{overflow-x:auto}
+table.ext-status td,table.ext-status th{text-align:left;white-space:normal}
 code{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:.92em}
 .btn{background:var(--card2);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:4px 12px;font:inherit;font-size:13.5px;cursor:pointer}
 .btn:hover{border-color:var(--accent)}
@@ -139,7 +140,7 @@ footer{margin-top:60px;font-size:12px;color:var(--faint);line-height:1.7}
 </div>
 
 <nav class="toc">
-  <a href="#s1">1 数据：EES 与 obsID</a><a href="#s2">2 一张叠加图</a><a href="#s3">3 流程</a><a href="#s4">4 精度与深度</a><a href="#s5">5 已知 TNO</a><a href="#s6">6 未登记候选</a><a href="#s7">7 可信吗</a><a href="#s8">8 距离</a><a href="#s9">9 下一步</a>
+  <a href="#s1">1 数据：EES 与 obsID</a><a href="#s2">2 一张叠加图</a><a href="#s3">3 流程</a><a href="#s4">4 精度与深度</a><a href="#s5">5 已知 TNO</a><a href="#s6">6 未登记候选</a><a href="#s7">7 可信吗</a><a href="#s8">8 距离</a><a href="#s9">9 下一步</a><a href="#s10">10 外部核实</a>
 </nav>
 
 <section id="s1">
@@ -232,6 +233,7 @@ footer{margin-top:60px;font-size:12px;color:var(--faint);line-height:1.7}
 <p>在源表里加入 400 个带真实弯曲的假运动天体，能被搜索连上的占 94.6%（297/314）。加入它们之后，其余的真实轨迹仍是那 23 条，没有多出来。</p>
 <h3>证据三：另一台仪器也看到了</h3>
 <p>NISP 近红外曝光和 VIS 曝光不在同一时刻。沿着 VIS 轨迹推算的位置去 NISP 图里测光，18 个候选中有 <b>12 个在至少一个波段 S/N ≥ 5</b>，颜色和已知 TNO 相近；测不到的 5 个都是最暗的（VIS ≥ 25.9），和 NISP 的深度相符。每张卡片底部的"NISP S/N"就是这项结果。</p>
+<p class="cap"><b>后来的更正（见第 10 节）：</b>在空白天区沿同样的轨迹测，也有 31% 能达到 S/N ≥ 5，说明 NISP 的误差被低估了。按事先写定的判据，这一条证据不成立。</p>
 <h3>我的判断</h3>
 <div class="qa"><b>是真实的运动天体吗？</b>大多数是，把握较高。我主观估计（不是测量）18 个中至少 12–15 个是真实的太阳系天体；最暗的几个（#16、#18、#22）证据最弱。零假设测试排除的是"随机巧合"，排除不了会"自己动"的仪器效应——截图和 NISP 检验部分弥补了这一点。</div>
 <div class="qa"><b>是新发现吗？</b>还不能说。它们暗到 25–26.5 等，多数地面巡天拍不到，所以很可能有不少确实没登记过；但还没和小行星中心（MPC）的全部记录比对，而且按惯例，新天体要有不同夜晚的观测、能定出轨道才算"发现"。现在每个候选只有约半天的弧段，阶段 0 也按计划没有向 MPC 提交任何东西。</div>
@@ -253,13 +255,72 @@ footer{margin-top:60px;font-size:12px;color:var(--faint);line-height:1.7}
   <li><b>跑全部 149 个观测</b>，串行约 20 小时（估算）。按面积粗略外推，可能会有 300–450 条轨迹，这个数随黄纬变化，误差可能是一倍。</li>
   <li><b>规则先冻结、再看结果</b>：阶段 0 有几条规则是看过结果后才加的（都已登记），正式版里不允许。</li>
   <li><b>较亮的候选改用单次曝光测位置</b>：3 个观测就有约 21 个时刻，没有叠加拖尾，距离会测得准很多。</li>
-  <li><b>与 MPC 比对</b>已知轨道和"未归属观测"，再决定是否提交。</li>
+  <li><b>与 MPC 比对</b>已知轨道和"未归属观测"，再决定是否提交（对阶段 0 的候选已做，见第 10 节）。</li>
 </ul>
 <p>阶段 1 能把"它们是真实的、大约在多远"做扎实，但 EES 本身没有跨天的重复，所以<b>定不出轨道</b>；要真正确认为新天体，需要大望远镜后续观测，或 Euclid、鲁宾天文台以后的数据。</p>
 </section>
 
+<section id="s10">
+<h2><span class="no">10</span>外部核实：MPC 比对与 DECam 同期数据</h2>
+<p>阶段 0 之后，我拿这批候选做了一次"外部回测"。判据都在看数据之前写进 <code>PLAN_EXT.md</code> 并提交，看过数据后加的规则登记在 <code>DECISIONS.md</code>（D7–D12）。完整报告见 <code>EXT_REPORT.md</code>。</p>
+<h3>MPC 比对</h3>
+<p>拿 JPL 小天体库中 9498 个远距离天体（a &gt; 25 AU 或 q &gt; 15 AU），用 Horizons 算出它们在 Euclid 所在位置看到的位置和 3σ 误差椭圆，与候选比位置、速度、方向；另查了 MPC 的"未归属观测"（ITF）。</p>
+<ul>
+  <li><b>方法本身没问题：</b>5 个已知 TNO 都对上了自己的编号。</li>
+  <li><b>17 个候选在已知天体里没有对应</b>，ITF 里也没有。</li>
+  <li><b>#1 按判据"可能对应 2021 AN28"</b>，但这个对应很弱。2021 AN28 只观测过 7 天，误差椭圆长达几百度；这片天的 TNO 速度又都差不多，速度相符本身说明不了什么。</li>
+</ul>
+<h3>DECam 回测：先拿已知天体检验方法</h3>
+<p>智利的 DECam 在 2023-12-31 拍过这片天（r、i 各 4 张，每张 120 秒），只比 Euclid 晚几小时。Euclid 在 L2，离地球约 150 万公里。同一颗 TNO 从两处看位置差约 1′，而且离得越近差得越多。所以只用 Euclid 的轨迹加 DECam 的一个位置，就能测出距离，不需要已知轨道。</p>
+<div class="two">
+  <div class="panel"><img src="img/ext_fig2_distance.png" alt="已知 TNO 视差距离与 Horizons 距离之差" style="width:100%;display:block"><p class="cap">找回的两个已知 TNO：视差距离和 Horizons 只差 0.03σ–1.1σ，误差约 0.06–0.17 AU。空心点是 QT91 被剔除的峰，只作参考。</p></div>
+  <div class="panel"><p style="margin-top:0">事先定的及格线是"4 个已知 TNO 至少找回 3 个，距离在 2σ 内"。<b>结果是 2/4，不及格。</b></p>
+  <ul>
+    <li>2013 SE106：找回，42.44 ± 0.06 AU（Horizons 42.51）。</li>
+    <li>2015 RN280：找回，46.46 ± 0.17 AU（Horizons 46.46）。</li>
+    <li>2015 RM279：那一刻正好落在两块 CCD 之间的缝里，没拍到。</li>
+    <li>2003 QT91：和一个背景星系叠在一起，按规则剔除。事后看，那个峰算出的距离是 41.90 AU，Horizons 是 41.87 AU，但不计入判定。</li>
+  </ul>
+  <p class="cap">测距本身是准的；没及格是因为运气（芯片缝、背景源），按规则照样算不及格。</p></div>
+</div>
+<h3>DECam 回测：候选</h3>
+<p>对 14 个落在 DECam 视场里的候选，沿"视差线"（不同试验距离下预言的位置连成的线）找峰。凡是在 Legacy Survey 或前一夜 DECam 里也有的位置，都当作背景源剔除。为了知道"随便一条线会碰到多少峰"，每个候选另做 20 条平移过的假线。</p>
+<div class="panel"><img src="img/ext_fig1_parallax_lines.png" alt="沿视差线的 S/N" style="width:100%;display:block"><p class="cap">沿视差线的 S/N。上面 4 条是已知 TNO（蓝色点线是 Horizons 距离），下面 4 条是优先的候选。× 是被剔除的背景源，● 是取用的峰；平的一段是没有 CCD 覆盖的部分。</p></div>
+<ul>
+  <li><b>假线上有 28% 也能出现 S/N ≥ 4 的峰</b>（72/256），远高于判据要求的 5%。这一夜 DECam 的深度（r+i 3σ 极限约 25.0 等）和候选的亮度（VIS 24.6–26.5）差不多，所以在这个深度上，"线上有个峰"说明不了什么。</li>
+  <li><b>#19（VIS 24.60）</b>：在 41.1 ± 0.1 AU 处有 S/N 5.6 的峰，r = 24.40，亮度对得上；加上 z 波段后 S/N 6.2，距离也落在阶段 0 由弯曲估出的范围内（30–110 AU）。但假线上约 1/8 也有这么强的峰，所以只能标"存疑"。</li>
+  <li>#3、#15、#16 的峰 S/N 只有 4.1，离线 0.3–0.5″。#15、#16 的峰还比 VIS 亮 1.4–1.9 等，几乎肯定不是它们本身。</li>
+  <li>其余 10 个线上没有峰。其中 8 个的亮度比 DECam 的极限还暗（"深度不足"），#9、#11 也只在极限边缘。</li>
+</ul>
+<div class="panel"><img src="img/ext_fig3_stamps.png" alt="Euclid 与 DECam 截图对照" style="width:100%;max-width:420px;display:block;margin:0 auto"><p class="cap">左：Euclid VIS（6″）。右：DECam r+i 移位叠加（12″），圆圈是视差线上取用的峰。上两行是找回的已知 TNO，下面是 4 个"存疑"候选。</p></div>
+<h3>补做的三项检验</h3>
+<ul>
+  <li><b>零假设按亮度分档：</b>阶段 0 的 4 次零假设都是 0 条，分到亮、暗两档也都是 0，没有新信息。</li>
+  <li><b>NISP 空白对照：</b>在空白处沿 180 条假轨迹测，任一波段 S/N ≥ 5 的有 31%。候选是 12/18，按二项分布的概率是 0.002，没过事先定的 0.001。<b>第 7 节的"证据三"因此不成立。</b>只用 Legacy Survey 里完全空白的位置重算，比例几乎不变（30%），说明是 NISP 的误差估小了，而不是空白处碰上了暗星系。</li>
+  <li><b>#12、#15 是不是鬼像：</b>两者的运动矢量几乎相同，所以专门查了一下。附近亮星与它们的相对位置不重复，它们也不随望远镜指向移动，<b>没有找到鬼像的证据</b>。</li>
+</ul>
+<h3>最终状态</h3>
+<div class="panel scroll"><table class="ext-status">
+<tr><th>状态</th><th>候选</th></tr>
+<tr><td>已知天体（5 个已登记 TNO）</td><td>#0 2013 SE106、#7 2015 RR277、#10 2015 RM279、#14 2015 RN280、#20 2003 QT91</td></tr>
+<tr><td>已知天体？（可能对应 2021 AN28，很弱）</td><td>#1</td></tr>
+<tr><td>DECam 确认</td><td>无</td></tr>
+<tr><td>存疑</td><td>#19（最有希望，41 AU）、#3、#15、#16</td></tr>
+<tr><td>未确认</td><td>#9、#11</td></tr>
+<tr><td>未确认（DECam 深度不足）</td><td>#2、#12、#13、#17、#18、#21、#22</td></tr>
+<tr><td>不在 DECam 视场</td><td>#4、#5、#6、#8</td></tr>
+</table></div>
+<div class="qa"><b>所以这次回测说明了什么？</b>
+<ul>
+  <li>"Euclid 轨迹加一个地面位置"测距离的方法可行。对找回的已知天体，误差只有 0.1–0.4%，比阶段 0 只用轨迹弯曲测距准得多。</li>
+  <li>这一夜的 DECam 深度不够，不能确认或否定候选。</li>
+  <li>阶段 0 的 NISP 旁证要撤回。</li>
+</ul>
+要真正核实这些候选，需要深约 1 等的地面数据。<b>所有候选都没有提交给 MPC。</b></div>
+</section>
+
 <footer>
-<p>数据：ESA Euclid 任务 DR1（经 ESA 科学数据中心与 NASA/IPAC IRSA 获取）、Gaia DR3、JPL Horizons、IMCCE SkyBoT。处理在云端容器中完成，图像为写这页时从 IRSA 公开存储桶按需截取；脚本在 <code>pipeline/</code>，本页数据在 <code>data/page.json</code>。本页的候选均未经确认，也没有提交给 MPC。</p>
+<p>数据：ESA Euclid 任务 DR1（经 ESA 科学数据中心与 NASA/IPAC IRSA 获取）、Gaia DR3、JPL Horizons、IMCCE SkyBoT。处理在云端容器中完成，图像为写这页时从 IRSA 公开存储桶按需截取；脚本在 <code>pipeline/</code>，本页数据在 <code>data/page.json</code>。本页的候选均未经确认，也没有提交给 MPC（第 10 节的外部核实也没有提交任何东西）。外部核实另用了 JPL SBDB、MPC ITF、NOIRLab DECam 档案（提案 2022B-926258）和 Legacy Survey DR10。</p>
 <p>2026-12-10</p>
 </footer>
 </main>

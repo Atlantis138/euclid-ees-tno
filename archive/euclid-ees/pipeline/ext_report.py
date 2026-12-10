@@ -91,6 +91,9 @@ def part_c(b_passed):
         fake_n += len(fk)
         res.append(dict(n=n, d=d, fake_hits=h, fake_n=len(fk)))
     p = fake_hits / fake_n if fake_n else None
+    best = [f["best_snr"] or 0 for r in res if not r.get("missing") for f in r["d"]["fakes"] if "hit" in f]
+    post = dict(n=len(best), fake_best_snr_ge_5_63=sum(b >= 5.63 for b in best), fake_best_snr_ge_6_18=sum(b >= 6.18 for b in best),
+                note="D12, reference only: fake lines whose best non-static peak reaches #19's S/N (r+i 5.63, r+i+z 6.18)")
     out = []
     for r in res:
         if r.get("missing"):
@@ -130,7 +133,8 @@ def part_c(b_passed):
             deep = item["lim3_r_mag"] is not None and item["lim3_r_mag"] > exp_r
             item["status"] = "未确认" if deep else "未确认（DECam 深度不足）"
         out.append(item)
-    return dict(candidates=out, fake_hits=fake_hits, fake_n=fake_n, p_false=round(p, 4) if p is not None else None)
+    return dict(candidates=out, fake_hits=fake_hits, fake_n=fake_n, p_false=round(p, 4) if p is not None else None,
+                post_hoc_D12=post)
 
 
 def part_d():
