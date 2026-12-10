@@ -1,0 +1,3392 @@
+{
+ "P1-001": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-002": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-003": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-004": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-006": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-007": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-008": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-009": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-010": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-012": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-013": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-014": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-015": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-016": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-017": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-020": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-021": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-022": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-023": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-024": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-026": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-027": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-028": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-029": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-030": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-031": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-032": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-033": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-035": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-036": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-037": {
+  "reject": false,
+  "rule": null,
+  "why": "cosmic-ray trace and masked holes in 66206/66209 near, not on, the detection; point source moves away cleanly",
+  "checked": "full-resolution strip"
+ },
+ "P1-038": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-040": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-041": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-042": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-044": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-045": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-046": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-047": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-048": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-050": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-051": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-052": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-053": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-055": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-056": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-057": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-059": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-060": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-061": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-062": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-063": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-064": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-065": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-066": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-067": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-068": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-069": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-071": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-072": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-073": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-074": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-075": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-076": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-077": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-078": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-080": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-081": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-082": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-083": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-084": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-085": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-086": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-087": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-088": {
+  "reject": false,
+  "rule": null,
+  "why": "a static elongated source comes within ~3\" as the mover approaches it; mover point-like in all 7 epochs",
+  "checked": "full-resolution strip"
+ },
+ "P1-089": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-091": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-092": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-093": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-094": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-095": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-096": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-097": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-098": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-099": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-100": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-102": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-103": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-104": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-105": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-106": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-107": {
+  "reject": false,
+  "rule": null,
+  "why": "faint (S/N 5-7) but point-like in all 5 epochs; a bright blob ~3.5\" away only in 66237/66239 (probably another mover), not on the detection",
+  "checked": "full-resolution strip"
+ },
+ "P1-109": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-111": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-112": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-113": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-115": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-116": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-117": {
+  "reject": false,
+  "rule": null,
+  "why": "faint point source ~1\" from an edge-on galaxy, separate from it in every epoch",
+  "checked": "full-resolution strip"
+ },
+ "P1-118": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-119": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-120": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-121": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-122": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-123": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-124": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-125": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-126": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-127": {
+  "reject": false,
+  "rule": null,
+  "why": "point source passing ~2\" from a galaxy, separate",
+  "checked": "full-resolution strip"
+ },
+ "P1-128": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-129": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-130": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-131": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-132": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-134": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-135": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-136": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-137": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-138": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-139": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-141": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-142": {
+  "reject": false,
+  "rule": null,
+  "why": "very slow (0.025\"/h, 0.28\" in 11 h): rule 1 untestable; leaves the first-epoch aperture only in the last epoch (S/N 16, 17, 9.6, 2.7). Low confidence",
+  "checked": "full-resolution strip"
+ },
+ "P1-143": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-144": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-146": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-147": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-148": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-149": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-150": {
+  "reject": false,
+  "rule": null,
+  "why": "very slow (0.029\"/h): rule 1 untestable; next to a static galaxy; leaves the first-epoch aperture only in the last epoch. Low confidence",
+  "checked": "full-resolution strip"
+ },
+ "P1-151": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-152": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-153": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-154": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-155": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-156": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-157": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-158": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-159": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-160": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-161": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-162": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-163": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-164": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-165": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-166": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-167": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-168": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-169": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-170": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-171": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-172": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-173": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-174": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-175": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-176": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-177": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-179": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-180": {
+  "reject": false,
+  "rule": null,
+  "why": "very slow (0.026\"/h): rule 1 untestable. Low confidence",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-181": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-182": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-183": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-184": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-185": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-187": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-188": {
+  "reject": false,
+  "rule": null,
+  "why": "next to a large bright galaxy; not on a diffraction spike or ghost; clean point source moving away",
+  "checked": "full-resolution strip"
+ },
+ "P1-189": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-190": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-192": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-193": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-194": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-195": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-196": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-197": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-199": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-200": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-201": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-202": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-203": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-204": {
+  "reject": false,
+  "rule": null,
+  "why": "compact source moving along the edge of an elongated galaxy; first-epoch position empty later (S/N 0.2, 0.3); only 3 epochs",
+  "checked": "full-resolution strip"
+ },
+ "P1-205": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-206": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-207": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-208": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-209": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-210": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-211": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-212": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-213": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-214": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-215": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-218": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-219": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-220": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-221": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-223": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-224": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-225": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-226": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-227": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-228": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-229": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-230": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-232": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-233": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-234": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-235": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-236": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-237": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-238": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-239": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-240": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-241": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-242": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-243": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-244": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-245": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-246": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-247": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-248": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-249": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-250": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-251": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-252": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-253": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-254": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-255": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-256": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-257": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-258": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-259": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-261": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-262": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-263": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-264": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-265": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-266": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-267": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-268": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-269": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-270": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-272": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-273": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-275": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-276": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-277": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-279": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-280": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-281": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-282": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-283": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-284": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-285": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-286": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-287": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-288": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-289": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-290": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-291": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-292": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-293": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-294": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-295": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-296": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-297": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-298": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-299": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-300": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-301": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-302": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-303": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-304": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-305": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-306": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-307": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-308": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-310": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-311": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-312": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-313": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-314": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-315": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-316": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-317": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-318": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-319": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-320": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-321": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-322": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-323": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-324": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-326": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-327": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-328": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-329": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-330": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-331": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-332": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-333": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-334": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-335": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-336": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-337": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-339": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-340": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-341": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-342": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-343": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-344": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-345": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-346": {
+  "reject": false,
+  "rule": null,
+  "why": "bright (VIS 23.6) unidentified mover",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-348": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-349": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-350": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-351": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-352": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-353": {
+  "reject": false,
+  "rule": null,
+  "why": "clean point source; unusual direction (PA -8)",
+  "checked": "full-resolution strip"
+ },
+ "P1-354": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-355": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-357": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-358": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-359": {
+  "reject": false,
+  "rule": null,
+  "why": "point source separate from an adjacent elongated galaxy, moving away from it",
+  "checked": "full-resolution strip"
+ },
+ "P1-360": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-361": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-362": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-363": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-364": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-366": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-367": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-368": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-369": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-370": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-371": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-372": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-373": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-374": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-375": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-376": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-377": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-378": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-379": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-381": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-382": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-383": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-385": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-386": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-387": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-388": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-389": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-390": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-391": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-392": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-393": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-394": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-395": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-397": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-398": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-399": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-400": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-401": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-402": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-403": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-404": {
+  "reject": false,
+  "rule": null,
+  "why": "bright (VIS 23.6) unidentified mover",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-405": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-406": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-407": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-410": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-411": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-412": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-413": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-414": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-415": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-416": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-417": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-418": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-420": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-421": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-422": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-423": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-424": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-425": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-426": {
+  "reject": false,
+  "rule": null,
+  "why": "bright (VIS 23.9) unidentified mover",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-427": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-429": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-430": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-431": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-432": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-434": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-435": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-436": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-437": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-438": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-439": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-440": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-441": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-442": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-443": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-444": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-445": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-446": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-447": {
+  "reject": false,
+  "rule": null,
+  "why": "slow (0.044\"/h), unusual direction (PA -52); leaves the first-epoch position",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-448": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-449": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-451": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-452": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-453": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-454": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-455": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-456": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-458": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-459": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-460": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-461": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-462": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-463": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-464": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-465": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-466": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-467": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-469": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-470": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-471": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-472": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-473": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-475": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-476": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-477": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-478": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-479": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-480": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-482": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-483": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-484": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-485": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-486": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-487": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-488": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-489": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-490": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-491": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-492": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-494": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-495": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-496": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-497": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-498": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-499": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-500": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-502": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-503": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-504": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-506": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-507": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-508": {
+  "reject": false,
+  "rule": null,
+  "why": "bright point source (S/N ~50) crossing the diffuse halo of a galaxy; photometry may be biased slightly",
+  "checked": "full-resolution strip"
+ },
+ "P1-510": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-511": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-512": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-513": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-514": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-515": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-516": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-517": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-518": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-519": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-520": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-521": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-522": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-523": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-524": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-525": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-526": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-527": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-528": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-529": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-530": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-531": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-532": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-533": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-534": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-535": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-536": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-537": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-538": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-539": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-540": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-541": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-542": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-543": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-545": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-546": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-547": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-548": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-549": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-550": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-551": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-552": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-553": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-554": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-555": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-556": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-558": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-559": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-561": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-562": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-563": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-564": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-565": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-566": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-567": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-568": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-569": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-571": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-572": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-573": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-574": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-575": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-576": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-577": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-578": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-579": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-580": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-582": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-583": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-584": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-585": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-586": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-587": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-588": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-589": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-590": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-591": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-593": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-595": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-596": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-597": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-599": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-600": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-601": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-602": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-603": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-604": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-606": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-607": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-608": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-609": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-610": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-611": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-612": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-614": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-615": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-617": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-618": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-619": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-621": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-622": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-623": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-624": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-625": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-626": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-627": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-628": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-629": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-630": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-631": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-632": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ },
+ "P1-633": {
+  "reject": false,
+  "rule": null,
+  "why": "point-like in every epoch and leaves the first-epoch position; no spike, ghost, cosmic-ray residue or galaxy knot",
+  "checked": "contact sheet (native pixel scale)"
+ }
+}
