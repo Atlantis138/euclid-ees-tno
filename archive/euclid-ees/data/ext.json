@@ -1,0 +1,1112 @@
+{
+ "note": "PLAN_EXT results; see EXT_REPORT.md. Nothing was submitted to the MPC.",
+ "A": {
+  "n_sbdb": 9498,
+  "n_horizons": 1656,
+  "itf_in_window_box": 0,
+  "status": {
+   "0": "可能对应 (2013 SE106)",
+   "1": "可能对应 (2021 AN28)",
+   "2": "无对应",
+   "3": "无对应",
+   "4": "无对应",
+   "5": "无对应",
+   "6": "无对应",
+   "7": "可能对应 (2015 RR277)",
+   "8": "无对应",
+   "9": "无对应",
+   "10": "可能对应 (2015 RM279)",
+   "11": "无对应",
+   "12": "无对应",
+   "13": "无对应",
+   "14": "可能对应 (2015 RN280)",
+   "15": "无对应",
+   "16": "无对应",
+   "17": "无对应",
+   "18": "无对应",
+   "19": "无对应",
+   "20": "可能对应 612579 (2003 QT91)",
+   "21": "无对应",
+   "22": "无对应"
+  }
+ },
+ "decam_exposures": {
+  "c4d_231230_004307": {
+   "band": "r",
+   "exptime": 60.0,
+   "zp": 29.771,
+   "zp_hdr": 29.668,
+   "zp_n": 222,
+   "seeing": 1.28,
+   "photdpth": 22.17,
+   "astrometry_rms_mas_median": [
+    20.2,
+    15.9
+   ]
+  },
+  "c4d_231230_004743": {
+   "band": "r",
+   "exptime": 60.0,
+   "zp": 29.769,
+   "zp_hdr": 29.616,
+   "zp_n": 247,
+   "seeing": 1.41,
+   "photdpth": 22.42,
+   "astrometry_rms_mas_median": [
+    20.3,
+    17.5
+   ]
+  },
+  "c4d_231230_005218": {
+   "band": "r",
+   "exptime": 120.0,
+   "zp": 30.515,
+   "zp_hdr": 30.222,
+   "zp_n": 213,
+   "seeing": 1.68,
+   "photdpth": 22.84,
+   "astrometry_rms_mas_median": [
+    24.8,
+    18.5
+   ]
+  },
+  "c4d_231231_004539": {
+   "band": "z",
+   "exptime": 60.0,
+   "zp": 29.364,
+   "zp_hdr": 29.335,
+   "zp_n": 185,
+   "seeing": 0.97,
+   "photdpth": 22.05,
+   "astrometry_rms_mas_median": [
+    12.2,
+    8.5
+   ]
+  },
+  "c4d_231231_004713": {
+   "band": "z",
+   "exptime": 60.0,
+   "zp": 29.364,
+   "zp_hdr": 29.34,
+   "zp_n": 184,
+   "seeing": 0.93,
+   "photdpth": 22.2,
+   "astrometry_rms_mas_median": [
+    10.9,
+    9.5
+   ]
+  },
+  "c4d_231231_004845": {
+   "band": "z",
+   "exptime": 60.0,
+   "zp": 29.362,
+   "zp_hdr": 29.327,
+   "zp_n": 193,
+   "seeing": 0.98,
+   "photdpth": 22.23,
+   "astrometry_rms_mas_median": [
+    12.4,
+    9.7
+   ]
+  },
+  "c4d_231231_005016": {
+   "band": "z",
+   "exptime": 60.0,
+   "zp": 29.36,
+   "zp_hdr": 29.329,
+   "zp_n": 191,
+   "seeing": 0.98,
+   "photdpth": 22.33,
+   "astrometry_rms_mas_median": [
+    11.7,
+    9.9
+   ]
+  },
+  "c4d_231231_005147": {
+   "band": "z",
+   "exptime": 120.0,
+   "zp": 30.109,
+   "zp_hdr": 30.084,
+   "zp_n": 106,
+   "seeing": 1.0,
+   "photdpth": 22.75,
+   "astrometry_rms_mas_median": [
+    10.5,
+    8.5
+   ]
+  },
+  "c4d_231231_005419": {
+   "band": "z",
+   "exptime": 120.0,
+   "zp": 30.111,
+   "zp_hdr": 30.079,
+   "zp_n": 120,
+   "seeing": 1.04,
+   "photdpth": 22.79,
+   "astrometry_rms_mas_median": [
+    11.5,
+    9.9
+   ]
+  },
+  "c4d_231231_005651": {
+   "band": "z",
+   "exptime": 120.0,
+   "zp": 30.115,
+   "zp_hdr": 30.087,
+   "zp_n": 113,
+   "seeing": 1.03,
+   "photdpth": 22.87,
+   "astrometry_rms_mas_median": [
+    10.8,
+    8.8
+   ]
+  },
+  "c4d_231231_005923": {
+   "band": "z",
+   "exptime": 120.0,
+   "zp": 30.11,
+   "zp_hdr": 30.065,
+   "zp_n": 136,
+   "seeing": 1.11,
+   "photdpth": 22.83,
+   "astrometry_rms_mas_median": [
+    11.1,
+    8.7
+   ]
+  },
+  "c4d_231231_010155": {
+   "band": "z",
+   "exptime": 120.0,
+   "zp": 30.108,
+   "zp_hdr": 30.075,
+   "zp_n": 126,
+   "seeing": 1.07,
+   "photdpth": 22.9,
+   "astrometry_rms_mas_median": [
+    10.7,
+    8.8
+   ]
+  },
+  "c4d_231231_010426": {
+   "band": "z",
+   "exptime": 120.0,
+   "zp": 30.11,
+   "zp_hdr": 30.08,
+   "zp_n": 114,
+   "seeing": 1.03,
+   "photdpth": 22.94,
+   "astrometry_rms_mas_median": [
+    10.3,
+    8.4
+   ]
+  },
+  "c4d_231231_010657": {
+   "band": "z",
+   "exptime": 120.0,
+   "zp": 30.11,
+   "zp_hdr": 30.089,
+   "zp_n": 105,
+   "seeing": 1.05,
+   "photdpth": 22.93,
+   "astrometry_rms_mas_median": [
+    8.9,
+    7.6
+   ]
+  },
+  "c4d_231231_010927": {
+   "band": "z",
+   "exptime": 120.0,
+   "zp": 30.11,
+   "zp_hdr": 30.072,
+   "zp_n": 128,
+   "seeing": 1.07,
+   "photdpth": 22.92,
+   "astrometry_rms_mas_median": [
+    11.5,
+    8.5
+   ]
+  },
+  "c4d_231231_011158": {
+   "band": "z",
+   "exptime": 120.0,
+   "zp": 30.108,
+   "zp_hdr": 30.071,
+   "zp_n": 126,
+   "seeing": 1.07,
+   "photdpth": 22.94,
+   "astrometry_rms_mas_median": [
+    10.4,
+    9.2
+   ]
+  },
+  "c4d_231231_011428": {
+   "band": "z",
+   "exptime": 120.0,
+   "zp": 30.105,
+   "zp_hdr": 30.068,
+   "zp_n": 118,
+   "seeing": 1.05,
+   "photdpth": 22.97,
+   "astrometry_rms_mas_median": [
+    11.7,
+    9.4
+   ]
+  },
+  "c4d_231231_011700": {
+   "band": "z",
+   "exptime": 120.0,
+   "zp": 30.105,
+   "zp_hdr": 30.081,
+   "zp_n": 112,
+   "seeing": 1.05,
+   "photdpth": 22.99,
+   "astrometry_rms_mas_median": [
+    10.3,
+    8.6
+   ]
+  },
+  "c4d_231231_011931": {
+   "band": "r",
+   "exptime": 120.0,
+   "zp": 30.503,
+   "zp_hdr": 30.462,
+   "zp_n": 140,
+   "seeing": 1.16,
+   "photdpth": 24.15,
+   "astrometry_rms_mas_median": [
+    16.0,
+    13.5
+   ]
+  },
+  "c4d_231231_012203": {
+   "band": "r",
+   "exptime": 120.0,
+   "zp": 30.502,
+   "zp_hdr": 30.449,
+   "zp_n": 150,
+   "seeing": 1.17,
+   "photdpth": 24.13,
+   "astrometry_rms_mas_median": [
+    16.3,
+    13.5
+   ]
+  },
+  "c4d_231231_012435": {
+   "band": "g",
+   "exptime": 60.0,
+   "zp": 29.512,
+   "zp_hdr": 29.302,
+   "zp_n": 278,
+   "seeing": 1.31,
+   "photdpth": 23.6,
+   "astrometry_rms_mas_median": [
+    30.5,
+    26.7
+   ]
+  },
+  "c4d_231231_012608": {
+   "band": "g",
+   "exptime": 60.0,
+   "zp": 29.511,
+   "zp_hdr": 29.329,
+   "zp_n": 270,
+   "seeing": 1.22,
+   "photdpth": 23.71,
+   "astrometry_rms_mas_median": [
+    29.9,
+    27.3
+   ]
+  },
+  "c4d_231231_012741": {
+   "band": "i",
+   "exptime": 120.0,
+   "zp": 30.45,
+   "zp_hdr": 30.423,
+   "zp_n": 110,
+   "seeing": 1.14,
+   "photdpth": 23.62,
+   "astrometry_rms_mas_median": [
+    13.1,
+    11.6
+   ]
+  },
+  "c4d_231231_013012": {
+   "band": "i",
+   "exptime": 120.0,
+   "zp": 30.447,
+   "zp_hdr": 30.425,
+   "zp_n": 108,
+   "seeing": 1.13,
+   "photdpth": 23.62,
+   "astrometry_rms_mas_median": [
+    12.7,
+    11.9
+   ]
+  },
+  "c4d_231231_013242": {
+   "band": "i",
+   "exptime": 120.0,
+   "zp": 30.445,
+   "zp_hdr": 30.431,
+   "zp_n": 101,
+   "seeing": 1.13,
+   "photdpth": 23.61,
+   "astrometry_rms_mas_median": [
+    12.7,
+    11.5
+   ]
+  },
+  "c4d_231231_013514": {
+   "band": "i",
+   "exptime": 120.0,
+   "zp": 30.446,
+   "zp_hdr": 30.42,
+   "zp_n": 113,
+   "seeing": 1.13,
+   "photdpth": 23.61,
+   "astrometry_rms_mas_median": [
+    13.9,
+    12.7
+   ]
+  },
+  "c4d_231231_013745": {
+   "band": "g",
+   "exptime": 60.0,
+   "zp": 29.497,
+   "zp_hdr": 29.287,
+   "zp_n": 278,
+   "seeing": 1.32,
+   "photdpth": 23.57,
+   "astrometry_rms_mas_median": [
+    33.0,
+    33.2
+   ]
+  },
+  "c4d_231231_013918": {
+   "band": "g",
+   "exptime": 60.0,
+   "zp": 29.495,
+   "zp_hdr": 29.253,
+   "zp_n": 288,
+   "seeing": 1.43,
+   "photdpth": 23.45,
+   "astrometry_rms_mas_median": [
+    36.6,
+    32.8
+   ]
+  },
+  "c4d_231231_014051": {
+   "band": "r",
+   "exptime": 120.0,
+   "zp": 30.489,
+   "zp_hdr": 30.4,
+   "zp_n": 177,
+   "seeing": 1.28,
+   "photdpth": 23.97,
+   "astrometry_rms_mas_median": [
+    19.3,
+    16.8
+   ]
+  },
+  "c4d_231231_014323": {
+   "band": "r",
+   "exptime": 120.0,
+   "zp": 30.487,
+   "zp_hdr": 30.38,
+   "zp_n": 183,
+   "seeing": 1.34,
+   "photdpth": 23.9,
+   "astrometry_rms_mas_median": [
+    20.8,
+    16.7
+   ]
+  }
+ },
+ "B": {
+  "objects": [
+   {
+    "n": 0,
+    "name": "2013 SE106",
+    "recovered": true,
+    "snr_r": 10.0,
+    "snr_ri": 13.4,
+    "o_c_arcsec": [
+     0.263,
+     -0.075
+    ],
+    "mag_r": 23.53,
+    "V_horizons": "23.732",
+    "vis": 23.52,
+    "parallax_au": 42.441,
+    "parallax_sigma": 0.061,
+    "sigma_centroid_mas": 70.3,
+    "arcsec_per_au": 1.269,
+    "line_peak_snr": 13.3,
+    "line_peak_perp_arcsec": 0.03,
+    "n_vetoed": 4,
+    "parallax_r_au": 42.414,
+    "horizons_au": 42.5072,
+    "horizons_sigma": 0.0026,
+    "z": -1.09,
+    "phase0_curvature_au": 43.76,
+    "passed": true
+   },
+   {
+    "n": 10,
+    "name": "2015 RM279",
+    "recovered": false,
+    "snr_r": 0.0,
+    "snr_ri": 0.0,
+    "o_c_arcsec": null,
+    "mag_r": null,
+    "V_horizons": "25.072",
+    "vis": 24.9,
+    "parallax_au": null,
+    "parallax_sigma": null,
+    "sigma_centroid_mas": null,
+    "arcsec_per_au": null,
+    "line_peak_snr": null,
+    "line_peak_perp_arcsec": null,
+    "n_vetoed": 1,
+    "parallax_r_au": null,
+    "horizons_au": 46.7249,
+    "horizons_sigma": 0.0213,
+    "z": null,
+    "phase0_curvature_au": 12.28,
+    "passed": false
+   },
+   {
+    "n": 14,
+    "name": "2015 RN280",
+    "recovered": true,
+    "snr_r": 5.4,
+    "snr_ri": 5.5,
+    "o_c_arcsec": [
+     -1.317,
+     -0.314
+    ],
+    "mag_r": 24.12,
+    "V_horizons": "24.649",
+    "vis": 24.65,
+    "parallax_au": 46.46,
+    "parallax_sigma": 0.166,
+    "sigma_centroid_mas": 172.7,
+    "arcsec_per_au": 1.059,
+    "line_peak_snr": 5.4,
+    "line_peak_perp_arcsec": 0.094,
+    "n_vetoed": 9,
+    "parallax_r_au": 46.541,
+    "horizons_au": 46.4643,
+    "horizons_sigma": 0.0158,
+    "z": -0.03,
+    "phase0_curvature_au": 50.03,
+    "passed": true
+   },
+   {
+    "n": 20,
+    "name": "2003 QT91",
+    "recovered": false,
+    "snr_r": 12.4,
+    "snr_ri": 14.1,
+    "o_c_arcsec": null,
+    "mag_r": null,
+    "V_horizons": "23.719",
+    "vis": 23.37,
+    "parallax_au": null,
+    "parallax_sigma": null,
+    "sigma_centroid_mas": null,
+    "arcsec_per_au": null,
+    "line_peak_snr": null,
+    "line_peak_perp_arcsec": null,
+    "n_vetoed": 4,
+    "parallax_r_au": null,
+    "horizons_au": 41.8726,
+    "horizons_sigma": 0.0018,
+    "z": null,
+    "phase0_curvature_au": 24.6,
+    "passed": false,
+    "vetoed_peak_reference": {
+     "line_snr": 8.2,
+     "perp_arcsec": 0.022,
+     "delta_au": 41.899,
+     "sigma": 0.054,
+     "note": "blended with a static source; not counted in B"
+    }
+   }
+  ],
+  "n_pass": 2,
+  "passed": false
+ },
+ "C": {
+  "candidates": [
+   {
+    "n": 19,
+    "vis": 24.6,
+    "priority": true,
+    "fake_hits": 5,
+    "fake_n": 20,
+    "coverage": 0.75,
+    "lim3_r_mag": 25.05,
+    "max_line_snr": 24.8,
+    "n_static_vetoed": 4,
+    "r_only_snr": 4.57,
+    "riz_snr": 6.18,
+    "riz_delta_au": 41.08,
+    "riz_delta_sigma": 0.11,
+    "riz_mag_r": 24.39,
+    "phase0_dist": 47.26,
+    "phase0_dist_lo": 30.11,
+    "phase0_dist_hi": 109.74,
+    "snr": 5.63,
+    "snr2d": 5.64,
+    "perp_arcsec": 0.017,
+    "delta_au": 41.08,
+    "delta_sigma": 0.12,
+    "mag_r": 24.4,
+    "snr_r": 4.55,
+    "r_minus_vis": -0.2,
+    "pos": [
+     12.992448555329739,
+     5.529448162644302
+    ],
+    "static": {
+     "decam_1230_snr": 1.2540166686016683,
+     "ls_dr10": {
+      "r": 1.5816518832885567,
+      "i": 0.3912934400678531
+     },
+     "static": false
+    },
+    "fails": [
+     "合并误报率",
+     "本候选假线",
+     "B 未通过"
+    ],
+    "status": "存疑（合并误报率、本候选假线、B 未通过）"
+   },
+   {
+    "n": 9,
+    "vis": 24.93,
+    "priority": true,
+    "fake_hits": 2,
+    "fake_n": 19,
+    "coverage": 0.745,
+    "lim3_r_mag": 25.0,
+    "max_line_snr": 46.5,
+    "n_static_vetoed": 7,
+    "r_only_snr": null,
+    "riz_snr": null,
+    "riz_delta_au": null,
+    "riz_delta_sigma": null,
+    "riz_mag_r": null,
+    "phase0_dist": 18.87,
+    "phase0_dist_lo": 12.82,
+    "phase0_dist_hi": 35.71,
+    "status": "未确认"
+   },
+   {
+    "n": 11,
+    "vis": 24.94,
+    "priority": true,
+    "fake_hits": 6,
+    "fake_n": 19,
+    "coverage": 1.0,
+    "lim3_r_mag": 25.05,
+    "max_line_snr": 17.3,
+    "n_static_vetoed": 8,
+    "r_only_snr": null,
+    "riz_snr": null,
+    "riz_delta_au": null,
+    "riz_delta_sigma": null,
+    "riz_mag_r": null,
+    "phase0_dist": null,
+    "phase0_dist_lo": 37.2,
+    "phase0_dist_hi": null,
+    "status": "未确认"
+   },
+   {
+    "n": 3,
+    "vis": 25.13,
+    "priority": true,
+    "fake_hits": 6,
+    "fake_n": 19,
+    "coverage": 1.0,
+    "lim3_r_mag": 25.03,
+    "max_line_snr": 179.8,
+    "n_static_vetoed": 21,
+    "r_only_snr": null,
+    "riz_snr": 4.15,
+    "riz_delta_au": 11.77,
+    "riz_delta_sigma": 0.01,
+    "riz_mag_r": 24.54,
+    "phase0_dist": 27.43,
+    "phase0_dist_lo": 23.0,
+    "phase0_dist_hi": 33.98,
+    "snr": 4.14,
+    "snr2d": 4.7,
+    "perp_arcsec": 0.336,
+    "delta_au": 11.76,
+    "delta_sigma": 0.01,
+    "mag_r": 24.52,
+    "snr_r": 3.95,
+    "r_minus_vis": -0.61,
+    "pos": [
+     13.07179823384215,
+     5.875323446005828
+    ],
+    "static": {
+     "decam_1230_snr": 0.8701965957568388,
+     "ls_dr10": {
+      "r": 2.7522733502781183,
+      "i": 1.7887568205623434
+     },
+     "static": false
+    },
+    "fails": [
+     "合并误报率",
+     "本候选假线",
+     "B 未通过"
+    ],
+    "status": "存疑（合并误报率、本候选假线、B 未通过）"
+   },
+   {
+    "n": 1,
+    "vis": 25.41,
+    "priority": false,
+    "fake_hits": 7,
+    "fake_n": 18,
+    "coverage": 1.0,
+    "lim3_r_mag": 24.87,
+    "max_line_snr": 44.8,
+    "n_static_vetoed": 5,
+    "r_only_snr": null,
+    "riz_snr": null,
+    "riz_delta_au": null,
+    "riz_delta_sigma": null,
+    "riz_mag_r": null,
+    "phase0_dist": 17.74,
+    "phase0_dist_lo": 14.87,
+    "phase0_dist_hi": 21.98,
+    "status": "未确认（DECam 深度不足）"
+   },
+   {
+    "n": 2,
+    "vis": 25.54,
+    "priority": false,
+    "fake_hits": 7,
+    "fake_n": 18,
+    "coverage": 0.824,
+    "lim3_r_mag": 24.99,
+    "max_line_snr": 9.5,
+    "n_static_vetoed": 1,
+    "r_only_snr": null,
+    "riz_snr": null,
+    "riz_delta_au": null,
+    "riz_delta_sigma": null,
+    "riz_mag_r": null,
+    "phase0_dist": 92.7,
+    "phase0_dist_lo": 42.5,
+    "phase0_dist_hi": null,
+    "status": "未确认（DECam 深度不足）"
+   },
+   {
+    "n": 12,
+    "vis": 25.83,
+    "priority": false,
+    "fake_hits": 4,
+    "fake_n": 17,
+    "coverage": 1.0,
+    "lim3_r_mag": 25.0,
+    "max_line_snr": 4.0,
+    "n_static_vetoed": 0,
+    "r_only_snr": null,
+    "riz_snr": null,
+    "riz_delta_au": null,
+    "riz_delta_sigma": null,
+    "riz_mag_r": null,
+    "phase0_dist": 78.69,
+    "phase0_dist_lo": 23.35,
+    "phase0_dist_hi": null,
+    "status": "未确认（DECam 深度不足）"
+   },
+   {
+    "n": 13,
+    "vis": 26.03,
+    "priority": false,
+    "fake_hits": 1,
+    "fake_n": 16,
+    "coverage": 0.535,
+    "lim3_r_mag": 25.01,
+    "max_line_snr": 2.6,
+    "n_static_vetoed": 0,
+    "r_only_snr": null,
+    "riz_snr": null,
+    "riz_delta_au": null,
+    "riz_delta_sigma": null,
+    "riz_mag_r": null,
+    "phase0_dist": 15.82,
+    "phase0_dist_lo": 10.04,
+    "phase0_dist_hi": 37.2,
+    "status": "未确认（DECam 深度不足）"
+   },
+   {
+    "n": 15,
+    "vis": 25.94,
+    "priority": false,
+    "fake_hits": 6,
+    "fake_n": 18,
+    "coverage": 1.0,
+    "lim3_r_mag": 25.04,
+    "max_line_snr": 34.0,
+    "n_static_vetoed": 14,
+    "r_only_snr": null,
+    "riz_snr": 4.39,
+    "riz_delta_au": 20.59,
+    "riz_delta_sigma": 0.03,
+    "riz_mag_r": 24.54,
+    "phase0_dist": 45.87,
+    "phase0_dist_lo": 18.46,
+    "phase0_dist_hi": null,
+    "snr": 4.09,
+    "snr2d": 4.96,
+    "perp_arcsec": 0.466,
+    "delta_au": 20.58,
+    "delta_sigma": 0.04,
+    "mag_r": 24.54,
+    "snr_r": 3.92,
+    "r_minus_vis": -1.4,
+    "pos": [
+     12.756571974386516,
+     5.380116949885728
+    ],
+    "static": {
+     "decam_1230_snr": 1.061618860674074,
+     "ls_dr10": {
+      "r": 2.7463726933473245,
+      "i": 1.9971488184065664
+     },
+     "static": false
+    },
+    "fails": [
+     "亮度",
+     "合并误报率",
+     "本候选假线",
+     "B 未通过"
+    ],
+    "status": "存疑（亮度、合并误报率、本候选假线、B 未通过）"
+   },
+   {
+    "n": 16,
+    "vis": 26.52,
+    "priority": false,
+    "fake_hits": 5,
+    "fake_n": 18,
+    "coverage": 0.746,
+    "lim3_r_mag": 25.05,
+    "max_line_snr": 9.7,
+    "n_static_vetoed": 4,
+    "r_only_snr": null,
+    "riz_snr": 4.3,
+    "riz_delta_au": 11.83,
+    "riz_delta_sigma": 0.01,
+    "riz_mag_r": 24.61,
+    "phase0_dist": null,
+    "phase0_dist_lo": 25.42,
+    "phase0_dist_hi": null,
+    "snr": 4.1,
+    "snr2d": 4.64,
+    "perp_arcsec": 0.369,
+    "delta_au": 11.84,
+    "delta_sigma": 0.01,
+    "mag_r": 24.61,
+    "snr_r": 3.71,
+    "r_minus_vis": -1.91,
+    "pos": [
+     12.873730489002517,
+     5.858082067486124
+    ],
+    "static": {
+     "decam_1230_snr": 1.9023011788625963,
+     "ls_dr10": {
+      "r": 1.656524319297562,
+      "i": 2.783780938569195
+     },
+     "static": false
+    },
+    "fails": [
+     "亮度",
+     "合并误报率",
+     "本候选假线",
+     "B 未通过"
+    ],
+    "status": "存疑（亮度、合并误报率、本候选假线、B 未通过）"
+   },
+   {
+    "n": 17,
+    "vis": 25.37,
+    "priority": false,
+    "fake_hits": 5,
+    "fake_n": 19,
+    "coverage": 0.933,
+    "lim3_r_mag": 25.03,
+    "max_line_snr": 5803.1,
+    "n_static_vetoed": 13,
+    "r_only_snr": null,
+    "riz_snr": 4.66,
+    "riz_delta_au": 10.84,
+    "riz_delta_sigma": 0.01,
+    "riz_mag_r": 25.43,
+    "phase0_dist": null,
+    "phase0_dist_lo": 37.63,
+    "phase0_dist_hi": null,
+    "status": "未确认（DECam 深度不足）"
+   },
+   {
+    "n": 18,
+    "vis": 26.03,
+    "priority": false,
+    "fake_hits": 6,
+    "fake_n": 17,
+    "coverage": 1.0,
+    "lim3_r_mag": 25.02,
+    "max_line_snr": 97.5,
+    "n_static_vetoed": 10,
+    "r_only_snr": null,
+    "riz_snr": null,
+    "riz_delta_au": null,
+    "riz_delta_sigma": null,
+    "riz_mag_r": null,
+    "phase0_dist": 71.73,
+    "phase0_dist_lo": 32.47,
+    "phase0_dist_hi": null,
+    "status": "未确认（DECam 深度不足）"
+   },
+   {
+    "n": 21,
+    "vis": 25.72,
+    "priority": false,
+    "fake_hits": 6,
+    "fake_n": 18,
+    "coverage": 0.944,
+    "lim3_r_mag": 25.05,
+    "max_line_snr": 1060.8,
+    "n_static_vetoed": 15,
+    "r_only_snr": null,
+    "riz_snr": null,
+    "riz_delta_au": null,
+    "riz_delta_sigma": null,
+    "riz_mag_r": null,
+    "phase0_dist": 18.08,
+    "phase0_dist_lo": 14.0,
+    "phase0_dist_hi": 25.52,
+    "status": "未确认（DECam 深度不足）"
+   },
+   {
+    "n": 22,
+    "vis": 26.36,
+    "priority": false,
+    "fake_hits": 6,
+    "fake_n": 20,
+    "coverage": 0.623,
+    "lim3_r_mag": 25.03,
+    "max_line_snr": 72.8,
+    "n_static_vetoed": 9,
+    "r_only_snr": null,
+    "riz_snr": 4.91,
+    "riz_delta_au": 27.26,
+    "riz_delta_sigma": 0.06,
+    "riz_mag_r": 24.89,
+    "phase0_dist": 15.86,
+    "phase0_dist_lo": 12.13,
+    "phase0_dist_hi": 22.93,
+    "status": "未确认（DECam 深度不足）"
+   }
+  ],
+  "fake_hits": 72,
+  "fake_n": 256,
+  "p_false": 0.2812,
+  "post_hoc_D12": {
+   "n": 256,
+   "fake_best_snr_ge_5_63": 32,
+   "fake_best_snr_ge_6_18": 28,
+   "note": "D12, reference only: fake lines whose best non-static peak reaches #19's S/N (r+i 5.63, r+i+z 6.18)"
+  }
+ },
+ "D": {
+  "d1": {
+   "null_tracks_le_1_per_run": {
+    "150": 0,
+    "300": 0,
+    "450": 0,
+    "600": 0
+   },
+   "bins": {
+    "VIS<25.5": {
+     "null_tracks": 0,
+     "ul95_per_deg2": 0.86,
+     "n_candidates": 7,
+     "candidates_per_deg2": 8.0
+    },
+    "VIS>=25.5": {
+     "null_tracks": 0,
+     "ul95_per_deg2": 0.86,
+     "n_candidates": 11,
+     "candidates_per_deg2": 12.5
+    }
+   },
+   "note": "phase-0 null tests had 0 tracks at <=1\"/h in all four runs, so both bins are 0; UL = 3.0 / (4 runs x 0.877 deg2). The source catalogues are gone, so no finer test is possible here."
+  },
+  "d2": {
+   "note": "PLAN_EXT D2. Fake tracks = real track shifted 6-60\" (seed 20261210); measured as 11_nisp.py and combined as 12_report.py. 'real' = offset 0, re-measured now (reproduction check).",
+   "n_fake": 180,
+   "n_fake_any_band_snr5": 56,
+   "p_any_band_snr5": 0.3111,
+   "p_band_snr5": {
+    "Y": 0.15,
+    "J": 0.1111,
+    "H": 0.1389
+   },
+   "n_real_any_band_snr5": 13,
+   "n_real": 18,
+   "binom_p_ge_12_of_18": 0.002033448894556497,
+   "binom_p_ge_nreal": 0.0004020772743282553,
+   "real": {
+    "1": {
+     "Y": 6.43,
+     "J": 8.49,
+     "H": 4.81
+    },
+    "2": {
+     "Y": 4.62,
+     "J": 5.64,
+     "H": 3.58
+    },
+    "3": {
+     "Y": 12.68,
+     "J": 10.83,
+     "H": 7.73
+    },
+    "4": {
+     "Y": 4.0,
+     "J": 3.13,
+     "H": 1.28
+    },
+    "5": {
+     "Y": 6.66,
+     "J": 7.46,
+     "H": 4.55
+    },
+    "6": {
+     "Y": 2.59,
+     "J": 5.63,
+     "H": 2.01
+    },
+    "8": {
+     "Y": 5.94,
+     "J": 7.1,
+     "H": 4.79
+    },
+    "9": {
+     "Y": 8.88,
+     "J": 8.89,
+     "H": 6.57
+    },
+    "11": {
+     "Y": 6.29,
+     "J": 7.87,
+     "H": 7.21
+    },
+    "12": {
+     "Y": 4.63,
+     "J": 5.98,
+     "H": 4.01
+    },
+    "13": {
+     "Y": 8.7,
+     "J": 2.11,
+     "H": 1.09
+    },
+    "15": {
+     "Y": 2.46,
+     "J": 2.27
+    },
+    "16": {
+     "Y": 2.08,
+     "J": 0.97,
+     "H": 2.83
+    },
+    "17": {
+     "Y": 5.46,
+     "J": 5.47,
+     "H": 3.04
+    },
+    "18": {
+     "Y": 1.92,
+     "J": 1.42,
+     "H": 1.68
+    },
+    "19": {
+     "Y": 11.91,
+     "J": 12.58,
+     "H": 9.08
+    },
+    "21": {
+     "Y": 5.71,
+     "J": 4.45,
+     "H": 3.65
+    },
+    "22": {
+     "Y": 1.44,
+     "J": 2.93,
+     "H": 2.01
+    }
+   }
+  },
+  "d3": {
+   "verdict": {
+    "12": false,
+    "15": false
+   },
+   "closest_vector_diff_arcsec": 41.76358628437928,
+   "n_bright": {
+    "12": 19,
+    "15": 14
+   },
+   "check2_angles": {
+    "12": [
+     62.288686579769774,
+     62.50077704390034
+    ],
+    "15": [
+     63.096296169955394,
+     62.2914230841761
+    ]
+   }
+  }
+ },
+ "final_status": {
+  "0": "已知天体（2013 SE106）",
+  "1": "已知天体？（可能对应 (2021 AN28)）",
+  "2": "未确认（DECam 深度不足）",
+  "3": "存疑（合并误报率、本候选假线、B 未通过）",
+  "4": "不在 DECam P5 视场",
+  "5": "不在 DECam P5 视场",
+  "6": "不在 DECam P5 视场",
+  "7": "已知天体（2015 RR277）",
+  "8": "不在 DECam P5 视场",
+  "9": "未确认",
+  "10": "已知天体（2015 RM279）",
+  "11": "未确认",
+  "12": "未确认（DECam 深度不足）",
+  "13": "未确认（DECam 深度不足）",
+  "14": "已知天体（2015 RN280）",
+  "15": "存疑（亮度、合并误报率、本候选假线、B 未通过）",
+  "16": "存疑（亮度、合并误报率、本候选假线、B 未通过）",
+  "17": "未确认（DECam 深度不足）",
+  "18": "未确认（DECam 深度不足）",
+  "19": "存疑（合并误报率、本候选假线、B 未通过）",
+  "20": "已知天体（2003 QT91）",
+  "21": "未确认（DECam 深度不足）",
+  "22": "未确认（DECam 深度不足）"
+ }
+}
