@@ -45,6 +45,14 @@
 | P8 | `22_report.py` | 汇总全部数字并作图 | `data/phase1.json`、`figures/p1_*` |
 | P8 | `23_page1.py` | 网页阶段 1 部分的数据和展示截图（截图只取一次，缓存在 `work/`） | `data/page1.json`、`img/p1/` |
 | D15 | `25_decam_pilot.py predict/ccds/fetch/stack/analyse/plot` | DECam P5 小试验：2 个已知 TNO + 2 条候选的视差线搜索 | `data/decam_pilot.json`、`figures/p1_decam_pilot*.png` |
+
+## 阶段 2（计划见 `PHASE2_PLAN.md`，改动见 `DECISIONS.md` D16–D17，报告 `PHASE2_REPORT.md`）
+
+| 步骤 | 脚本 | 做什么 | 输出 |
+|---|---|---|---|
+| A | `26_decam.py headers/targets/fetch [N1\|N0]/run/summary/twonight/plot` | DECam 全量核对：419 个目标的视差线搜索、200 个空白窗口、方法关卡、两晚核对（`DECAM_RULE=D16` 为事后敏感性分析，不用于结论） | `data/decam_targets.json`、`data/decam_phase2.json`、`figures/p2_decam_*.png` |
+| B | `27_nisp.py blanks/inject/summary/plot` | NISP 重测：对称剔除离群帧、两波段 S/N ≥ 4，1186 条空白、200 条注入、分档纯度 | `data/nisp_phase2.json`、`figures/p2_nisp.png` |
+| C | `28_phase2.py` | 分级 A/B/C | `data/phase2.json` |
 | D14 | `24_nisp_blank_pilot.py`、`24b_nisp_robust.py` | NISP 空白对照试跑（80 条候选 × 2 条平移）；对称剔除离群帧、两波段判据的探索性比较 | `data/nisp_blank_pilot.json` |
 
 **阶段 1 新增的注意事项：**

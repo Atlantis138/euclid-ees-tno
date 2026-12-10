@@ -287,11 +287,19 @@ def cmd_plot():
         ax.spines[sp].set_visible(False)
     ax = axs[1]
     for r, xx in zip(S["bins"], x):
-        if r["purity"] is None:
-            ax.text(xx, 0.05, "no power" if not r["valid"] else "n/a", ha="center", fontsize=8, color="#868e96", rotation=90)
-            continue
-        ax.errorbar(xx, r["purity"], yerr=r["purity_err"], fmt="o", color="#d9480f", ms=7, capsize=3)
-        ax.text(xx + 0.06, r["purity"], f"{r['k_real']}/{r['n_real']}", fontsize=7.5, color="0.35", va="center")
+        po, pb, pr = r["p_obs"], r["p_b"], r["p_r"]
+        if r["purity"] is not None:
+            ax.errorbar(xx, r["purity"], yerr=r["purity_err"], fmt="o", color="#d9480f", ms=7, capsize=3)
+            ax.text(xx + 0.06, r["purity"] + 0.08, f"{r['k_real']}/{r['n_real']}", fontsize=7.5, color="0.35")
+        elif pr is not None and pb is not None and pr - pb > 0.05:
+            pu = (po - pb) / (pr - pb)
+            ax.plot(xx, pu, "o", mfc="white", mec="#868e96", ms=7)
+            ax.text(xx + 0.06, pu + 0.08, f"p_b {pb:.0%}", fontsize=7.5, color="#868e96")
+        else:
+            ax.text(xx, 0.0, "no power", ha="center", fontsize=7.5, color="#868e96")
+    ax.plot([], [], "o", mfc="white", mec="#868e96", label="blank rate ≥ 5%: not counted")
+    ax.plot([], [], "o", color="#d9480f", label="counted (blank rate < 5%)")
+    ax.legend(frameon=False, fontsize=8, loc="lower left")
     ax.axhline(1, color="0.6", lw=0.8)
     ax.set_xticks(x); ax.set_xticklabels(lab, fontsize=8)
     ax.set_ylim(-0.3, 1.5); ax.set_xlabel("Euclid VIS magnitude")

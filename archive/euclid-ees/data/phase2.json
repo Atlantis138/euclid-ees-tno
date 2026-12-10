@@ -1,0 +1,6412 @@
+{
+ "note": "Phase-2 grades (PHASE2_PLAN C). All candidates remain unconfirmed. A needs a passed DECam method gate (it failed, D16), so no candidate is graded A; DECam rediscoveries are listed in the decam column.",
+ "decam_gate": {
+  "n_known_reachable": 6,
+  "n_ok": 2,
+  "frac": 0.333,
+  "passed": false,
+  "detail": [
+   [
+    "P1-058",
+    "2013 RQ156",
+    23.52,
+    23.95,
+    "再发现",
+    44.213,
+    44.390896667399
+   ],
+   [
+    "P1-108",
+    "2013 UL49",
+    23.18,
+    23.72,
+    "应可见但未见",
+    null,
+    44.5238857387288
+   ],
+   [
+    "P1-419",
+    "2013 TX187",
+    23.35,
+    23.81,
+    "应可见但未见",
+    42.334,
+    42.1275011487035
+   ],
+   [
+    "P1-570",
+    "2013 SE106",
+    23.55,
+    24.54,
+    "再发现",
+    42.436,
+    42.5072435058378
+   ],
+   [
+    "P1-616",
+    "2014 QM562",
+    24.14,
+    24.47,
+    "应可见但未见",
+    null,
+    37.4595985575983
+   ],
+   [
+    "P1-620",
+    "2003 QT91",
+    23.4,
+    24.61,
+    "应可见但未见",
+    null,
+    41.8725973450462
+   ]
+  ]
+ },
+ "nisp_bins": [
+  {
+   "bin": [
+    23.0,
+    24.5
+   ],
+   "n_real": 27,
+   "k_real": 27,
+   "p_obs": 1.0,
+   "n_blank": 54,
+   "k_blank": 5,
+   "p_b": 0.09259259259259259,
+   "n_inj": 57,
+   "k_inj": 57,
+   "p_r": 1.0,
+   "valid": false,
+   "purity": null,
+   "purity_err": null
+  },
+  {
+   "bin": [
+    24.5,
+    25.0
+   ],
+   "n_real": 56,
+   "k_real": 55,
+   "p_obs": 0.9821428571428571,
+   "n_blank": 112,
+   "k_blank": 3,
+   "p_b": 0.026785714285714284,
+   "n_inj": 31,
+   "k_inj": 31,
+   "p_r": 1.0,
+   "valid": true,
+   "purity": 0.981651376146789,
+   "purity_err": 0.01910221052850479
+  },
+  {
+   "bin": [
+    25.0,
+    25.5
+   ],
+   "n_real": 95,
+   "k_real": 94,
+   "p_obs": 0.9894736842105263,
+   "n_blank": 190,
+   "k_blank": 18,
+   "p_b": 0.09473684210526316,
+   "n_inj": 20,
+   "k_inj": 20,
+   "p_r": 1.0,
+   "valid": false,
+   "purity": null,
+   "purity_err": null
+  },
+  {
+   "bin": [
+    25.5,
+    26.0
+   ],
+   "n_real": 188,
+   "k_real": 140,
+   "p_obs": 0.7446808510638298,
+   "n_blank": 376,
+   "k_blank": 12,
+   "p_b": 0.031914893617021274,
+   "n_inj": 30,
+   "k_inj": 22,
+   "p_r": 0.7333333333333333,
+   "valid": true,
+   "purity": 1.0161779575328616,
+   "purity_err": 0.12544787150971626
+  },
+  {
+   "bin": [
+    26.0,
+    26.5
+   ],
+   "n_real": 189,
+   "k_real": 45,
+   "p_obs": 0.23809523809523808,
+   "n_blank": 378,
+   "k_blank": 19,
+   "p_b": 0.05026455026455026,
+   "n_inj": 29,
+   "k_inj": 6,
+   "p_r": 0.20689655172413793,
+   "valid": false,
+   "purity": null,
+   "purity_err": null
+  },
+  {
+   "bin": [
+    26.5,
+    27.0
+   ],
+   "n_real": 10,
+   "k_real": 0,
+   "p_obs": 0.0,
+   "n_blank": 20,
+   "k_blank": 2,
+   "p_b": 0.1,
+   "n_inj": 33,
+   "k_inj": 2,
+   "p_r": 0.06060606060606061,
+   "valid": false,
+   "purity": null,
+   "purity_err": null
+  }
+ ],
+ "counts": {
+  "B": 195,
+  "C": 370
+ },
+ "decam_counts": {
+  "太暗": 386,
+  "假象": 1,
+  "无覆盖": 5,
+  "应可见但未见": 7,
+  "再发现": 2,
+  "存疑": 1
+ },
+ "tracks": {
+  "P1-001": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 8.12,
+    "J": 10.04,
+    "H": 6.51
+   }
+  },
+  "P1-002": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": true,
+   "nisp_snr": {}
+  },
+  "P1-003": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 2.51,
+    "J": 2.44,
+    "H": 2.42
+   }
+  },
+  "P1-004": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {}
+  },
+  "P1-006": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 7.35,
+    "J": 6.4,
+    "H": 5.08
+   }
+  },
+  "P1-007": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": true,
+   "nisp_snr": {}
+  },
+  "P1-008": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 10.68,
+    "H": 7.3
+   }
+  },
+  "P1-009": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 3.77,
+    "J": 2.79,
+    "H": 1.91
+   }
+  },
+  "P1-010": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.45,
+    "J": 0.68,
+    "H": 1.6
+   }
+  },
+  "P1-012": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 1.55,
+    "J": 2.33,
+    "H": 2.47
+   }
+  },
+  "P1-013": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 0.99,
+    "J": 3.49,
+    "H": 2.44
+   }
+  },
+  "P1-014": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 11.67,
+    "J": 3.21,
+    "H": 4.29
+   }
+  },
+  "P1-015": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 5.92,
+    "J": 8.22,
+    "H": 6.61
+   }
+  },
+  "P1-016": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 4.78,
+    "J": 3.6,
+    "H": 3.0
+   }
+  },
+  "P1-017": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 4.29,
+    "J": 4.0,
+    "H": 1.56
+   }
+  },
+  "P1-020": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 5.74,
+    "J": 6.36,
+    "H": 4.96
+   }
+  },
+  "P1-021": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 2.74,
+    "J": 7.03,
+    "H": 5.22
+   }
+  },
+  "P1-022": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 2.04,
+    "J": 3.15,
+    "H": 1.01
+   }
+  },
+  "P1-023": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 0.57,
+    "J": 1.03,
+    "H": 2.3
+   }
+  },
+  "P1-024": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 3.67,
+    "J": 1.91,
+    "H": 4.33
+   }
+  },
+  "P1-026": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 10.18,
+    "J": 9.42,
+    "H": 7.89
+   }
+  },
+  "P1-027": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 0.86,
+    "J": 2.06,
+    "H": 2.92
+   }
+  },
+  "P1-028": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 4.01,
+    "J": 5.37,
+    "H": 2.84
+   }
+  },
+  "P1-029": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 3.89,
+    "J": 5.13,
+    "H": 4.12
+   }
+  },
+  "P1-030": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 7.58,
+    "J": 6.94,
+    "H": 5.75
+   }
+  },
+  "P1-031": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.8,
+    "J": 2.71,
+    "H": 2.17
+   }
+  },
+  "P1-032": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 2.56,
+    "J": 2.47,
+    "H": 1.58
+   }
+  },
+  "P1-033": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.14,
+    "J": 3.05,
+    "H": 2.72
+   }
+  },
+  "P1-035": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {}
+  },
+  "P1-036": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.57,
+    "J": 2.5,
+    "H": 2.17
+   }
+  },
+  "P1-037": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 10.29,
+    "J": 8.56,
+    "H": 7.76
+   }
+  },
+  "P1-038": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 1.15,
+    "J": 2.37,
+    "H": 2.63
+   }
+  },
+  "P1-040": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 6.78,
+    "J": 5.22,
+    "H": 6.75
+   }
+  },
+  "P1-041": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 1.79,
+    "J": 3.65,
+    "H": 3.01
+   }
+  },
+  "P1-042": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 8.41,
+    "J": 10.03,
+    "H": 8.19
+   }
+  },
+  "P1-044": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 6.19,
+    "J": 6.73,
+    "H": 4.33
+   }
+  },
+  "P1-045": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 3.07,
+    "J": 4.32,
+    "H": 1.73
+   }
+  },
+  "P1-046": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.61,
+    "J": 2.66,
+    "H": 1.8
+   }
+  },
+  "P1-047": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 3.05,
+    "J": 1.77,
+    "H": 2.28
+   }
+  },
+  "P1-048": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 2.12,
+    "J": 2.74,
+    "H": 2.6
+   }
+  },
+  "P1-050": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 4.32,
+    "J": 5.35,
+    "H": 2.98
+   }
+  },
+  "P1-051": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 16.05,
+    "J": 16.47,
+    "H": 13.61
+   }
+  },
+  "P1-052": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 1.88,
+    "J": 4.96,
+    "H": 2.92
+   }
+  },
+  "P1-053": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 8.05,
+    "J": 9.12,
+    "H": 6.45
+   }
+  },
+  "P1-055": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 6.92,
+    "J": 5.17,
+    "H": 4.43
+   }
+  },
+  "P1-056": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.33,
+    "J": -0.65,
+    "H": 1.78
+   }
+  },
+  "P1-057": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 10.18,
+    "J": 12.69,
+    "H": 9.03
+   }
+  },
+  "P1-059": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 3.23,
+    "J": 2.82,
+    "H": -0.04
+   }
+  },
+  "P1-060": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 4.95,
+    "J": 7.19,
+    "H": 5.47
+   }
+  },
+  "P1-061": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 1.45,
+    "J": 0.9,
+    "H": 1.64
+   }
+  },
+  "P1-062": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 0.74,
+    "J": 1.01,
+    "H": 0.9
+   }
+  },
+  "P1-063": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 4.18,
+    "J": 2.07,
+    "H": 3.12
+   }
+  },
+  "P1-064": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 2.11,
+    "J": 3.02,
+    "H": 3.28
+   }
+  },
+  "P1-065": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 3.5,
+    "J": 6.16,
+    "H": 5.03
+   }
+  },
+  "P1-066": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 5.46,
+    "J": 5.4,
+    "H": 3.75
+   }
+  },
+  "P1-067": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 8.96,
+    "J": 12.64,
+    "H": 9.83
+   }
+  },
+  "P1-068": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 4.74,
+    "J": 2.31,
+    "H": 3.99
+   }
+  },
+  "P1-069": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 3.05,
+    "J": 4.39,
+    "H": 2.97
+   }
+  },
+  "P1-071": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 2.69,
+    "J": 2.55,
+    "H": 2.51
+   }
+  },
+  "P1-072": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 4.12,
+    "J": 4.04,
+    "H": 3.28
+   }
+  },
+  "P1-073": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 11.02,
+    "J": 11.77,
+    "H": 10.12
+   }
+  },
+  "P1-074": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 5.62,
+    "J": 5.59,
+    "H": 3.34
+   }
+  },
+  "P1-075": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 4.03,
+    "J": 7.0,
+    "H": 4.95
+   }
+  },
+  "P1-076": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 3.59,
+    "J": 2.23,
+    "H": 1.58
+   }
+  },
+  "P1-077": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 1.44,
+    "J": 1.77,
+    "H": 1.16
+   }
+  },
+  "P1-078": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.1,
+    "J": 5.17,
+    "H": 0.34
+   }
+  },
+  "P1-080": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 8.89,
+    "J": 9.94,
+    "H": 6.16
+   }
+  },
+  "P1-081": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 5.49,
+    "J": 6.21,
+    "H": 3.33
+   }
+  },
+  "P1-082": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 3.67,
+    "J": 2.86,
+    "H": 3.04
+   }
+  },
+  "P1-083": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 7.71,
+    "J": 14.5,
+    "H": 6.88
+   }
+  },
+  "P1-084": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 5.78,
+    "J": 6.11,
+    "H": 5.66
+   }
+  },
+  "P1-085": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 4.91,
+    "J": 5.73,
+    "H": 2.78
+   }
+  },
+  "P1-086": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 3.83,
+    "J": 4.04,
+    "H": 1.5
+   }
+  },
+  "P1-087": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.5,
+    "J": 2.28,
+    "H": 2.06
+   }
+  },
+  "P1-088": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 8.75,
+    "J": 6.17,
+    "H": 6.79
+   }
+  },
+  "P1-089": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 1.61,
+    "J": 2.5,
+    "H": 2.09
+   }
+  },
+  "P1-091": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 4.69,
+    "J": 6.93,
+    "H": 4.09
+   }
+  },
+  "P1-092": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 16.96,
+    "J": 18.64,
+    "H": 14.07
+   }
+  },
+  "P1-093": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 7.4,
+    "J": 8.37,
+    "H": 3.99
+   }
+  },
+  "P1-094": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 11.47,
+    "J": 11.97,
+    "H": 9.74
+   }
+  },
+  "P1-095": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 18.54,
+    "J": 18.76,
+    "H": 14.38
+   }
+  },
+  "P1-096": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 3.93,
+    "J": 4.44,
+    "H": 4.28
+   }
+  },
+  "P1-097": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 4.79,
+    "J": 4.58,
+    "H": 3.26
+   }
+  },
+  "P1-098": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 5.01,
+    "J": 5.36,
+    "H": 4.13
+   }
+  },
+  "P1-099": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 7.69,
+    "J": 10.36,
+    "H": 8.4
+   }
+  },
+  "P1-100": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 2.93,
+    "J": 4.31,
+    "H": 3.67
+   }
+  },
+  "P1-102": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 6.16,
+    "J": 5.96,
+    "H": 3.22
+   }
+  },
+  "P1-103": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 5.93,
+    "J": 8.15,
+    "H": 6.51
+   }
+  },
+  "P1-104": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 6.27,
+    "J": 10.21,
+    "H": 5.74
+   }
+  },
+  "P1-105": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.71,
+    "J": 2.43,
+    "H": 1.68
+   }
+  },
+  "P1-106": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 7.59,
+    "J": 8.57,
+    "H": 6.24
+   }
+  },
+  "P1-107": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 0.18,
+    "J": 1.47,
+    "H": 10.75
+   }
+  },
+  "P1-109": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.58,
+    "J": 2.02,
+    "H": 2.45
+   }
+  },
+  "P1-111": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 20.88,
+    "J": 21.41,
+    "H": 16.65
+   }
+  },
+  "P1-112": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 3.84,
+    "J": 3.85,
+    "H": 3.75
+   }
+  },
+  "P1-113": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 5.61,
+    "J": 4.48,
+    "H": 3.42
+   }
+  },
+  "P1-115": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 15.96,
+    "J": 16.9,
+    "H": 10.17
+   }
+  },
+  "P1-116": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 4.95,
+    "J": 2.0,
+    "H": 2.25
+   }
+  },
+  "P1-117": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 4.01,
+    "J": 4.25,
+    "H": 4.23
+   }
+  },
+  "P1-118": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 1.08,
+    "J": 2.77,
+    "H": 3.48
+   }
+  },
+  "P1-119": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 23.73,
+    "J": 24.5,
+    "H": 28.83
+   }
+  },
+  "P1-120": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 6.18,
+    "J": 8.01,
+    "H": 6.59
+   }
+  },
+  "P1-121": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 7.96,
+    "J": 7.49,
+    "H": 6.44
+   }
+  },
+  "P1-122": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 5.14,
+    "J": 2.74,
+    "H": 1.37
+   }
+  },
+  "P1-123": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 6.75,
+    "J": 7.74,
+    "H": 2.84
+   }
+  },
+  "P1-124": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 7.6,
+    "J": 9.43,
+    "H": 7.5
+   }
+  },
+  "P1-125": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 3.08,
+    "J": 3.24,
+    "H": 3.0
+   }
+  },
+  "P1-126": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 6.49,
+    "J": 8.85,
+    "H": 7.86
+   }
+  },
+  "P1-127": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 5.38,
+    "J": 6.09,
+    "H": 4.48
+   }
+  },
+  "P1-128": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 7.47,
+    "J": 7.64,
+    "H": 4.44
+   }
+  },
+  "P1-129": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 4.24,
+    "J": 2.43,
+    "H": 0.52
+   }
+  },
+  "P1-130": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 6.0,
+    "J": 5.66,
+    "H": 3.32
+   }
+  },
+  "P1-131": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 5.25,
+    "J": 6.16,
+    "H": 5.29
+   }
+  },
+  "P1-132": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 15.49,
+    "J": 18.57,
+    "H": 13.7
+   }
+  },
+  "P1-134": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 1.56,
+    "J": 2.1,
+    "H": 1.86
+   }
+  },
+  "P1-135": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 1.4,
+    "J": 1.37,
+    "H": 2.39
+   }
+  },
+  "P1-136": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 3.2,
+    "J": 3.5,
+    "H": 0.38
+   }
+  },
+  "P1-137": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 6.34,
+    "J": 4.11,
+    "H": 3.18
+   }
+  },
+  "P1-138": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 7.12,
+    "J": 6.58,
+    "H": 6.4
+   }
+  },
+  "P1-139": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 0.98,
+    "J": 2.93,
+    "H": 0.64
+   }
+  },
+  "P1-141": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 7.01,
+    "J": 9.36,
+    "H": 5.98
+   }
+  },
+  "P1-142": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 6.45,
+    "J": 7.45,
+    "H": 7.26
+   }
+  },
+  "P1-143": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "J": 2.86,
+    "H": 0.26,
+    "Y": 1.82
+   }
+  },
+  "P1-144": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 5.38,
+    "J": 4.34,
+    "H": 4.73
+   }
+  },
+  "P1-146": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 0.43,
+    "J": 2.59,
+    "H": 1.17
+   }
+  },
+  "P1-147": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 3.72,
+    "J": 6.94,
+    "H": 3.31
+   }
+  },
+  "P1-148": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 6.31,
+    "J": 6.95,
+    "H": 4.31
+   }
+  },
+  "P1-149": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 4.04,
+    "J": 4.89,
+    "H": 3.4
+   }
+  },
+  "P1-150": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 6.04,
+    "J": 6.3,
+    "H": 2.04
+   }
+  },
+  "P1-151": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 1.39,
+    "J": 2.03,
+    "H": 2.35
+   }
+  },
+  "P1-152": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 12.58,
+    "H": 9.97,
+    "J": 12.07
+   }
+  },
+  "P1-153": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 3.98,
+    "J": 1.72,
+    "H": 1.09
+   }
+  },
+  "P1-154": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 9.43,
+    "J": 8.21,
+    "H": 5.83
+   }
+  },
+  "P1-155": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 10.95,
+    "J": 10.24,
+    "H": 8.17
+   }
+  },
+  "P1-156": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 0.46,
+    "J": 0.68,
+    "H": 2.4
+   }
+  },
+  "P1-157": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.2,
+    "J": 5.05,
+    "H": 3.4
+   }
+  },
+  "P1-158": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.61,
+    "J": 1.44,
+    "H": 1.07
+   }
+  },
+  "P1-159": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 2.71,
+    "J": 2.98,
+    "H": 2.9
+   }
+  },
+  "P1-160": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 5.56,
+    "J": 5.7,
+    "H": 3.99
+   }
+  },
+  "P1-161": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 7.27,
+    "J": 8.81,
+    "H": 6.16
+   }
+  },
+  "P1-162": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 3.75,
+    "J": 4.77,
+    "H": 3.3
+   }
+  },
+  "P1-163": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 3.42,
+    "J": 3.66,
+    "H": 1.57
+   }
+  },
+  "P1-164": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 17.54,
+    "J": 17.68,
+    "H": 17.18
+   }
+  },
+  "P1-165": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 8.04,
+    "J": 7.46,
+    "H": 6.47
+   }
+  },
+  "P1-166": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 6.8,
+    "J": 4.65,
+    "H": 3.55
+   }
+  },
+  "P1-167": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 1.44,
+    "J": 4.45,
+    "H": 2.22
+   }
+  },
+  "P1-168": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 10.04,
+    "J": 9.73,
+    "H": 6.29
+   }
+  },
+  "P1-169": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 5.89,
+    "J": 5.44,
+    "H": 4.03
+   }
+  },
+  "P1-170": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 5.59,
+    "J": 5.1,
+    "H": 4.19
+   }
+  },
+  "P1-171": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 11.86,
+    "J": 2.94,
+    "H": 2.97
+   }
+  },
+  "P1-172": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 8.31,
+    "J": 10.99,
+    "H": 9.11
+   }
+  },
+  "P1-173": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 4.88,
+    "J": 6.41,
+    "H": 3.7
+   }
+  },
+  "P1-174": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 15.13,
+    "J": 17.85,
+    "H": 11.33
+   }
+  },
+  "P1-175": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 7.27,
+    "J": 5.47,
+    "H": 6.31
+   }
+  },
+  "P1-176": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 15.95,
+    "J": 16.99,
+    "H": 13.14
+   }
+  },
+  "P1-177": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 4.42,
+    "J": 5.47,
+    "H": 3.21
+   }
+  },
+  "P1-179": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 5.16,
+    "J": 6.22,
+    "H": 4.75
+   }
+  },
+  "P1-180": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.18,
+    "J": 3.24,
+    "H": 1.54
+   }
+  },
+  "P1-181": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 6.57,
+    "J": 9.44,
+    "H": 6.61
+   }
+  },
+  "P1-182": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 5.97,
+    "J": 3.99,
+    "H": 1.58
+   }
+  },
+  "P1-183": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.26,
+    "J": 2.18,
+    "H": 1.92
+   }
+  },
+  "P1-184": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 3.8,
+    "J": 6.67,
+    "H": 4.21
+   }
+  },
+  "P1-185": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.18,
+    "J": 2.03,
+    "H": 0.5
+   }
+  },
+  "P1-187": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 13.74,
+    "J": 15.0,
+    "H": 11.71
+   }
+  },
+  "P1-188": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 4.83,
+    "J": 4.84,
+    "H": 1.13
+   }
+  },
+  "P1-189": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 7.79,
+    "J": 9.64,
+    "H": 9.32
+   }
+  },
+  "P1-190": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 16.84,
+    "J": 22.09,
+    "H": 16.96
+   }
+  },
+  "P1-192": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 5.61,
+    "J": 4.43,
+    "H": 3.44
+   }
+  },
+  "P1-193": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 5.47,
+    "J": 3.56,
+    "H": 4.04
+   }
+  },
+  "P1-194": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 23.47,
+    "J": 25.81,
+    "H": 20.48
+   }
+  },
+  "P1-195": {
+   "grade": "C",
+   "decam": "假象",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 15.39,
+    "J": 14.97,
+    "H": 15.48
+   },
+   "decam_note": "CCD 边缘坏列（D16）"
+  },
+  "P1-196": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 7.41,
+    "J": 9.95,
+    "H": 8.19
+   }
+  },
+  "P1-197": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 5.92,
+    "J": 6.24,
+    "H": 3.85
+   }
+  },
+  "P1-199": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 1.85,
+    "J": 3.73,
+    "H": 3.74
+   }
+  },
+  "P1-200": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 3.7,
+    "J": 1.95,
+    "H": 0.47
+   }
+  },
+  "P1-201": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 6.68,
+    "J": 6.05,
+    "H": 3.92
+   }
+  },
+  "P1-202": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 8.04,
+    "J": 4.34,
+    "H": 7.16
+   }
+  },
+  "P1-203": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 3.51,
+    "J": 6.47,
+    "H": 1.6
+   }
+  },
+  "P1-204": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 11.81,
+    "J": 15.11,
+    "H": 19.12
+   }
+  },
+  "P1-205": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 14.42,
+    "J": 16.2,
+    "H": 11.5
+   }
+  },
+  "P1-206": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 1.44,
+    "J": 4.37,
+    "H": 2.6
+   }
+  },
+  "P1-207": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 7.65,
+    "J": 2.94,
+    "H": 2.78
+   }
+  },
+  "P1-208": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 6.37,
+    "J": 4.13,
+    "H": 4.22
+   }
+  },
+  "P1-209": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 6.47,
+    "J": 7.07,
+    "H": 5.5
+   }
+  },
+  "P1-210": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 7.59,
+    "J": 5.39,
+    "H": 4.38
+   }
+  },
+  "P1-211": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 4.28,
+    "J": 5.25,
+    "H": 3.02
+   }
+  },
+  "P1-212": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 4.62,
+    "J": 2.19,
+    "H": 2.23
+   }
+  },
+  "P1-213": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 6.54,
+    "J": 7.85,
+    "H": 8.14
+   }
+  },
+  "P1-214": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.18,
+    "J": 4.12,
+    "H": 2.76
+   }
+  },
+  "P1-215": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 4.18,
+    "J": 5.69,
+    "H": 3.69
+   }
+  },
+  "P1-218": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.37,
+    "J": 6.58,
+    "H": 2.85
+   }
+  },
+  "P1-219": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 5.79,
+    "J": 6.01,
+    "H": 5.34
+   }
+  },
+  "P1-220": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 5.33,
+    "J": 7.98,
+    "H": 3.16
+   }
+  },
+  "P1-221": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 5.15,
+    "J": 5.57,
+    "H": 5.1
+   }
+  },
+  "P1-223": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 11.32,
+    "J": 11.76,
+    "H": 7.73
+   }
+  },
+  "P1-224": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 5.65,
+    "J": 6.22,
+    "H": 4.86
+   }
+  },
+  "P1-225": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 3.73,
+    "J": 4.79,
+    "H": 2.89
+   }
+  },
+  "P1-226": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 4.45,
+    "J": 4.94,
+    "H": 1.79
+   }
+  },
+  "P1-227": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 17.37,
+    "J": 16.5,
+    "H": 13.14
+   }
+  },
+  "P1-228": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 5.65,
+    "J": 6.29,
+    "H": 7.7
+   }
+  },
+  "P1-229": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 12.19,
+    "J": 16.87,
+    "H": 19.49
+   }
+  },
+  "P1-230": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 4.01,
+    "J": 5.78,
+    "H": 4.04
+   }
+  },
+  "P1-232": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 16.68,
+    "J": 19.51,
+    "H": 16.81
+   }
+  },
+  "P1-233": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 60.64,
+    "J": 4.05,
+    "H": 6.55
+   }
+  },
+  "P1-234": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 4.19,
+    "J": 5.07,
+    "H": 2.42
+   }
+  },
+  "P1-235": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 12.07,
+    "H": 10.97,
+    "J": 13.21
+   }
+  },
+  "P1-236": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 2.73,
+    "J": 4.09,
+    "H": 4.26
+   }
+  },
+  "P1-237": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 6.59,
+    "H": 9.23,
+    "J": 7.25
+   }
+  },
+  "P1-238": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 9.61,
+    "J": 10.14,
+    "H": 5.94
+   }
+  },
+  "P1-239": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 13.83,
+    "J": 13.87,
+    "H": 11.84
+   }
+  },
+  "P1-240": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 3.38,
+    "J": 3.57,
+    "H": 3.96
+   }
+  },
+  "P1-241": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 3.14,
+    "H": 1.16,
+    "J": 0.95
+   }
+  },
+  "P1-242": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 6.52,
+    "J": 5.22,
+    "H": 4.47
+   }
+  },
+  "P1-243": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 4.73,
+    "J": 6.56,
+    "H": 3.36
+   }
+  },
+  "P1-244": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 4.75,
+    "J": 4.34,
+    "H": 5.86
+   }
+  },
+  "P1-245": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 5.33,
+    "J": 4.55,
+    "H": 2.79
+   }
+  },
+  "P1-246": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 5.76,
+    "J": 2.36,
+    "H": 3.51
+   }
+  },
+  "P1-247": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 1.43,
+    "J": 3.91,
+    "H": 1.78
+   }
+  },
+  "P1-248": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 10.26,
+    "J": 11.21,
+    "H": 8.97
+   }
+  },
+  "P1-249": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 4.19,
+    "J": 2.21,
+    "H": 3.26
+   }
+  },
+  "P1-250": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 7.14,
+    "J": 8.13,
+    "H": 6.75
+   }
+  },
+  "P1-251": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 4.97,
+    "J": 3.93,
+    "H": 3.32
+   }
+  },
+  "P1-252": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.46,
+    "J": 2.96,
+    "H": 1.65
+   }
+  },
+  "P1-253": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 5.6,
+    "J": 7.13,
+    "H": 4.84
+   }
+  },
+  "P1-254": {
+   "grade": "C",
+   "decam": "无覆盖",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.09,
+    "J": 4.99,
+    "H": 4.88
+   }
+  },
+  "P1-255": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 4.55,
+    "J": 5.15,
+    "H": 3.95
+   }
+  },
+  "P1-256": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 7.33,
+    "J": 7.78,
+    "H": 6.55
+   }
+  },
+  "P1-257": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 7.44,
+    "J": 5.78,
+    "H": 3.59
+   }
+  },
+  "P1-258": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 8.8,
+    "J": 7.65,
+    "H": 7.57
+   }
+  },
+  "P1-259": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 6.17,
+    "J": 5.36,
+    "H": 4.59
+   }
+  },
+  "P1-261": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 1.8,
+    "J": 2.89,
+    "H": 4.12
+   }
+  },
+  "P1-262": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 0.84,
+    "J": 2.33,
+    "H": 0.32
+   }
+  },
+  "P1-263": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 5.15,
+    "J": 4.75,
+    "H": 6.71
+   }
+  },
+  "P1-264": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 9.16,
+    "J": 8.97,
+    "H": 8.42
+   }
+  },
+  "P1-265": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 5.51,
+    "J": 8.09,
+    "H": 6.02
+   }
+  },
+  "P1-266": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 7.64,
+    "J": 7.46,
+    "H": 6.17
+   }
+  },
+  "P1-267": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 16.11,
+    "J": 15.3,
+    "H": 12.15
+   }
+  },
+  "P1-268": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 4.87,
+    "J": 5.7,
+    "H": 4.5
+   }
+  },
+  "P1-269": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": -0.07,
+    "J": 2.69,
+    "H": 1.15
+   }
+  },
+  "P1-270": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 17.55,
+    "J": 24.25,
+    "H": 13.45
+   }
+  },
+  "P1-272": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 1.31,
+    "J": 0.83,
+    "H": 1.82
+   }
+  },
+  "P1-273": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 1.41,
+    "J": 0.55,
+    "H": 1.74
+   }
+  },
+  "P1-275": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 6.37,
+    "J": 7.01,
+    "H": 4.95
+   }
+  },
+  "P1-276": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "J": 2.39,
+    "H": 2.48,
+    "Y": 0.72
+   }
+  },
+  "P1-277": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 6.11,
+    "J": 8.66,
+    "H": 6.77
+   }
+  },
+  "P1-279": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.91,
+    "J": 4.59,
+    "H": 4.42
+   }
+  },
+  "P1-280": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 7.63,
+    "J": 6.59,
+    "H": 6.6
+   }
+  },
+  "P1-281": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 8.67,
+    "J": 7.55,
+    "H": 6.26
+   }
+  },
+  "P1-282": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 19.03,
+    "J": 17.45,
+    "H": 15.36
+   }
+  },
+  "P1-283": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 5.0,
+    "J": 6.77,
+    "H": 6.95
+   }
+  },
+  "P1-284": {
+   "grade": "C",
+   "decam": "应可见但未见",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 23.65,
+    "J": 29.69,
+    "H": 23.09
+   }
+  },
+  "P1-285": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.34,
+    "J": 2.31,
+    "H": 0.63
+   }
+  },
+  "P1-286": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 12.96,
+    "J": 16.56,
+    "H": 11.11
+   }
+  },
+  "P1-287": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 5.07,
+    "J": 4.47,
+    "H": 2.72
+   }
+  },
+  "P1-288": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 24.28,
+    "J": 24.42,
+    "H": 21.51
+   }
+  },
+  "P1-289": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 1.89,
+    "J": 5.28,
+    "H": 4.47
+   }
+  },
+  "P1-290": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 3.49,
+    "J": 0.96,
+    "H": 1.31
+   }
+  },
+  "P1-291": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 17.05,
+    "J": 18.32,
+    "H": 12.37
+   }
+  },
+  "P1-292": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 6.7,
+    "J": 6.98,
+    "H": 3.92
+   }
+  },
+  "P1-293": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 5.47,
+    "J": 5.55,
+    "H": 3.97
+   }
+  },
+  "P1-294": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 14.84,
+    "J": 21.51,
+    "H": 15.99
+   }
+  },
+  "P1-295": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 4.37,
+    "J": 4.9,
+    "H": 2.33
+   }
+  },
+  "P1-296": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 20.07,
+    "J": 22.96,
+    "H": 19.52
+   }
+  },
+  "P1-297": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 4.71,
+    "J": 4.13,
+    "H": 3.12
+   }
+  },
+  "P1-298": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 10.91,
+    "J": 12.76,
+    "H": 8.6
+   }
+  },
+  "P1-299": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 7.01,
+    "J": 6.78,
+    "H": 5.22
+   }
+  },
+  "P1-300": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "H": 3.8,
+    "Y": 4.37,
+    "J": 5.54
+   }
+  },
+  "P1-301": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 3.36,
+    "J": 3.33,
+    "H": 5.29
+   }
+  },
+  "P1-302": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.77,
+    "J": 4.75,
+    "H": 1.03
+   }
+  },
+  "P1-303": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 3.57,
+    "J": 3.93,
+    "H": 3.44
+   }
+  },
+  "P1-304": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 3.75,
+    "J": 5.02,
+    "H": 3.66
+   }
+  },
+  "P1-305": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 7.05,
+    "J": 5.6,
+    "H": 4.97
+   }
+  },
+  "P1-306": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "J": 13.03,
+    "H": 8.6,
+    "Y": 6.03
+   }
+  },
+  "P1-307": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.99,
+    "J": 2.07,
+    "H": 2.57
+   }
+  },
+  "P1-308": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 5.89,
+    "J": 5.17,
+    "H": 4.07
+   }
+  },
+  "P1-310": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 9.01,
+    "J": 10.2,
+    "H": 6.54
+   }
+  },
+  "P1-311": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 22.48,
+    "J": 23.75,
+    "H": 16.7
+   }
+  },
+  "P1-312": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.44,
+    "J": 3.33,
+    "H": 2.15
+   }
+  },
+  "P1-313": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 9.99,
+    "J": 12.94,
+    "H": 8.21
+   }
+  },
+  "P1-314": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 1.87,
+    "J": 3.88,
+    "H": 3.58
+   }
+  },
+  "P1-315": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 3.48,
+    "J": 3.97,
+    "H": 4.06
+   }
+  },
+  "P1-316": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 6.41,
+    "J": 6.86,
+    "H": 6.33
+   }
+  },
+  "P1-317": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 5.13,
+    "J": 5.12,
+    "H": 2.57
+   }
+  },
+  "P1-318": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 3.92,
+    "J": 3.49,
+    "H": 1.09
+   }
+  },
+  "P1-319": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 14.68,
+    "J": 17.56,
+    "H": 9.62
+   }
+  },
+  "P1-320": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 13.94,
+    "J": 13.66,
+    "H": 11.89
+   }
+  },
+  "P1-321": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 8.94,
+    "J": 8.55,
+    "H": 6.22
+   }
+  },
+  "P1-322": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "J": 12.19,
+    "H": 8.94,
+    "Y": 10.92
+   }
+  },
+  "P1-323": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 3.3,
+    "J": 2.44,
+    "H": 1.51
+   }
+  },
+  "P1-324": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 11.25,
+    "J": 12.63,
+    "H": 9.43
+   }
+  },
+  "P1-326": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 3.04,
+    "J": 2.24,
+    "H": 2.0
+   }
+  },
+  "P1-327": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 6.06,
+    "J": 4.63,
+    "H": 4.24
+   }
+  },
+  "P1-328": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 4.64,
+    "J": 5.37,
+    "H": 4.52
+   }
+  },
+  "P1-329": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 7.81,
+    "J": 9.29,
+    "H": 4.96
+   }
+  },
+  "P1-330": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 13.91,
+    "J": 14.73,
+    "H": 10.58
+   }
+  },
+  "P1-331": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 3.54,
+    "J": 5.17,
+    "H": 2.94
+   }
+  },
+  "P1-332": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 14.62,
+    "J": 7.93,
+    "H": 6.58
+   }
+  },
+  "P1-333": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 4.4,
+    "J": 5.17,
+    "H": 3.09
+   }
+  },
+  "P1-334": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 5.03,
+    "J": 5.12,
+    "H": 12.97
+   }
+  },
+  "P1-335": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 5.14,
+    "J": 3.73,
+    "H": 3.84
+   }
+  },
+  "P1-336": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 3.9,
+    "J": 2.84,
+    "H": 2.55
+   }
+  },
+  "P1-337": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 14.62,
+    "J": 3.44,
+    "H": 2.41
+   }
+  },
+  "P1-339": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 9.8,
+    "J": 10.13,
+    "H": 7.25
+   }
+  },
+  "P1-340": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 5.25,
+    "J": 6.74,
+    "H": 8.1
+   }
+  },
+  "P1-341": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 3.86,
+    "J": 2.66,
+    "H": 2.2
+   }
+  },
+  "P1-342": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 4.47,
+    "J": 4.7,
+    "H": 3.58
+   }
+  },
+  "P1-343": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 8.26,
+    "J": 7.78,
+    "H": 4.98
+   }
+  },
+  "P1-344": {
+   "grade": "B",
+   "decam": "无覆盖",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 7.94,
+    "J": 7.86,
+    "H": 5.33
+   }
+  },
+  "P1-345": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 7.36,
+    "J": 7.72,
+    "H": 3.91
+   }
+  },
+  "P1-346": {
+   "grade": "C",
+   "decam": "应可见但未见",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 27.76,
+    "J": 30.31,
+    "H": 22.93
+   }
+  },
+  "P1-348": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 8.79,
+    "J": 9.02,
+    "H": 6.28
+   }
+  },
+  "P1-349": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 4.43,
+    "J": 3.71,
+    "H": 2.75
+   }
+  },
+  "P1-350": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 3.2,
+    "J": 2.4,
+    "H": 2.2
+   }
+  },
+  "P1-351": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.13,
+    "J": 1.16,
+    "H": 2.87
+   }
+  },
+  "P1-352": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "J": 19.04,
+    "H": 16.3,
+    "Y": 14.49
+   }
+  },
+  "P1-353": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 4.37,
+    "J": 7.4,
+    "H": 2.76
+   }
+  },
+  "P1-354": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.59,
+    "J": 5.11,
+    "H": 1.81
+   }
+  },
+  "P1-355": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 13.01,
+    "J": 12.77,
+    "H": 10.59
+   }
+  },
+  "P1-357": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 5.82,
+    "J": 4.47,
+    "H": 5.03
+   }
+  },
+  "P1-358": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 3.4,
+    "J": 2.02,
+    "H": 7.36
+   }
+  },
+  "P1-359": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 7.13,
+    "J": 10.09,
+    "H": 8.57
+   }
+  },
+  "P1-360": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 4.91,
+    "J": 5.61,
+    "H": 4.52
+   }
+  },
+  "P1-361": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 4.86,
+    "J": 5.7,
+    "H": 3.38
+   }
+  },
+  "P1-362": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 9.44,
+    "J": 12.41,
+    "H": 11.6
+   }
+  },
+  "P1-363": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 5.52,
+    "J": 7.2,
+    "H": 4.48
+   }
+  },
+  "P1-364": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 10.22,
+    "J": 12.77,
+    "H": 13.09
+   }
+  },
+  "P1-366": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 9.17,
+    "J": 9.75,
+    "H": 6.17
+   }
+  },
+  "P1-367": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 3.85,
+    "J": 4.53,
+    "H": 1.99
+   }
+  },
+  "P1-368": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 5.07,
+    "J": 4.51,
+    "H": 4.1
+   }
+  },
+  "P1-369": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 9.73,
+    "J": 13.63,
+    "H": 9.16
+   }
+  },
+  "P1-370": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 4.9,
+    "J": 6.89,
+    "H": 2.85
+   }
+  },
+  "P1-371": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 6.47,
+    "J": 4.84,
+    "H": 5.54
+   }
+  },
+  "P1-372": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 5.97,
+    "J": 5.08,
+    "H": 5.22
+   }
+  },
+  "P1-373": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 7.95,
+    "J": 8.53,
+    "H": 5.86
+   }
+  },
+  "P1-374": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 4.01,
+    "J": 4.11,
+    "H": 5.0
+   }
+  },
+  "P1-375": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 4.43,
+    "J": 5.37,
+    "H": 5.47
+   }
+  },
+  "P1-376": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 3.91,
+    "J": 6.12,
+    "H": 2.48
+   }
+  },
+  "P1-377": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 8.19,
+    "J": 8.36,
+    "H": 5.29
+   }
+  },
+  "P1-378": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 4.91,
+    "J": 5.77,
+    "H": 5.12
+   }
+  },
+  "P1-379": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 2.28,
+    "J": 3.4,
+    "H": 5.16
+   }
+  },
+  "P1-381": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 2.54,
+    "J": 4.03,
+    "H": 1.86
+   }
+  },
+  "P1-382": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.87,
+    "J": 2.03,
+    "H": 3.18
+   }
+  },
+  "P1-383": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 6.21,
+    "J": 5.94,
+    "H": 4.26
+   }
+  },
+  "P1-385": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 8.15,
+    "J": 9.66,
+    "H": 7.83
+   }
+  },
+  "P1-386": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 6.84,
+    "J": 9.67,
+    "H": 6.29
+   }
+  },
+  "P1-387": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 3.92,
+    "J": 7.29,
+    "H": 4.15
+   }
+  },
+  "P1-388": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 0.28,
+    "J": 2.56,
+    "H": 1.06
+   }
+  },
+  "P1-389": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 3.74,
+    "J": 4.88,
+    "H": 2.48
+   }
+  },
+  "P1-390": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 5.53,
+    "J": 3.99,
+    "H": 6.3
+   }
+  },
+  "P1-391": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 4.02,
+    "J": 4.97,
+    "H": 4.43
+   }
+  },
+  "P1-392": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.02,
+    "J": 3.37,
+    "H": 0.99
+   }
+  },
+  "P1-393": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 22.98,
+    "J": 21.49,
+    "H": 18.17
+   }
+  },
+  "P1-394": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 12.54,
+    "J": 11.89,
+    "H": 9.77
+   }
+  },
+  "P1-395": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 5.66,
+    "J": 5.18,
+    "H": 4.17
+   }
+  },
+  "P1-397": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 3.36,
+    "J": 3.85,
+    "H": 3.1
+   }
+  },
+  "P1-398": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.85,
+    "J": 11.52,
+    "H": 3.77
+   }
+  },
+  "P1-399": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 4.27,
+    "J": 2.43,
+    "H": 0.15
+   }
+  },
+  "P1-400": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 3.54,
+    "J": 3.69,
+    "H": 3.34
+   }
+  },
+  "P1-401": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 3.72,
+    "J": 1.0,
+    "H": 0.78
+   }
+  },
+  "P1-402": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 7.46,
+    "J": 7.79,
+    "H": 4.85
+   }
+  },
+  "P1-403": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 4.43,
+    "J": 5.0,
+    "H": 3.94
+   }
+  },
+  "P1-404": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 40.49,
+    "J": 41.19,
+    "H": 31.11
+   }
+  },
+  "P1-405": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 5.26,
+    "J": 5.49,
+    "H": 6.15
+   }
+  },
+  "P1-406": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 3.03,
+    "J": 4.4,
+    "H": 2.22
+   }
+  },
+  "P1-407": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 6.27,
+    "J": 7.78,
+    "H": 5.89
+   }
+  },
+  "P1-410": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.26,
+    "J": 2.95,
+    "H": 2.71
+   }
+  },
+  "P1-411": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 4.33,
+    "J": 4.48,
+    "H": 3.95
+   }
+  },
+  "P1-412": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 7.3,
+    "J": 6.58,
+    "H": 7.53
+   }
+  },
+  "P1-413": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.55,
+    "J": 1.35,
+    "H": 3.58
+   }
+  },
+  "P1-414": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 9.53,
+    "J": 10.98,
+    "H": 9.69
+   }
+  },
+  "P1-415": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 11.57,
+    "H": 10.21,
+    "J": 15.37
+   }
+  },
+  "P1-416": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 8.9,
+    "J": 10.82,
+    "H": 9.84
+   }
+  },
+  "P1-417": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.19,
+    "J": 2.3,
+    "H": 1.44
+   }
+  },
+  "P1-418": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 4.38,
+    "J": 5.0,
+    "H": 6.28
+   }
+  },
+  "P1-420": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.95,
+    "J": 2.45,
+    "H": 4.53
+   }
+  },
+  "P1-421": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 7.48,
+    "J": 9.37,
+    "H": 4.68
+   }
+  },
+  "P1-422": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 4.17,
+    "J": 4.13,
+    "H": 2.48
+   }
+  },
+  "P1-423": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "J": 4.25,
+    "H": 1.58,
+    "Y": 3.17
+   }
+  },
+  "P1-424": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 3.82,
+    "J": 5.17,
+    "H": 3.3
+   }
+  },
+  "P1-425": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 3.7,
+    "J": 3.54,
+    "H": 3.52
+   }
+  },
+  "P1-426": {
+   "grade": "C",
+   "decam": "应可见但未见",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 29.84,
+    "J": 32.48,
+    "H": 22.85
+   }
+  },
+  "P1-427": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 7.56,
+    "J": 8.09,
+    "H": 6.2
+   }
+  },
+  "P1-429": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 9.84,
+    "J": 10.74,
+    "H": 8.58
+   }
+  },
+  "P1-430": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 7.77,
+    "J": 6.85,
+    "H": 5.07
+   }
+  },
+  "P1-431": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "J": 4.87,
+    "H": 2.27,
+    "Y": 3.11
+   }
+  },
+  "P1-432": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 10.29,
+    "J": 9.82,
+    "H": 7.94
+   }
+  },
+  "P1-434": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 5.02,
+    "J": 4.65,
+    "H": 3.34
+   }
+  },
+  "P1-435": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "J": 3.32,
+    "H": 2.76,
+    "Y": 2.52
+   }
+  },
+  "P1-436": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 4.05,
+    "J": 3.59,
+    "H": 2.3
+   }
+  },
+  "P1-437": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 9.75,
+    "J": 9.88,
+    "H": 8.09
+   }
+  },
+  "P1-438": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 7.06,
+    "J": 8.44,
+    "H": 6.65
+   }
+  },
+  "P1-439": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 6.01,
+    "J": 6.66,
+    "H": 4.45
+   }
+  },
+  "P1-440": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 7.51,
+    "J": 8.02,
+    "H": 5.02
+   }
+  },
+  "P1-441": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 6.47,
+    "J": 6.83,
+    "H": 4.42
+   }
+  },
+  "P1-442": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 5.99,
+    "J": 3.82,
+    "H": 2.58
+   }
+  },
+  "P1-443": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 1.64,
+    "J": 0.96,
+    "H": 2.3
+   }
+  },
+  "P1-444": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "J": 4.48,
+    "H": 4.07,
+    "Y": 7.15
+   }
+  },
+  "P1-445": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 6.12,
+    "J": 3.51,
+    "H": 4.08
+   }
+  },
+  "P1-446": {
+   "grade": "B",
+   "decam": "无覆盖",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 7.39,
+    "J": 6.32,
+    "H": 4.36
+   }
+  },
+  "P1-447": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 2.54,
+    "J": 4.44,
+    "H": 4.3
+   }
+  },
+  "P1-448": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 4.45,
+    "J": 2.93,
+    "H": 3.15
+   }
+  },
+  "P1-449": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 3.39,
+    "J": 4.63,
+    "H": 4.14
+   }
+  },
+  "P1-451": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.74,
+    "J": 4.11,
+    "H": 2.65
+   }
+  },
+  "P1-452": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 4.69,
+    "J": 2.04,
+    "H": 4.13
+   }
+  },
+  "P1-453": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 8.78,
+    "J": 7.93,
+    "H": 6.54
+   }
+  },
+  "P1-454": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 9.68,
+    "J": 11.68,
+    "H": 8.28
+   }
+  },
+  "P1-455": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.89,
+    "J": 2.35,
+    "H": 2.19
+   }
+  },
+  "P1-456": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 3.49,
+    "J": 1.52,
+    "H": 4.36
+   }
+  },
+  "P1-458": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 7.44,
+    "J": 5.41,
+    "H": 5.83
+   }
+  },
+  "P1-459": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 5.38,
+    "J": 4.17,
+    "H": 8.52
+   }
+  },
+  "P1-460": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 6.32,
+    "J": 6.13,
+    "H": 6.43
+   }
+  },
+  "P1-461": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 21.28,
+    "J": 20.76,
+    "H": 16.01
+   }
+  },
+  "P1-462": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 5.96,
+    "J": 17.51,
+    "H": 3.42
+   }
+  },
+  "P1-463": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.63,
+    "J": 2.02,
+    "H": 4.15
+   }
+  },
+  "P1-464": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 14.51,
+    "J": 11.18,
+    "H": 8.02
+   }
+  },
+  "P1-465": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 3.38,
+    "J": 5.12,
+    "H": 3.78
+   }
+  },
+  "P1-466": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 3.61,
+    "J": 5.95,
+    "H": 2.82
+   }
+  },
+  "P1-467": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.31,
+    "J": 2.76,
+    "H": 1.51
+   }
+  },
+  "P1-469": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 12.98,
+    "J": 4.66,
+    "H": 3.11
+   }
+  },
+  "P1-470": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 4.98,
+    "J": 5.92,
+    "H": 4.68
+   }
+  },
+  "P1-471": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 10.51,
+    "J": 11.45,
+    "H": 7.29
+   }
+  },
+  "P1-472": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 6.8,
+    "J": 6.84,
+    "H": 6.35
+   }
+  },
+  "P1-473": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 18.09,
+    "J": 13.86,
+    "H": 13.05
+   }
+  },
+  "P1-475": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 5.13,
+    "J": 4.42,
+    "H": -0.05
+   }
+  },
+  "P1-476": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 7.6,
+    "J": 9.35,
+    "H": 6.56
+   }
+  },
+  "P1-477": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 6.31,
+    "J": 7.92,
+    "H": 4.29
+   }
+  },
+  "P1-478": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 4.87,
+    "H": 3.63,
+    "J": 4.14
+   }
+  },
+  "P1-479": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 6.12,
+    "J": 6.12,
+    "H": 5.06
+   }
+  },
+  "P1-480": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 4.45,
+    "J": 4.91,
+    "H": 3.14
+   }
+  },
+  "P1-482": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 5.59,
+    "J": 4.75,
+    "H": 2.64
+   }
+  },
+  "P1-483": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 4.77,
+    "J": 4.96,
+    "H": 4.0
+   }
+  },
+  "P1-484": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 3.22,
+    "J": 2.34,
+    "H": 2.53
+   }
+  },
+  "P1-485": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 10.69,
+    "J": 8.51,
+    "H": 7.42
+   }
+  },
+  "P1-486": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 1.34,
+    "J": 2.45,
+    "H": 1.96
+   }
+  },
+  "P1-487": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 14.41,
+    "J": 15.53,
+    "H": 9.3
+   }
+  },
+  "P1-488": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 11.19,
+    "J": 6.68,
+    "H": 7.08
+   }
+  },
+  "P1-489": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 4.07,
+    "J": 2.41,
+    "H": 0.51
+   }
+  },
+  "P1-490": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 12.45,
+    "J": 13.74,
+    "H": 8.95
+   }
+  },
+  "P1-491": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.38,
+    "J": 2.59,
+    "H": 3.21
+   }
+  },
+  "P1-492": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.46,
+    "J": 3.61,
+    "H": 1.1
+   }
+  },
+  "P1-494": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "J": 5.4,
+    "Y": 5.38,
+    "H": 3.27
+   }
+  },
+  "P1-495": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 5.44,
+    "J": 7.01,
+    "H": 4.38
+   }
+  },
+  "P1-496": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.01,
+    "J": 4.02,
+    "H": 1.47
+   }
+  },
+  "P1-497": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 3.04,
+    "J": 3.27,
+    "H": 3.14
+   }
+  },
+  "P1-498": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 6.29,
+    "J": 6.33,
+    "H": 4.66
+   }
+  },
+  "P1-499": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 5.75,
+    "J": 6.6,
+    "H": 6.07
+   }
+  },
+  "P1-500": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.75,
+    "J": 2.42,
+    "H": 2.3
+   }
+  },
+  "P1-502": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 19.24,
+    "J": 23.64,
+    "H": 11.98
+   }
+  },
+  "P1-503": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 18.47,
+    "J": 19.71,
+    "H": 14.77
+   }
+  },
+  "P1-504": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 9.88,
+    "J": 10.91,
+    "H": 8.45
+   }
+  },
+  "P1-506": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 5.84,
+    "J": 7.77,
+    "H": 6.0
+   }
+  },
+  "P1-507": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 5.99,
+    "J": 7.38,
+    "H": 4.3
+   }
+  },
+  "P1-508": {
+   "grade": "C",
+   "decam": "应可见但未见",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 24.8,
+    "J": 24.77,
+    "H": 15.85
+   }
+  },
+  "P1-510": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 1.4,
+    "J": 2.13,
+    "H": -1.64
+   }
+  },
+  "P1-511": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 13.42,
+    "J": 13.54,
+    "H": 8.67
+   }
+  },
+  "P1-512": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 3.15,
+    "J": 3.82,
+    "H": 2.89
+   }
+  },
+  "P1-513": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 1.29,
+    "J": 2.57,
+    "H": 2.12
+   }
+  },
+  "P1-514": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 6.42,
+    "J": 5.53,
+    "H": 6.4
+   }
+  },
+  "P1-515": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 3.25,
+    "J": 4.14,
+    "H": 0.4
+   }
+  },
+  "P1-516": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 13.6,
+    "J": 12.38,
+    "H": 8.89
+   }
+  },
+  "P1-517": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 2.69,
+    "J": 2.88,
+    "H": 1.35
+   }
+  },
+  "P1-518": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "J": 7.24,
+    "H": 3.7,
+    "Y": 4.83
+   }
+  },
+  "P1-519": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 4.28,
+    "J": 4.67,
+    "H": 3.37
+   }
+  },
+  "P1-520": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 8.73,
+    "J": 8.96,
+    "H": 6.39
+   }
+  },
+  "P1-521": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 7.51,
+    "J": 5.0,
+    "H": 4.98
+   }
+  },
+  "P1-522": {
+   "grade": "C",
+   "decam": "无覆盖",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.78,
+    "J": 2.74,
+    "H": 2.02
+   }
+  },
+  "P1-523": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 5.17,
+    "J": 4.19,
+    "H": 3.73
+   }
+  },
+  "P1-524": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 8.24,
+    "J": 5.88,
+    "H": 6.45
+   }
+  },
+  "P1-525": {
+   "grade": "C",
+   "decam": "无覆盖",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.2,
+    "J": 2.55,
+    "H": 4.1
+   }
+  },
+  "P1-526": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 3.95,
+    "J": 6.85,
+    "H": 3.08
+   }
+  },
+  "P1-527": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 6.24,
+    "J": 6.43,
+    "H": 2.74
+   }
+  },
+  "P1-528": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 6.7,
+    "J": 9.87,
+    "H": 8.83
+   }
+  },
+  "P1-529": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 5.39,
+    "J": 3.89,
+    "H": 3.34
+   }
+  },
+  "P1-530": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 1.75,
+    "J": 1.57,
+    "H": -0.46
+   }
+  },
+  "P1-531": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 7.95,
+    "J": 8.79,
+    "H": 6.98
+   }
+  },
+  "P1-532": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 6.53,
+    "J": 6.24,
+    "H": 4.44
+   }
+  },
+  "P1-533": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 2.61,
+    "J": 5.69,
+    "H": 4.19
+   }
+  },
+  "P1-534": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 4.1,
+    "J": 4.61,
+    "H": 4.85
+   }
+  },
+  "P1-535": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 7.75,
+    "H": 4.94,
+    "J": 6.54
+   }
+  },
+  "P1-536": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 5.77,
+    "J": 6.61,
+    "H": 5.75
+   }
+  },
+  "P1-537": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 4.68,
+    "J": 5.57,
+    "H": 3.42
+   }
+  },
+  "P1-538": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 7.67,
+    "J": 10.31,
+    "H": 6.93
+   }
+  },
+  "P1-539": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 8.03,
+    "J": 7.06,
+    "H": 5.98
+   }
+  },
+  "P1-540": {
+   "grade": "C",
+   "decam": "应可见但未见",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 17.47,
+    "J": 17.37,
+    "H": 14.64
+   }
+  },
+  "P1-541": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.93,
+    "J": 3.04,
+    "H": 1.5
+   }
+  },
+  "P1-542": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 5.36,
+    "J": 5.17,
+    "H": 4.19
+   }
+  },
+  "P1-543": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 3.7,
+    "J": 2.85,
+    "H": 1.34
+   }
+  },
+  "P1-545": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 8.67,
+    "J": 13.07,
+    "H": 10.48
+   }
+  },
+  "P1-546": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 7.51,
+    "J": 7.29,
+    "H": 5.8
+   }
+  },
+  "P1-547": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 20.34,
+    "J": 22.25,
+    "H": 19.5
+   }
+  },
+  "P1-548": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 5.15,
+    "J": 4.37,
+    "H": 2.22
+   }
+  },
+  "P1-549": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 1.74,
+    "J": 2.17,
+    "H": 2.5
+   }
+  },
+  "P1-550": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 7.39,
+    "J": 8.44,
+    "H": 7.33
+   }
+  },
+  "P1-551": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.48,
+    "J": 1.27,
+    "H": 3.12
+   }
+  },
+  "P1-552": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 4.33,
+    "J": 4.12,
+    "H": 4.05
+   }
+  },
+  "P1-553": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 8.95,
+    "J": 15.04,
+    "H": 8.13
+   }
+  },
+  "P1-554": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 9.09,
+    "J": 7.5,
+    "H": 7.63
+   }
+  },
+  "P1-555": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 8.94,
+    "J": 10.44,
+    "H": 6.03
+   }
+  },
+  "P1-556": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 4.05,
+    "J": 5.73,
+    "H": 6.09
+   }
+  },
+  "P1-558": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 9.46,
+    "J": 10.92,
+    "H": 7.96
+   }
+  },
+  "P1-559": {
+   "grade": "C",
+   "decam": "应可见但未见",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 16.62,
+    "J": 18.0,
+    "H": 17.81
+   }
+  },
+  "P1-561": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "J": 9.67,
+    "Y": 5.27,
+    "H": 3.77
+   }
+  },
+  "P1-562": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 10.37,
+    "J": 12.38,
+    "H": 7.9
+   }
+  },
+  "P1-563": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 3.11,
+    "J": 1.13,
+    "H": 2.15
+   }
+  },
+  "P1-564": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 3.36,
+    "J": 5.32,
+    "H": 13.91
+   }
+  },
+  "P1-565": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.41,
+    "J": 4.36,
+    "H": 4.02
+   }
+  },
+  "P1-566": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 1.85,
+    "J": 3.07,
+    "H": 2.29
+   }
+  },
+  "P1-567": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 5.93,
+    "J": 15.42,
+    "H": 9.65
+   }
+  },
+  "P1-568": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 7.01,
+    "J": 7.82,
+    "H": 4.76
+   }
+  },
+  "P1-569": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 6.83,
+    "J": 6.45,
+    "H": 4.91
+   }
+  },
+  "P1-571": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 10.81,
+    "J": 11.68,
+    "H": 9.64
+   }
+  },
+  "P1-572": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 16.09,
+    "H": 13.23,
+    "J": 16.11
+   }
+  },
+  "P1-573": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 8.93,
+    "J": 13.96,
+    "H": 7.15
+   }
+  },
+  "P1-574": {
+   "grade": "C",
+   "decam": "再发现",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 21.31,
+    "J": 23.26,
+    "H": 14.64
+   },
+   "decam_detail": {
+    "snr": 6.95,
+    "delta": 42.983,
+    "delta_err": 0.059,
+    "fap": 0.0,
+    "r_mag": 24.37,
+    "pilot": true
+   }
+  },
+  "P1-575": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.46,
+    "J": 1.27,
+    "H": -1.21
+   }
+  },
+  "P1-576": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 5.05,
+    "J": 4.59,
+    "H": 0.74
+   }
+  },
+  "P1-577": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 3.07,
+    "J": 3.01,
+    "H": 2.9
+   }
+  },
+  "P1-578": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 5.07,
+    "J": 2.6,
+    "H": 2.08
+   }
+  },
+  "P1-579": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 3.75,
+    "J": 4.56,
+    "H": 3.29
+   }
+  },
+  "P1-580": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.36,
+    "J": 1.76,
+    "H": 4.59
+   }
+  },
+  "P1-582": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.33,
+    "J": 3.65,
+    "H": 1.83
+   }
+  },
+  "P1-583": {
+   "grade": "C",
+   "decam": "再发现",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 17.67,
+    "J": 16.96,
+    "H": 14.06
+   },
+   "decam_detail": {
+    "snr": 5.21,
+    "delta": 34.433,
+    "delta_err": 0.054,
+    "fap": 0.0,
+    "r_mag": 24.5,
+    "pilot": false
+   }
+  },
+  "P1-584": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.23,
+    "J": 3.19,
+    "H": 3.26
+   }
+  },
+  "P1-585": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 3.15,
+    "J": 2.93,
+    "H": 2.27
+   }
+  },
+  "P1-586": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 5.13,
+    "J": 4.09,
+    "H": 2.42
+   }
+  },
+  "P1-587": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 4.44,
+    "J": 3.57,
+    "H": 3.12
+   }
+  },
+  "P1-588": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 8.7,
+    "J": 2.11,
+    "H": 1.09
+   }
+  },
+  "P1-589": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 14.61,
+    "J": 16.4,
+    "H": 12.47
+   }
+  },
+  "P1-590": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.01,
+    "J": 2.76,
+    "H": 2.18
+   }
+  },
+  "P1-591": {
+   "grade": "C",
+   "decam": "应可见但未见",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 19.67,
+    "H": 15.96,
+    "J": 20.36
+   }
+  },
+  "P1-593": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 12.75,
+    "J": 0.97,
+    "H": 2.44
+   }
+  },
+  "P1-595": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 4.57,
+    "J": 6.03,
+    "H": 4.58
+   }
+  },
+  "P1-596": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 5.9,
+    "H": 3.61,
+    "J": 6.59
+   }
+  },
+  "P1-597": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 3.14,
+    "J": 3.86,
+    "H": 2.89
+   }
+  },
+  "P1-599": {
+   "grade": "B",
+   "decam": "存疑",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 14.24,
+    "J": 14.28,
+    "H": 10.47
+   },
+   "decam_detail": {
+    "snr": 5.8,
+    "delta": 41.106,
+    "delta_err": 0.073,
+    "fap": 0.02,
+    "r_mag": 24.42,
+    "pilot": false
+   }
+  },
+  "P1-600": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 1.23,
+    "J": 1.77,
+    "H": 0.22
+   }
+  },
+  "P1-601": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 13.75,
+    "J": 20.37,
+    "H": 8.9
+   }
+  },
+  "P1-602": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 8.27,
+    "J": 10.82,
+    "H": 10.17
+   }
+  },
+  "P1-603": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 13.05,
+    "J": 13.64,
+    "H": 12.35
+   }
+  },
+  "P1-604": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 3.16,
+    "J": 2.36,
+    "H": 1.4
+   }
+  },
+  "P1-606": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 6.72,
+    "H": 6.27,
+    "J": 6.06
+   }
+  },
+  "P1-607": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 2.82,
+    "J": 3.71,
+    "H": 4.0
+   }
+  },
+  "P1-608": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 4.28,
+    "J": 4.73,
+    "H": 3.55
+   }
+  },
+  "P1-609": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 1.19,
+    "J": 3.9,
+    "H": 2.71
+   }
+  },
+  "P1-610": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 3.38,
+    "J": 2.51,
+    "H": 2.43
+   }
+  },
+  "P1-611": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.81,
+    "J": 3.7,
+    "H": 1.92
+   }
+  },
+  "P1-612": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 3.86,
+    "J": 3.45,
+    "H": 3.76
+   }
+  },
+  "P1-614": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 3.62,
+    "J": 3.37,
+    "H": 2.79
+   }
+  },
+  "P1-615": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 6.1,
+    "J": 5.67,
+    "H": 5.25
+   }
+  },
+  "P1-617": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 1.45,
+    "J": 0.96,
+    "H": 1.81
+   }
+  },
+  "P1-618": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 18.46,
+    "J": 20.11,
+    "H": 19.02
+   }
+  },
+  "P1-619": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 9.0,
+    "J": 9.55,
+    "H": 5.8
+   }
+  },
+  "P1-621": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 13.19,
+    "J": 14.58,
+    "H": 10.05
+   }
+  },
+  "P1-622": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 13.21,
+    "J": 16.7,
+    "H": 9.54
+   }
+  },
+  "P1-623": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 12.81,
+    "H": 11.12,
+    "J": 10.04
+   }
+  },
+  "P1-624": {
+   "grade": "B",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 2.81,
+    "H": 4.88,
+    "J": 5.0
+   }
+  },
+  "P1-625": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 3.27,
+    "J": 2.02,
+    "H": 2.7
+   }
+  },
+  "P1-626": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 3.64,
+    "J": 3.35,
+    "H": 1.34
+   }
+  },
+  "P1-627": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 2.68,
+    "J": 5.99,
+    "H": 3.72
+   }
+  },
+  "P1-628": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 3.39,
+    "J": 3.92,
+    "H": 2.68
+   }
+  },
+  "P1-629": {
+   "grade": "C",
+   "decam": null,
+   "nisp_support": false,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 3.2,
+    "J": 4.49,
+    "H": 3.9
+   }
+  },
+  "P1-630": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 3.3,
+    "J": 4.3,
+    "H": 1.26
+   }
+  },
+  "P1-631": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": true,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 5.69,
+    "J": 8.15,
+    "H": 4.09
+   }
+  },
+  "P1-632": {
+   "grade": "C",
+   "decam": "太暗",
+   "nisp_support": false,
+   "nisp_bin_valid": false,
+   "nisp_snr": {
+    "Y": 0.14,
+    "J": 3.78,
+    "H": 0.99
+   }
+  },
+  "P1-633": {
+   "grade": "B",
+   "decam": null,
+   "nisp_support": true,
+   "nisp_bin_valid": true,
+   "nisp_snr": {
+    "Y": 6.69,
+    "J": 10.48,
+    "H": 8.17
+   }
+  }
+ }
+}
