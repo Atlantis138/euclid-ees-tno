@@ -1,0 +1,257 @@
+{
+  "warps": [
+    {
+      "tile": "center20",
+      "ra_deg": "9.92268",
+      "dec_deg": "4.69249",
+      "halfwidth_arcsec": "20",
+      "halfheight_arcsec": "20",
+      "received_per_utc_day": {
+        "2019-10-02": 4,
+        "2020-10-14": 25,
+        "2020-10-15": 25,
+        "2020-10-16": 9,
+        "2020-10-17": 7
+      },
+      "kept": 66
+    },
+    {
+      "tile": "core00",
+      "ra_deg": "9.925",
+      "dec_deg": "4.692",
+      "halfwidth_arcsec": "56",
+      "halfheight_arcsec": "65",
+      "received_per_utc_day": {
+        "2019-10-02": 4,
+        "2020-10-14": 25,
+        "2020-10-15": 25,
+        "2020-10-16": 9,
+        "2020-10-17": 7
+      },
+      "kept": 66
+    },
+    {
+      "tile": "core01",
+      "ra_deg": "9.947",
+      "dec_deg": "4.702",
+      "halfwidth_arcsec": "56",
+      "halfheight_arcsec": "65",
+      "received_per_utc_day": {
+        "2016-08-26": 12,
+        "2016-08-27": 10,
+        "2019-10-02": 4,
+        "2020-10-14": 25,
+        "2020-10-15": 25,
+        "2020-10-16": 9,
+        "2020-10-17": 7
+      },
+      "kept": 66
+    },
+    {
+      "tile": "core02",
+      "ra_deg": "9.903",
+      "dec_deg": "4.683",
+      "halfwidth_arcsec": "56",
+      "halfheight_arcsec": "65",
+      "received_per_utc_day": {
+        "2019-10-02": 4,
+        "2020-10-14": 25,
+        "2020-10-15": 25,
+        "2020-10-16": 9,
+        "2020-10-17": 7
+      },
+      "kept": 66
+    },
+    {
+      "tile": "core03",
+      "ra_deg": "9.969",
+      "dec_deg": "4.712",
+      "halfwidth_arcsec": "56",
+      "halfheight_arcsec": "65",
+      "received_per_utc_day": {
+        "2016-08-26": 12,
+        "2016-08-27": 10,
+        "2019-10-02": 4,
+        "2020-10-14": 25,
+        "2020-10-15": 25,
+        "2020-10-16": 9,
+        "2020-10-17": 7
+      },
+      "kept": 66
+    },
+    {
+      "tile": "core04",
+      "ra_deg": "9.881",
+      "dec_deg": "4.674",
+      "halfwidth_arcsec": "56",
+      "halfheight_arcsec": "65",
+      "received_per_utc_day": {
+        "2019-10-02": 4,
+        "2020-10-14": 25,
+        "2020-10-15": 25,
+        "2020-10-16": 9,
+        "2020-10-17": 7
+      },
+      "kept": 66
+    },
+    {
+      "tile": "core05",
+      "ra_deg": "9.991",
+      "dec_deg": "4.721",
+      "halfwidth_arcsec": "56",
+      "halfheight_arcsec": "65",
+      "received_per_utc_day": {
+        "2016-08-26": 12,
+        "2016-08-27": 10,
+        "2019-10-02": 4,
+        "2020-10-14": 25,
+        "2020-10-15": 25,
+        "2020-10-16": 9,
+        "2020-10-17": 7
+      },
+      "kept": 66
+    },
+    {
+      "tile": "core06",
+      "ra_deg": "9.859",
+      "dec_deg": "4.664",
+      "halfwidth_arcsec": "56",
+      "halfheight_arcsec": "65",
+      "received_per_utc_day": {
+        "2019-10-02": 4,
+        "2020-10-14": 25,
+        "2020-10-15": 25,
+        "2020-10-16": 9,
+        "2020-10-17": 7
+      },
+      "kept": 66
+    },
+    {
+      "tile": "outer01",
+      "ra_deg": "9.828",
+      "dec_deg": "4.651",
+      "halfwidth_arcsec": "70",
+      "halfheight_arcsec": "74",
+      "received_per_utc_day": {
+        "2019-10-02": 4,
+        "2020-10-14": 25,
+        "2020-10-15": 25,
+        "2020-10-16": 9,
+        "2020-10-17": 7
+      },
+      "kept": 66
+    },
+    {
+      "tile": "outer02",
+      "ra_deg": "10.054",
+      "dec_deg": "4.748",
+      "halfwidth_arcsec": "70",
+      "halfheight_arcsec": "74",
+      "received_per_utc_day": {
+        "2016-08-26": 12,
+        "2016-08-27": 10,
+        "2019-10-02": 4,
+        "2020-10-14": 25,
+        "2020-10-15": 25,
+        "2020-10-16": 9,
+        "2020-10-17": 7
+      },
+      "kept": 66
+    }
+  ],
+  "2019-warps": [
+    {
+      "tile": "epoch2019-0-0",
+      "ra_deg": "8.60302223592445",
+      "dec_deg": "4.118794852458967",
+      "halfwidth_arcsec": "14",
+      "halfheight_arcsec": "14",
+      "received_per_utc_day": {
+        "2019-10-02": 37
+      },
+      "kept": 37
+    },
+    {
+      "tile": "epoch2019-0-1",
+      "ra_deg": "8.99872406254291",
+      "dec_deg": "4.290283833291682",
+      "halfwidth_arcsec": "14",
+      "halfheight_arcsec": "14",
+      "received_per_utc_day": {
+        "2019-10-02": 14
+      },
+      "kept": 14
+    },
+    {
+      "tile": "epoch2019-0-2",
+      "ra_deg": "9.325101941424737",
+      "dec_deg": "4.431518844564889",
+      "halfwidth_arcsec": "14",
+      "halfheight_arcsec": "14",
+      "received_per_utc_day": {
+        "2019-10-02": 27
+      },
+      "kept": 27
+    },
+    {
+      "tile": "epoch2019-1-0",
+      "ra_deg": "8.32273497565204",
+      "dec_deg": "3.999293408617543",
+      "halfwidth_arcsec": "14",
+      "halfheight_arcsec": "14",
+      "received_per_utc_day": {
+        "2019-10-02": 38
+      },
+      "kept": 38
+    },
+    {
+      "tile": "epoch2019-1-1",
+      "ra_deg": "8.74111100178396",
+      "dec_deg": "4.180600538101056",
+      "halfwidth_arcsec": "14",
+      "halfheight_arcsec": "14",
+      "received_per_utc_day": {
+        "2019-10-02": 14
+      },
+      "kept": 14
+    },
+    {
+      "tile": "epoch2019-1-2",
+      "ra_deg": "9.086873008362684",
+      "dec_deg": "4.330209883906533",
+      "halfwidth_arcsec": "14",
+      "halfheight_arcsec": "14",
+      "received_per_utc_day": {
+        "2019-10-02": 14
+      },
+      "kept": 14
+    }
+  ],
+  "known-control": [
+    {
+      "tile": "known17",
+      "ra_deg": "9.780193450",
+      "dec_deg": "4.257176124",
+      "halfwidth_arcsec": "24",
+      "halfheight_arcsec": "24",
+      "received_per_utc_day": {
+        "2019-10-02": 19,
+        "2020-10-17": 7
+      },
+      "kept": 26
+    }
+  ],
+  "linked-warps": [
+    {
+      "tile": "linked2019",
+      "ra_deg": "9.00731436",
+      "dec_deg": "4.29800374",
+      "halfwidth_arcsec": "56",
+      "halfheight_arcsec": "36",
+      "received_per_utc_day": {
+        "2019-10-02": 14
+      },
+      "kept": 14
+    }
+  ]
+}

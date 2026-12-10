@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Euclid EES 候选 P1-574 在 Subaru/HSC 2020 年三夜图像中的历史找回、观测记录与联合轨道。">
+<title>P1-574 的 Subaru 历史找回 · Euclid EES</title>
+<style>
+:root{color-scheme:dark;--bg:#070b14;--card:#0e1420;--stroke:#273344;--ink:#e8ecf2;--muted:#acb7c6;--accent:#f2c46d;--link:#8bbcf6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+main{max-width:1000px;margin:auto;padding:36px 20px 78px}
+a{color:var(--link);text-underline-offset:.18em}
+a:hover{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.back,.muted,figcaption,footer{color:var(--muted)}
+header{margin:38px 0 28px}
+h1,h2,p,figure{margin:0}
+h1{font:700 clamp(2.05rem,6vw,3.5rem)/1.2 "Songti SC","Noto Serif CJK SC",system-ui,serif;letter-spacing:.012em}
+h2{font-size:clamp(1.35rem,4vw,1.8rem);line-height:1.35;margin-bottom:12px}
+header p{margin-top:17px;max-width:72ch}
+section{margin-top:42px}
+section p+p{margin-top:12px}
+nav{display:flex;flex-wrap:wrap;gap:12px 22px;margin:24px 0}
+.cards{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));margin:24px 0}
+.cards div{padding:12px 15px;border:1px solid var(--stroke);border-radius:12px;background:var(--card)}
+.cards dt{color:var(--muted);font-size:.88rem}
+.cards dd{margin:0;color:var(--accent);font-weight:700;font-size:1.38rem}
+figure{padding:12px;background:var(--card);border:1px solid var(--stroke);border-radius:12px;margin:16px 0}
+img{display:block;width:100%;height:auto;border-radius:5px;background:white}
+figcaption{margin:8px 3px 1px;font-size:.9rem}
+.scroll{overflow-x:auto;margin:18px 0}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+td,th{padding:7px 10px;text-align:right;white-space:nowrap;border-bottom:1px solid var(--stroke)}
+td:first-child,th:first-child{text-align:left}
+th{color:var(--muted);font-weight:500}
+details{margin:18px 0}
+summary{cursor:pointer;color:var(--link)}
+footer{margin-top:40px;font-size:.84rem}
+</style>
+</head>
+<body>
+<main>
+<a class="back" href="../#qx">← Euclid EES 研究主页</a>
+<header>
+<h1>P1-574 的 Subaru 历史找回</h1>
+<p>在 <time datetime="2020-10-15">2020 年 10 月 15 日</time>至 17 日的 Subaru/HSC 图像中，三夜都找到了与 P1-574 一致的运动点源。它与 2023 年 Euclid、DECam 的测量形成约 3.2 年的联合观测弧。P1-574 为项目内部编号。</p>
+<dl class="cards">
+<div><dt>Subaru 测位</dt><dd>3 夜 · 34 次访问</dd></div>
+<div><dt>逐夜亮度</dt><dd>r2 ≈ 24.2 AB</dd></div>
+<div><dt>日心半长轴</dt><dd>42.95 ± 0.13 AU</dd></div>
+</dl>
+</header>
+<nav aria-label="本页内容">
+<a href="#images">三夜图像</a><a href="#orbit">联合轨道</a><a href="#archive">其他年份</a><a href="#files">报告与数据</a>
+</nav>
+
+<section id="images">
+<h2>三夜图像与独立曝光组</h2>
+<p>沿预测运动移位叠加，每夜的完整差分叠加和两组不重叠曝光都显示点源。其他夜构成的静止模板在目标位置为空。目标向西南移动约 2.9″/h。</p>
+<figure>
+<img src="results/peak-1.png" width="1860" height="1178" alt="2020 年 10 月 15、16、17 日的 HSC 原始像素叠加、静止模板、差分叠加及两组差分图。三夜差分中心都能看到点源。">
+<figcaption>每行一夜。列从左至右为科学图叠加、静止模板、完整差分叠加、两组互不重叠的差分叠加。每个图块宽 8.2″。</figcaption>
+</figure>
+<div class="scroll" tabindex="0" role="region" aria-label="三夜测位表">
+<table>
+<thead><tr><th scope="col">有效中点 UTC</th><th scope="col">RA °</th><th scope="col">Dec °</th><th scope="col">访问数</th><th scope="col">r2 AB</th></tr></thead>
+<tbody>
+<tr><td>2020-10-15 11:59:50.068</td><td>9.947376615</td><td>+4.706036902</td><td>23</td><td>24.22</td></tr>
+<tr><td>2020-10-16 12:56:44.177</td><td>9.928820625</td><td>+4.698144429</td><td>5</td><td>24.23</td></tr>
+<tr><td>2020-10-17 10:37:11.669</td><td>9.912793784</td><td>+4.691320392</td><td>6</td><td>24.16</td></tr>
+</tbody>
+</table>
+</div>
+<p>宽区搜索有效覆盖 20.34 平方角分，共用到 37 个 150 秒访问。目标的联合经验 S/N 为 27.8。旋转运动对照也会产生过门槛的伪峰，因此判定同时依赖点源形状、曝光分组和轨道一致性。SkyBoT 与 JPL 比对均未返回匹配的已知天体。</p>
+<details>
+<summary>查看有效覆盖与差分统计</summary>
+<figure>
+<img src="results/search.png" width="1815" height="1072" loading="lazy" alt="上图显示各轨道点的有效观测夜数，下图显示至少两夜有覆盖的匹配滤波分数。">
+<figcaption>横轴为参考历元的东向偏移，纵轴为相对轨道剖面的北向偏移。空白区缺少足够多夜图像。</figcaption>
+</figure>
+</details>
+</section>
+
+<section id="orbit">
+<h2>从短弧回推到联合轨道</h2>
+<p>2023 年短弧拟合再次给出约 43.09 AU 的距离。径向速度仍然很不确定，在 2020 年产生约 25 角分的搜索跨度。加入 Subaru 后，三夜逐次留出的位置预测误差均小于 0.10″。联合解的 χ² 为 14.81，自由度为 24。</p>
+<figure>
+<img src="results/linked_orbit.png" width="1600" height="704" loading="lazy" alt="左图是 Subaru 逐夜的东西和南北残差，右图是联合轨道半长轴及偏心率样本。">
+<figcaption>三夜 Subaru 测位残差和条件轨道抽样。偏心率的点估计为 0.014，对 2023 年的测量选取仍敏感。</figcaption>
+</figure>
+<p class="muted"><a href="results/orbit.png">查看短弧的径向速度剖面与 2020 年预报图</a></p>
+</section>
+
+<section id="archive">
+<h2>2019 和 2021 年</h2>
+<p>沿联合轨道搜索了 2019 年 10 月 2 日的 14 张 60 秒 HSC 图像。预报附近的强峰呈扩展残差，未取得可入轨的点源测量。2021 年已计算逐夜位置和形式误差，当前未取得该年的 Subaru 科学图像。</p>
+<nav aria-label="其他历元结果">
+<a href="results/epoch_2019.png">2019 搜索图</a><a href="results/ephemeris_2021.csv">2021 逐夜星历</a>
+</nav>
+</section>
+
+<section id="files">
+<h2>报告、数据和复算</h2>
+<nav aria-label="研究文件">
+<a href="REPORT.md">完整研究报告</a><a href="REPRODUCE.md">代码运行说明</a>
+<a href="results/subaru_astrometry.csv">逐夜测位</a><a href="results/visits.csv">访问和图像校验和</a>
+<a href="results/linked_orbit.json">联合轨道数据</a><a href="results/injections.json">像素注入结果</a>
+</nav>
+</section>
+<footer>观测使用 Subaru Telescope 运营的 Hyper Suprime-Cam Legacy Archive。完整致谢见<a href="REPORT.md">研究报告</a>。</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,125 @@
+{
+  "skybot": [
+    {
+      "utc": "2020-10-15T11:59:50.068",
+      "params": {
+        "-ep": 2459137.9998850464,
+        "-ra": 9.947376614932308,
+        "-dec": 4.7060369021976864,
+        "-rd": 0.05,
+        "-mime": "text",
+        "-output": "all",
+        "-loc": "568",
+        "-filter": "0",
+        "-objFilter": "111",
+        "-from": "Euclid-EES-Subaru"
+      },
+      "http": 204,
+      "result": ""
+    },
+    {
+      "utc": "2020-10-16T12:56:44.177",
+      "params": {
+        "-ep": 2459139.0394001966,
+        "-ra": 9.928820625217446,
+        "-dec": 4.698144428990467,
+        "-rd": 0.05,
+        "-mime": "text",
+        "-output": "all",
+        "-loc": "568",
+        "-filter": "0",
+        "-objFilter": "111",
+        "-from": "Euclid-EES-Subaru"
+      },
+      "http": 200,
+      "result": "# Flag: 1\n# Ticket: 188421478788158210\n# Num | Name | RA(h) | DE(deg) | Class | Mv | Err(arcsec) | d(arcsec) | dRA(arcsec/h) | dDEC(arcsec/h) | Dg(ua) | Dh(ua) | Phase(deg) | SunElong(deg) | x(au) | y(au) | z(au) | vx(au/d) | vy(au/d) | vz(au/d) | Ref. Epoch(JD) \n 370538 | 2003 SD410 | 00 39 48.2352 | +04 43 32.101 | MB>Inner | 20.6 | 0.397 | 126.801 | -32.3510 | -20.092 | 1.32427297814 | 2.30784517893 | 5.30 | 12.35 | 2.247089239 | 0.499860341 | 0.235559317 | -0.003297596 | 0.0100798 | 0.003414391 | 2459130\n"
+    },
+    {
+      "utc": "2020-10-17T10:37:11.669",
+      "params": {
+        "-ep": 2459139.942496169,
+        "-ra": 9.912793784410933,
+        "-dec": 4.691320392418331,
+        "-rd": 0.05,
+        "-mime": "text",
+        "-output": "all",
+        "-loc": "568",
+        "-filter": "0",
+        "-objFilter": "111",
+        "-from": "Euclid-EES-Subaru"
+      },
+      "http": 200,
+      "result": "# Flag: 1\n# Ticket: 188421479245938410\n# Num | Name | RA(h) | DE(deg) | Class | Mv | Err(arcsec) | d(arcsec) | dRA(arcsec/h) | dDEC(arcsec/h) | Dg(ua) | Dh(ua) | Phase(deg) | SunElong(deg) | x(au) | y(au) | z(au) | vx(au/d) | vy(au/d) | vz(au/d) | Ref. Epoch(JD) \n - | 2015 RQ331 | 00 39 49.4872 | +04 41 21.633 | MB>Outer | 21.2 | 6.282 | 155.890 | -28.3233 | -9.956 | 1.64659549578 | 2.62652170368 | 4.99 | 13.25 | 2.552925636 | 0.563269311 | 0.251526405 | -0.002599928 | 0.009690879 | 0.004630538 | 2459130\n"
+    }
+  ],
+  "jpl": {
+    "params": {
+      "mpc-code": 568,
+      "obs-time": "2020-10-16T12:56:44",
+      "fov-ra-center": "00-39-42.92",
+      "fov-dec-center": "04-41-53.3",
+      "fov-ra-hwidth": 0.05,
+      "fov-dec-hwidth": 0.05,
+      "two-pass": "true",
+      "suppress-first-pass": "true",
+      "mag-required": "false",
+      "req-elem": "false",
+      "vmag-lim": 27,
+      "sb-kind": "a"
+    },
+    "http": 200,
+    "result": {
+      "signature": {
+        "version": "1.1",
+        "source": "NASA/JPL Small-Body Identification API"
+      },
+      "summary": {
+        "fov-dec-hwidth": "0.05",
+        "fov-ra-hwidth": "0.05",
+        "fov-ra-center": "00-39-42.92",
+        "mag-required": "false",
+        "req-elem": "false",
+        "two-pass": "true",
+        "suppress-first-pass": "true",
+        "vmag-lim": "27",
+        "mpc-code": "568",
+        "obs-time": "2020-10-16 12:56:44",
+        "fov-dec-center": "04-41-53.3"
+      },
+      "sb_constraints": {
+        "sb-kind": "a"
+      },
+      "fields_second": [
+        "Object name",
+        "Astrometric RA (hh:mm:ss)",
+        "Astrometric Dec (dd mm'ss\")",
+        "Dist. from center RA (\")",
+        "Dist. from center Dec (\")",
+        "Dist. from center Norm (\")",
+        "Visual magnitude (V)",
+        "RA rate (\"/h)",
+        "Dec rate (\"/h)"
+      ],
+      "observer": {
+        "location": "Mauna Kea",
+        "fov_offset": "00:00:12.00, +00 03'00.00\"",
+        "obs_date": "2020-Oct-16 12:56:44 (2459139.039398 UT)",
+        "fov_center": "00:39:42.92, +04 41'53.30\" (J2000)"
+      },
+      "n_second_pass": 1,
+      "data_second_pass": [
+        [
+          "370538 (2003 SD410)",
+          "00:39:47.90",
+          "+04 43'30.2\"",
+          "74.4",
+          "96.9",
+          "122.2",
+          "20.9",
+          "-3.332E+01",
+          "-2.020E+01"
+        ]
+      ]
+    }
+  }
+}

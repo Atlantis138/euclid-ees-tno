@@ -1,0 +1,203 @@
+[
+  {
+    "utc": "2019-10-02T06:00:00.000",
+    "node": "low",
+    "radec_deg": [
+      8.60302223592445,
+      4.118794852458967
+    ],
+    "status": 200,
+    "products": [
+      {
+        "rerun": "la2020",
+        "tract": 9960,
+        "filter": "HSC-R",
+        "fullness": 1.0
+      }
+    ]
+  },
+  {
+    "utc": "2019-10-02T06:00:00.000",
+    "node": "zero",
+    "radec_deg": [
+      8.99872406254291,
+      4.290283833291682
+    ],
+    "status": 200,
+    "products": [
+      {
+        "rerun": "la2020",
+        "tract": 9960,
+        "filter": "HSC-R",
+        "fullness": 1.0
+      }
+    ]
+  },
+  {
+    "utc": "2019-10-02T06:00:00.000",
+    "node": "high",
+    "radec_deg": [
+      9.325101941424737,
+      4.431518844564889
+    ],
+    "status": 200,
+    "products": [
+      {
+        "rerun": "la2020",
+        "tract": 9960,
+        "filter": "HSC-R",
+        "fullness": 1.0
+      },
+      {
+        "rerun": "la2020",
+        "tract": 10202,
+        "filter": "HSC-R",
+        "fullness": 1.0
+      }
+    ]
+  },
+  {
+    "utc": "2019-10-16T11:00:00.000",
+    "node": "low",
+    "radec_deg": [
+      8.32273497565204,
+      3.999293408617543
+    ],
+    "status": 200,
+    "products": [
+      {
+        "rerun": "la2020",
+        "tract": 9960,
+        "filter": "HSC-R",
+        "fullness": 1.0
+      }
+    ]
+  },
+  {
+    "utc": "2019-10-16T11:00:00.000",
+    "node": "zero",
+    "radec_deg": [
+      8.74111100178396,
+      4.180600538101056
+    ],
+    "status": 200,
+    "products": [
+      {
+        "rerun": "la2020",
+        "tract": 9960,
+        "filter": "HSC-R",
+        "fullness": 1.0
+      }
+    ]
+  },
+  {
+    "utc": "2019-10-16T11:00:00.000",
+    "node": "high",
+    "radec_deg": [
+      9.086873008362684,
+      4.330209883906533
+    ],
+    "status": 200,
+    "products": [
+      {
+        "rerun": "la2020",
+        "tract": 9960,
+        "filter": "HSC-R",
+        "fullness": 1.0
+      }
+    ]
+  },
+  {
+    "utc": "2021-10-16T11:00:00.000",
+    "node": "low",
+    "radec_deg": [
+      11.040287545300092,
+      5.174304887613299
+    ],
+    "status": 200,
+    "products": [
+      {
+        "rerun": "la2016",
+        "tract": 10203,
+        "filter": "HSC-R",
+        "fullness": 1.0
+      },
+      {
+        "rerun": "la2020",
+        "tract": 10203,
+        "filter": "HSC-R",
+        "fullness": 1.0
+      }
+    ]
+  },
+  {
+    "utc": "2021-10-16T11:00:00.000",
+    "node": "zero",
+    "radec_deg": [
+      11.124249502908606,
+      5.210121272530943
+    ],
+    "status": 200,
+    "products": [
+      {
+        "rerun": "la2016",
+        "tract": 10203,
+        "filter": "HSC-R",
+        "fullness": 1.0
+      },
+      {
+        "rerun": "la2020",
+        "tract": 10203,
+        "filter": "HSC-R",
+        "fullness": 1.0
+      },
+      {
+        "rerun": "la2016",
+        "tract": 10204,
+        "filter": "HSC-R",
+        "fullness": 1.0
+      },
+      {
+        "rerun": "la2020",
+        "tract": 10204,
+        "filter": "HSC-R",
+        "fullness": 1.0
+      }
+    ]
+  },
+  {
+    "utc": "2021-10-16T11:00:00.000",
+    "node": "high",
+    "radec_deg": [
+      11.20024060756146,
+      5.242524379087379
+    ],
+    "status": 200,
+    "products": [
+      {
+        "rerun": "la2016",
+        "tract": 10204,
+        "filter": "HSC-R",
+        "fullness": 1.0
+      },
+      {
+        "rerun": "la2020",
+        "tract": 10204,
+        "filter": "HSC-R",
+        "fullness": 1.0
+      },
+      {
+        "rerun": "la2016",
+        "tract": 10203,
+        "filter": "HSC-R",
+        "fullness": 1.0
+      },
+      {
+        "rerun": "la2020",
+        "tract": 10203,
+        "filter": "HSC-R",
+        "fullness": 1.0
+      }
+    ]
+  }
+]

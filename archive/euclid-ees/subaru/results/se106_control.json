@@ -1,0 +1,18 @@
+{
+  "night": "2020-10-17",
+  "template": "other-date",
+  "tiles": "known17",
+  "all_r2_headers": 26,
+  "visits": {},
+  "photometric_grid_major_halfwidth": 2.0,
+  "photometric_grid_minor_halfwidth": 2.0,
+  "expected_origin_usable": 0,
+  "max_usable_visits": 0,
+  "eligible_grid_points": 0,
+  "noise_scale": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "peak": null
+}

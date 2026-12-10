@@ -1,0 +1,378 @@
+{
+  "night": "2019-10-02",
+  "template": "time-separated by >=85 min",
+  "tiles": "linked2019",
+  "all_r2_headers": 14,
+  "visits": {
+    "185244": {
+      "utc": "2019-10-02T06:10:15.308",
+      "mjd_utc": 58758.25712162037,
+      "tai": "2019-10-02T06:10:52.308",
+      "filter": "r2",
+      "exposure_s": 60.0,
+      "zp_ab": 27.0,
+      "bore_ra_deg": 9.06909583333333,
+      "bore_dec_deg": 4.04126666666667,
+      "airmass": 2.123,
+      "visit": 185244,
+      "sha256": "35f972dc2edcb18d8321e575ee084ae053647a1b8a976a48c5c07323d29e8e8f",
+      "bytes": 2315520,
+      "width_px": 668,
+      "height_px": 430,
+      "planes": [
+        "IMAGE",
+        "MASK",
+        ""
+      ],
+      "source": "HSCLA2020 DAS warp",
+      "seeing_fwhm_arcsec": 0.85,
+      "matched_filter_sigma_ab27": 1.9403467178344727,
+      "template_visits": 10
+    },
+    "185282": {
+      "utc": "2019-10-02T06:47:17.853",
+      "mjd_utc": 58758.282845515045,
+      "tai": "2019-10-02T06:47:54.853",
+      "filter": "r2",
+      "exposure_s": 60.0,
+      "zp_ab": 27.0,
+      "bore_ra_deg": 9.03483333333333,
+      "bore_dec_deg": 4.06091111111111,
+      "airmass": 1.671,
+      "visit": 185282,
+      "sha256": "ebc15625f338e5ab77cb763995b3a6ea5b3d70a9af8c85b5762e829cd264e874",
+      "bytes": 2315520,
+      "width_px": 668,
+      "height_px": 430,
+      "planes": [
+        "IMAGE",
+        "MASK",
+        ""
+      ],
+      "source": "HSCLA2020 DAS warp",
+      "seeing_fwhm_arcsec": 0.85,
+      "matched_filter_sigma_ab27": 1.6602615118026733,
+      "template_visits": 10
+    },
+    "185320": {
+      "utc": "2019-10-02T07:16:08.358",
+      "mjd_utc": 58758.30287451389,
+      "tai": "2019-10-02T07:16:45.358",
+      "filter": "r2",
+      "exposure_s": 60.0,
+      "zp_ab": 27.0,
+      "bore_ra_deg": 9.0150625,
+      "bore_dec_deg": 4.02676944444444,
+      "airmass": 1.455,
+      "visit": 185320,
+      "sha256": "9441ba479912c157d15579e141b616189e408b5448c9cc4e28ba4fa17b9051e5",
+      "bytes": 2315520,
+      "width_px": 668,
+      "height_px": 430,
+      "planes": [
+        "IMAGE",
+        "MASK",
+        ""
+      ],
+      "source": "HSCLA2020 DAS warp",
+      "seeing_fwhm_arcsec": 0.85,
+      "matched_filter_sigma_ab27": 1.500046968460083,
+      "template_visits": 10
+    },
+    "185602": {
+      "utc": "2019-10-02T11:15:42.416",
+      "mjd_utc": 58758.46924092014,
+      "tai": "2019-10-02T11:16:19.416",
+      "filter": "r2",
+      "exposure_s": 60.0,
+      "zp_ab": 27.0,
+      "bore_ra_deg": 9.04204583333333,
+      "bore_dec_deg": 4.03399444444444,
+      "airmass": 1.074,
+      "visit": 185602,
+      "sha256": "a4a49dbb59422f8f81ef634b6fab20c79e1d4b59925e0193846ea7d4daf8a483",
+      "bytes": 2315520,
+      "width_px": 668,
+      "height_px": 430,
+      "planes": [
+        "IMAGE",
+        "MASK",
+        ""
+      ],
+      "source": "HSCLA2020 DAS warp",
+      "seeing_fwhm_arcsec": 0.85,
+      "matched_filter_sigma_ab27": 1.6157487630844116,
+      "template_visits": 4
+    },
+    "185604": {
+      "utc": "2019-10-02T11:17:14.709",
+      "mjd_utc": 58758.470309131946,
+      "tai": "2019-10-02T11:17:51.709",
+      "filter": "r2",
+      "exposure_s": 60.0,
+      "zp_ab": 27.0,
+      "bore_ra_deg": 9.06564583333333,
+      "bore_dec_deg": 4.03604166666667,
+      "airmass": 1.076,
+      "visit": 185604,
+      "sha256": "9d323b6fe626b7cc2aa176b54b1d47aeefa2a1ed79d691d508769d771b0daab1",
+      "bytes": 2315520,
+      "width_px": 668,
+      "height_px": 430,
+      "planes": [
+        "IMAGE",
+        "MASK",
+        ""
+      ],
+      "source": "HSCLA2020 DAS warp",
+      "seeing_fwhm_arcsec": 0.85,
+      "matched_filter_sigma_ab27": 1.6011914014816284,
+      "template_visits": 4
+    },
+    "185606": {
+      "utc": "2019-10-02T11:18:45.751",
+      "mjd_utc": 58758.47136285301,
+      "tai": "2019-10-02T11:19:22.751",
+      "filter": "r2",
+      "exposure_s": 60.0,
+      "zp_ab": 27.0,
+      "bore_ra_deg": 9.05725,
+      "bore_dec_deg": 4.05208888888889,
+      "airmass": 1.077,
+      "visit": 185606,
+      "sha256": "7ba6f72a54868b9af6f73f07439e279536d39706f16b36adeb9f0e4344a6860a",
+      "bytes": 2315520,
+      "width_px": 668,
+      "height_px": 430,
+      "planes": [
+        "IMAGE",
+        "MASK",
+        ""
+      ],
+      "source": "HSCLA2020 DAS warp",
+      "seeing_fwhm_arcsec": 0.85,
+      "matched_filter_sigma_ab27": 2.467336893081665,
+      "template_visits": 4
+    },
+    "185608": {
+      "utc": "2019-10-02T11:20:16.414",
+      "mjd_utc": 58758.47241219907,
+      "tai": "2019-10-02T11:20:53.414",
+      "filter": "r2",
+      "exposure_s": 60.0,
+      "zp_ab": 27.0,
+      "bore_ra_deg": 9.04000416666667,
+      "bore_dec_deg": 4.05749166666667,
+      "airmass": 1.079,
+      "visit": 185608,
+      "sha256": "8de2d759cf253f9fd5853e9823340eeaa7799bc13a4a3969e5bf2acb8cf5d847",
+      "bytes": 2315520,
+      "width_px": 668,
+      "height_px": 430,
+      "planes": [
+        "IMAGE",
+        "MASK",
+        ""
+      ],
+      "source": "HSCLA2020 DAS warp",
+      "seeing_fwhm_arcsec": 0.85,
+      "matched_filter_sigma_ab27": 1.5950894355773926,
+      "template_visits": 4
+    },
+    "185666": {
+      "utc": "2019-10-02T12:45:55.087",
+      "mjd_utc": 58758.53188758102,
+      "tai": "2019-10-02T12:46:32.087",
+      "filter": "r2",
+      "exposure_s": 60.0,
+      "zp_ab": 27.0,
+      "bore_ra_deg": 9.04204583333333,
+      "bore_dec_deg": 4.03401388888889,
+      "airmass": 1.3,
+      "visit": 185666,
+      "sha256": "c0d6992d3e7267ae63e695fa13dae3712438d3cf49da11426241f1c16def7aae",
+      "bytes": 2315520,
+      "width_px": 668,
+      "height_px": 430,
+      "planes": [
+        "IMAGE",
+        "MASK",
+        ""
+      ],
+      "source": "HSCLA2020 DAS warp",
+      "seeing_fwhm_arcsec": 0.85,
+      "matched_filter_sigma_ab27": 1.9908530712127686,
+      "template_visits": 7
+    }
+  },
+  "photometric_grid_major_halfwidth": 37,
+  "photometric_grid_minor_halfwidth": 3,
+  "expected_origin_usable": 7,
+  "max_usable_visits": 8,
+  "eligible_grid_points": 5227,
+  "noise_scale": [
+    1.0304447379175117,
+    1.0379027707086854,
+    1.0
+  ],
+  "passing_screen_grid_points": 97,
+  "balanced_screen_grid_points": 45,
+  "exploratory_peaks": [
+    {
+      "offset_en_arcsec": [
+        -2.25,
+        -2.25
+      ],
+      "snr": [
+        44.311075940799775,
+        3.904687106999568,
+        64.42016225665158
+      ],
+      "visits": [
+        8,
+        4,
+        4
+      ],
+      "median_flux_ab27": 3.0667505264282227,
+      "balanced": false
+    },
+    {
+      "offset_en_arcsec": [
+        -4.25,
+        -1.0
+      ],
+      "snr": [
+        43.868758138346365,
+        22.122815032323338,
+        43.33235515066325
+      ],
+      "visits": [
+        7,
+        4,
+        3
+      ],
+      "median_flux_ab27": 7.719324111938477,
+      "balanced": true
+    },
+    {
+      "offset_en_arcsec": [
+        -4.75,
+        0.75
+      ],
+      "snr": [
+        42.210735668911184,
+        7.225001100938666,
+        59.54486587176259
+      ],
+      "visits": [
+        7,
+        4,
+        3
+      ],
+      "median_flux_ab27": 4.003736972808838,
+      "balanced": false
+    },
+    {
+      "offset_en_arcsec": [
+        -4.5,
+        -3.0
+      ],
+      "snr": [
+        35.50083699249658,
+        33.48742057646689,
+        14.926479771947793
+      ],
+      "visits": [
+        7,
+        4,
+        3
+      ],
+      "median_flux_ab27": 20.320314407348633,
+      "balanced": true
+    },
+    {
+      "offset_en_arcsec": [
+        -0.25,
+        -1.0
+      ],
+      "snr": [
+        12.481381855823422,
+        2.801277787495412,
+        16.762903930600178
+      ],
+      "visits": [
+        7,
+        4,
+        3
+      ],
+      "median_flux_ab27": 2.5570740699768066,
+      "balanced": false
+    }
+  ],
+  "peak": {
+    "offset_en_arcsec": [
+      -4.25,
+      -1.0
+    ],
+    "local_snr": [
+      43.868758138346365,
+      22.122815032323338,
+      43.33235515066325
+    ],
+    "contributing_visits": [
+      7,
+      4,
+      3
+    ],
+    "measurement": {
+      "offset_en_arcsec": [
+        -1.0999999999999999,
+        -0.9931068180056234
+      ],
+      "flux_ab27": 24.498099813133248,
+      "mag_ab": 23.527169000586092,
+      "fwhm_arcsec": 1.8038125709012123,
+      "peak_snr_pixel": 13.510742296019718,
+      "effective_mjd_utc": 58758.32676854938,
+      "used_visits": 8,
+      "utc": "2019-10-02T07:50:32.803",
+      "ra_deg": 9.006721747525523,
+      "dec_deg": 4.297824527941256
+    },
+    "independent_groups": [
+      {
+        "offset_en_arcsec": [
+          -1.0999999999999999,
+          -0.6818840801925076
+        ],
+        "flux_ab27": 26.25465392048388,
+        "mag_ab": 23.451984255136725,
+        "fwhm_arcsec": 1.8243575744327378,
+        "peak_snr_pixel": 11.7864497062005,
+        "effective_mjd_utc": 58758.31470252599,
+        "used_visits": 4
+      },
+      {
+        "offset_en_arcsec": [
+          -1.0999999999999999,
+          -1.0999999999999999
+        ],
+        "flux_ab27": 13.663583962340502,
+        "mag_ab": 24.161088425333983,
+        "fwhm_arcsec": 1.1749026567921677,
+        "peak_snr_pixel": 14.359310142577794,
+        "effective_mjd_utc": 58758.339638118916,
+        "used_visits": 4
+      }
+    ],
+    "other_grid_ge_peak": 0,
+    "control_with_same_screen_ge_peak": 0,
+    "exploratory_photometric_group_screen": true,
+    "raw_brightest_offset_en_arcsec": [
+      -22.75,
+      -8.25
+    ],
+    "raw_brightest_snr": 152.8156981726263,
+    "controls_grid_points": 48917
+  }
+}
