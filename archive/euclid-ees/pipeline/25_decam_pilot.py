@@ -154,8 +154,9 @@ def gaia_stars(ra, dec, r_deg):
     from common import tap
     q = (f"SELECT ra, dec, pmra, pmdec, phot_g_mean_mag FROM gaiadr3.gaia_source WHERE "
          f"1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',{ra},{dec},{r_deg})) AND phot_g_mean_mag < 20.5")
-    rows = tap(q)
-    return rows
+    rows = tap(q, url="https://gea.esac.esa.int/tap-server/tap/sync")
+    f = lambda v: float(v) if v not in ("", None) else 0.0
+    return [dict(ra=f(r["ra"]), dec=f(r["dec"]), pmra=f(r["pmra"]), pmdec=f(r["pmdec"])) for r in rows]
 
 
 def grid_wcs(ra0, de0, npx):
@@ -232,7 +233,13 @@ def cmd_stack():
         res = {}
         for night, fr in nights.items():
             w8 = np.array([1 / f["rms"] ** 2 for f in fr])
-            st = np.nansum([f["img"] * wi for f, wi in zip(fr, w8)], 0) / w8.sum()
+            cube = np.array([f["img"] for f in fr])
+            rms = np.array([f["rms"] for f in fr])[:, None, None]
+            if len(fr) >= 4:      # per-pixel outlier rejection (cosmic rays, hot pixels): > 4 sigma from the median
+                med = np.nanmedian(cube, 0)
+                cube = np.where(np.abs(cube - med) > 4 * rms, np.nan, cube)
+            wc = np.where(np.isfinite(cube), w8[:, None, None], 0.0)
+            st = np.nansum(cube * wc, 0) / np.where(wc.sum(0) > 0, wc.sum(0), np.nan)
             sig = 1 / np.sqrt(w8.sum())
             fwhm = float(np.median([f["fwhm"] for f in fr]))
             np.save(os.path.join(D, f"stack_{n}_{night}.npy"), st)
@@ -293,9 +300,46 @@ def local_max(snr, x, y, r=3):
     return float(sub[dy, dx]), float(max(0, xi - r) + dx), float(max(0, yi - r) + dy)
 
 
+class VisStatic:
+    """Euclid VIS catalogue sources (all phase-1 stacks the track touches): a DECam peak within 1.2" of a VIS
+    source with VIS < 26 and S/N >= 5 is static sky. Sources within 3" of the target's own Euclid positions
+    are ignored (that is the body itself)."""
+
+    def __init__(self, track_dets):
+        from scipy.spatial import cKDTree
+        ra, de = [], []
+        for ob in sorted({d["obs"] for d in track_dets}):
+            c = np.load(os.path.join(WORK, "cat", ob + ".npz"))
+            m = (c["mag"] < 26.0) & (c["flux"] > 5 * c["fluxerr"])
+            ra.append(c["ra_c"][m]); de.append(c["dec_c"][m])
+        ra, de = np.concatenate(ra), np.concatenate(de)
+        self.cd = np.cos(np.radians(np.mean(de)))
+        own = cKDTree(np.c_[[d["ra"] * self.cd for d in track_dets], [d["dec"] for d in track_dets]])
+        far = np.isinf(own.query(np.c_[ra * self.cd, de], distance_upper_bound=3 / 3600)[0])
+        self.tree = cKDTree(np.c_[ra[far] * self.cd, de[far]])
+
+    def __call__(self, ra, dec, r_arcsec=1.2):
+        return bool(np.isfinite(self.tree.query([ra * self.cd, dec], distance_upper_bound=r_arcsec / 3600)[0]))
+
+
+def is_static(lsn, px, py, r=6, vis=None, gw=None):
+    """Static sky: a Legacy Survey DR10 r or i source (S/N >= 3) within r px (1.6") of the peak, no LS data
+    there, or (vis given) a Euclid VIS source within 1.2"."""
+    if vis is not None:
+        ra, de = gw.all_pix2world(px, py, 0)
+        if vis(float(ra), float(de)):
+            return True
+    for m in lsn.values():
+        v, _, _ = local_max(m, px, py, r=r)
+        if not np.isfinite(v) or v >= 3:
+            return True
+    return False
+
+
 def cmd_analyse():
-    P = json.load(open(os.path.join(D, "predict.json")))
+    TR = {t["name"]: t for t in load("phase1_tracks.json")["tracks"]}
     S = json.load(open(os.path.join(D, "stacks.json")))
+    P = json.load(open(os.path.join(D, "predict.json")))
     rng = np.random.default_rng(20261210)
     out = {}
     for n, t in P["targets"].items():
@@ -312,22 +356,48 @@ def cmd_analyse():
                 lsn[b] = snr_map(lim, 1.3)[0]
             except Exception as ex:     # noqa: BLE001
                 log("LS cutout failed", n, b, ex)
+        vis = VisStatic(TR[n]["dets"])
+        rmag = lambda x, y: (30 - 2.5 * np.log10(flux[int(round(y)), int(round(x))])
+                             if flux[int(round(y)), int(round(x))] > 0 else 99.0)
         L = t["line"]
         lx, ly = gw.all_world2pix([q["ra"] for q in L], [q["dec"] for q in L], 0)
         prof = []
         for q, x, y in zip(L, lx, ly):
             v, px, py = local_max(snr, x, y, r=2)
-            static = any(np.isfinite(m[int(round(py)), int(round(px))]) and m[int(round(py)), int(round(px))] >= 3
-                         for m in lsn.values()) if np.isfinite(v) else False
-            prof.append(dict(delta=q["delta"], snr=v, x=px, y=py, static=bool(static)))
+            static = is_static(lsn, px, py, vis=vis, gw=gw) if np.isfinite(v) else False
+            prof.append(dict(delta=q["delta"], snr=v, x=px, y=py, static=bool(static),
+                             r=float(rmag(px, py)) if np.isfinite(v) else None))
         dist = t.get("dist")
         win = (dist[1], dist[2]) if dist else (15, 150)
         win2 = ((dist[0] - 2 * (dist[0] - dist[1])), dist[0] + 2 * (dist[2] - dist[0])) if dist else win
-        cand = [q for q in prof if win2[0] <= q["delta"] <= win2[1] and np.isfinite(q["snr"]) and not q["static"]]
+        MAGTOL = 0.75
+        cand = [q for q in prof if win2[0] <= q["delta"] <= win2[1] and np.isfinite(q["snr"]) and not q["static"]
+                and abs(q["r"] - t["vis"]) < MAGTOL]
         pk = max(cand, key=lambda q: q["snr"]) if cand else None
         res = dict(name=n, ident=t["ident"], vis=t["vis"], dist=dist, window_1sig=win, window_2sig=win2,
                    horizons=t["horizons"], profile=prof, peak=None)
         if pk:
+            # sub-pixel centroid: S/N-weighted mean over a 5x5 box around the peak pixel
+            xi_, yi_ = int(pk["x"]), int(pk["y"])
+            box = snr[yi_ - 2:yi_ + 3, xi_ - 2:xi_ + 3]
+            wb = np.clip(np.nan_to_num(box), 0, None)
+            yy_, xx_ = np.mgrid[-2:3, -2:3]
+            pk["x"] = float(xi_ + (wb * xx_).sum() / wb.sum())
+            pk["y"] = float(yi_ + (wb * yy_).sum() / wb.sum())
+            # continuous distance: closest point of the (finely interpolated) line
+            lg = np.log(np.array([q["delta"] for q in L]))
+            fine = np.linspace(lg[0], lg[-1], 20000)
+            fx, fy = np.interp(fine, lg, lx), np.interp(fine, lg, ly)
+            j = int(np.argmin(np.hypot(fx - pk["x"], fy - pk["y"])))
+            pk["delta"] = float(np.exp(fine[j]))
+            pk["off_line_arcsec"] = float(np.hypot(fx[j] - pk["x"], fy[j] - pk["y"]) * PIX)
+            jj = min(j + 50, len(fine) - 1)
+            slope = np.hypot(fx[jj] - fx[j], fy[jj] - fy[j]) * PIX / (np.exp(fine[jj]) - np.exp(fine[j]))   # arcsec/AU
+            k_ = int(np.argmin(abs(np.array([q["delta"] for q in L]) - pk["delta"])))
+            fw = S[n]["nights"]["1231"]["fwhm"]
+            e_pos = np.sqrt((fw / 2.3548 / pk["snr"]) ** 2 + 0.03 ** 2 + L[k_]["sig"] ** 2)   # centroid, DECam astrometry, Euclid line
+            pk["delta_err"] = float(e_pos / slope)
+            pk["pos_err_arcsec"] = float(e_pos)
             pra, pde = gw.all_pix2world(pk["x"], pk["y"], 0)
             F = flux[int(round(pk["y"])), int(round(pk["x"]))]
             res["peak"] = dict(pk, ra=float(pra), dec=float(pde), r_mag=float(30 - 2.5 * np.log10(F)) if F > 0 else None)
@@ -338,25 +408,26 @@ def cmd_analyse():
             # random shifted copies of the same window: how often does a blank line give such a peak?
             seg = [(x, y) for q, x, y in zip(L, lx, ly) if win2[0] <= q["delta"] <= win2[1]]
             fake = []
-            for _ in range(60):
+            for _ in range(200):
                 r_, a_ = rng.uniform(20, 70) / PIX, rng.uniform(0, 2 * np.pi)
                 ox, oy = r_ * np.cos(a_), r_ * np.sin(a_)
                 best = -np.inf
                 for x, y in seg:
                     v, px, py = local_max(snr, x + ox, y + oy, r=2)
-                    if not np.isfinite(v):
-                        continue
-                    stc = any(np.isfinite(m[int(round(py)), int(round(px))]) and m[int(round(py)), int(round(px))] >= 3
-                              for m in lsn.values())
-                    if not stc:
+                    if not np.isfinite(v) or np.hypot(px - pk["x"], py - pk["y"]) < 5 / PIX:
+                        continue       # a shifted window may cross the target itself
+                    stc = is_static(lsn, px, py, vis=vis, gw=gw)
+                    if not stc and abs(rmag(px, py) - t["vis"]) < MAGTOL:
                         best = max(best, v)
                 if np.isfinite(best):
                     fake.append(best)
-            res["fake_max"] = fake
-            res["fap"] = float(np.mean(np.array(fake) >= pk["snr"])) if fake else None
+            res["fake_max"] = fake                  # best valid peak of each blank window that had one
+            res["n_blank"] = 200
+            res["fap"] = float(np.sum(np.array(fake) >= pk["snr"]) / 200)
+            res["blank_ge5"] = float(np.sum(np.array(fake) >= 5) / 200)
         out[n] = res
-        log(n, t["ident"], "window", [round(w, 1) for w in win2], "peak", res["peak"] and {k: res["peak"][k] for k in
-            ("delta", "snr", "r_mag")}, "fap", res.get("fap"), "off_hz", res["peak"] and res["peak"].get("off_horizons_arcsec"))
+        log(n, t["ident"], "window", [round(w, 1) for w in win2], "peak", res["peak"] and {k: round(res["peak"][k], 3) for k in
+            ("delta", "snr", "r_mag")}, "err", res["peak"] and res["peak"]["delta_err"], "offline", res["peak"] and res["peak"]["off_line_arcsec"], "fap", res.get("fap"), "blank>=5", res.get("blank_ge5"), "n_valid", len(res.get("fake_max", [])), "off_hz", res["peak"] and res["peak"].get("off_horizons_arcsec"))
     json.dump(out, open(os.path.join(D, "analyse.json"), "w"), indent=1, default=float)
 
 
@@ -374,12 +445,12 @@ def cmd_plot():
     names = list(A)
     fig, axs = plt.subplots(len(names), 4, figsize=(15, 3.7 * len(names)),
                             gridspec_kw=dict(width_ratios=[1, 1, 1, 1.6]))
-    BOX = 20.0     # arcsec half-size of the image panels
+    BOX = 12.0     # arcsec half-size of the image panels
     for row, n in zip(axs, names):
         a, t, s = A[n], P["targets"][n], S[n]
         npx = s["npx"]
         gw = grid_wcs(*s["centre"], npx)
-        title = f"{n}  " + (f"= {a['ident']} (known)" if a["ident"] else "(candidate)") + f"   VIS {a['vis']:.2f}"
+        title = f"{n}  " + (f"= {a['ident']} (known)" if a["ident"] else "(candidate)") + f"\nVIS {a['vis']:.2f}"
         pk = a["peak"]
         cra, cde = (pk["ra"], pk["dec"]) if pk else tuple(s["centre"])
         # --- Euclid VIS stamp at the epoch nearest to the DECam time
@@ -393,7 +464,8 @@ def cmd_plot():
             row[0].add_patch(plt.Circle((px - x0, py - y0), 6, fill=False, color="tab:orange", lw=1.5))
         except Exception as ex:   # noqa: BLE001
             row[0].text(0.5, 0.5, str(ex)[:40], transform=row[0].transAxes, ha="center")
-        row[0].set_title(f"Euclid VIS  {(P['t_ref'] - d0['jd']) * 24:+.1f} h before DECam", fontsize=9)
+        dt = (P['t_ref'] - d0['jd']) * 24
+        row[0].set_title(f"Euclid VIS, {abs(dt):.1f} h {'before' if dt > 0 else 'after'} DECam (12\" box)", fontsize=9)
         row[0].set_xticks([]); row[0].set_yticks([])
         row[0].set_ylabel(title, fontsize=10)
         # --- DECam r+i and LS DR10, centred on the peak (or the line centre)
@@ -406,18 +478,24 @@ def cmd_plot():
         dl = np.array([q["delta"] for q in L])
         for ax, im, lab in ((row[1], st, "DECam r+i, 2023-12-31 01:20–01:46 UT"), (row[2], lsr, "Legacy Survey DR10 r (static sky)")):
             cut = im[int(cy - h):int(cy + h), int(cx - h):int(cx + h)]
-            v = np.nanpercentile(cut, [5, 99.5])
-            ax.imshow(im, origin="lower", cmap="gray_r", vmin=v[0], vmax=v[1])
+            med = np.nanmedian(cut); sd = 1.4826 * np.nanmedian(np.abs(cut - med))
+            ax.imshow(im, origin="lower", cmap="gray_r", vmin=med - 2 * sd, vmax=med + 7 * sd)
             ax.set_xlim(cx - h, cx + h); ax.set_ylim(cy - h, cy + h)
-            ax.plot(lx, ly, color="tab:blue", lw=0.8, alpha=0.7)
+            # draw the line 4" to the side (perpendicular), so it does not cover the source
+            tx, ty = np.gradient(lx), np.gradient(ly)
+            nn = np.hypot(tx, ty); nx_, ny_ = -ty / nn * (4 / PIX), tx / nn * (4 / PIX)
+            ox_, oy_ = lx + nx_, ly + ny_
+            ax.plot(lx, ly, color="tab:blue", lw=0.6, alpha=0.35, ls=":")
+            ax.plot(ox_, oy_, color="tab:blue", lw=0.8, alpha=0.7)
             w2 = (dl >= a["window_2sig"][0]) & (dl <= a["window_2sig"][1])
             w1 = (dl >= a["window_1sig"][0]) & (dl <= a["window_1sig"][1])
-            ax.plot(lx[w2], ly[w2], color="tab:blue", lw=2.2, alpha=0.6)
-            ax.plot(lx[w1], ly[w1], color="tab:blue", lw=4, alpha=0.8)
-            for D_ in (20, 30, 40, 60, 100):
+            ax.plot(ox_[w2], oy_[w2], color="tab:blue", lw=2.2, alpha=0.6)
+            ax.plot(ox_[w1], oy_[w1], color="tab:blue", lw=4, alpha=0.8)
+            for D_ in (20, 25, 30, 35, 40, 45, 50, 60, 80, 100):
                 k = int(np.argmin(abs(dl - D_)))
-                if abs(lx[k] - cx) < h and abs(ly[k] - cy) < h:
-                    ax.text(lx[k], ly[k] + 4, f"{D_}", color="tab:blue", fontsize=7, ha="center")
+                if abs(lx[k] - cx) < h * 0.9 and abs(ly[k] - cy) < h * 0.9:
+                    ax.text(ox_[k] + nx_[k] * 0.8, oy_[k] + ny_[k] * 0.8, f"{D_}", color="tab:blue", fontsize=7,
+                            ha="center", va="center")
             if pk:
                 ax.add_patch(plt.Circle((pk["x"], pk["y"]), 7, fill=False, color="tab:orange", lw=1.5))
             if a["horizons"]:
@@ -431,7 +509,7 @@ def cmd_plot():
         dd = np.array([q["delta"] for q in prof]); ss = np.array([q["snr"] for q in prof], float)
         stc = np.array([q["static"] for q in prof])
         ax.plot(dd, ss, color="0.4", lw=1)
-        ax.plot(dd[stc], ss[stc], "x", color="0.6", ms=4, label="static source (LS DR10)")
+        ax.plot(dd[stc], ss[stc], "x", color="0.6", ms=4, label="static sky (LS DR10 or Euclid VIS)")
         ax.axvspan(*a["window_2sig"], color="tab:blue", alpha=0.08)
         ax.axvspan(*a["window_1sig"], color="tab:blue", alpha=0.18, label="Euclid-only distance (1σ, 2σ)")
         ax.axhline(5, ls="--", color="0.5", lw=0.8)
@@ -441,17 +519,54 @@ def cmd_plot():
             ax.plot(pk["delta"], pk["snr"], "o", color="tab:orange", ms=8,
                     label=f"peak: {pk['delta']:.1f} AU, S/N {pk['snr']:.1f}, r≈{pk['r_mag']:.2f}")
             if a.get("fake_max"):
-                ax.text(0.98, 0.95, f"blank windows with a peak this strong: {a['fap'] * 100:.0f}% ({len(a['fake_max'])})",
-                        transform=ax.transAxes, ha="right", va="top", fontsize=8)
+                ax.text(0.98, 0.04, f"200 shifted blank windows: {a['fap'] * 100:.1f}% reach S/N {pk['snr']:.1f}",
+                        transform=ax.transAxes, ha="right", va="bottom", fontsize=8)
+        top = max(12.0, 1.6 * (pk["snr"] if pk else 8.0))
+        ax.set_ylim(-4, top)
         ax.set_xscale("log"); ax.set_xlim(10, 200)
         ax.set_xlabel("trial distance Δ (AU)"); ax.set_ylabel("DECam r+i S/N on the line")
         ax.legend(fontsize=7, loc="upper left")
-    fig.suptitle("Euclid track + one DECam night: are they there?  (blue line: where the body must be for each "
-                 "distance; red +: Horizons; orange: highest non-static peak)", fontsize=11)
-    fig.tight_layout(rect=(0, 0, 1, 0.97))
+    fig.suptitle("Euclid track + one DECam night: are they there?   Blue: where the body must be for each trial "
+                 "distance (AU), drawn 4\" to the side; thick = Euclid-only 1σ/2σ range.\nRed +: Horizons.  "
+                 "Orange: highest peak that is not static sky and has r ≈ VIS.", fontsize=10)
+    fig.tight_layout(rect=(0, 0, 1, 0.96))
     out = os.path.join(os.path.dirname(D.rstrip("/")), "..", "..", "figures", "p1_decam_pilot.png")
     fig.savefig(os.path.normpath(out), dpi=110)
     log("wrote", os.path.normpath(out))
+    # --- summary: distances
+    fig, ax = plt.subplots(figsize=(9, 3.6))
+    for k, n in enumerate(names[::-1]):
+        a = A[n]
+        lab = n + (f" ({a['ident']})" if a["ident"] else " (candidate)")
+        ax.plot(a["window_2sig"], [k, k], color="tab:blue", lw=5, alpha=0.25, solid_capstyle="butt")
+        ax.plot(a["window_1sig"], [k, k], color="tab:blue", lw=5, alpha=0.6, solid_capstyle="butt")
+        if a["dist"]:
+            ax.plot(a["dist"][0], k, "|", color="tab:blue", ms=16, mew=2)
+        if a["horizons"]:
+            ax.plot(a["horizons"]["delta"], k, "x", color="tab:red", ms=10, mew=2)
+        pk = a["peak"]
+        if pk:
+            err = pk["delta_err"]
+            ax.errorbar(pk["delta"], k, xerr=err, fmt="o", color="tab:orange", ms=7, capsize=3)
+            ax.text(pk["delta"], k + 0.22, f"{pk['delta']:.2f} ± {err:.2f} AU  (S/N {pk['snr']:.1f})", fontsize=8,
+                    color="tab:orange", ha="center")
+        else:
+            ax.text(a["window_2sig"][1] * 1.05, k, "not found", fontsize=8, va="center",
+                    color="0.3")
+        ax.text(9.6, k, lab, ha="right", va="center", fontsize=9)
+    ax.set_xscale("log"); ax.set_xlim(10, 150); ax.set_ylim(-1.3, len(names) - 0.2)
+    ax.set_yticks([])
+    ax.set_xticks([10, 20, 30, 40, 50, 70, 100, 150]); ax.get_xaxis().set_major_formatter(matplotlib.ticker.ScalarFormatter())
+    ax.set_xlabel("distance from Euclid (AU)")
+    from matplotlib.lines import Line2D
+    ax.legend(handles=[Line2D([], [], color="tab:blue", lw=5, alpha=0.6, label="Euclid only: 1σ (dark), 2σ (light)"),
+                       Line2D([], [], color="tab:orange", marker="o", ls="", label="Euclid + DECam parallax"),
+                       Line2D([], [], color="tab:red", marker="x", ls="", mew=2, label="Horizons (known orbit)")],
+              fontsize=8, loc="lower right")
+    fig.subplots_adjust(left=0.30, right=0.98, bottom=0.17, top=0.95)
+    out2 = os.path.normpath(os.path.join(os.path.dirname(D.rstrip("/")), "..", "..", "figures", "p1_decam_pilot_dist.png"))
+    fig.savefig(out2, dpi=130)
+    log("wrote", out2)
 
 
 if __name__ == "__main__":

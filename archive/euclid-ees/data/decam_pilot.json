@@ -1,0 +1,116 @@
+{
+ "note": "Exploratory DECam look (not pre-registered), pipeline/25_decam_pilot.py. DECam P5_color 2023-12-31 01:20-01:46 UT, r 4x120s + i 4x120s (i scaled to r with r-i=0.25), NOIRLab proposal 2022B-926258. Peak = highest S/N on the Euclid parallax line within the Euclid-only 2-sigma distance window that is not static sky (LS DR10 r/i S/N>=3 within 1.6\" or Euclid VIS source <26 mag within 1.2\") and has |r-VIS|<0.75. fap = fraction of 200 randomly shifted windows (20-70\") reaching the same S/N under the same rules.",
+ "targets": {
+  "P1-570": {
+   "ident": "2013 SE106",
+   "vis": 23.55,
+   "euclid_only_dist": [
+    28.98,
+    24.47,
+    35.54,
+    5.42
+   ],
+   "window_2sig": [
+    19.959999999999997,
+    42.099999999999994
+   ],
+   "horizons": {
+    "ra": 12.710713935,
+    "dec": 5.508714109,
+    "delta": 42.5072435058378,
+    "smaa3": 3.315
+   },
+   "peak": {
+    "delta": 42.42757914979186,
+    "delta_err": 0.039890656509587265,
+    "snr": 13.337265815878533,
+    "r_mag": 23.500445604492626,
+    "ra": 12.710786974546666,
+    "dec": 5.508684786333335,
+    "off_line_arcsec": 0.03705934961748935,
+    "pos_err_arcsec": 0.05038726298738636,
+    "off_horizons_arcsec": 0.28221409616811133
+   },
+   "fap": 0.0,
+   "blank_any_ge5": 0.02
+  },
+  "P1-592": {
+   "ident": "2015 RN280",
+   "vis": 24.65,
+   "euclid_only_dist": [
+    38.74,
+    29.68,
+    55.73,
+    3.28
+   ],
+   "window_2sig": [
+    20.619999999999997,
+    72.72
+   ],
+   "horizons": {
+    "ra": 12.92280553,
+    "dec": 5.507233352,
+    "delta": 46.464328875853,
+    "smaa3": 24.022
+   },
+   "peak": {
+    "delta": 46.43133955438165,
+    "delta_err": 0.09273837661564563,
+    "snr": 5.612773133465005,
+    "r_mag": 24.394561322788945,
+    "ra": 12.92244449170711,
+    "dec": 5.507194704023788,
+    "off_line_arcsec": 0.025484134429407345,
+    "pos_err_arcsec": 0.09790894700767529,
+    "off_horizons_arcsec": 1.3011982604034995
+   },
+   "fap": 0.0,
+   "blank_any_ge5": 0.0
+  },
+  "P1-574": {
+   "ident": null,
+   "vis": 24.21,
+   "euclid_only_dist": [
+    37.33,
+    31.52,
+    45.77,
+    5.42
+   ],
+   "window_2sig": [
+    25.71,
+    54.21000000000001
+   ],
+   "horizons": null,
+   "peak": {
+    "delta": 43.093716136522474,
+    "delta_err": 0.060360992547825704,
+    "snr": 6.968909174432093,
+    "r_mag": 24.364326392791384,
+    "ra": 12.737116927817963,
+    "dec": 5.898347658403643,
+    "off_line_arcsec": 0.08258773101588672,
+    "pos_err_arcsec": 0.0740514452547887
+   },
+   "fap": 0.0,
+   "blank_any_ge5": 0.0
+  },
+  "P1-540": {
+   "ident": null,
+   "vis": 24.27,
+   "euclid_only_dist": [
+    40.06,
+    35.88,
+    45.34,
+    8.59
+   ],
+   "window_2sig": [
+    31.700000000000003,
+    50.620000000000005
+   ],
+   "horizons": null,
+   "peak": null,
+   "fap": null,
+   "blank_any_ge5": null
+  }
+ }
+}
