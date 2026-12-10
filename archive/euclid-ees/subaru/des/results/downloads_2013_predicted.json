@@ -1,0 +1,28 @@
+[
+  {
+    "key": "c4d_131123_020844",
+    "ccd": "N10",
+    "file": "c4d_131123_020844-N10.fits",
+    "sha256": "481fa6375a62a87283e834e60a7ba6ad9a4bf3af44fd3c24dcbafac913520ab2",
+    "shape": [
+      4094,
+      2046
+    ],
+    "has_mask": true,
+    "image_md5": "4e04deb77802ecbe5049b19b0ad3b10e",
+    "mask_md5": "8b316fed5100e8b37a18afdcb8b752c8"
+  },
+  {
+    "key": "c4d_131123_021044",
+    "ccd": "N10",
+    "file": "c4d_131123_021044-N10.fits",
+    "sha256": "e151184edc702ddd7f8117ef26629dcebb06d2e2fa5617ae5d864b1d435b5d82",
+    "shape": [
+      4094,
+      2046
+    ],
+    "has_mask": true,
+    "image_md5": "cfee2b0e4a41200b8afe944b189edff9",
+    "mask_md5": "bdb96d56fcf458a5b18f578e30be3c60"
+  }
+]

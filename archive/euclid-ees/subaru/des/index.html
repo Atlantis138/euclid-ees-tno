@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="P1-574 在 DES 和 CFHT 的历史图像中获独立验证，可靠观测弧从 2004 年延至 2023 年。">
+<title>P1-574 的 DES 与 CFHT 历史找回 · Euclid EES</title>
+<style>
+:root{color-scheme:dark;--bg:#070b14;--card:#0e1420;--stroke:#273344;--ink:#e8ecf2;--muted:#acb7c6;--accent:#f2c46d;--link:#8bbcf6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+main{max-width:1000px;margin:auto;padding:36px 20px 78px}
+a{color:var(--link);text-underline-offset:.18em}
+a:hover{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.back,.muted,figcaption,footer{color:var(--muted)}
+header{margin:38px 0 28px}
+h1,h2,p,figure{margin:0}
+h1{font:700 clamp(2.05rem,6vw,3.5rem)/1.2 "Songti SC","Noto Serif CJK SC",system-ui,serif;letter-spacing:.012em}
+h2{font-size:clamp(1.35rem,4vw,1.8rem);line-height:1.35;margin-bottom:12px}
+header p{margin-top:17px;max-width:72ch}
+section{margin-top:42px}
+section p+p{margin-top:12px}
+nav{display:flex;flex-wrap:wrap;gap:12px 22px;margin:24px 0}
+.cards{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));margin:24px 0}
+.cards div{padding:12px 15px;border:1px solid var(--stroke);border-radius:12px;background:var(--card)}
+.cards dt{color:var(--muted);font-size:.88rem}
+.cards dd{margin:0;color:var(--accent);font-weight:700;font-size:1.38rem}
+figure{padding:12px;background:var(--card);border:1px solid var(--stroke);border-radius:12px;margin:16px 0}
+img{display:block;width:100%;height:auto;border-radius:5px;background:white}
+figcaption{margin:8px 3px 1px;font-size:.9rem}
+.scroll{overflow-x:auto;margin:18px 0}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+td,th{padding:7px 10px;text-align:right;white-space:nowrap;border-bottom:1px solid var(--stroke)}
+td:first-child,th:first-child{text-align:left}
+th{color:var(--muted);font-weight:500}
+details{margin:18px 0}
+summary{cursor:pointer;color:var(--link)}
+footer{margin-top:40px;font-size:.84rem}
+</style>
+</head>
+<body>
+<main>
+<a class="back" href="../">← Subaru 历史找回研究</a>
+<header>
+<h1>P1-574 的 DES 与 CFHT 历史找回</h1>
+<p>在 DES 的 2016、2018 年图像中找回 P1-574 后，更新的轨道又指向 CFHT 2004 和 2017 年的图像。各年代的测量把可靠观测弧延长至 19.3 年。</p>
+<dl class="cards">
+<div><dt>可靠观测弧</dt><dd>19.3 年</dd></div>
+<div><dt>DES 与 CFHT 入轨测位</dt><dd>7 夜 · 9 张</dd></div>
+<div><dt>联合半长轴</dt><dd>43.081 ± 0.004 AU</dd></div>
+</dl>
+</header>
+<nav aria-label="本页内容">
+<a href="#holdout">跨年检验</a><a href="#cfht-extension">CFHT 找回</a><a href="#archive">其他历史图像</a><a href="#followup">2024–2025 复查</a><a href="#files">报告与数据</a>
+</nav>
+<section id="holdout">
+<h2>从 2016 年预测 2018 年</h2>
+<p>读取新科学像素前冻结了 2020–2023 年的联合轨道与判断门槛。2016 年与 2018 年各自形成一个通过初筛的运动峰，联合 S/N 分别为 7.70 和 8.59。用 2016 年实测重新拟合后，2018 年 10 月 18 日在预报位置的直接图与同滤镜差分 S/N 分别是 5.2 和 4.0。</p>
+<figure>
+<img src="results/cross-season.png" alt="左图是原始轨道对 DES 各夜的坐标偏差，右图是加入另一季测量后的小幅残差。">
+<figcaption>东西与南北方向的跨年留出残差。实心标记表示纳入联合轨道的测量，空心标记表示有静止背景或灵敏度限制的旁证。</figcaption>
+</figure>
+<figure>
+<img src="results/forced-2016/stamps.png" loading="lazy" alt="2016 年四张曝光的科学图、同滤镜静止天空和差分图，9 月位置有两次明显正通量。">
+<figcaption>用 2018 年的试拟合检验 2016 年图像。在差分图中，9 月 10 日的 r、i 两张和 11 月 18 日的 i 图在预报位置均出现正源。DES 测位先把可靠观测弧延长至 7.3 年。PSF 差分可能受参考模板自扣除与混叠影响。</figcaption>
+</figure>
+<p>2018 年 9 月出现静止背景混叠，11 月的差分较弱。SkyBoT 在入轨位置附近未找到匹配天体，JPL 身份查询超时。P1-574 是项目内部编号。</p>
+<nav aria-label="跨年查验资料"><a href="results/forced-2018/stamps.png">2018 年差分图</a><a href="results/analysis-2016/search.png">2016 年冻结窗口</a><a href="results/analysis-2018/search.png">2018 年冻结窗口</a><a href="results/joint/training.json">入轨测位与残差</a></nav>
+</section>
+<section id="cfht-extension">
+<h2>CFHT 把观测弧延至 2004 年</h2>
+<p>按 DES 轨道重新取得了 CFHT/MegaPrime 科学图像。2004 年 9 月两夜的三张 r 图和 2017 年两夜的两张 gri 图通过了静止背景与轨道一致性检查。2017 年两帧离仅加入 2004 年的轨道预报分别为 0.13″、0.23″。</p>
+<figure>
+<img src="results/cfht/difference-2004/stacks.png" loading="lazy" alt="CFHT 2004 年科学图和差分图的联合及分夜叠加。">
+<figcaption>2004 年图像沿预测轨迹对齐后的叠加诊断。最终入轨使用 9 月两夜的三张图。</figcaption>
+</figure>
+<p>2003 年 11 月的两张 i 图有与预测位置及运动相容的弱信号，保留为单夜候选。2010 年的单夜差分未出现正信号，静止星标定也有限。</p>
+<nav aria-label="CFHT 科学记录"><a href="results/cfht/difference-2004/stamps.png">2004 年逐张差分</a><a href="results/cfht/difference-2017/stamps.png">2017 年逐张差分</a><a href="results/cfht/fit-joint/holdout.json">2003 年独立留出</a><a href="results/cfht-exact-exposures.json">CFHT 逐曝光星历</a></nav>
+</section>
+<section id="archive">
+<h2>2013 年和 2015 年</h2>
+<p>2013 年的八张候选曝光中，两张在新预报位置有合格像素，来自同一夜。2015 年的两张图也来自同一夜，r、i 差分在预报位置的 S/N 分别约为 1.1 和 2.4。早期曝光的覆盖与深度不足以单独延长观测弧。</p>
+<nav aria-label="早期档案资料"><a href="results/forced-2013/measurements.json">2013 年固定位置测光</a><a href="results/forced-2015/measurements.json">2015 年固定位置测光</a><a href="results/revisit-cfht.json">CFHT 裁片复查</a></nav>
+</section>
+<section id="followup">
+<h2>2024–2025 年 DECam 固定位置复查</h2>
+<p>沿 DES 联合轨道在 2024 年的 11 张有效图像上测光，所有曝光在预报位置给出正通量，联合经验 S/N 为 5.58。差分叠加 S/N 为 3.52，两组交错观测夜均有正通量。加入 CFHT 后，2024 年的固定位置经验 S/N 为 6.16。2024 年保留为独立支持证据，尚未纳入轨道。2025 年的图像深度不足以排除轨道。</p>
+<figure>
+<img src="results/forced-2024/stacks.png" loading="lazy" alt="2024 年在联合轨道预测位置对齐的原科学图和静止背景扣除叠加，展示全部曝光和两组交错夜。">
+<figcaption>每行按同一轨道对齐，十字为固定预报位置。左为科学图叠加，右为同滤镜模板扣除后的叠加。</figcaption>
+</figure>
+<nav aria-label="近期留出证据"><a href="results/revisit-decam-2024.png">2024 年平移对照图</a><a href="results/revisit-decam.json">逐曝光固定位置统计</a><a href="../validation/">此前的跨历元独立验证</a></nav>
+</section>
+<section id="files">
+<h2>报告、观测记录与复算</h2>
+<nav aria-label="研究文件">
+<a href="REPORT.md">完整研究报告</a><a href="PROTOCOL.md">搜索前冻结记录</a><a href="REPRODUCE.md">复算说明</a>
+<a href="results/observations.csv">逐曝光 CCD 记录</a><a href="results/cfht/fit-joint/refit.json">最终联合轨道与协方差</a><a href="results/joint/refit.json">DES 中间轨道</a><a href="results/identity.json">已知天体查询</a>
+</nav>
+</section>
+<footer>科学图像来自 DES、NSF NOIRLab Archive 和 CADC，静止天空参照来自 Legacy Surveys。完整来源见<a href="REPORT.md">研究报告</a>。</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,182 @@
+[
+  {
+    "observationID": "1257738",
+    "productID": "1257738p",
+    "calibrationLevel": "2",
+    "proposal_id": "10BC22",
+    "instrument_name": "MegaPrime",
+    "time_bounds_lower": "55505.2189705",
+    "time_bounds_upper": "55505.22371686574",
+    "time_exposure": "410.0859999999998",
+    "energy_bandpassName": "i.MP9702",
+    "position_bounds": "polygon 357.61061732115184 -1.0106104481087437 357.6073226588504 -0.012660553121628665 358.5888755189585 -0.009549703441585847 358.59335600192804 -1.007202967785558",
+    "position_resolution": "",
+    "metrics_magLimit": "",
+    "dataRelease": "2012-02-28T00:00:00.000",
+    "site": "cfht",
+    "utc": "2010-11-05T05:18:44.094",
+    "mjd_utc": 55505.22134368287,
+    "ra_deg": 357.6922569533815,
+    "dec_deg": -0.6704169764901916,
+    "sky_cov_arcsec2": [
+      [
+        0.31709075685473664,
+        0.1335689318046117
+      ],
+      [
+        0.1335689318046117,
+        0.07316107972245493
+      ]
+    ],
+    "operational_major_arcsec": 75.0,
+    "operational_minor_arcsec": 0.9530106701155542,
+    "angle_deg": -156.19995831087073,
+    "alternate_radec_deg": {},
+    "nominal_footprint_distance_arcsec": 0.0,
+    "alternate_footprint_distances_arcsec": {}
+  },
+  {
+    "observationID": "1257739",
+    "productID": "1257739p",
+    "calibrationLevel": "2",
+    "proposal_id": "10BC22",
+    "instrument_name": "MegaPrime",
+    "time_bounds_lower": "55505.2243242",
+    "time_bounds_upper": "55505.22907055416",
+    "time_exposure": "410.0849999999996",
+    "energy_bandpassName": "i.MP9702",
+    "position_bounds": "polygon 357.618944661586 -1.0281098097575536 357.61565260262 -0.030159906149880084 358.597205566648 -0.027049066416181388 358.6016886741221 -1.024702319026752",
+    "position_resolution": "",
+    "metrics_magLimit": "",
+    "dataRelease": "2012-02-28T00:00:00.000",
+    "site": "cfht",
+    "utc": "2010-11-05T05:26:26.653",
+    "mjd_utc": 55505.226697377075,
+    "ra_deg": 357.6921920128196,
+    "dec_deg": -0.6704447743786905,
+    "sky_cov_arcsec2": [
+      [
+        0.3170904178475425,
+        0.13356880320477754
+      ],
+      [
+        0.13356880320477754,
+        0.07316094149343838
+      ]
+    ],
+    "operational_major_arcsec": 75.0,
+    "operational_minor_arcsec": 0.9530101985135694,
+    "angle_deg": -156.19996030367582,
+    "alternate_radec_deg": {},
+    "nominal_footprint_distance_arcsec": 0.0,
+    "alternate_footprint_distances_arcsec": {}
+  },
+  {
+    "observationID": "1257740",
+    "productID": "1257740p",
+    "calibrationLevel": "2",
+    "proposal_id": "10BC22",
+    "instrument_name": "MegaPrime",
+    "time_bounds_lower": "55505.2296842",
+    "time_bounds_upper": "55505.23443053102",
+    "time_exposure": "410.08300000000014",
+    "energy_bandpassName": "i.MP9702",
+    "position_bounds": "polygon 357.62311993503744 -0.9931110864530811 357.6198226691217 0.004838799906684771 358.6013755168736 0.007949659533049028 358.6058533757848 -0.9897036165374223",
+    "position_resolution": "",
+    "metrics_magLimit": "",
+    "dataRelease": "2012-02-28T00:00:00.000",
+    "site": "cfht",
+    "utc": "2010-11-05T05:34:09.756",
+    "mjd_utc": 55505.23205736551,
+    "ra_deg": 357.69212697513655,
+    "dec_deg": -0.6704726009855847,
+    "sky_cov_arcsec2": [
+      [
+        0.31709007860302585,
+        0.13356867433380606
+      ],
+      [
+        0.13356867433380606,
+        0.07316080291572609
+      ]
+    ],
+    "operational_major_arcsec": 75.0,
+    "operational_minor_arcsec": 0.9530097261021513,
+    "angle_deg": -156.19996233195477,
+    "alternate_radec_deg": {},
+    "nominal_footprint_distance_arcsec": 0.0,
+    "alternate_footprint_distances_arcsec": {}
+  },
+  {
+    "observationID": "1257741",
+    "productID": "1257741p",
+    "calibrationLevel": "2",
+    "proposal_id": "10BC22",
+    "instrument_name": "MegaPrime",
+    "time_bounds_lower": "55505.2349893",
+    "time_bounds_upper": "55505.239735573145",
+    "time_exposure": "410.0779999999997",
+    "energy_bandpassName": "i.MP9702",
+    "position_bounds": "polygon 357.61479213915396 -0.9781116335999985 357.6114926413459 0.01983824535949008 358.593045551384 0.02294911351125633 358.5975211614568 -0.9747041726050086",
+    "position_resolution": "",
+    "metrics_magLimit": "",
+    "dataRelease": "2012-02-28T00:00:00.000",
+    "site": "cfht",
+    "utc": "2010-11-05T05:41:48.115",
+    "mjd_utc": 55505.23736243657,
+    "ra_deg": 357.69206258520705,
+    "dec_deg": -0.6705001385706623,
+    "sky_cov_arcsec2": [
+      [
+        0.3170897428136985,
+        0.13356854659341397
+      ],
+      [
+        0.13356854659341397,
+        0.07316066557150847
+      ]
+    ],
+    "operational_major_arcsec": 75.0,
+    "operational_minor_arcsec": 0.9530092584115494,
+    "angle_deg": -156.19996436941744,
+    "alternate_radec_deg": {},
+    "nominal_footprint_distance_arcsec": 0.0,
+    "alternate_footprint_distances_arcsec": {}
+  },
+  {
+    "observationID": "1257744",
+    "productID": "1257744p",
+    "calibrationLevel": "2",
+    "proposal_id": "10BC22",
+    "instrument_name": "MegaPrime",
+    "time_bounds_lower": "55505.250989",
+    "time_bounds_upper": "55505.25573536574",
+    "time_exposure": "410.0859999999998",
+    "energy_bandpassName": "i.MP9702",
+    "position_bounds": "polygon 356.7131199350374 -0.9931110864530811 356.70982266912165 0.004838799906684771 357.69137551687356 0.007949659533049028 357.6958533757848 -0.9897036165374223",
+    "position_resolution": "",
+    "metrics_magLimit": "",
+    "dataRelease": "2012-02-28T00:00:00.000",
+    "site": "cfht",
+    "utc": "2010-11-05T06:04:50.493",
+    "mjd_utc": 55505.25336218287,
+    "ra_deg": 357.6918682962936,
+    "dec_deg": -0.6705831664434904,
+    "sky_cov_arcsec2": [
+      [
+        0.3170887300653911,
+        0.1335681603146868
+      ],
+      [
+        0.1335681603146868,
+        0.07316025020753339
+      ]
+    ],
+    "operational_major_arcsec": 75.0,
+    "operational_minor_arcsec": 0.9530078466020672,
+    "angle_deg": -156.19997068854553,
+    "alternate_radec_deg": {},
+    "nominal_footprint_distance_arcsec": 0.0,
+    "alternate_footprint_distances_arcsec": {}
+  }
+]

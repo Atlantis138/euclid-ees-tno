@@ -1,0 +1,153 @@
+{
+  "year": "2016",
+  "scaled_major_step_arcsec": 0.30976224218795745,
+  "scaled_minor_step_arcsec": 0.14838255395290204,
+  "full_grid_points": 55,
+  "grid_science_pixels": 55,
+  "grid_calibrated_pixels": 0,
+  "grid_two_nights": 0,
+  "dates": [
+    "2016-09-05",
+    "2016-09-07",
+    "2016-09-26"
+  ],
+  "night_exposures": {
+    "2016-09-05": 1,
+    "2016-09-07": 2,
+    "2016-09-26": 1
+  },
+  "night_grid_with_data": {
+    "2016-09-05": 0,
+    "2016-09-07": 0,
+    "2016-09-26": 0
+  },
+  "median_5sigma_r_equiv": null,
+  "depth_quantiles_5sigma": [],
+  "maximum_expected_snr_r2436": null,
+  "empirical_joints": [
+    0.0,
+    1.0
+  ],
+  "empirical_by_night": [
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      1.0,
+      1.0,
+      1.0
+    ]
+  ],
+  "threshold_points": 0,
+  "threshold_photometric_points": 0,
+  "best_peaks": [],
+  "passing_peaks": [],
+  "controls": [
+    {
+      "north_arcsec": -30.0,
+      "grid_in_two_nights": 0,
+      "max_joint_snr": null,
+      "snr_gate_points": 0,
+      "photometric_gate_points": 0
+    },
+    {
+      "north_arcsec": -24.0,
+      "grid_in_two_nights": 0,
+      "max_joint_snr": null,
+      "snr_gate_points": 0,
+      "photometric_gate_points": 0
+    },
+    {
+      "north_arcsec": -19.0,
+      "grid_in_two_nights": 0,
+      "max_joint_snr": null,
+      "snr_gate_points": 0,
+      "photometric_gate_points": 0
+    },
+    {
+      "north_arcsec": -15.0,
+      "grid_in_two_nights": 0,
+      "max_joint_snr": null,
+      "snr_gate_points": 0,
+      "photometric_gate_points": 0
+    },
+    {
+      "north_arcsec": -12.0,
+      "grid_in_two_nights": 0,
+      "max_joint_snr": null,
+      "snr_gate_points": 0,
+      "photometric_gate_points": 0
+    },
+    {
+      "north_arcsec": -9.0,
+      "grid_in_two_nights": 0,
+      "max_joint_snr": null,
+      "snr_gate_points": 0,
+      "photometric_gate_points": 0
+    },
+    {
+      "north_arcsec": -6.0,
+      "grid_in_two_nights": 0,
+      "max_joint_snr": null,
+      "snr_gate_points": 0,
+      "photometric_gate_points": 0
+    },
+    {
+      "north_arcsec": 6.0,
+      "grid_in_two_nights": 0,
+      "max_joint_snr": null,
+      "snr_gate_points": 0,
+      "photometric_gate_points": 0
+    },
+    {
+      "north_arcsec": 9.0,
+      "grid_in_two_nights": 0,
+      "max_joint_snr": null,
+      "snr_gate_points": 0,
+      "photometric_gate_points": 0
+    },
+    {
+      "north_arcsec": 12.0,
+      "grid_in_two_nights": 0,
+      "max_joint_snr": null,
+      "snr_gate_points": 0,
+      "photometric_gate_points": 0
+    },
+    {
+      "north_arcsec": 15.0,
+      "grid_in_two_nights": 0,
+      "max_joint_snr": null,
+      "snr_gate_points": 0,
+      "photometric_gate_points": 0
+    },
+    {
+      "north_arcsec": 19.0,
+      "grid_in_two_nights": 0,
+      "max_joint_snr": null,
+      "snr_gate_points": 0,
+      "photometric_gate_points": 0
+    },
+    {
+      "north_arcsec": 24.0,
+      "grid_in_two_nights": 0,
+      "max_joint_snr": null,
+      "snr_gate_points": 0,
+      "photometric_gate_points": 0
+    },
+    {
+      "north_arcsec": 30.0,
+      "grid_in_two_nights": 0,
+      "max_joint_snr": null,
+      "snr_gate_points": 0,
+      "photometric_gate_points": 0
+    }
+  ],
+  "injections_matched_samples": {
+    "full_tested": 55,
+    "two_nights_tested": 0,
+    "snr_recovered": 0,
+    "photometric_recovered": 0
+  }
+}

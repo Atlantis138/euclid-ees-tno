@@ -1,0 +1,18 @@
+{
+  "utc_night": "2004-09-12",
+  "elapsed_hours": 1.1839877777777792,
+  "sources": [
+    "761436p",
+    "761448p",
+    "761461p"
+  ],
+  "velocity_sigma_arcsec_per_hour": 0.2035284232703821,
+  "observed_arcsec_per_hour": [
+    -2.5258850020332755,
+    -0.8673074940998918
+  ],
+  "predicted_arcsec_per_hour": [
+    -2.806239947395897,
+    -1.1731801221122085
+  ]
+}

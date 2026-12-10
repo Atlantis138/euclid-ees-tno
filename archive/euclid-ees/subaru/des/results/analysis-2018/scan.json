@@ -1,0 +1,933 @@
+{
+  "year": "2018",
+  "scaled_major_step_arcsec": 0.3993135095492061,
+  "scaled_minor_step_arcsec": 0.15325619221102085,
+  "full_grid_points": 4081,
+  "grid_science_pixels": 4081,
+  "grid_calibrated_pixels": 4072,
+  "grid_two_nights": 3925,
+  "dates": [
+    "2018-09-09",
+    "2018-10-18",
+    "2018-11-07"
+  ],
+  "night_exposures": {
+    "2018-09-09": 1,
+    "2018-10-18": 1,
+    "2018-11-07": 1
+  },
+  "night_grid_with_data": {
+    "2018-09-09": 3881,
+    "2018-10-18": 3884,
+    "2018-11-07": 2406
+  },
+  "median_5sigma_r_equiv": 24.29869728892894,
+  "depth_quantiles_5sigma": [
+    24.100739738047963,
+    24.29869728892894,
+    24.320199328757123
+  ],
+  "maximum_expected_snr_r2436": 4.820029939299285,
+  "empirical_joints": [
+    0.0375701415101275,
+    1.0
+  ],
+  "empirical_by_night": [
+    [
+      0.011891670525074007,
+      -0.013876237906515598,
+      0.046141553670167916
+    ],
+    [
+      1.0,
+      1.0,
+      1.0
+    ]
+  ],
+  "threshold_points": 15,
+  "threshold_photometric_points": 15,
+  "best_peaks": [
+    {
+      "grid_index": 2384,
+      "uv_sigma": [
+        -0.976216216216216,
+        -0.5733333333333333
+      ],
+      "joint_snr": 8.588863685976277,
+      "night_snr": [
+        6.162094764411449,
+        4.796345510520041,
+        3.8813520185649395
+      ],
+      "night_visits": [
+        1,
+        1,
+        1
+      ],
+      "mag_r_equiv": 23.72804610150586,
+      "passes_snr": true,
+      "passes_photometric_gate": true,
+      "visits": [
+        {
+          "exposure": "c4d_180909_075025",
+          "utc": "2018-09-09T07:51:10.992",
+          "band": "i",
+          "nominal_radec_deg": [
+            8.221361319173042,
+            3.9531182005568075
+          ],
+          "trial_radec_deg": [
+            8.216015057963665,
+            3.950746446159803
+          ],
+          "trial_offset_east_north_arcsec": [
+            -19.200748868869425,
+            -8.53831582921565
+          ],
+          "raw_snr": 6.173986434936523,
+          "expected_r2436_snr": 3.288706870597128,
+          "background_calibrated": true,
+          "geometric_pixel": true
+        },
+        {
+          "exposure": "c4d_181018_043536",
+          "utc": "2018-10-18T04:36:21.572",
+          "band": "i",
+          "nominal_radec_deg": [
+            7.528250947483797,
+            3.6578296110445634
+          ],
+          "trial_radec_deg": [
+            7.522135335851334,
+            3.65512599307785
+          ],
+          "trial_offset_east_north_arcsec": [
+            -21.97135145095107,
+            -9.733024680168183
+          ],
+          "raw_snr": 4.782469272613525,
+          "expected_r2436_snr": 2.165998702939554,
+          "background_calibrated": true,
+          "geometric_pixel": true
+        },
+        {
+          "exposure": "c4d_181107_030711",
+          "utc": "2018-11-07T03:07:56.130",
+          "band": "r",
+          "nominal_radec_deg": [
+            7.211601759515454,
+            3.5211346691027856
+          ],
+          "trial_radec_deg": [
+            7.205200047631411,
+            3.518305107882945
+          ],
+          "trial_offset_east_north_arcsec": [
+            -23.002656503071904,
+            -10.18642039142639
+          ],
+          "raw_snr": 3.9274935722351074,
+          "expected_r2436_snr": 2.7794865270212923,
+          "background_calibrated": true,
+          "geometric_pixel": true
+        }
+      ]
+    },
+    {
+      "grid_index": 1740,
+      "uv_sigma": [
+        2.835675675675675,
+        -1.7199999999999998
+      ],
+      "joint_snr": 5.8236847678923995,
+      "night_snr": [
+        9.158082656562328,
+        0.3223709845915437,
+        -1.2436699159443378
+      ],
+      "night_visits": [
+        1,
+        1,
+        1
+      ],
+      "mag_r_equiv": 24.12614577598584,
+      "passes_snr": false,
+      "passes_photometric_gate": false,
+      "visits": [
+        {
+          "exposure": "c4d_180909_075025",
+          "utc": "2018-09-09T07:51:10.992",
+          "band": "i",
+          "nominal_radec_deg": [
+            8.221361319173042,
+            3.9531182005568075
+          ],
+          "trial_radec_deg": [
+            8.236991635312492,
+            3.959777157041234
+          ],
+          "trial_offset_east_north_arcsec": [
+            56.135262229287925,
+            23.972243343935094
+          ],
+          "raw_snr": 9.169974327087402,
+          "expected_r2436_snr": 3.288706870597128,
+          "background_calibrated": true,
+          "geometric_pixel": true
+        },
+        {
+          "exposure": "c4d_181018_043536",
+          "utc": "2018-10-18T04:36:21.572",
+          "band": "i",
+          "nominal_radec_deg": [
+            7.528250947483797,
+            3.6578296110445634
+          ],
+          "trial_radec_deg": [
+            7.546115543521766,
+            3.665453315550521
+          ],
+          "trial_offset_east_north_arcsec": [
+            64.1815310828289,
+            27.445336221447743
+          ],
+          "raw_snr": 0.3084947466850281,
+          "expected_r2436_snr": 2.165998702939554,
+          "background_calibrated": true,
+          "geometric_pixel": true
+        },
+        {
+          "exposure": "c4d_181107_030711",
+          "utc": "2018-11-07T03:07:56.130",
+          "band": "r",
+          "nominal_radec_deg": [
+            7.211601759515454,
+            3.5211346691027856
+          ],
+          "trial_radec_deg": [
+            7.230297256964036,
+            3.529124628333719
+          ],
+          "trial_offset_east_north_arcsec": [
+            67.17673549722083,
+            28.763853231361292
+          ],
+          "raw_snr": -1.19752836227417,
+          "expected_r2436_snr": 2.6121495929940637,
+          "background_calibrated": true,
+          "geometric_pixel": true
+        }
+      ]
+    },
+    {
+      "grid_index": 1105,
+      "uv_sigma": [
+        -0.10846846846846869,
+        -2.293333333333333
+      ],
+      "joint_snr": 4.319515859803905,
+      "night_snr": [
+        3.7198364064097404,
+        0.4882685029879213,
+        2.7245832197368145
+      ],
+      "night_visits": [
+        1,
+        1,
+        1
+      ],
+      "mag_r_equiv": 24.46963400899837,
+      "passes_snr": false,
+      "passes_photometric_gate": false,
+      "visits": [
+        {
+          "exposure": "c4d_180909_075025",
+          "utc": "2018-09-09T07:51:10.992",
+          "band": "i",
+          "nominal_radec_deg": [
+            8.221361319173042,
+            3.9531182005568075
+          ],
+          "trial_radec_deg": [
+            8.220833611548054,
+            3.9527029136690124
+          ],
+          "trial_offset_east_north_arcsec": [
+            -1.8952275593632768,
+            -1.495032796062599
+          ],
+          "raw_snr": 3.7317280769348145,
+          "expected_r2436_snr": 3.288706870597128,
+          "background_calibrated": true,
+          "geometric_pixel": true
+        },
+        {
+          "exposure": "c4d_181018_043536",
+          "utc": "2018-10-18T04:36:21.572",
+          "band": "i",
+          "nominal_radec_deg": [
+            7.528250947483797,
+            3.6578296110445634
+          ],
+          "trial_radec_deg": [
+            7.5276374272420155,
+            3.657377953181726
+          ],
+          "trial_offset_east_north_arcsec": [
+            -2.204173460411498,
+            -1.6259683062149073
+          ],
+          "raw_snr": 0.47439226508140564,
+          "expected_r2436_snr": 2.165998702939554,
+          "background_calibrated": true,
+          "geometric_pixel": true
+        },
+        {
+          "exposure": "c4d_181107_030711",
+          "utc": "2018-11-07T03:07:56.130",
+          "band": "r",
+          "nominal_radec_deg": [
+            7.211601759515454,
+            3.5211346691027856
+          ],
+          "trial_radec_deg": [
+            7.210956350446148,
+            3.5206692938690187
+          ],
+          "trial_offset_east_north_arcsec": [
+            -2.3190864247151612,
+            -1.6753508415606357
+          ],
+          "raw_snr": 2.7707247734069824,
+          "expected_r2436_snr": 2.7794865270212923,
+          "background_calibrated": true,
+          "geometric_pixel": true
+        }
+      ]
+    },
+    {
+      "grid_index": 623,
+      "uv_sigma": [
+        -0.6818018018018019,
+        -2.8666666666666667
+      ],
+      "joint_snr": 3.869394728699371,
+      "night_snr": [
+        -0.011891670525074007,
+        1.389523663558066,
+        3.835033249109984
+      ],
+      "night_visits": [
+        0,
+        1,
+        1
+      ],
+      "mag_r_equiv": 24.24792627127467,
+      "passes_snr": false,
+      "passes_photometric_gate": false,
+      "visits": [
+        {
+          "exposure": "c4d_180909_075025",
+          "utc": "2018-09-09T07:51:10.992",
+          "band": "i",
+          "nominal_radec_deg": [
+            8.221361319173042,
+            3.9531182005568075
+          ],
+          "trial_radec_deg": [
+            8.217700782042863,
+            3.951293873550399
+          ],
+          "trial_offset_east_north_arcsec": [
+            -13.146580649379743,
+            -6.567577223070902
+          ],
+          "raw_snr": null,
+          "expected_r2436_snr": 3.288706870597128,
+          "background_calibrated": true,
+          "geometric_pixel": true
+        },
+        {
+          "exposure": "c4d_181018_043536",
+          "utc": "2018-10-18T04:36:21.572",
+          "band": "i",
+          "nominal_radec_deg": [
+            7.528250947483797,
+            3.6578296110445634
+          ],
+          "trial_radec_deg": [
+            7.524052722072776,
+            3.6557740624154387
+          ],
+          "trial_offset_east_north_arcsec": [
+            -15.082822703492313,
+            -7.399975064848791
+          ],
+          "raw_snr": 1.3756474256515503,
+          "expected_r2436_snr": 2.165998702939554,
+          "background_calibrated": true,
+          "geometric_pixel": true
+        },
+        {
+          "exposure": "c4d_181107_030711",
+          "utc": "2018-11-07T03:07:56.130",
+          "band": "r",
+          "nominal_radec_deg": [
+            7.211601759515454,
+            3.5211346691027856
+          ],
+          "trial_radec_deg": [
+            7.207203607542262,
+            3.518991465754425
+          ],
+          "trial_offset_east_north_arcsec": [
+            -15.803457094003864,
+            -7.715532054098176
+          ],
+          "raw_snr": 3.8811748027801514,
+          "expected_r2436_snr": 2.7794865270212923,
+          "background_calibrated": true,
+          "geometric_pixel": true
+        }
+      ]
+    },
+    {
+      "grid_index": 2844,
+      "uv_sigma": [
+        -0.7437837837837837,
+        4.440892098500626e-16
+      ],
+      "joint_snr": 3.012929131972628,
+      "night_snr": [
+        -0.011891670525074007,
+        -1.7959129428490996,
+        5.2315669767558575
+      ],
+      "night_visits": [
+        0,
+        1,
+        1
+      ],
+      "mag_r_equiv": 24.516597722157226,
+      "passes_snr": false,
+      "passes_photometric_gate": false,
+      "visits": [
+        {
+          "exposure": "c4d_180909_075025",
+          "utc": "2018-09-09T07:51:10.992",
+          "band": "i",
+          "nominal_radec_deg": [
+            8.221361319173042,
+            3.9531182005568075
+          ],
+          "trial_radec_deg": [
+            8.217274983719161,
+            3.951340881889009
+          ],
+          "trial_offset_east_north_arcsec": [
+            -14.675807591728544,
+            -6.398347204075104
+          ],
+          "raw_snr": null,
+          "expected_r2436_snr": 3.288706870597128,
+          "background_calibrated": true,
+          "geometric_pixel": true
+        },
+        {
+          "exposure": "c4d_181018_043536",
+          "utc": "2018-10-18T04:36:21.572",
+          "band": "i",
+          "nominal_radec_deg": [
+            7.528250947483797,
+            3.6578296110445634
+          ],
+          "trial_radec_deg": [
+            7.523578504782461,
+            3.6557993454437767
+          ],
+          "trial_offset_east_north_arcsec": [
+            -16.78652715299124,
+            -7.308956162832555
+          ],
+          "raw_snr": -1.8097891807556152,
+          "expected_r2436_snr": 2.165998702939554,
+          "background_calibrated": true,
+          "geometric_pixel": true
+        },
+        {
+          "exposure": "c4d_181107_030711",
+          "utc": "2018-11-07T03:07:56.130",
+          "band": "r",
+          "nominal_radec_deg": [
+            7.211601759515454,
+            3.5211346691027856
+          ],
+          "trial_radec_deg": [
+            7.206711355244394,
+            3.5190083926007913
+          ],
+          "trial_offset_east_north_arcsec": [
+            -17.572220000830526,
+            -7.654595407179416
+          ],
+          "raw_snr": 5.277708530426025,
+          "expected_r2436_snr": 2.7794865270212923,
+          "background_calibrated": true,
+          "geometric_pixel": true
+        }
+      ]
+    },
+    {
+      "grid_index": 1501,
+      "uv_sigma": [
+        -0.8677477477477478,
+        -1.7199999999999998
+      ],
+      "joint_snr": 2.9875524955490667,
+      "night_snr": [
+        2.690555743873119,
+        0.6569430017843843,
+        1.501173924654722
+      ],
+      "night_visits": [
+        1,
+        1,
+        1
+      ],
+      "mag_r_equiv": 24.865766875994968,
+      "passes_snr": false,
+      "passes_photometric_gate": false,
+      "visits": [
+        {
+          "exposure": "c4d_180909_075025",
+          "utc": "2018-09-09T07:51:10.992",
+          "band": "i",
+          "nominal_radec_deg": [
+            8.221361319173042,
+            3.9531182005568075
+          ],
+          "trial_radec_deg": [
+            8.216645090031708,
+            3.9509275911744863
+          ],
+          "trial_offset_east_north_arcsec": [
+            -16.938029737860447,
+            -7.886193776355522
+          ],
+          "raw_snr": 2.7024474143981934,
+          "expected_r2436_snr": 3.288706870597128,
+          "background_calibrated": true,
+          "geometric_pixel": true
+        },
+        {
+          "exposure": "c4d_181018_043536",
+          "utc": "2018-10-18T04:36:21.572",
+          "band": "i",
+          "nominal_radec_deg": [
+            7.528250947483797,
+            3.6578296110445634
+          ],
+          "trial_radec_deg": [
+            7.52285067257136,
+            3.6553442847466036
+          ],
+          "trial_offset_east_north_arcsec": [
+            -19.401385366439985,
+            -8.947174672656017
+          ],
+          "raw_snr": 0.6430667638778687,
+          "expected_r2436_snr": 2.165998702939554,
+          "background_calibrated": true,
+          "geometric_pixel": true
+        },
+        {
+          "exposure": "c4d_181107_030711",
+          "utc": "2018-11-07T03:07:56.130",
+          "band": "r",
+          "nominal_radec_deg": [
+            7.211601759515454,
+            3.5211346691027856
+          ],
+          "trial_radec_deg": [
+            7.205947119031052,
+            3.518537543250873
+          ],
+          "trial_offset_east_north_arcsec": [
+            -20.318276590247805,
+            -9.349653066886212
+          ],
+          "raw_snr": 1.5473154783248901,
+          "expected_r2436_snr": 2.7794865270212923,
+          "background_calibrated": true,
+          "geometric_pixel": true
+        }
+      ]
+    },
+    {
+      "grid_index": 3218,
+      "uv_sigma": [
+        -1.843963963963964,
+        0.5733333333333337
+      ],
+      "joint_snr": 2.819324570054431,
+      "night_snr": [
+        1.4842632338404655,
+        3.0998931312933564,
+        0.732993196696043
+      ],
+      "night_visits": [
+        1,
+        1,
+        1
+      ],
+      "mag_r_equiv": 24.927888751791443,
+      "passes_snr": false,
+      "passes_photometric_gate": false,
+      "visits": [
+        {
+          "exposure": "c4d_180909_075025",
+          "utc": "2018-09-09T07:51:10.992",
+          "band": "i",
+          "nominal_radec_deg": [
+            8.221361319173042,
+            3.9531182005568075
+          ],
+          "trial_radec_deg": [
+            8.211213558453117,
+            3.9487509550050754
+          ],
+          "trial_offset_east_north_arcsec": [
+            -36.4450215831013,
+            -15.722083986235784
+          ],
+          "raw_snr": 1.4961549043655396,
+          "expected_r2436_snr": 3.288706870597128,
+          "background_calibrated": true,
+          "geometric_pixel": true
+        },
+        {
+          "exposure": "c4d_181018_043536",
+          "utc": "2018-10-18T04:36:21.572",
+          "band": "i",
+          "nominal_radec_deg": [
+            7.528250947483797,
+            3.6578296110445634
+          ],
+          "trial_radec_deg": [
+            7.516650213873692,
+            3.6528351386082933
+          ],
+          "trial_offset_east_north_arcsec": [
+            -41.67756400414072,
+            -17.98010077057192
+          ],
+          "raw_snr": 3.086016893386841,
+          "expected_r2436_snr": 2.165998702939554,
+          "background_calibrated": true,
+          "geometric_pixel": true
+        },
+        {
+          "exposure": "c4d_181107_030711",
+          "utc": "2018-11-07T03:07:56.130",
+          "band": "r",
+          "nominal_radec_deg": [
+            7.211601759515454,
+            3.5211346691027856
+          ],
+          "trial_radec_deg": [
+            7.199460688538396,
+            3.5159020985858978
+          ],
+          "trial_offset_east_north_arcsec": [
+            -43.6253443334105,
+            -18.83725386079556
+          ],
+          "raw_snr": 0.7791347503662109,
+          "expected_r2436_snr": 2.7794865270212923,
+          "background_calibrated": true,
+          "geometric_pixel": true
+        }
+      ]
+    },
+    {
+      "grid_index": 1746,
+      "uv_sigma": [
+        2.928648648648649,
+        -1.7199999999999998
+      ],
+      "joint_snr": 2.7185414305855966,
+      "night_snr": [
+        2.8166472241282468,
+        0.7299832487478852,
+        -0.046141553670167916
+      ],
+      "night_visits": [
+        1,
+        1,
+        0
+      ],
+      "mag_r_equiv": 24.747422762456587,
+      "passes_snr": false,
+      "passes_photometric_gate": false,
+      "visits": [
+        {
+          "exposure": "c4d_180909_075025",
+          "utc": "2018-09-09T07:51:10.992",
+          "band": "i",
+          "nominal_radec_deg": [
+            8.221361319173042,
+            3.9531182005568075
+          ],
+          "trial_radec_deg": [
+            8.237502427244227,
+            3.959999321874709
+          ],
+          "trial_offset_east_north_arcsec": [
+            57.969738178254005,
+            24.77203674444449
+          ],
+          "raw_snr": 2.8285388946533203,
+          "expected_r2436_snr": 3.288706870597128,
+          "background_calibrated": true,
+          "geometric_pixel": true
+        },
+        {
+          "exposure": "c4d_181018_043536",
+          "utc": "2018-10-18T04:36:21.572",
+          "band": "i",
+          "nominal_radec_deg": [
+            7.528250947483797,
+            3.6578296110445634
+          ],
+          "trial_radec_deg": [
+            7.5466995988594325,
+            3.6657070987506195
+          ],
+          "trial_offset_east_north_arcsec": [
+            66.27984697695281,
+            28.35895574180182
+          ],
+          "raw_snr": 0.7161070108413696,
+          "expected_r2436_snr": 2.165998702939554,
+          "background_calibrated": true,
+          "geometric_pixel": true
+        },
+        {
+          "exposure": "c4d_181107_030711",
+          "utc": "2018-11-07T03:07:56.130",
+          "band": "r",
+          "nominal_radec_deg": [
+            7.211601759515454,
+            3.5211346691027856
+          ],
+          "trial_radec_deg": [
+            7.230908557497918,
+            3.5293904128964684
+          ],
+          "trial_offset_east_north_arcsec": [
+            69.37326299732467,
+            29.720677657258726
+          ],
+          "raw_snr": null,
+          "expected_r2436_snr": 2.6121495929940637,
+          "background_calibrated": true,
+          "geometric_pixel": true
+        }
+      ]
+    }
+  ],
+  "passing_peaks": [
+    {
+      "grid_index": 2384,
+      "uv_sigma": [
+        -0.976216216216216,
+        -0.5733333333333333
+      ],
+      "joint_snr": 8.588863685976277,
+      "night_snr": [
+        6.162094764411449,
+        4.796345510520041,
+        3.8813520185649395
+      ],
+      "night_visits": [
+        1,
+        1,
+        1
+      ],
+      "mag_r_equiv": 23.72804610150586,
+      "passes_snr": true,
+      "passes_photometric_gate": true,
+      "visits": [
+        {
+          "exposure": "c4d_180909_075025",
+          "utc": "2018-09-09T07:51:10.992",
+          "band": "i",
+          "nominal_radec_deg": [
+            8.221361319173042,
+            3.9531182005568075
+          ],
+          "trial_radec_deg": [
+            8.216015057963665,
+            3.950746446159803
+          ],
+          "trial_offset_east_north_arcsec": [
+            -19.200748868869425,
+            -8.53831582921565
+          ],
+          "raw_snr": 6.173986434936523,
+          "expected_r2436_snr": 3.288706870597128,
+          "background_calibrated": true,
+          "geometric_pixel": true
+        },
+        {
+          "exposure": "c4d_181018_043536",
+          "utc": "2018-10-18T04:36:21.572",
+          "band": "i",
+          "nominal_radec_deg": [
+            7.528250947483797,
+            3.6578296110445634
+          ],
+          "trial_radec_deg": [
+            7.522135335851334,
+            3.65512599307785
+          ],
+          "trial_offset_east_north_arcsec": [
+            -21.97135145095107,
+            -9.733024680168183
+          ],
+          "raw_snr": 4.782469272613525,
+          "expected_r2436_snr": 2.165998702939554,
+          "background_calibrated": true,
+          "geometric_pixel": true
+        },
+        {
+          "exposure": "c4d_181107_030711",
+          "utc": "2018-11-07T03:07:56.130",
+          "band": "r",
+          "nominal_radec_deg": [
+            7.211601759515454,
+            3.5211346691027856
+          ],
+          "trial_radec_deg": [
+            7.205200047631411,
+            3.518305107882945
+          ],
+          "trial_offset_east_north_arcsec": [
+            -23.002656503071904,
+            -10.18642039142639
+          ],
+          "raw_snr": 3.9274935722351074,
+          "expected_r2436_snr": 2.7794865270212923,
+          "background_calibrated": true,
+          "geometric_pixel": true
+        }
+      ]
+    }
+  ],
+  "controls": [
+    {
+      "north_arcsec": -30.0,
+      "grid_in_two_nights": 3997,
+      "max_joint_snr": 9.289050757796607,
+      "snr_gate_points": 0,
+      "photometric_gate_points": 0
+    },
+    {
+      "north_arcsec": -24.0,
+      "grid_in_two_nights": 4078,
+      "max_joint_snr": 5.1204985173329645,
+      "snr_gate_points": 0,
+      "photometric_gate_points": 0
+    },
+    {
+      "north_arcsec": -19.0,
+      "grid_in_two_nights": 4081,
+      "max_joint_snr": 16.722117893745505,
+      "snr_gate_points": 0,
+      "photometric_gate_points": 0
+    },
+    {
+      "north_arcsec": -15.0,
+      "grid_in_two_nights": 4080,
+      "max_joint_snr": 6.839280112693532,
+      "snr_gate_points": 0,
+      "photometric_gate_points": 0
+    },
+    {
+      "north_arcsec": -12.0,
+      "grid_in_two_nights": 3990,
+      "max_joint_snr": 4.977640525136416,
+      "snr_gate_points": 0,
+      "photometric_gate_points": 0
+    },
+    {
+      "north_arcsec": -9.0,
+      "grid_in_two_nights": 3937,
+      "max_joint_snr": 3.8411938980547617,
+      "snr_gate_points": 0,
+      "photometric_gate_points": 0
+    },
+    {
+      "north_arcsec": -6.0,
+      "grid_in_two_nights": 3943,
+      "max_joint_snr": 133.0600083796161,
+      "snr_gate_points": 20,
+      "photometric_gate_points": 3
+    },
+    {
+      "north_arcsec": 6.0,
+      "grid_in_two_nights": 3556,
+      "max_joint_snr": 4.13639851372684,
+      "snr_gate_points": 0,
+      "photometric_gate_points": 0
+    },
+    {
+      "north_arcsec": 9.0,
+      "grid_in_two_nights": 3363,
+      "max_joint_snr": 3.8344045876286152,
+      "snr_gate_points": 0,
+      "photometric_gate_points": 0
+    },
+    {
+      "north_arcsec": 12.0,
+      "grid_in_two_nights": 3448,
+      "max_joint_snr": 6.4593473357033515,
+      "snr_gate_points": 1,
+      "photometric_gate_points": 1
+    },
+    {
+      "north_arcsec": 15.0,
+      "grid_in_two_nights": 3533,
+      "max_joint_snr": 6.502901357557043,
+      "snr_gate_points": 0,
+      "photometric_gate_points": 0
+    },
+    {
+      "north_arcsec": 19.0,
+      "grid_in_two_nights": 3576,
+      "max_joint_snr": 3.139151452630604,
+      "snr_gate_points": 0,
+      "photometric_gate_points": 0
+    },
+    {
+      "north_arcsec": 24.0,
+      "grid_in_two_nights": 3865,
+      "max_joint_snr": 5.503643024584378,
+      "snr_gate_points": 0,
+      "photometric_gate_points": 0
+    },
+    {
+      "north_arcsec": 30.0,
+      "grid_in_two_nights": 4000,
+      "max_joint_snr": 4.765789171474981,
+      "snr_gate_points": 0,
+      "photometric_gate_points": 0
+    }
+  ],
+  "injections_matched_samples": {
+    "full_tested": 4081,
+    "two_nights_tested": 3925,
+    "snr_recovered": 315,
+    "photometric_recovered": 307
+  }
+}

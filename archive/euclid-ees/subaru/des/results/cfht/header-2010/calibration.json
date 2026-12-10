@@ -1,0 +1,127 @@
+[
+  {
+    "file": "1257738p-0.fits",
+    "source": "1257738p",
+    "utc": "2010-11-05T05:18:44.094",
+    "band": "i",
+    "pixel_arcsec": 0.18698399280000003,
+    "fwhm_arcsec": 1.05,
+    "detector_area": [
+      721,
+      720
+    ],
+    "zeropoint_ab": 32.365187357707065,
+    "zeropoint_scatter_mag": null,
+    "reference_star_matches": 3,
+    "matched_noise_counts": 576.9518432617188,
+    "catalog_sources": 80,
+    "wcs_catalog_shift_pix": [
+      0.0,
+      0.0
+    ],
+    "five_sigma_r_equiv": 23.96491343390189,
+    "fits_has_dq_mask": false,
+    "independent_header_zp": 32.365187357707065,
+    "calibration_origin": "CFHT Elixir count-rate fallback"
+  },
+  {
+    "file": "1257739p-0.fits",
+    "source": "1257739p",
+    "utc": "2010-11-05T05:26:26.653",
+    "band": "i",
+    "pixel_arcsec": 0.18698399280000003,
+    "fwhm_arcsec": 1.05,
+    "detector_area": [
+      721,
+      721
+    ],
+    "zeropoint_ab": 32.3651846876176,
+    "zeropoint_scatter_mag": null,
+    "reference_star_matches": 3,
+    "matched_noise_counts": 591.3126220703125,
+    "catalog_sources": 81,
+    "wcs_catalog_shift_pix": [
+      0.0,
+      0.0
+    ],
+    "five_sigma_r_equiv": 23.93821680307067,
+    "fits_has_dq_mask": false,
+    "independent_header_zp": 32.3651846876176,
+    "calibration_origin": "CFHT Elixir count-rate fallback"
+  },
+  {
+    "file": "1257740p-0.fits",
+    "source": "1257740p",
+    "utc": "2010-11-05T05:34:09.756",
+    "band": "i",
+    "pixel_arcsec": 0.18698399280000003,
+    "fwhm_arcsec": 1.05,
+    "detector_area": [
+      721,
+      720
+    ],
+    "zeropoint_ab": 32.36517943558408,
+    "zeropoint_scatter_mag": null,
+    "reference_star_matches": 3,
+    "matched_noise_counts": 556.2239990234375,
+    "catalog_sources": 81,
+    "wcs_catalog_shift_pix": [
+      0.0,
+      0.0
+    ],
+    "five_sigma_r_equiv": 24.004630116881984,
+    "fits_has_dq_mask": false,
+    "independent_header_zp": 32.36517943558408,
+    "calibration_origin": "CFHT Elixir count-rate fallback"
+  },
+  {
+    "file": "1257741p-0.fits",
+    "source": "1257741p",
+    "utc": "2010-11-05T05:41:48.115",
+    "band": "i",
+    "pixel_arcsec": 0.18698399280000003,
+    "fwhm_arcsec": 1.05,
+    "detector_area": [
+      720,
+      721
+    ],
+    "zeropoint_ab": 32.36516617684656,
+    "zeropoint_scatter_mag": null,
+    "reference_star_matches": 5,
+    "matched_noise_counts": 538.0054931640625,
+    "catalog_sources": 80,
+    "wcs_catalog_shift_pix": [
+      0.0,
+      0.0
+    ],
+    "five_sigma_r_equiv": 24.040774391159026,
+    "fits_has_dq_mask": false,
+    "independent_header_zp": 32.36516617684656,
+    "calibration_origin": "CFHT Elixir count-rate fallback"
+  },
+  {
+    "file": "1257744p-0.fits",
+    "source": "1257744p",
+    "utc": "2010-11-05T06:04:50.493",
+    "band": "i",
+    "pixel_arcsec": 0.18698399280000003,
+    "fwhm_arcsec": 1.05,
+    "detector_area": [
+      721,
+      435
+    ],
+    "zeropoint_ab": 32.365187357707065,
+    "zeropoint_scatter_mag": null,
+    "reference_star_matches": 0,
+    "matched_noise_counts": 527.8551635742188,
+    "catalog_sources": 39,
+    "wcs_catalog_shift_pix": [
+      0.0,
+      0.0
+    ],
+    "five_sigma_r_equiv": 24.06147541122091,
+    "fits_has_dq_mask": false,
+    "independent_header_zp": 32.365187357707065,
+    "calibration_origin": "CFHT Elixir count-rate fallback"
+  }
+]

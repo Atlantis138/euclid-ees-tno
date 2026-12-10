@@ -1,0 +1,27 @@
+[
+  {
+    "file": "862954p-0.fits",
+    "source": "862954p",
+    "utc": "2006-08-20T12:31:07.089",
+    "band": "i",
+    "pixel_arcsec": 0.18576199262763493,
+    "fwhm_arcsec": 1.05,
+    "detector_area": [
+      750,
+      754
+    ],
+    "zeropoint_ab": 27.78751040953823,
+    "zeropoint_scatter_mag": 0.1378007712992373,
+    "reference_star_matches": 4,
+    "matched_noise_counts": 392.1427917480469,
+    "catalog_sources": 121,
+    "wcs_catalog_shift_pix": [
+      0.0,
+      0.0
+    ],
+    "five_sigma_r_equiv": 19.806474807828884,
+    "fits_has_dq_mask": false,
+    "independent_header_zp": null,
+    "calibration_origin": "Legacy Surveys stars"
+  }
+]

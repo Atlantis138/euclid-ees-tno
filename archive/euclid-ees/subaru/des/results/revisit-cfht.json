@@ -1,0 +1,509 @@
+{
+  "site": "cfht",
+  "science_crops": 11,
+  "fixed_coordinate_results": {
+    "2015": {
+      "joint_raw_matched_snr": 0.0,
+      "joint_empirical_snr": null,
+      "translated_controls": {
+        "count": 3646,
+        "center": 0.0,
+        "scale": 1.0,
+        "at_least_as_high": null,
+        "maximum": 0.0
+      },
+      "expected_snr_r2436": 0.0,
+      "nominal_5sigma_r_equiv": null,
+      "nights": [
+        "2015-06-23",
+        "2015-07-14",
+        "2015-07-19",
+        "2015-08-11",
+        "2015-09-08",
+        "2015-10-03",
+        "2015-10-07"
+      ],
+      "night_snr": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "night_count": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "visits": [
+        {
+          "exposure": "1816020p",
+          "utc": "2015-06-23T13:41:10.913",
+          "band": "r",
+          "position": [
+            5.238227885997826,
+            2.6349252592196546
+          ],
+          "ellipse_arcsec": [
+            1.1244445685004978,
+            0.8990367304633679
+          ],
+          "usable": false,
+          "raw_matched_snr": null,
+          "model_snr_r2436": null
+        },
+        {
+          "exposure": "1820241p",
+          "utc": "2015-07-14T14:06:21.779",
+          "band": "r",
+          "position": [
+            5.261168610037723,
+            2.6483851240191396
+          ],
+          "ellipse_arcsec": [
+            1.1138620641626313,
+            0.899141788894448
+          ],
+          "usable": false,
+          "raw_matched_snr": null,
+          "model_snr_r2436": null
+        },
+        {
+          "exposure": "1821417p",
+          "utc": "2015-07-19T13:36:14.767",
+          "band": "r",
+          "position": [
+            5.244203439820997,
+            2.6419000114376403
+          ],
+          "ellipse_arcsec": [
+            1.1065577669808313,
+            0.899161061875875
+          ],
+          "usable": false,
+          "raw_matched_snr": null,
+          "model_snr_r2436": 0.01487293577302246
+        },
+        {
+          "exposure": "1828150p",
+          "utc": "2015-08-11T11:12:32.510",
+          "band": "r",
+          "position": [
+            5.063734667711414,
+            2.5675786819355366
+          ],
+          "ellipse_arcsec": [
+            1.0553718199221864,
+            0.8991774045152297
+          ],
+          "usable": false,
+          "raw_matched_snr": null,
+          "model_snr_r2436": 0.010963375827376151
+        },
+        {
+          "exposure": "1831810p",
+          "utc": "2015-09-08T09:01:54.641",
+          "band": "r",
+          "position": [
+            4.660293739681169,
+            2.3965976337479886
+          ],
+          "ellipse_arcsec": [
+            0.9874919953292195,
+            0.8989390432078462
+          ],
+          "usable": false,
+          "raw_matched_snr": null,
+          "model_snr_r2436": null
+        },
+        {
+          "exposure": "1836153p",
+          "utc": "2015-10-03T08:03:56.712",
+          "band": "r",
+          "position": [
+            4.212864078993864,
+            2.20456575233121
+          ],
+          "ellipse_arcsec": [
+            0.9714866603944758,
+            0.8984006499858659
+          ],
+          "usable": false,
+          "raw_matched_snr": null,
+          "model_snr_r2436": 5.6364875962758445
+        },
+        {
+          "exposure": "1836369p",
+          "utc": "2015-10-07T06:52:33.773",
+          "band": "r",
+          "position": [
+            4.141330386478627,
+            2.1736889518073856
+          ],
+          "ellipse_arcsec": [
+            0.9747426398820674,
+            0.898285520942687
+          ],
+          "usable": false,
+          "raw_matched_snr": null,
+          "model_snr_r2436": 4.451019836013576
+        },
+        {
+          "exposure": "1836381p",
+          "utc": "2015-10-07T07:38:03.725",
+          "band": "r",
+          "position": [
+            4.1407523982102745,
+            2.1734434241462934
+          ],
+          "ellipse_arcsec": [
+            0.9747753896745291,
+            0.8982845742565855
+          ],
+          "usable": false,
+          "raw_matched_snr": null,
+          "model_snr_r2436": 6.889940048970524
+        },
+        {
+          "exposure": "1836393p",
+          "utc": "2015-10-07T08:55:05.557",
+          "band": "r",
+          "position": [
+            4.139771754205315,
+            2.1730276221074827
+          ],
+          "ellipse_arcsec": [
+            0.9748311625302303,
+            0.8982829643005347
+          ],
+          "usable": false,
+          "raw_matched_snr": null,
+          "model_snr_r2436": 5.828025364025042
+        }
+      ]
+    },
+    "2016": {
+      "joint_raw_matched_snr": 0.0,
+      "joint_empirical_snr": null,
+      "translated_controls": {
+        "count": 3646,
+        "center": 0.0,
+        "scale": 1.0,
+        "at_least_as_high": null,
+        "maximum": 0.0
+      },
+      "expected_snr_r2436": 0.0,
+      "nominal_5sigma_r_equiv": null,
+      "nights": [
+        "2016-11-03"
+      ],
+      "night_snr": [
+        0.0
+      ],
+      "night_count": [
+        0
+      ],
+      "visits": [
+        {
+          "exposure": "2010951p",
+          "utc": "2016-11-03T05:30:46.903",
+          "band": "r",
+          "position": [
+            4.877810822675649,
+            2.4998448433589533
+          ],
+          "ellipse_arcsec": [
+            0.9782524454779623,
+            0.8888415721225539
+          ],
+          "usable": false,
+          "raw_matched_snr": null,
+          "model_snr_r2436": 5.126460433384786
+        }
+      ]
+    }
+  },
+  "calibration": [
+    {
+      "file": "1816020p-1.fits",
+      "source": "1816020p",
+      "utc": "2015-06-23T13:41:10.913",
+      "band": "r",
+      "pixel_arcsec": 0.18698399280000003,
+      "fwhm_arcsec": 1.05,
+      "detector_area": [
+        266,
+        1297
+      ],
+      "zeropoint_ab": null,
+      "zeropoint_scatter_mag": null,
+      "reference_star_matches": 0,
+      "matched_noise_counts": 306.29638671875,
+      "catalog_sources": 0,
+      "wcs_catalog_shift_pix": [
+        0.0,
+        0.0
+      ],
+      "five_sigma_r_equiv": null,
+      "fits_has_dq_mask": false,
+      "independent_header_zp": null,
+      "calibration_origin": "unavailable"
+    },
+    {
+      "file": "1816020p-2.fits",
+      "source": "1816020p",
+      "utc": "2015-06-23T13:41:10.913",
+      "band": "r",
+      "pixel_arcsec": 0.18439505852116242,
+      "fwhm_arcsec": 0.6647520361043069,
+      "detector_area": [
+        3986,
+        1371
+      ],
+      "zeropoint_ab": 32.16929623514624,
+      "zeropoint_scatter_mag": 0.10495135975437525,
+      "reference_star_matches": 27,
+      "matched_noise_counts": 183.7266082763672,
+      "catalog_sources": 705,
+      "wcs_catalog_shift_pix": [
+        0.5523213663211664,
+        -1.5532955816506728
+      ],
+      "five_sigma_r_equiv": 24.761441079992814,
+      "fits_has_dq_mask": false,
+      "independent_header_zp": null,
+      "calibration_origin": "Legacy Surveys stars"
+    },
+    {
+      "file": "1820241p-0.fits",
+      "source": "1820241p",
+      "utc": "2015-07-14T14:06:21.779",
+      "band": "r",
+      "pixel_arcsec": 0.18497092905452084,
+      "fwhm_arcsec": 0.6226487500048508,
+      "detector_area": [
+        4099,
+        803
+      ],
+      "zeropoint_ab": null,
+      "zeropoint_scatter_mag": null,
+      "reference_star_matches": 15,
+      "matched_noise_counts": 156.6512451171875,
+      "catalog_sources": 429,
+      "wcs_catalog_shift_pix": [
+        2.825995057193566,
+        -1.7427483962046608
+      ],
+      "five_sigma_r_equiv": null,
+      "fits_has_dq_mask": false,
+      "independent_header_zp": null,
+      "calibration_origin": "unavailable"
+    },
+    {
+      "file": "1821417p-0.fits",
+      "source": "1821417p",
+      "utc": "2015-07-19T13:36:14.767",
+      "band": "r",
+      "pixel_arcsec": 0.18698399280000003,
+      "fwhm_arcsec": 1.05,
+      "detector_area": [
+        3911,
+        1022
+      ],
+      "zeropoint_ab": 25.844603892116755,
+      "zeropoint_scatter_mag": 0.16037474719301026,
+      "reference_star_matches": 3,
+      "matched_noise_counts": 263.9033203125,
+      "catalog_sources": 516,
+      "wcs_catalog_shift_pix": [
+        0.0,
+        0.0
+      ],
+      "five_sigma_r_equiv": 18.04356674539762,
+      "fits_has_dq_mask": false,
+      "independent_header_zp": null,
+      "calibration_origin": "Legacy Surveys stars"
+    },
+    {
+      "file": "1828150p-0.fits",
+      "source": "1828150p",
+      "utc": "2015-08-11T11:12:32.510",
+      "band": "r",
+      "pixel_arcsec": 0.18698399280000003,
+      "fwhm_arcsec": 1.05,
+      "detector_area": [
+        4128,
+        781
+      ],
+      "zeropoint_ab": 25.57800525691538,
+      "zeropoint_scatter_mag": 0.18440532698987872,
+      "reference_star_matches": 3,
+      "matched_noise_counts": 280.0643310546875,
+      "catalog_sources": 522,
+      "wcs_catalog_shift_pix": [
+        0.0,
+        0.0
+      ],
+      "five_sigma_r_equiv": 17.71243574438893,
+      "fits_has_dq_mask": false,
+      "independent_header_zp": null,
+      "calibration_origin": "Legacy Surveys stars"
+    },
+    {
+      "file": "1831810p-0.fits",
+      "source": "1831810p",
+      "utc": "2015-09-08T09:01:54.641",
+      "band": "r",
+      "pixel_arcsec": 0.18698399280000003,
+      "fwhm_arcsec": 1.05,
+      "detector_area": [
+        4064,
+        381
+      ],
+      "zeropoint_ab": null,
+      "zeropoint_scatter_mag": null,
+      "reference_star_matches": 4,
+      "matched_noise_counts": 267.5541076660156,
+      "catalog_sources": 225,
+      "wcs_catalog_shift_pix": [
+        0.0,
+        0.0
+      ],
+      "five_sigma_r_equiv": null,
+      "fits_has_dq_mask": false,
+      "independent_header_zp": null,
+      "calibration_origin": "unavailable"
+    },
+    {
+      "file": "1836153p-0.fits",
+      "source": "1836153p",
+      "utc": "2015-10-03T08:03:56.712",
+      "band": "r",
+      "pixel_arcsec": 0.184307158566972,
+      "fwhm_arcsec": 0.8604822532974479,
+      "detector_area": [
+        3530,
+        492
+      ],
+      "zeropoint_ab": 32.167812235067885,
+      "zeropoint_scatter_mag": 0.023483646884398537,
+      "reference_star_matches": 13,
+      "matched_noise_counts": 235.56802368164062,
+      "catalog_sources": 284,
+      "wcs_catalog_shift_pix": [
+        1.1979737746321462,
+        2.3313676165062134
+      ],
+      "five_sigma_r_equiv": 24.490096378221818,
+      "fits_has_dq_mask": false,
+      "independent_header_zp": null,
+      "calibration_origin": "Legacy Surveys stars"
+    },
+    {
+      "file": "1836369p-0.fits",
+      "source": "1836369p",
+      "utc": "2015-10-07T06:52:33.773",
+      "band": "r",
+      "pixel_arcsec": 0.18424537879522018,
+      "fwhm_arcsec": 0.8532869927007394,
+      "detector_area": [
+        4039,
+        548
+      ],
+      "zeropoint_ab": 31.91502525172297,
+      "zeropoint_scatter_mag": 0.12159184030790367,
+      "reference_star_matches": 11,
+      "matched_noise_counts": 236.34725952148438,
+      "catalog_sources": 336,
+      "wcs_catalog_shift_pix": [
+        1.8963018620518994,
+        2.2915403919423625
+      ],
+      "five_sigma_r_equiv": 24.23372381347109,
+      "fits_has_dq_mask": false,
+      "independent_header_zp": null,
+      "calibration_origin": "Legacy Surveys stars"
+    },
+    {
+      "file": "1836381p-0.fits",
+      "source": "1836381p",
+      "utc": "2015-10-07T07:38:03.725",
+      "band": "r",
+      "pixel_arcsec": 0.18424143348350547,
+      "fwhm_arcsec": 0.6703233170609109,
+      "detector_area": [
+        4032,
+        534
+      ],
+      "zeropoint_ab": 32.06234684209752,
+      "zeropoint_scatter_mag": 0.06580545563197951,
+      "reference_star_matches": 10,
+      "matched_noise_counts": 174.8732147216797,
+      "catalog_sources": 332,
+      "wcs_catalog_shift_pix": [
+        1.5847930046800798,
+        2.220633953683773
+      ],
+      "five_sigma_r_equiv": 24.708113596717638,
+      "fits_has_dq_mask": false,
+      "independent_header_zp": null,
+      "calibration_origin": "Legacy Surveys stars"
+    },
+    {
+      "file": "1836393p-0.fits",
+      "source": "1836393p",
+      "utc": "2015-10-07T08:55:05.557",
+      "band": "r",
+      "pixel_arcsec": 0.18424839339038532,
+      "fwhm_arcsec": 0.7550471094308172,
+      "detector_area": [
+        4022,
+        510
+      ],
+      "zeropoint_ab": 32.02127197480186,
+      "zeropoint_scatter_mag": 0.07643686955824693,
+      "reference_star_matches": 10,
+      "matched_noise_counts": 199.06153869628906,
+      "catalog_sources": 316,
+      "wcs_catalog_shift_pix": [
+        1.818465607383331,
+        2.0602010134258535
+      ],
+      "five_sigma_r_equiv": 24.526378572124525,
+      "fits_has_dq_mask": false,
+      "independent_header_zp": null,
+      "calibration_origin": "Legacy Surveys stars"
+    },
+    {
+      "file": "2010951p-0.fits",
+      "source": "2010951p",
+      "utc": "2016-11-03T05:30:46.903",
+      "band": "r",
+      "pixel_arcsec": 0.1843731258541281,
+      "fwhm_arcsec": 0.829931779835877,
+      "detector_area": [
+        2434,
+        1514
+      ],
+      "zeropoint_ab": 32.00451193766521,
+      "zeropoint_scatter_mag": 0.1291156208474485,
+      "reference_star_matches": 16,
+      "matched_noise_counts": 222.83692932128906,
+      "catalog_sources": 473,
+      "wcs_catalog_shift_pix": [
+        0.6574956237811307,
+        2.3184406513391878
+      ],
+      "five_sigma_r_equiv": 24.3871190136294,
+      "fits_has_dq_mask": false,
+      "independent_header_zp": null,
+      "calibration_origin": "Legacy Surveys stars"
+    }
+  ]
+}

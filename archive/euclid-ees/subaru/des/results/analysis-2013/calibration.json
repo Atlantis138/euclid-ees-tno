@@ -1,0 +1,802 @@
+[
+  {
+    "file": "c4d_130930_035307-S16.fits",
+    "source": "c4d_130930_035307",
+    "utc": "2013-09-30T03:53:52.877",
+    "band": "r",
+    "pixel_arcsec": 0.2622974709844354,
+    "fwhm_arcsec": 0.9788383416448503,
+    "detector_area": [
+      4094,
+      1708
+    ],
+    "zeropoint_ab": 29.886009743148666,
+    "zeropoint_scatter_mag": 0.01788833433319992,
+    "reference_star_matches": 83,
+    "matched_noise_counts": 58.583919525146484,
+    "catalog_sources": 2140,
+    "wcs_catalog_shift_pix": [
+      -0.713444998267903,
+      -0.763428493902893
+    ],
+    "five_sigma_r_equiv": 23.71913867092665,
+    "fits_has_dq_mask": true,
+    "independent_header_zp": 30.21,
+    "calibration_origin": "Legacy Surveys stars"
+  },
+  {
+    "file": "c4d_130930_035307-S27.fits",
+    "source": "c4d_130930_035307",
+    "utc": "2013-09-30T03:53:52.877",
+    "band": "r",
+    "pixel_arcsec": 0.2622974709844354,
+    "fwhm_arcsec": 1.2375404519022448,
+    "detector_area": [
+      1280,
+      1577
+    ],
+    "zeropoint_ab": 30.21,
+    "zeropoint_scatter_mag": null,
+    "reference_star_matches": 2,
+    "matched_noise_counts": 72.70545196533203,
+    "catalog_sources": 25,
+    "wcs_catalog_shift_pix": [
+      0.0,
+      0.0
+    ],
+    "five_sigma_r_equiv": 23.80865754283487,
+    "fits_has_dq_mask": true,
+    "independent_header_zp": 30.21,
+    "calibration_origin": "DES header fallback"
+  },
+  {
+    "file": "c4d_130930_035307-S22.fits",
+    "source": "c4d_130930_035307",
+    "utc": "2013-09-30T03:53:52.877",
+    "band": "r",
+    "pixel_arcsec": 0.2622974709844354,
+    "fwhm_arcsec": 0.9401749599653865,
+    "detector_area": [
+      3405,
+      2046
+    ],
+    "zeropoint_ab": 29.839581623101722,
+    "zeropoint_scatter_mag": 0.017492545588886552,
+    "reference_star_matches": 97,
+    "matched_noise_counts": 56.182159423828125,
+    "catalog_sources": 2092,
+    "wcs_catalog_shift_pix": [
+      -0.693393283406067,
+      -0.6313365736735932
+    ],
+    "five_sigma_r_equiv": 23.718160542816307,
+    "fits_has_dq_mask": true,
+    "independent_header_zp": 30.21,
+    "calibration_origin": "Legacy Surveys stars"
+  },
+  {
+    "file": "c4d_130930_035307-S17.fits",
+    "source": "c4d_130930_035307",
+    "utc": "2013-09-30T03:53:52.877",
+    "band": "r",
+    "pixel_arcsec": 0.2622974709844354,
+    "fwhm_arcsec": 1.038276747286332,
+    "detector_area": [
+      1280,
+      1704
+    ],
+    "zeropoint_ab": 29.946378477475243,
+    "zeropoint_scatter_mag": 0.003510111009186046,
+    "reference_star_matches": 4,
+    "matched_noise_counts": 62.28126907348633,
+    "catalog_sources": 74,
+    "wcs_catalog_shift_pix": [
+      -0.7669076520771796,
+      -0.6509155930154691
+    ],
+    "five_sigma_r_equiv": 23.713059833179635,
+    "fits_has_dq_mask": true,
+    "independent_header_zp": 30.21,
+    "calibration_origin": "Legacy Surveys stars"
+  },
+  {
+    "file": "c4d_130930_035307-S26.fits",
+    "source": "c4d_130930_035307",
+    "utc": "2013-09-30T03:53:52.877",
+    "band": "r",
+    "pixel_arcsec": 0.2622974709844354,
+    "fwhm_arcsec": 0.9069284785820408,
+    "detector_area": [
+      4094,
+      1578
+    ],
+    "zeropoint_ab": 29.782512024124276,
+    "zeropoint_scatter_mag": 0.018549883908744562,
+    "reference_star_matches": 67,
+    "matched_noise_counts": 55.77729415893555,
+    "catalog_sources": 2046,
+    "wcs_catalog_shift_pix": [
+      -0.6080172306735108,
+      -0.518508388447458
+    ],
+    "five_sigma_r_equiv": 23.66894340789024,
+    "fits_has_dq_mask": true,
+    "independent_header_zp": 30.21,
+    "calibration_origin": "Legacy Surveys stars"
+  },
+  {
+    "file": "c4d_130930_035307-S21.fits",
+    "source": "c4d_130930_035307",
+    "utc": "2013-09-30T03:53:52.877",
+    "band": "r",
+    "pixel_arcsec": 0.2622974709844354,
+    "fwhm_arcsec": 0.8731788494608136,
+    "detector_area": [
+      2179,
+      2046
+    ],
+    "zeropoint_ab": 29.731707085242498,
+    "zeropoint_scatter_mag": 0.01920978782688854,
+    "reference_star_matches": 42,
+    "matched_noise_counts": 51.229366302490234,
+    "catalog_sources": 995,
+    "wcs_catalog_shift_pix": [
+      -0.6783812838223184,
+      -0.779207903094175
+    ],
+    "five_sigma_r_equiv": 23.710484614978718,
+    "fits_has_dq_mask": true,
+    "independent_header_zp": 30.21,
+    "calibration_origin": "Legacy Surveys stars"
+  },
+  {
+    "file": "c4d_131013_024638-N16.fits",
+    "source": "c4d_131013_024638",
+    "utc": "2013-10-13T02:47:23.913",
+    "band": "i",
+    "pixel_arcsec": 0.26228606646434566,
+    "fwhm_arcsec": 0.8454659981597245,
+    "detector_area": [
+      1749,
+      2046
+    ],
+    "zeropoint_ab": 30.085480733389097,
+    "zeropoint_scatter_mag": 0.01411304537764368,
+    "reference_star_matches": 24,
+    "matched_noise_counts": 84.55258178710938,
+    "catalog_sources": 553,
+    "wcs_catalog_shift_pix": [
+      -0.656641413292391,
+      -0.8545934063521372
+    ],
+    "five_sigma_r_equiv": 23.770238539587023,
+    "fits_has_dq_mask": true,
+    "independent_header_zp": 30.294,
+    "calibration_origin": "Legacy Surveys stars"
+  },
+  {
+    "file": "c4d_131013_024638-N2.fits",
+    "source": "c4d_131013_024638",
+    "utc": "2013-10-13T02:47:23.913",
+    "band": "i",
+    "pixel_arcsec": 0.26228606646434566,
+    "fwhm_arcsec": 1.0541557657293168,
+    "detector_area": [
+      1784,
+      859
+    ],
+    "zeropoint_ab": 30.294,
+    "zeropoint_scatter_mag": null,
+    "reference_star_matches": 0,
+    "matched_noise_counts": 108.73480224609375,
+    "catalog_sources": 0,
+    "wcs_catalog_shift_pix": [
+      0.0,
+      0.0
+    ],
+    "five_sigma_r_equiv": 23.705653566746047,
+    "fits_has_dq_mask": true,
+    "independent_header_zp": 30.294,
+    "calibration_origin": "DES header fallback"
+  },
+  {
+    "file": "c4d_131013_024638-N15.fits",
+    "source": "c4d_131013_024638",
+    "utc": "2013-10-13T02:47:23.913",
+    "band": "i",
+    "pixel_arcsec": 0.26228606646434566,
+    "fwhm_arcsec": 0.7306668646815547,
+    "detector_area": [
+      3904,
+      2046
+    ],
+    "zeropoint_ab": 29.91635771830274,
+    "zeropoint_scatter_mag": 0.02896927730523556,
+    "reference_star_matches": 121,
+    "matched_noise_counts": 71.20118713378906,
+    "catalog_sources": 2064,
+    "wcs_catalog_shift_pix": [
+      -0.6828575520685263,
+      -0.6224610101253347
+    ],
+    "five_sigma_r_equiv": 23.78771462079486,
+    "fits_has_dq_mask": true,
+    "independent_header_zp": 30.294,
+    "calibration_origin": "Legacy Surveys stars"
+  },
+  {
+    "file": "c4d_131013_024638-N3.fits",
+    "source": "c4d_131013_024638",
+    "utc": "2013-10-13T02:47:23.913",
+    "band": "i",
+    "pixel_arcsec": 0.26228606646434566,
+    "fwhm_arcsec": 0.794389404157632,
+    "detector_area": [
+      3874,
+      856
+    ],
+    "zeropoint_ab": 30.0050939070791,
+    "zeropoint_scatter_mag": 0.0290993948317783,
+    "reference_star_matches": 69,
+    "matched_noise_counts": 77.84537506103516,
+    "catalog_sources": 989,
+    "wcs_catalog_shift_pix": [
+      -0.6566354731227193,
+      -0.6102335724378918
+    ],
+    "five_sigma_r_equiv": 23.779586857676115,
+    "fits_has_dq_mask": true,
+    "independent_header_zp": 30.294,
+    "calibration_origin": "Legacy Surveys stars"
+  },
+  {
+    "file": "c4d_131013_024638-N9.fits",
+    "source": "c4d_131013_024638",
+    "utc": "2013-10-13T02:47:23.913",
+    "band": "i",
+    "pixel_arcsec": 0.26228606646434566,
+    "fwhm_arcsec": 0.7195924474221191,
+    "detector_area": [
+      3907,
+      2046
+    ],
+    "zeropoint_ab": 29.887352506220807,
+    "zeropoint_scatter_mag": 0.02280643149526247,
+    "reference_star_matches": 122,
+    "matched_noise_counts": 70.8645248413086,
+    "catalog_sources": 2543,
+    "wcs_catalog_shift_pix": [
+      -0.6920472188361373,
+      -0.5813985901900196
+    ],
+    "five_sigma_r_equiv": 23.763855296751387,
+    "fits_has_dq_mask": true,
+    "independent_header_zp": 30.294,
+    "calibration_origin": "Legacy Surveys stars"
+  },
+  {
+    "file": "c4d_131013_024638-N10.fits",
+    "source": "c4d_131013_024638",
+    "utc": "2013-10-13T02:47:23.913",
+    "band": "i",
+    "pixel_arcsec": 0.26228606646434566,
+    "fwhm_arcsec": 0.696072574657445,
+    "detector_area": [
+      1749,
+      2046
+    ],
+    "zeropoint_ab": 29.851025315598754,
+    "zeropoint_scatter_mag": 0.025513381519572005,
+    "reference_star_matches": 36,
+    "matched_noise_counts": 67.4140396118164,
+    "catalog_sources": 671,
+    "wcs_catalog_shift_pix": [
+      -0.6583555532324112,
+      -0.6560290887201461
+    ],
+    "five_sigma_r_equiv": 23.78172442503083,
+    "fits_has_dq_mask": true,
+    "independent_header_zp": 30.294,
+    "calibration_origin": "Legacy Surveys stars"
+  },
+  {
+    "file": "c4d_131028_012657-N27.fits",
+    "source": "c4d_131028_012657",
+    "utc": "2013-10-28T01:27:42.932",
+    "band": "r",
+    "pixel_arcsec": 0.26228456841501985,
+    "fwhm_arcsec": 0.9113327976187362,
+    "detector_area": [
+      2516,
+      2046
+    ],
+    "zeropoint_ab": 29.973698463552967,
+    "zeropoint_scatter_mag": 0.016113265177514213,
+    "reference_star_matches": 59,
+    "matched_noise_counts": 61.94621658325195,
+    "catalog_sources": 1445,
+    "wcs_catalog_shift_pix": [
+      -0.6429638578445633,
+      -0.34111593698833076
+    ],
+    "five_sigma_r_equiv": 23.74623648615034,
+    "fits_has_dq_mask": true,
+    "independent_header_zp": 30.248,
+    "calibration_origin": "Legacy Surveys stars"
+  },
+  {
+    "file": "c4d_131028_012657-N26.fits",
+    "source": "c4d_131028_012657",
+    "utc": "2013-10-28T01:27:42.932",
+    "band": "r",
+    "pixel_arcsec": 0.26228456841501985,
+    "fwhm_arcsec": 0.8454274713967014,
+    "detector_area": [
+      3208,
+      2046
+    ],
+    "zeropoint_ab": 29.87929535080621,
+    "zeropoint_scatter_mag": 0.022472160296034813,
+    "reference_star_matches": 75,
+    "matched_noise_counts": 56.34829330444336,
+    "catalog_sources": 2185,
+    "wcs_catalog_shift_pix": [
+      -0.44647409876159827,
+      -0.6261151843845028
+    ],
+    "five_sigma_r_equiv": 23.754668423646493,
+    "fits_has_dq_mask": true,
+    "independent_header_zp": 30.248,
+    "calibration_origin": "Legacy Surveys stars"
+  },
+  {
+    "file": "c4d_131028_012657-N29.fits",
+    "source": "c4d_131028_012657",
+    "utc": "2013-10-28T01:27:42.932",
+    "band": "r",
+    "pixel_arcsec": 0.26228456841501985,
+    "fwhm_arcsec": 0.9352523886718722,
+    "detector_area": [
+      1085,
+      2046
+    ],
+    "zeropoint_ab": 29.957738051053106,
+    "zeropoint_scatter_mag": 0.049165778218589196,
+    "reference_star_matches": 7,
+    "matched_noise_counts": 65.8288803100586,
+    "catalog_sources": 225,
+    "wcs_catalog_shift_pix": [
+      -0.5464542500673062,
+      -0.585102499731704
+    ],
+    "five_sigma_r_equiv": 23.664271869720388,
+    "fits_has_dq_mask": true,
+    "independent_header_zp": 30.248,
+    "calibration_origin": "Legacy Surveys stars"
+  },
+  {
+    "file": "c4d_131028_012858-N26.fits",
+    "source": "c4d_131028_012858",
+    "utc": "2013-10-28T01:29:43.399",
+    "band": "i",
+    "pixel_arcsec": 0.262281238824799,
+    "fwhm_arcsec": 0.8445818725301258,
+    "detector_area": [
+      3197,
+      2046
+    ],
+    "zeropoint_ab": 29.82209886379378,
+    "zeropoint_scatter_mag": 0.02312483722041354,
+    "reference_star_matches": 95,
+    "matched_noise_counts": 89.4848403930664,
+    "catalog_sources": 2172,
+    "wcs_catalog_shift_pix": [
+      -0.4516176459264898,
+      -0.5767935188916908
+    ],
+    "five_sigma_r_equiv": 23.445300183414847,
+    "fits_has_dq_mask": true,
+    "independent_header_zp": 30.232,
+    "calibration_origin": "Legacy Surveys stars"
+  },
+  {
+    "file": "c4d_131028_012858-N27.fits",
+    "source": "c4d_131028_012858",
+    "utc": "2013-10-28T01:29:43.399",
+    "band": "i",
+    "pixel_arcsec": 0.262281238824799,
+    "fwhm_arcsec": 0.8900525617605879,
+    "detector_area": [
+      2528,
+      2046
+    ],
+    "zeropoint_ab": 29.88581608159704,
+    "zeropoint_scatter_mag": 0.024779955363903226,
+    "reference_star_matches": 83,
+    "matched_noise_counts": 95.51234436035156,
+    "catalog_sources": 1457,
+    "wcs_catalog_shift_pix": [
+      -0.6431174447996568,
+      -0.36614647012015666
+    ],
+    "five_sigma_r_equiv": 23.438242308260314,
+    "fits_has_dq_mask": true,
+    "independent_header_zp": 30.232,
+    "calibration_origin": "Legacy Surveys stars"
+  },
+  {
+    "file": "c4d_131028_012858-N29.fits",
+    "source": "c4d_131028_012858",
+    "utc": "2013-10-28T01:29:43.399",
+    "band": "i",
+    "pixel_arcsec": 0.262281238824799,
+    "fwhm_arcsec": 0.8964718620502727,
+    "detector_area": [
+      1074,
+      2046
+    ],
+    "zeropoint_ab": 29.86420632417952,
+    "zeropoint_scatter_mag": 0.00841138663681929,
+    "reference_star_matches": 9,
+    "matched_noise_counts": 100.30632019042969,
+    "catalog_sources": 208,
+    "wcs_catalog_shift_pix": [
+      -0.489338422125158,
+      -0.5442323752322409
+    ],
+    "five_sigma_r_equiv": 23.363460567594206,
+    "fits_has_dq_mask": true,
+    "independent_header_zp": 30.232,
+    "calibration_origin": "Legacy Surveys stars"
+  },
+  {
+    "file": "c4d_131122_013946-S29.fits",
+    "source": "c4d_131122_013946",
+    "utc": "2013-11-22T01:40:31.900",
+    "band": "r",
+    "pixel_arcsec": 0.2622763568601483,
+    "fwhm_arcsec": 0.9702896606912161,
+    "detector_area": [
+      4094,
+      1722
+    ],
+    "zeropoint_ab": 29.825971913966413,
+    "zeropoint_scatter_mag": 0.02110458658115578,
+    "reference_star_matches": 97,
+    "matched_noise_counts": 62.69449234008789,
+    "catalog_sources": 2293,
+    "wcs_catalog_shift_pix": [
+      -0.23879122314275492,
+      -0.47717299902092236
+    ],
+    "five_sigma_r_equiv": 23.585473427898467,
+    "fits_has_dq_mask": true,
+    "independent_header_zp": 30.172,
+    "calibration_origin": "Legacy Surveys stars"
+  },
+  {
+    "file": "c4d_131122_014145-S29.fits",
+    "source": "c4d_131122_014145",
+    "utc": "2013-11-22T01:42:30.439",
+    "band": "i",
+    "pixel_arcsec": 0.2622732230629278,
+    "fwhm_arcsec": 0.8761826513838554,
+    "detector_area": [
+      4094,
+      1728
+    ],
+    "zeropoint_ab": 29.76018822199662,
+    "zeropoint_scatter_mag": 0.023361294981209518,
+    "reference_star_matches": 123,
+    "matched_noise_counts": 92.80668640136719,
+    "catalog_sources": 2296,
+    "wcs_catalog_shift_pix": [
+      -0.3351275864872605,
+      -0.5681926937018034
+    ],
+    "five_sigma_r_equiv": 23.34381504424605,
+    "fits_has_dq_mask": true,
+    "independent_header_zp": 30.184,
+    "calibration_origin": "Legacy Surveys stars"
+  },
+  {
+    "file": "c4d_131123_020844-N16.fits",
+    "source": "c4d_131123_020844",
+    "utc": "2013-11-23T02:09:29.319",
+    "band": "r",
+    "pixel_arcsec": 0.262283199692269,
+    "fwhm_arcsec": 0.7815398701498724,
+    "detector_area": [
+      4094,
+      1572
+    ],
+    "zeropoint_ab": 29.838371106384525,
+    "zeropoint_scatter_mag": 0.025969009397677226,
+    "reference_star_matches": 87,
+    "matched_noise_counts": 47.66878128051758,
+    "catalog_sources": 2209,
+    "wcs_catalog_shift_pix": [
+      -0.4940587911205512,
+      -0.920081594816736
+    ],
+    "five_sigma_r_equiv": 23.895360973746175,
+    "fits_has_dq_mask": true,
+    "independent_header_zp": 30.157,
+    "calibration_origin": "Legacy Surveys stars"
+  },
+  {
+    "file": "c4d_131123_020844-N17.fits",
+    "source": "c4d_131123_020844",
+    "utc": "2013-11-23T02:09:29.319",
+    "band": "r",
+    "pixel_arcsec": 0.262283199692269,
+    "fwhm_arcsec": 0.9603955729499893,
+    "detector_area": [
+      1420,
+      1573
+    ],
+    "zeropoint_ab": 30.075332198614642,
+    "zeropoint_scatter_mag": 0.1015543400960975,
+    "reference_star_matches": 4,
+    "matched_noise_counts": 60.256126403808594,
+    "catalog_sources": 29,
+    "wcs_catalog_shift_pix": [
+      0.0,
+      0.0
+    ],
+    "five_sigma_r_equiv": 23.877904164300276,
+    "fits_has_dq_mask": true,
+    "independent_header_zp": 30.157,
+    "calibration_origin": "Legacy Surveys stars"
+  },
+  {
+    "file": "c4d_131123_020844-N3.fits",
+    "source": "c4d_131123_020844",
+    "utc": "2013-11-23T02:09:29.319",
+    "band": "r",
+    "pixel_arcsec": 0.262283199692269,
+    "fwhm_arcsec": 0.7873151282576639,
+    "detector_area": [
+      2233,
+      1903
+    ],
+    "zeropoint_ab": 29.84230828247517,
+    "zeropoint_scatter_mag": 0.036514821924334216,
+    "reference_star_matches": 30,
+    "matched_noise_counts": 46.20851135253906,
+    "catalog_sources": 580,
+    "wcs_catalog_shift_pix": [
+      -0.5676009155135944,
+      -0.699618229001544
+    ],
+    "five_sigma_r_equiv": 23.933078327712934,
+    "fits_has_dq_mask": true,
+    "independent_header_zp": 30.157,
+    "calibration_origin": "Legacy Surveys stars"
+  },
+  {
+    "file": "c4d_131123_020844-N11.fits",
+    "source": "c4d_131123_020844",
+    "utc": "2013-11-23T02:09:29.319",
+    "band": "r",
+    "pixel_arcsec": 0.262283199692269,
+    "fwhm_arcsec": 0.7800046716831426,
+    "detector_area": [
+      1417,
+      2046
+    ],
+    "zeropoint_ab": 29.828780864257116,
+    "zeropoint_scatter_mag": 0.013974424126962863,
+    "reference_star_matches": 18,
+    "matched_noise_counts": 46.39908218383789,
+    "catalog_sources": 380,
+    "wcs_catalog_shift_pix": [
+      -0.5123275917452474,
+      -0.4422623984950178
+    ],
+    "five_sigma_r_equiv": 23.915082378669787,
+    "fits_has_dq_mask": true,
+    "independent_header_zp": 30.157,
+    "calibration_origin": "Legacy Surveys stars"
+  },
+  {
+    "file": "c4d_131123_020844-N10.fits",
+    "source": "c4d_131123_020844",
+    "utc": "2013-11-23T02:09:29.319",
+    "band": "r",
+    "pixel_arcsec": 0.262283199692269,
+    "fwhm_arcsec": 0.798076923295927,
+    "detector_area": [
+      4094,
+      2046
+    ],
+    "zeropoint_ab": 29.86163337598417,
+    "zeropoint_scatter_mag": 0.02594965216748072,
+    "reference_star_matches": 96,
+    "matched_noise_counts": 47.278812408447266,
+    "catalog_sources": 2486,
+    "wcs_catalog_shift_pix": [
+      -0.47301269680934865,
+      -0.6022813392087301
+    ],
+    "five_sigma_r_equiv": 23.927541967612974,
+    "fits_has_dq_mask": true,
+    "independent_header_zp": 30.157,
+    "calibration_origin": "Legacy Surveys stars"
+  },
+  {
+    "file": "c4d_131123_020844-N4.fits",
+    "source": "c4d_131123_020844",
+    "utc": "2013-11-23T02:09:29.319",
+    "band": "r",
+    "pixel_arcsec": 0.262283199692269,
+    "fwhm_arcsec": 0.869775920275602,
+    "detector_area": [
+      3543,
+      1904
+    ],
+    "zeropoint_ab": 29.9399886589744,
+    "zeropoint_scatter_mag": 0.023405935418058695,
+    "reference_star_matches": 94,
+    "matched_noise_counts": 54.29987335205078,
+    "catalog_sources": 2383,
+    "wcs_catalog_shift_pix": [
+      -0.45074673405872545,
+      -0.41280325365403314
+    ],
+    "five_sigma_r_equiv": 23.855566606508905,
+    "fits_has_dq_mask": true,
+    "independent_header_zp": 30.157,
+    "calibration_origin": "Legacy Surveys stars"
+  },
+  {
+    "file": "c4d_131123_021044-N16.fits",
+    "source": "c4d_131123_021044",
+    "utc": "2013-11-23T02:11:29.556",
+    "band": "i",
+    "pixel_arcsec": 0.26227896066244644,
+    "fwhm_arcsec": 0.7594967949701383,
+    "detector_area": [
+      4094,
+      1554
+    ],
+    "zeropoint_ab": 29.753941061579525,
+    "zeropoint_scatter_mag": 0.031869722341136254,
+    "reference_star_matches": 118,
+    "matched_noise_counts": 71.38957977294922,
+    "catalog_sources": 2184,
+    "wcs_catalog_shift_pix": [
+      -0.6292666723061302,
+      -0.8040990501494889
+    ],
+    "five_sigma_r_equiv": 23.622428986893084,
+    "fits_has_dq_mask": true,
+    "independent_header_zp": 30.102,
+    "calibration_origin": "Legacy Surveys stars"
+  },
+  {
+    "file": "c4d_131123_021044-N17.fits",
+    "source": "c4d_131123_021044",
+    "utc": "2013-11-23T02:11:29.556",
+    "band": "i",
+    "pixel_arcsec": 0.26227896066244644,
+    "fwhm_arcsec": 0.9392988549835375,
+    "detector_area": [
+      1419,
+      1555
+    ],
+    "zeropoint_ab": 29.948751813182433,
+    "zeropoint_scatter_mag": 0.08704280811388942,
+    "reference_star_matches": 5,
+    "matched_noise_counts": 91.52944946289062,
+    "catalog_sources": 24,
+    "wcs_catalog_shift_pix": [
+      0.0,
+      0.0
+    ],
+    "five_sigma_r_equiv": 23.54742467697222,
+    "fits_has_dq_mask": true,
+    "independent_header_zp": 30.102,
+    "calibration_origin": "Legacy Surveys stars"
+  },
+  {
+    "file": "c4d_131123_021044-N4.fits",
+    "source": "c4d_131123_021044",
+    "utc": "2013-11-23T02:11:29.556",
+    "band": "i",
+    "pixel_arcsec": 0.26227896066244644,
+    "fwhm_arcsec": 0.8234430720222088,
+    "detector_area": [
+      3543,
+      1923
+    ],
+    "zeropoint_ab": 29.81121226655894,
+    "zeropoint_scatter_mag": 0.023394192191994415,
+    "reference_star_matches": 118,
+    "matched_noise_counts": 78.36505126953125,
+    "catalog_sources": 2404,
+    "wcs_catalog_shift_pix": [
+      -0.47523240589390525,
+      -0.39390553046609966
+    ],
+    "five_sigma_r_equiv": 23.578481200563616,
+    "fits_has_dq_mask": true,
+    "independent_header_zp": 30.102,
+    "calibration_origin": "Legacy Surveys stars"
+  },
+  {
+    "file": "c4d_131123_021044-N10.fits",
+    "source": "c4d_131123_021044",
+    "utc": "2013-11-23T02:11:29.556",
+    "band": "i",
+    "pixel_arcsec": 0.26227896066244644,
+    "fwhm_arcsec": 0.7525365725330371,
+    "detector_area": [
+      4094,
+      2046
+    ],
+    "zeropoint_ab": 29.736039190452658,
+    "zeropoint_scatter_mag": 0.029537680039838747,
+    "reference_star_matches": 132,
+    "matched_noise_counts": 69.25072479248047,
+    "catalog_sources": 2475,
+    "wcs_catalog_shift_pix": [
+      -0.6104210366995346,
+      -0.5786622682329607
+    ],
+    "five_sigma_r_equiv": 23.637553371671125,
+    "fits_has_dq_mask": true,
+    "independent_header_zp": 30.102,
+    "calibration_origin": "Legacy Surveys stars"
+  },
+  {
+    "file": "c4d_131123_021044-N3.fits",
+    "source": "c4d_131123_021044",
+    "utc": "2013-11-23T02:11:29.556",
+    "band": "i",
+    "pixel_arcsec": 0.26227896066244644,
+    "fwhm_arcsec": 0.8119269722858263,
+    "detector_area": [
+      2233,
+      1922
+    ],
+    "zeropoint_ab": 29.80137727479189,
+    "zeropoint_scatter_mag": 0.01945066377120109,
+    "reference_star_matches": 38,
+    "matched_noise_counts": 75.22814178466797,
+    "catalog_sources": 588,
+    "wcs_catalog_shift_pix": [
+      -0.6131819959393852,
+      -0.6287482144367686
+    ],
+    "five_sigma_r_equiv": 23.613001427914835,
+    "fits_has_dq_mask": true,
+    "independent_header_zp": 30.102,
+    "calibration_origin": "Legacy Surveys stars"
+  },
+  {
+    "file": "c4d_131123_021044-N11.fits",
+    "source": "c4d_131123_021044",
+    "utc": "2013-11-23T02:11:29.556",
+    "band": "i",
+    "pixel_arcsec": 0.26227896066244644,
+    "fwhm_arcsec": 0.8017139576522033,
+    "detector_area": [
+      1416,
+      2046
+    ],
+    "zeropoint_ab": 29.814797597815357,
+    "zeropoint_scatter_mag": 0.029340128573975575,
+    "reference_star_matches": 28,
+    "matched_noise_counts": 73.23370361328125,
+    "catalog_sources": 376,
+    "wcs_catalog_shift_pix": [
+      -0.5757812068485464,
+      -0.4119500153232991
+    ],
+    "five_sigma_r_equiv": 23.655595091823727,
+    "fits_has_dq_mask": true,
+    "independent_header_zp": 30.102,
+    "calibration_origin": "Legacy Surveys stars"
+  }
+]

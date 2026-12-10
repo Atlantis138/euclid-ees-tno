@@ -1,0 +1,302 @@
+[
+  {
+    "file": "719112p-0.fits",
+    "source": "719112p",
+    "utc": "2003-09-25T09:35:20.825",
+    "band": "g",
+    "pixel_arcsec": 0.1862210081524946,
+    "fwhm_arcsec": 1.05,
+    "detector_area": [
+      775,
+      773
+    ],
+    "zeropoint_ab": 31.09625678153253,
+    "zeropoint_scatter_mag": null,
+    "reference_star_matches": 0,
+    "matched_noise_counts": 114.64815521240234,
+    "catalog_sources": 0,
+    "wcs_catalog_shift_pix": [
+      0.0,
+      0.0
+    ],
+    "five_sigma_r_equiv": 23.550414093318036,
+    "fits_has_dq_mask": false,
+    "independent_header_zp": 31.09625678153253,
+    "calibration_origin": "CFHT Elixir count-rate fallback"
+  },
+  {
+    "file": "719143p-0.fits",
+    "source": "719143p",
+    "utc": "2003-09-25T10:43:25.509",
+    "band": "g",
+    "pixel_arcsec": 0.1861969646441671,
+    "fwhm_arcsec": 1.05,
+    "detector_area": [
+      775,
+      773
+    ],
+    "zeropoint_ab": 31.096613341749052,
+    "zeropoint_scatter_mag": null,
+    "reference_star_matches": 0,
+    "matched_noise_counts": 113.50894927978516,
+    "catalog_sources": 0,
+    "wcs_catalog_shift_pix": [
+      0.0,
+      0.0
+    ],
+    "five_sigma_r_equiv": 23.561613072028685,
+    "fits_has_dq_mask": false,
+    "independent_header_zp": 31.096613341749052,
+    "calibration_origin": "CFHT Elixir count-rate fallback"
+  },
+  {
+    "file": "719147p-0.fits",
+    "source": "719147p",
+    "utc": "2003-09-25T10:56:04.712",
+    "band": "g",
+    "pixel_arcsec": 0.18620755223627142,
+    "fwhm_arcsec": 1.05,
+    "detector_area": [
+      775,
+      774
+    ],
+    "zeropoint_ab": 31.09655137850233,
+    "zeropoint_scatter_mag": null,
+    "reference_star_matches": 0,
+    "matched_noise_counts": 112.48367309570312,
+    "catalog_sources": 0,
+    "wcs_catalog_shift_pix": [
+      0.0,
+      0.0
+    ],
+    "five_sigma_r_equiv": 23.5714026437443,
+    "fits_has_dq_mask": false,
+    "independent_header_zp": 31.09655137850233,
+    "calibration_origin": "CFHT Elixir count-rate fallback"
+  },
+  {
+    "file": "719183p-0.fits",
+    "source": "719183p",
+    "utc": "2003-09-25T12:28:11.939",
+    "band": "g",
+    "pixel_arcsec": 0.18625080664657037,
+    "fwhm_arcsec": 1.05,
+    "detector_area": [
+      775,
+      773
+    ],
+    "zeropoint_ab": 31.096365357480014,
+    "zeropoint_scatter_mag": null,
+    "reference_star_matches": 0,
+    "matched_noise_counts": 120.5042953491211,
+    "catalog_sources": 0,
+    "wcs_catalog_shift_pix": [
+      0.0,
+      0.0
+    ],
+    "five_sigma_r_equiv": 23.496434027844618,
+    "fits_has_dq_mask": false,
+    "independent_header_zp": 31.096365357480014,
+    "calibration_origin": "CFHT Elixir count-rate fallback"
+  },
+  {
+    "file": "719492p-2.fits",
+    "source": "719492p",
+    "utc": "2003-09-27T08:35:33.265",
+    "band": "g",
+    "pixel_arcsec": 0.18682172429253155,
+    "fwhm_arcsec": 1.05,
+    "detector_area": [
+      768,
+      367
+    ],
+    "zeropoint_ab": 31.096303383179254,
+    "zeropoint_scatter_mag": null,
+    "reference_star_matches": 0,
+    "matched_noise_counts": 321.5272216796875,
+    "catalog_sources": 0,
+    "wcs_catalog_shift_pix": [
+      0.0,
+      0.0
+    ],
+    "five_sigma_r_equiv": 22.43083400286819,
+    "fits_has_dq_mask": false,
+    "independent_header_zp": 31.096303383179254,
+    "calibration_origin": "CFHT Elixir count-rate fallback"
+  },
+  {
+    "file": "719492p-1.fits",
+    "source": "719492p",
+    "utc": "2003-09-27T08:35:33.265",
+    "band": "g",
+    "pixel_arcsec": 0.18620420974018334,
+    "fwhm_arcsec": 1.05,
+    "detector_area": [
+      772,
+      402
+    ],
+    "zeropoint_ab": 31.096303383179254,
+    "zeropoint_scatter_mag": null,
+    "reference_star_matches": 0,
+    "matched_noise_counts": 178.03736877441406,
+    "catalog_sources": 0,
+    "wcs_catalog_shift_pix": [
+      0.0,
+      0.0
+    ],
+    "five_sigma_r_equiv": 23.072600454358785,
+    "fits_has_dq_mask": false,
+    "independent_header_zp": 31.096303383179254,
+    "calibration_origin": "CFHT Elixir count-rate fallback"
+  },
+  {
+    "file": "719523p-1.fits",
+    "source": "719523p",
+    "utc": "2003-09-27T09:50:55.158",
+    "band": "g",
+    "pixel_arcsec": 0.18619202566295096,
+    "fwhm_arcsec": 1.05,
+    "detector_area": [
+      772,
+      413
+    ],
+    "zeropoint_ab": 31.096365357480014,
+    "zeropoint_scatter_mag": null,
+    "reference_star_matches": 0,
+    "matched_noise_counts": 183.00267028808594,
+    "catalog_sources": 0,
+    "wcs_catalog_shift_pix": [
+      0.0,
+      0.0
+    ],
+    "five_sigma_r_equiv": 23.042796779651056,
+    "fits_has_dq_mask": false,
+    "independent_header_zp": 31.096365357480014,
+    "calibration_origin": "CFHT Elixir count-rate fallback"
+  },
+  {
+    "file": "719523p-2.fits",
+    "source": "719523p",
+    "utc": "2003-09-27T09:50:55.158",
+    "band": "g",
+    "pixel_arcsec": 0.1867919889957045,
+    "fwhm_arcsec": 1.05,
+    "detector_area": [
+      768,
+      355
+    ],
+    "zeropoint_ab": 31.096365357480014,
+    "zeropoint_scatter_mag": null,
+    "reference_star_matches": 0,
+    "matched_noise_counts": 342.9814758300781,
+    "catalog_sources": 0,
+    "wcs_catalog_shift_pix": [
+      0.0,
+      0.0
+    ],
+    "five_sigma_r_equiv": 22.360763684740228,
+    "fits_has_dq_mask": false,
+    "independent_header_zp": 31.096365357480014,
+    "calibration_origin": "CFHT Elixir count-rate fallback"
+  },
+  {
+    "file": "719552p-1.fits",
+    "source": "719552p",
+    "utc": "2003-09-27T10:57:28.693",
+    "band": "g",
+    "pixel_arcsec": 0.18616553483068626,
+    "fwhm_arcsec": 1.05,
+    "detector_area": [
+      771,
+      396
+    ],
+    "zeropoint_ab": 31.096272276879553,
+    "zeropoint_scatter_mag": null,
+    "reference_star_matches": 0,
+    "matched_noise_counts": 170.34463500976562,
+    "catalog_sources": 0,
+    "wcs_catalog_shift_pix": [
+      0.0,
+      0.0
+    ],
+    "five_sigma_r_equiv": 23.12052611591354,
+    "fits_has_dq_mask": false,
+    "independent_header_zp": 31.096272276879553,
+    "calibration_origin": "CFHT Elixir count-rate fallback"
+  },
+  {
+    "file": "719552p-2.fits",
+    "source": "719552p",
+    "utc": "2003-09-27T10:57:28.693",
+    "band": "g",
+    "pixel_arcsec": 0.18678619929808787,
+    "fwhm_arcsec": 1.05,
+    "detector_area": [
+      768,
+      372
+    ],
+    "zeropoint_ab": 31.096272276879553,
+    "zeropoint_scatter_mag": null,
+    "reference_star_matches": 0,
+    "matched_noise_counts": 315.10638427734375,
+    "catalog_sources": 0,
+    "wcs_catalog_shift_pix": [
+      0.0,
+      0.0
+    ],
+    "five_sigma_r_equiv": 22.45270426010123,
+    "fits_has_dq_mask": false,
+    "independent_header_zp": 31.096272276879553,
+    "calibration_origin": "CFHT Elixir count-rate fallback"
+  },
+  {
+    "file": "719555p-1.fits",
+    "source": "719555p",
+    "utc": "2003-09-27T11:10:12.207",
+    "band": "g",
+    "pixel_arcsec": 0.18619027629127308,
+    "fwhm_arcsec": 1.05,
+    "detector_area": [
+      771,
+      388
+    ],
+    "zeropoint_ab": 31.096458312298807,
+    "zeropoint_scatter_mag": null,
+    "reference_star_matches": 0,
+    "matched_noise_counts": 167.42306518554688,
+    "catalog_sources": 0,
+    "wcs_catalog_shift_pix": [
+      0.0,
+      0.0
+    ],
+    "five_sigma_r_equiv": 23.139495079610025,
+    "fits_has_dq_mask": false,
+    "independent_header_zp": 31.096458312298807,
+    "calibration_origin": "CFHT Elixir count-rate fallback"
+  },
+  {
+    "file": "719555p-2.fits",
+    "source": "719555p",
+    "utc": "2003-09-27T11:10:12.207",
+    "band": "g",
+    "pixel_arcsec": 0.186759024380284,
+    "fwhm_arcsec": 1.05,
+    "detector_area": [
+      768,
+      380
+    ],
+    "zeropoint_ab": 31.096458312298807,
+    "zeropoint_scatter_mag": null,
+    "reference_star_matches": 0,
+    "matched_noise_counts": 307.3203430175781,
+    "catalog_sources": 0,
+    "wcs_catalog_shift_pix": [
+      0.0,
+      0.0
+    ],
+    "five_sigma_r_equiv": 22.4800550283165,
+    "fits_has_dq_mask": false,
+    "independent_header_zp": 31.096458312298807,
+    "calibration_origin": "CFHT Elixir count-rate fallback"
+  }
+]

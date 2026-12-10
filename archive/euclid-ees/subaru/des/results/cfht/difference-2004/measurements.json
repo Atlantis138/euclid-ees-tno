@@ -1,0 +1,917 @@
+{
+  "input": {
+    "grid_index": 168,
+    "uv_sigma": [
+      -0.4586666666666668,
+      -0.9828571428571427
+    ],
+    "joint_snr": 10.86647137170929,
+    "night_snr": [
+      7.4165710005909204,
+      6.248514301817693,
+      5.085835639387369
+    ],
+    "night_visits": [
+      1,
+      3,
+      1
+    ],
+    "mag_r_equiv": 24.144645171001024,
+    "passes_snr": true,
+    "passes_photometric_gate": true,
+    "visits": [
+      {
+        "exposure": "754247p",
+        "utc": "2004-07-14T13:35:30.817",
+        "band": "r",
+        "nominal_radec_deg": [
+          352.14960945092724,
+          -3.128509511047979
+        ],
+        "trial_radec_deg": [
+          352.14944594787346,
+          -3.128671736344076
+        ],
+        "trial_offset_east_north_arcsec": [
+          -0.5877337501167023,
+          -0.5840110659510538
+        ],
+        "raw_snr": 7.400360584259033,
+        "expected_r2436_snr": 6.932387332191107,
+        "background_calibrated": true,
+        "geometric_pixel": true
+      },
+      {
+        "exposure": "761421p",
+        "utc": "2004-09-12T10:11:48.579",
+        "band": "r",
+        "nominal_radec_deg": [
+          351.2747935516339,
+          -3.497592651481777
+        ],
+        "trial_radec_deg": [
+          351.2746279619382,
+          -3.497755629101976
+        ],
+        "trial_offset_east_north_arcsec": [
+          -0.5950125435974355,
+          -0.5867194327164642
+        ],
+        "raw_snr": 5.162852764129639,
+        "expected_r2436_snr": null,
+        "background_calibrated": false,
+        "geometric_pixel": true
+      },
+      {
+        "exposure": "761436p",
+        "utc": "2004-09-12T10:55:34.320",
+        "band": "r",
+        "nominal_radec_deg": [
+          351.274223426863,
+          -3.4978304954872814
+        ],
+        "trial_radec_deg": [
+          351.274057836344,
+          -3.497993473145268
+        ],
+        "trial_offset_east_north_arcsec": [
+          -0.5950153509640169,
+          -0.5867195687508373
+        ],
+        "raw_snr": 4.611411094665527,
+        "expected_r2436_snr": 2.772690642506136,
+        "background_calibrated": true,
+        "geometric_pixel": true
+      },
+      {
+        "exposure": "761448p",
+        "utc": "2004-09-12T11:28:21.706",
+        "band": "r",
+        "nominal_radec_deg": [
+          351.2737964318577,
+          -3.4980086269419886
+        ],
+        "trial_radec_deg": [
+          351.2736308407274,
+          -3.498171604625112
+        ],
+        "trial_offset_east_north_arcsec": [
+          -0.5950174345860559,
+          -0.5867196592442877
+        ],
+        "raw_snr": 4.311214447021484,
+        "expected_r2436_snr": 2.779178984842163,
+        "background_calibrated": true,
+        "geometric_pixel": true
+      },
+      {
+        "exposure": "761461p",
+        "utc": "2004-09-12T12:06:36.676",
+        "band": "r",
+        "nominal_radec_deg": [
+          351.27329877120417,
+          -3.498216337673377
+        ],
+        "trial_radec_deg": [
+          351.2731331793677,
+          -3.498379315382509
+        ],
+        "trial_offset_east_north_arcsec": [
+          -0.5950198403202864,
+          -0.5867197528740966
+        ],
+        "raw_snr": 2.4655284881591797,
+        "expected_r2436_snr": 2.5714099862945603,
+        "background_calibrated": true,
+        "geometric_pixel": true
+      },
+      {
+        "exposure": "761661p",
+        "utc": "2004-09-14T09:23:59.894",
+        "band": "r",
+        "nominal_radec_deg": [
+          351.23859232324133,
+          -3.5129907683026356
+        ],
+        "trial_radec_deg": [
+          351.2384266851759,
+          -3.513153747324741
+        ],
+        "trial_offset_east_north_arcsec": [
+          -0.5951765523843299,
+          -0.5867244795804252
+        ],
+        "raw_snr": 5.068909168243408,
+        "expected_r2436_snr": 3.427930419351827,
+        "background_calibrated": true,
+        "geometric_pixel": true
+      }
+    ]
+  },
+  "measurements": [
+    {
+      "path": "754247p-0.fits",
+      "ra": 352.14944594787346,
+      "dec": -3.128671736344076,
+      "pixel": 0.1859271495970896,
+      "seeing": 0.6559770499870938,
+      "utc": "2004-07-14T13:35:30.817",
+      "band": "r",
+      "key": "754247p",
+      "site": "cfht",
+      "ideal_orig_scatter": 1.6410324918527948,
+      "own_fit": {
+        "dx": -0.14698903677701708,
+        "dy": -0.01611891329985642,
+        "flux_scale27": 11.536309614987795,
+        "r_equiv": 24.344832741851945,
+        "stamp_aperture_noise": 1.4447968006134033,
+        "local_flux_snr": 7.984728101619505,
+        "fit_pixels": 517,
+        "background_residual_mad": 0.19586616185085381
+      },
+      "fixed_direct": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "flux_scale27": 10.75669227610502,
+        "r_equiv": 24.42080313837511,
+        "stamp_aperture_noise": 1.4447968006134033,
+        "local_flux_snr": 7.4451246511192135,
+        "fit_pixels": 517,
+        "background_residual_mad": 0.2030864709366814
+      },
+      "total_pixels": 14641,
+      "raw_astrometry": [
+        352.1494050566364,
+        -3.128676213819993
+      ],
+      "legacy_band": "r",
+      "template_trials": {
+        "1.0": {
+          "static_flux": {
+            "dx": 0.0,
+            "dy": 0.0,
+            "flux_scale27": 4.26131162710964,
+            "r_equiv": 25.426141762371774,
+            "stamp_aperture_noise": 5.377309799194336,
+            "local_flux_snr": 0.7924616185863231,
+            "fit_pixels": 517,
+            "background_residual_mad": 0.05455123087019143
+          },
+          "difference": {
+            "dx": -0.8199999999999998,
+            "dy": 0.06017964887054399,
+            "flux_scale27": 15.65402942079247,
+            "r_equiv": 24.01343463571352,
+            "stamp_aperture_noise": 4.770328521728516,
+            "local_flux_snr": 3.2815411662927305,
+            "fit_pixels": 517,
+            "background_residual_mad": 0.05915705841371007
+          },
+          "fixed_difference": {
+            "dx": 0.0,
+            "dy": 0.0,
+            "flux_scale27": 7.686326324339088,
+            "r_equiv": 24.785702953578685,
+            "stamp_aperture_noise": 4.770328521728516,
+            "local_flux_snr": 1.6112781938032998,
+            "fit_pixels": 517,
+            "background_residual_mad": 0.07618021648285536
+          }
+        },
+        "1.2": {
+          "static_flux": {
+            "dx": 0.0,
+            "dy": 0.0,
+            "flux_scale27": 5.152465679739772,
+            "r_equiv": 25.21996223087055,
+            "stamp_aperture_noise": 5.579204082489014,
+            "local_flux_snr": 0.9235126737721229,
+            "fit_pixels": 517,
+            "background_residual_mad": 0.07067789680479733
+          },
+          "difference": {
+            "dx": -0.8199999999999998,
+            "dy": 0.037150003581998776,
+            "flux_scale27": 15.86690648439636,
+            "r_equiv": 23.998769344693894,
+            "stamp_aperture_noise": 5.070940971374512,
+            "local_flux_snr": 3.128986626735576,
+            "fit_pixels": 517,
+            "background_residual_mad": 0.07312068098160858
+          },
+          "fixed_difference": {
+            "dx": 0.0,
+            "dy": 0.0,
+            "flux_scale27": 6.795172221075601,
+            "r_equiv": 24.919498829405622,
+            "stamp_aperture_noise": 5.070940971374512,
+            "local_flux_snr": 1.3400219524215298,
+            "fit_pixels": 517,
+            "background_residual_mad": 0.08341541388895672
+          }
+        },
+        "1.4": {
+          "static_flux": {
+            "dx": 0.0,
+            "dy": 0.0,
+            "flux_scale27": 6.444765577034413,
+            "r_equiv": 24.976982187805913,
+            "stamp_aperture_noise": 5.896684169769287,
+            "local_flux_snr": 1.092947390683563,
+            "fit_pixels": 517,
+            "background_residual_mad": 0.13194750395650118
+          },
+          "difference": {
+            "dx": -0.8199999999999998,
+            "dy": -0.001724399980685537,
+            "flux_scale27": 16.04493445541804,
+            "r_equiv": 23.98665513171387,
+            "stamp_aperture_noise": 5.531595230102539,
+            "local_flux_snr": 2.9005980712584813,
+            "fit_pixels": 517,
+            "background_residual_mad": 0.1278951957792627
+          },
+          "fixed_difference": {
+            "dx": 0.0,
+            "dy": 0.0,
+            "flux_scale27": 5.502872301459865,
+            "r_equiv": 25.14852641305425,
+            "stamp_aperture_noise": 5.531595230102539,
+            "local_flux_snr": 0.9948074782322528,
+            "fit_pixels": 517,
+            "background_residual_mad": 0.14569767525277774
+          }
+        }
+      }
+    },
+    {
+      "path": "761436p-0.fits",
+      "ra": 351.274057836344,
+      "dec": -3.497993473145268,
+      "pixel": 0.18602450176800403,
+      "seeing": 0.767783819937065,
+      "utc": "2004-09-12T10:55:34.320",
+      "band": "r",
+      "key": "761436p",
+      "site": "cfht",
+      "ideal_orig_scatter": 4.102972283973126,
+      "own_fit": {
+        "dx": 0.1754170654742699,
+        "dy": 0.01634628079743141,
+        "flux_scale27": 19.115755175542287,
+        "r_equiv": 23.79652135082275,
+        "stamp_aperture_noise": 3.9885315895080566,
+        "local_flux_snr": 4.792679898995112,
+        "fit_pixels": 517,
+        "background_residual_mad": 0.47070091196238506
+      },
+      "fixed_direct": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "flux_scale27": 17.413804069198214,
+        "r_equiv": 23.897765865745132,
+        "stamp_aperture_noise": 3.9885315895080566,
+        "local_flux_snr": 4.365968697604329,
+        "fit_pixels": 517,
+        "background_residual_mad": 0.46342340082225625
+      },
+      "total_pixels": 14641,
+      "raw_astrometry": [
+        351.27410665425754,
+        -3.497988932511713
+      ],
+      "legacy_band": "r",
+      "template_trials": {
+        "1.0": {
+          "static_flux": {
+            "dx": 0.0,
+            "dy": 0.0,
+            "flux_scale27": -11.198281019690683,
+            "r_equiv": null,
+            "stamp_aperture_noise": 5.105721950531006,
+            "local_flux_snr": -2.1932806228365096,
+            "fit_pixels": 517,
+            "background_residual_mad": 0.06234818499891071
+          },
+          "difference": {
+            "dx": 0.3451419370723411,
+            "dy": 0.22377628493480534,
+            "flux_scale27": 32.3881455889243,
+            "r_equiv": 23.22403479295331,
+            "stamp_aperture_noise": 7.651289463043213,
+            "local_flux_snr": 4.233031013316583,
+            "fit_pixels": 517,
+            "background_residual_mad": 0.06884632346140374
+          },
+          "fixed_difference": {
+            "dx": 0.0,
+            "dy": 0.0,
+            "flux_scale27": 28.607849973028326,
+            "r_equiv": 23.35878695107726,
+            "stamp_aperture_noise": 7.651289463043213,
+            "local_flux_snr": 3.7389580032500667,
+            "fit_pixels": 517,
+            "background_residual_mad": 0.09414695230012758
+          }
+        },
+        "1.2": {
+          "static_flux": {
+            "dx": 0.0,
+            "dy": 0.0,
+            "flux_scale27": -13.052942770486977,
+            "r_equiv": null,
+            "stamp_aperture_noise": 5.3759613037109375,
+            "local_flux_snr": -2.4280202243042086,
+            "fit_pixels": 517,
+            "background_residual_mad": 0.08182948317210623
+          },
+          "difference": {
+            "dx": 0.34723104717410325,
+            "dy": 0.24020935671298807,
+            "flux_scale27": 34.68090725414912,
+            "r_equiv": 23.149773874708362,
+            "stamp_aperture_noise": 8.045653343200684,
+            "local_flux_snr": 4.310514730721983,
+            "fit_pixels": 517,
+            "background_residual_mad": 0.0835737893347222
+          },
+          "fixed_difference": {
+            "dx": 0.0,
+            "dy": 0.0,
+            "flux_scale27": 30.462511725851957,
+            "r_equiv": 23.29058572658848,
+            "stamp_aperture_noise": 8.045653343200684,
+            "local_flux_snr": 3.786207337853498,
+            "fit_pixels": 517,
+            "background_residual_mad": 0.11343222071255649
+          }
+        },
+        "1.4": {
+          "static_flux": {
+            "dx": 0.0,
+            "dy": 0.0,
+            "flux_scale27": -15.626545563947591,
+            "r_equiv": null,
+            "stamp_aperture_noise": 5.835935592651367,
+            "local_flux_snr": -2.67764188207022,
+            "fit_pixels": 517,
+            "background_residual_mad": 0.16053072560468074
+          },
+          "difference": {
+            "dx": 0.34619196334869184,
+            "dy": 0.26269469502610027,
+            "flux_scale27": 38.151684788172496,
+            "r_equiv": 23.046215696825154,
+            "stamp_aperture_noise": 8.47831916809082,
+            "local_flux_snr": 4.49991136589443,
+            "fit_pixels": 517,
+            "background_residual_mad": 0.15826537599273896
+          },
+          "fixed_difference": {
+            "dx": 0.0,
+            "dy": 0.0,
+            "flux_scale27": 33.036114455697884,
+            "r_equiv": 23.202527594789675,
+            "stamp_aperture_noise": 8.47831916809082,
+            "local_flux_snr": 3.896540552522875,
+            "fit_pixels": 517,
+            "background_residual_mad": 0.18650166069318405
+          }
+        }
+      }
+    },
+    {
+      "path": "761448p-0.fits",
+      "ra": 351.2736308407274,
+      "dec": -3.498171604625112,
+      "pixel": 0.1860931670503545,
+      "seeing": 0.686269768281459,
+      "utc": "2004-09-12T11:28:21.706",
+      "band": "r",
+      "key": "761448p",
+      "site": "cfht",
+      "ideal_orig_scatter": 4.093393379944688,
+      "own_fit": {
+        "dx": 0.36560362997175944,
+        "dy": 0.12645431042223035,
+        "flux_scale27": 20.954157801013686,
+        "r_equiv": 23.696824474598937,
+        "stamp_aperture_noise": 3.9258246421813965,
+        "local_flux_snr": 5.337517518197258,
+        "fit_pixels": 517,
+        "background_residual_mad": 0.45631244786728736
+      },
+      "fixed_direct": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "flux_scale27": 15.848601363180137,
+        "r_equiv": 24.000022645453846,
+        "stamp_aperture_noise": 3.9258246421813965,
+        "local_flux_snr": 4.037012044015754,
+        "fit_pixels": 517,
+        "background_residual_mad": 0.45559819279546765
+      },
+      "total_pixels": 14641,
+      "raw_astrometry": [
+        351.27373258687015,
+        -3.498136478427772
+      ],
+      "legacy_band": "r",
+      "template_trials": {
+        "1.0": {
+          "static_flux": {
+            "dx": 0.0,
+            "dy": 0.0,
+            "flux_scale27": -2.8667506089796673,
+            "r_equiv": null,
+            "stamp_aperture_noise": 5.100620269775391,
+            "local_flux_snr": -0.5620396064312206,
+            "fit_pixels": 517,
+            "background_residual_mad": 0.06745439629772244
+          },
+          "difference": {
+            "dx": 0.3533989401267249,
+            "dy": 0.10849566120009932,
+            "flux_scale27": 29.309711818024468,
+            "r_equiv": 23.332471129139073,
+            "stamp_aperture_noise": 8.742293357849121,
+            "local_flux_snr": 3.352634213734001,
+            "fit_pixels": 517,
+            "background_residual_mad": 0.09207560400596534
+          },
+          "fixed_difference": {
+            "dx": 0.0,
+            "dy": 0.0,
+            "flux_scale27": 26.96683272252211,
+            "r_equiv": 23.422925147021907,
+            "stamp_aperture_noise": 8.742293357849121,
+            "local_flux_snr": 3.0846405649737654,
+            "fit_pixels": 517,
+            "background_residual_mad": 0.09800079371720442
+          }
+        },
+        "1.2": {
+          "static_flux": {
+            "dx": 0.0,
+            "dy": 0.0,
+            "flux_scale27": -3.3282432584894854,
+            "r_equiv": null,
+            "stamp_aperture_noise": 5.385982990264893,
+            "local_flux_snr": -0.6179453712544674,
+            "fit_pixels": 517,
+            "background_residual_mad": 0.08557200160471656
+          },
+          "difference": {
+            "dx": 0.36443767261638643,
+            "dy": 0.09017706493748599,
+            "flux_scale27": 29.813240419316195,
+            "r_equiv": 23.313977044173257,
+            "stamp_aperture_noise": 8.974893569946289,
+            "local_flux_snr": 3.3218489096238515,
+            "fit_pixels": 517,
+            "background_residual_mad": 0.10459654796192444
+          },
+          "fixed_difference": {
+            "dx": 0.0,
+            "dy": 0.0,
+            "flux_scale27": 27.428325266274197,
+            "r_equiv": 23.404501772441474,
+            "stamp_aperture_noise": 8.974893569946289,
+            "local_flux_snr": 3.056117050582288,
+            "fit_pixels": 517,
+            "background_residual_mad": 0.11549634960854539
+          }
+        },
+        "1.4": {
+          "static_flux": {
+            "dx": 0.0,
+            "dy": 0.0,
+            "flux_scale27": -3.6244601049971776,
+            "r_equiv": null,
+            "stamp_aperture_noise": 5.9138922691345215,
+            "local_flux_snr": -0.6128721897613474,
+            "fit_pixels": 517,
+            "background_residual_mad": 0.1561119451872138
+          },
+          "difference": {
+            "dx": 0.39689335268797155,
+            "dy": 0.07994869395825167,
+            "flux_scale27": 30.2464410536582,
+            "r_equiv": 23.298314298122776,
+            "stamp_aperture_noise": 9.397249221801758,
+            "local_flux_snr": 3.21864838739043,
+            "fit_pixels": 517,
+            "background_residual_mad": 0.15873111956414168
+          },
+          "fixed_difference": {
+            "dx": 0.0,
+            "dy": 0.0,
+            "flux_scale27": 27.724542069631088,
+            "r_equiv": 23.392839046064655,
+            "stamp_aperture_noise": 9.397249221801758,
+            "local_flux_snr": 2.9502827279827524,
+            "fit_pixels": 517,
+            "background_residual_mad": 0.17063394150400413
+          }
+        }
+      }
+    },
+    {
+      "path": "761461p-0.fits",
+      "ra": 351.2731331793677,
+      "dec": -3.498379315382509,
+      "pixel": 0.18599143243796293,
+      "seeing": 0.7613727963698174,
+      "utc": "2004-09-12T12:06:36.676",
+      "band": "r",
+      "key": "761461p",
+      "site": "cfht",
+      "ideal_orig_scatter": 4.424138087224159,
+      "own_fit": {
+        "dx": 0.5076560592091475,
+        "dy": 0.3780358750987302,
+        "flux_scale27": 14.924646056211511,
+        "r_equiv": 24.06523989884773,
+        "stamp_aperture_noise": 4.242065906524658,
+        "local_flux_snr": 3.518249453233656,
+        "fit_pixels": 517,
+        "background_residual_mad": 0.48626671853605075
+      },
+      "fixed_direct": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "flux_scale27": 7.515283494133001,
+        "r_equiv": 24.81013658040213,
+        "stamp_aperture_noise": 4.242065906524658,
+        "local_flux_snr": 1.7716093195473122,
+        "fit_pixels": 517,
+        "background_residual_mad": 0.4921294054512387
+      },
+      "total_pixels": 14321,
+      "raw_astrometry": [
+        351.2732744582093,
+        -3.498274305417204
+      ],
+      "legacy_band": "r",
+      "template_trials": {
+        "1.0": {
+          "static_flux": {
+            "dx": 0.0,
+            "dy": 0.0,
+            "flux_scale27": 9.869944602976055,
+            "r_equiv": 24.51421321221885,
+            "stamp_aperture_noise": 4.884077548980713,
+            "local_flux_snr": 2.020841091074787,
+            "fit_pixels": 517,
+            "background_residual_mad": 0.04044130215375343
+          },
+          "difference": {
+            "dx": 0.8199999999999484,
+            "dy": 0.19289824297747746,
+            "flux_scale27": 16.38219807168693,
+            "r_equiv": 23.9640695686552,
+            "stamp_aperture_noise": 7.693253993988037,
+            "local_flux_snr": 2.129423789269007,
+            "fit_pixels": 517,
+            "background_residual_mad": 0.056242740772828134
+          },
+          "fixed_difference": {
+            "dx": 0.0,
+            "dy": 0.0,
+            "flux_scale27": 8.339242976433315,
+            "r_equiv": 24.69718343038404,
+            "stamp_aperture_noise": 7.693253993988037,
+            "local_flux_snr": 1.083968238010872,
+            "fit_pixels": 517,
+            "background_residual_mad": 0.07222340549817431
+          }
+        },
+        "1.2": {
+          "static_flux": {
+            "dx": 0.0,
+            "dy": 0.0,
+            "flux_scale27": 11.377580955573183,
+            "r_equiv": 24.35987516412355,
+            "stamp_aperture_noise": 5.210029602050781,
+            "local_flux_snr": 2.183784320744496,
+            "fit_pixels": 517,
+            "background_residual_mad": 0.06170151954149267
+          },
+          "difference": {
+            "dx": 0.8199999999999998,
+            "dy": 0.29586965015536776,
+            "flux_scale27": 15.170722881055218,
+            "r_equiv": 24.0474843117488,
+            "stamp_aperture_noise": 7.979220867156982,
+            "local_flux_snr": 1.901278725533084,
+            "fit_pixels": 517,
+            "background_residual_mad": 0.06967907945981
+          },
+          "fixed_difference": {
+            "dx": 0.0,
+            "dy": 0.0,
+            "flux_scale27": 6.831606638102703,
+            "r_equiv": 24.91369287036862,
+            "stamp_aperture_noise": 7.979220867156982,
+            "local_flux_snr": 0.8561746506130771,
+            "fit_pixels": 517,
+            "background_residual_mad": 0.08465424405270423
+          }
+        },
+        "1.4": {
+          "static_flux": {
+            "dx": 0.0,
+            "dy": 0.0,
+            "flux_scale27": 13.4645571183474,
+            "r_equiv": 24.177019817517753,
+            "stamp_aperture_noise": 5.745232582092285,
+            "local_flux_snr": 2.343605228501282,
+            "fit_pixels": 517,
+            "background_residual_mad": 0.1438149394720316
+          },
+          "difference": {
+            "dx": 0.806652168772236,
+            "dy": 0.5169949847201714,
+            "flux_scale27": 14.058305230600627,
+            "r_equiv": 24.1301675790447,
+            "stamp_aperture_noise": 8.457940101623535,
+            "local_flux_snr": 1.6621429167962634,
+            "fit_pixels": 517,
+            "background_residual_mad": 0.14264059131449805
+          },
+          "fixed_difference": {
+            "dx": 0.0,
+            "dy": 0.0,
+            "flux_scale27": 4.744630456135144,
+            "r_equiv": 25.309494019267287,
+            "stamp_aperture_noise": 8.457940101623535,
+            "local_flux_snr": 0.5609676113956391,
+            "fit_pixels": 517,
+            "background_residual_mad": 0.15148222459095556
+          }
+        }
+      }
+    },
+    {
+      "path": "761661p-0.fits",
+      "ra": 351.2384266851759,
+      "dec": -3.513153747324741,
+      "pixel": 0.1861131876982901,
+      "seeing": 0.8194579952160969,
+      "utc": "2004-09-14T09:23:59.894",
+      "band": "r",
+      "key": "761661p",
+      "site": "cfht",
+      "ideal_orig_scatter": 3.318700051206234,
+      "own_fit": {
+        "dx": 0.07648502456278523,
+        "dy": 0.20150728089197173,
+        "flux_scale27": 20.78007294852028,
+        "r_equiv": 23.70588233045959,
+        "stamp_aperture_noise": 2.842895269393921,
+        "local_flux_snr": 7.309475369083998,
+        "fit_pixels": 517,
+        "background_residual_mad": 0.30692038337208966
+      },
+      "fixed_direct": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "flux_scale27": 17.81442910644699,
+        "r_equiv": 23.8730702269805,
+        "stamp_aperture_noise": 2.842895269393921,
+        "local_flux_snr": 6.266298058262576,
+        "fit_pixels": 517,
+        "background_residual_mad": 0.3057757530123053
+      },
+      "total_pixels": 14641,
+      "raw_astrometry": [
+        351.23844797101737,
+        -3.513097773080049
+      ],
+      "legacy_band": "r",
+      "template_trials": {
+        "1.0": {
+          "static_flux": {
+            "dx": 0.0,
+            "dy": 0.0,
+            "flux_scale27": -3.517069891838522,
+            "r_equiv": null,
+            "stamp_aperture_noise": 3.264012336730957,
+            "local_flux_snr": -1.0775295951733481,
+            "fit_pixels": 517,
+            "background_residual_mad": 0.060679668649670386
+          },
+          "difference": {
+            "dx": -0.07155306586890721,
+            "dy": 0.4322889001115261,
+            "flux_scale27": 22.50414243991537,
+            "r_equiv": 23.619343829920698,
+            "stamp_aperture_noise": 4.457003593444824,
+            "local_flux_snr": 5.0491640780845515,
+            "fit_pixels": 517,
+            "background_residual_mad": 0.04958761749709678
+          },
+          "fixed_difference": {
+            "dx": 0.0,
+            "dy": 0.0,
+            "flux_scale27": 17.49290215998425,
+            "r_equiv": 23.89284533229126,
+            "stamp_aperture_noise": 4.457003593444824,
+            "local_flux_snr": 3.9248122181709895,
+            "fit_pixels": 517,
+            "background_residual_mad": 0.0682152532362602
+          }
+        },
+        "1.2": {
+          "static_flux": {
+            "dx": 0.0,
+            "dy": 0.0,
+            "flux_scale27": -4.2441773433097465,
+            "r_equiv": null,
+            "stamp_aperture_noise": 3.450762987136841,
+            "local_flux_snr": -1.2299243266287656,
+            "fit_pixels": 517,
+            "background_residual_mad": 0.07904569439682532
+          },
+          "difference": {
+            "dx": -0.08499272679458798,
+            "dy": 0.44146898740815027,
+            "flux_scale27": 23.67196413968319,
+            "r_equiv": 23.56441426438342,
+            "stamp_aperture_noise": 4.664831161499023,
+            "local_flux_snr": 5.0745596829010005,
+            "fit_pixels": 517,
+            "background_residual_mad": 0.06550898703052228
+          },
+          "fixed_difference": {
+            "dx": 0.0,
+            "dy": 0.0,
+            "flux_scale27": 18.220009607186558,
+            "r_equiv": 23.848628495912077,
+            "stamp_aperture_noise": 4.664831161499023,
+            "local_flux_snr": 3.9058240215775863,
+            "fit_pixels": 517,
+            "background_residual_mad": 0.0828070469615448
+          }
+        },
+        "1.4": {
+          "static_flux": {
+            "dx": 0.0,
+            "dy": 0.0,
+            "flux_scale27": -5.431054780389631,
+            "r_equiv": null,
+            "stamp_aperture_noise": 3.8159830570220947,
+            "local_flux_snr": -1.4232387039548076,
+            "fit_pixels": 517,
+            "background_residual_mad": 0.1483129663907766
+          },
+          "difference": {
+            "dx": -0.09665601445475741,
+            "dy": 0.45163573099513515,
+            "flux_scale27": 25.456641106801307,
+            "r_equiv": 23.485497250430875,
+            "stamp_aperture_noise": 4.979073524475098,
+            "local_flux_snr": 5.112726490514114,
+            "fit_pixels": 517,
+            "background_residual_mad": 0.14136396360894576
+          },
+          "fixed_difference": {
+            "dx": 0.0,
+            "dy": 0.0,
+            "flux_scale27": 19.406887073410008,
+            "r_equiv": 23.78011030311352,
+            "stamp_aperture_noise": 4.979073524475098,
+            "local_flux_snr": 3.897690399230631,
+            "fit_pixels": 517,
+            "background_residual_mad": 0.14640291714793188
+          }
+        }
+      }
+    }
+  ],
+  "stacks": {
+    "all": {
+      "exposures": [
+        "754247p",
+        "761436p",
+        "761448p",
+        "761461p",
+        "761661p"
+      ],
+      "science": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "flux_scale27": 15.271291636277905,
+        "r_equiv": 24.04031057258733,
+        "stamp_aperture_noise": 1.900404453277588,
+        "local_flux_snr": 8.035811329498742,
+        "fit_pixels": 517,
+        "background_residual_mad": 0.031159396532557636
+      },
+      "difference": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "flux_scale27": 15.73019234513459,
+        "r_equiv": 24.008164917230744,
+        "stamp_aperture_noise": 2.6180005073547363,
+        "local_flux_snr": 6.008475667190987,
+        "fit_pixels": 517,
+        "background_residual_mad": 0.046189387494968134
+      }
+    },
+    "odd nights": {
+      "exposures": [
+        "754247p",
+        "761661p"
+      ],
+      "science": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "flux_scale27": 13.046190641767536,
+        "r_equiv": 24.21129069873919,
+        "stamp_aperture_noise": 2.4219064712524414,
+        "local_flux_snr": 5.386744201984379,
+        "fit_pixels": 517,
+        "background_residual_mad": 0.04067793805312001
+      },
+      "difference": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "flux_scale27": 12.983329171133532,
+        "r_equiv": 24.2165348298433,
+        "stamp_aperture_noise": 3.1690096855163574,
+        "local_flux_snr": 4.096967336664366,
+        "fit_pixels": 517,
+        "background_residual_mad": 0.04873739432360296
+      }
+    },
+    "even nights": {
+      "exposures": [
+        "761436p",
+        "761448p",
+        "761461p"
+      ],
+      "science": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "flux_scale27": 19.60424337067455,
+        "r_equiv": 23.76912478678638,
+        "stamp_aperture_noise": 4.002557277679443,
+        "local_flux_snr": 4.897929501221397,
+        "fit_pixels": 517,
+        "background_residual_mad": 0.04733602560931068
+      },
+      "difference": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "flux_scale27": 21.079174821508676,
+        "r_equiv": 23.690365985721755,
+        "stamp_aperture_noise": 4.757762432098389,
+        "local_flux_snr": 4.430480740126363,
+        "fit_pixels": 517,
+        "background_residual_mad": 0.05472470866259083
+      }
+    }
+  }
+}
