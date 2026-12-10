@@ -1747,6 +1747,7 @@
      "file": "EUC_VIS_SWL-DET-066341-03-1-0000000__202"
     }
    ],
+   "known": "2013 SE106",
    "fit": {
     "status": "ok",
     "n": 15,
@@ -3388,6 +3389,7 @@
      "file": "EUC_VIS_SWL-DET-066312-03-1-0000000__202"
     }
    ],
+   "known": "2015 RR277",
    "fit": {
     "status": "ok",
     "n": 10,
@@ -4899,6 +4901,7 @@
      "used": true
     }
    ],
+   "known": "2015 RM279",
    "fit": {
     "status": "ok",
     "n": 7,
@@ -5909,6 +5912,7 @@
      "used": true
     }
    ],
+   "known": "2015 RN280",
    "fit": {
     "status": "ok",
     "n": 7,
@@ -7666,6 +7670,7 @@
      "file": "EUC_VIS_SWL-DET-066350-03-1-0000000__202"
     }
    ],
+   "known": "2003 QT91",
    "fit": {
     "status": "ok",
     "n": 9,

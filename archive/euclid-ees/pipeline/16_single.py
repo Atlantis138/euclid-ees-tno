@@ -323,10 +323,24 @@ def main(argv):
     from scipy.stats import chi2 as C2
     inv = {o["id"]: o for o in load("inventory.json")["obs"]}
     K = {o["name"]: o for o in load("known.json")["objects"]}
+    known_of = {}
     if "--phase0-known" in argv:
         mot = load("motion.json")
         todo = [(t["ident"]["name"], [(d["obs"], d["i"]) for d in t["dets"]]) for t in mot["tier1"] if t.get("ident")]
+        known_of = {n: n for n, _ in todo}
         tag = "phase0_known"
+    elif "--phase1" in argv:
+        # PHASE1_PLAN 7: securely identified known TNOs (validation) and kept candidates with VIS <= 25.5
+        P = load("phase1_tracks.json")["tracks"]
+        verdict = {r["name"]: r["verdict"] for r in load("phase1_vet.json")["tracks"]}
+        todo = []
+        for t in P:
+            if t.get("ident"):
+                known_of[t["name"]] = t["ident"]["name"]
+            elif not (verdict.get(t["name"]) == "kept" and np.mean(t["mags"]) <= 25.5):
+                continue
+            todo.append((t["name"], [(d["obs"], d["i"]) for d in t["dets"]]))
+        tag = "phase1"
     else:
         T = load(argv[argv.index("--tracks") + 1])
         T = T.get("tracks", T) if isinstance(T, dict) else T
@@ -335,6 +349,7 @@ def main(argv):
     results = []
     for name, dets in todo:
         R = run_track(name, dets, inv)
+        R["known"] = known_of.get(name)
         n_ok = sum(1 for p in R["points"] if p.get("status") == "ok")
         log(name, "exposures measured", n_ok, "of", len(R["points"]),
             sorted({p["status"] for p in R["points"] if p.get("status") != "ok"}))
@@ -344,9 +359,10 @@ def main(argv):
     for R in results:
         refit(R, A1, B1)
         R["_A1"], R["_B1"] = A1, B1
-        if R["name"] in K and R["fit"].get("status") == "ok":
-            R["horizons"] = horizons_check(R, K[R["name"]])
-            R["horizons_delta_au"] = K[R["name"]]["delta_au"]
+        kn = R.get("known")
+        if kn in K and R["fit"].get("status") == "ok":
+            R["horizons"] = horizons_check(R, K[kn])
+            R["horizons_delta_au"] = K[kn]["delta_au"]
             F = R["fit"]
             if F.get("k") is not None:
                 k_true = F["C"] / R["horizons_delta_au"]
@@ -354,7 +370,7 @@ def main(argv):
         log(R["name"], {k: R["fit"].get(k) for k in ("n", "n_dropped", "chi2", "dof", "pval", "rate", "dist", "rms_mas")},
             "k_pull", R["fit"].get("k_pull"), "Horizons:", R.get("horizons_delta_au"), R.get("horizons"))
         del R["_A1"], R["_B1"]
-    fits_ok = [R["fit"] for R in results if R["fit"].get("status") == "ok"]
+    fits_ok = [R["fit"] for R in results if R["fit"].get("status") == "ok" and R.get("known")]   # validation set
     chi, dof = sum(f["chi2"] for f in fits_ok), sum(f["dof"] for f in fits_ok)
     pulls = [R["fit"]["k_pull"] for R in results if R["fit"].get("k_pull") is not None]
     kchi = float(np.sum(np.square(pulls))) if pulls else None
