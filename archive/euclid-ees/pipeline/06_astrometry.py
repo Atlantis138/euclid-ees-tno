@@ -8,7 +8,7 @@
    dRA*cosDec and dDec) only if it reduces the scatter; store both.
 4. Store corrected ra_c, dec_c in the catalogue.
 
-usage: python3 euclid-ees/pipeline/06_astrometry.py [obs ...]
+usage: python3 euclid-ees/pipeline/06_astrometry.py [obs ...] [--per-obs]   (phase 1: --per-obs)
 Output: work/gaia.npz, work/cat/OBS.npz (adds ra_c, dec_c), data/astrometry.json
 """
 import os
@@ -19,24 +19,45 @@ from scipy.spatial import cKDTree
 
 from common import DATA, GAIA_TAP, WORK, load, log, save, stack_epoch_jd, tap
 
-GAIA = os.path.join(WORK, "gaia.npz")
+GAIA = os.path.join(WORK, "gaia.npz")          # phase 0: one query over the subset box
+GAIA_DIR = os.path.join(WORK, "gaia")          # phase 1: one query per observation footprint
+COLS = ("ra", "dec", "pmra", "pmdec", "parallax", "ra_error", "dec_error", "pmra_error", "pmdec_error",
+        "phot_g_mean_mag", "ruwe")
 
 
-def gaia(sub_obs):
-    if os.path.exists(GAIA):
-        return dict(np.load(GAIA))
-    poly = np.vstack([np.array(f["poly"]) for o in sub_obs for f in o["vis"]])
-    ra0, ra1 = poly[:, 0].min() - 0.02, poly[:, 0].max() + 0.02
-    de0, de1 = poly[:, 1].min() - 0.02, poly[:, 1].max() + 0.02
+def gaia_box(ra0, ra1, de0, de1):
     rows = tap("SELECT source_id, ra, dec, pmra, pmdec, parallax, ra_error, dec_error, pmra_error, pmdec_error, "
                "phot_g_mean_mag, ruwe, astrometric_params_solved FROM gaiadr3.gaia_source "
                f"WHERE ra BETWEEN {ra0} AND {ra1} AND dec BETWEEN {de0} AND {de1}", url=GAIA_TAP)
     f = lambda k: np.array([float(r[k]) if r[k] not in ("", None) else np.nan for r in rows])  # noqa: E731
-    g = {k: f(k) for k in ("ra", "dec", "pmra", "pmdec", "parallax", "ra_error", "dec_error", "pmra_error",
-                           "pmdec_error", "phot_g_mean_mag", "ruwe")}
-    g["source_id"] = np.array([int(r["source_id"]) for r in rows])
-    np.savez(GAIA, **g)
-    log("Gaia sources:", len(rows))
+    g = {k: f(k) for k in COLS}
+    g["source_id"] = np.array([int(r["source_id"]) for r in rows], dtype=np.int64)
+    return g
+
+
+def gaia(obs_list):
+    """Gaia DR3 over the footprint of the given observations. The phase-0 subset uses its single cached
+    box (work/gaia.npz); any other observation gets its own cached box (work/gaia/OBS.npz)."""
+    if len(obs_list) > 1:
+        if os.path.exists(GAIA):
+            return dict(np.load(GAIA))
+        poly = np.vstack([np.array(f["poly"]) for o in obs_list for f in o["vis"]])
+        g = gaia_box(poly[:, 0].min() - 0.02, poly[:, 0].max() + 0.02, poly[:, 1].min() - 0.02,
+                     poly[:, 1].max() + 0.02)
+        np.savez(GAIA, **g)
+        return g
+    o = obs_list[0]
+    os.makedirs(GAIA_DIR, exist_ok=True)
+    p = os.path.join(GAIA_DIR, o["id"] + ".npz")
+    if os.path.exists(p):
+        return dict(np.load(p))
+    poly = np.vstack([np.array(f["poly"]) for f in o["vis"]])
+    g = gaia_box(round(poly[:, 0].min() - 0.02, 4), round(poly[:, 0].max() + 0.02, 4),
+                 round(poly[:, 1].min() - 0.02, 4), round(poly[:, 1].max() + 0.02, 4))
+    if len(g["ra"]) < 200:
+        raise RuntimeError(f"only {len(g['ra'])} Gaia sources for {o['id']}: query truncated or failed?")
+    np.savez(p, **g)
+    log(o["id"], "Gaia sources:", len(g["ra"]))
     return g
 
 
@@ -63,12 +84,16 @@ def robust_std(v):
 def main(argv):
     inv = {o["id"]: o for o in load("inventory.json")["obs"]}
     sub = load("subset.json")["obs"]
-    g = gaia([inv[k] for k in sub])
+    per_obs = "--per-obs" in argv
+    argv = [a for a in argv if not a.startswith("--")]
+    g = None if per_obs else gaia([inv[k] for k in sub])
     res = load("astrometry.json")["obs"] if os.path.exists(os.path.join(DATA, "astrometry.json")) else {}
     for oid in argv or sub:
         cp = os.path.join(WORK, "cat", oid + ".npz")
         if not os.path.exists(cp):
             continue
+        if per_obs:
+            g = gaia([inv[oid]])
         c = dict(np.load(cp))
         jd = stack_epoch_jd(inv[oid])
         gra, gde, gerr = propagate(g, jd)
