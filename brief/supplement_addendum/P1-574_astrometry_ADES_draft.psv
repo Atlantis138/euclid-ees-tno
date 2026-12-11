@@ -1,0 +1,78 @@
+# version=2017
+# observatory
+! mpcCode 273
+! name Euclid
+# submitter
+! name W. Peng
+# observers
+! name Euclid Collaboration
+# measurers
+! name W. Peng
+# telescope
+! name Euclid
+! aperture 1.2
+! design Reflector
+! detector CCD
+# comment
+! line DRAFT for exchange, not a submission. Archival measurements of P1-574.
+trkSub|mode|stn|sys|ctr|pos1|pos2|pos3|obsTime|ra|dec|rmsRA|rmsDec|astCat|remarks
+P1574|CCD|273|ICRF_KM|399|-680358.783|1244525.545|909586.522|2023-12-30T18:48:00.708Z|12.7245894|+5.8898321|0.013|0.013|Gaia3|Euclid DR1 VIS single exposure; Gaia DR3 correction; obs 66335
+P1574|CCD|273|ICRF_KM|399|-680451.093|1244461.727|909643.698|2023-12-30T19:05:56.710Z|12.7246060|+5.8898345|0.012|0.012|Gaia3|Euclid DR1 VIS single exposure; Gaia DR3 correction; obs 66335
+P1574|CCD|273|ICRF_KM|399|-680650.670|1244323.552|909767.323|2023-12-30T19:44:46.714Z|12.7246426|+5.8898432|0.012|0.012|Gaia3|Euclid DR1 VIS single exposure; Gaia DR3 correction; obs 66336
+P1574|CCD|273|ICRF_KM|399|-680742.688|1244259.750|909824.327|2023-12-30T20:02:42.716Z|12.7246558|+5.8898480|0.012|0.012|Gaia3|Euclid DR1 VIS single exposure; Gaia DR3 correction; obs 66336
+P1574|CCD|273|ICRF_KM|399|-681415.971|1243791.121|910241.498|2023-12-30T22:14:28.729Z|12.7247734|+5.8898753|0.012|0.012|Gaia3|Euclid DR1 VIS single exposure; Gaia DR3 correction; obs 66338
+P1574|CCD|273|ICRF_KM|399|-681507.219|1243727.365|910298.048|2023-12-30T22:32:24.732Z|12.7247846|+5.8898780|0.015|0.015|Gaia3|Euclid DR1 VIS single exposure; Gaia DR3 correction; obs 66338
+P1574|CCD|273|ICRF_KM|399|-681886.310|1243461.853|910533.020|2023-12-30T23:47:06.748Z|12.7248582|+5.8898967|0.012|0.012|Gaia3|Euclid DR1 VIS single exposure; Gaia DR3 correction; obs 66339
+P1574|CCD|273|ICRF_KM|399|-683105.068|1242601.280|911288.840|2023-12-31T03:49:26.766Z|12.7250887|+5.8899588|0.012|0.012|Gaia3|Euclid DR1 VIS single exposure; Gaia DR3 correction; obs 66342
+P1574|CCD|273|ICRF_KM|399|-683194.588|1242537.646|911344.382|2023-12-31T04:07:22.768Z|12.7251123|+5.8899862|0.025|0.025|Gaia3|Euclid DR1 VIS single exposure; Gaia DR3 correction; obs 66342
+P1574|CCD|273|ICRF_KM|399|-684130.112|1241869.122|911925.061|2023-12-31T07:15:54.788Z|12.7252917|+5.8900142|0.015|0.015|Gaia3|Euclid DR1 VIS single exposure; Gaia DR3 correction; obs 66345
+P1574|CCD|273|ICRF_KM|399|-684218.566|1241805.578|911979.988|2023-12-31T07:33:50.789Z|12.7253121|+5.8900174|0.012|0.012|Gaia3|Euclid DR1 VIS single exposure; Gaia DR3 correction; obs 66345
+
+# version=2017
+# observatory
+! mpcCode W84
+! name Cerro Tololo-DECam
+# submitter
+! name W. Peng
+# observers
+! name DES Collaboration
+# measurers
+! name W. Peng
+# telescope
+! name Blanco
+! aperture 4.0
+! design Reflector
+! detector CCD
+# comment
+! line DRAFT for exchange, not a submission. Archival measurements of P1-574.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|band|notes|remarks
+P1574|CCD|W84|2016-09-10T07:48:40.115Z|5.8072578|+2.9003297|0.139|0.139|UNK|23.73|Sr||DES exposure c4d_160910_075017; archive image WCS
+P1574|CCD|W84|2016-09-10T07:50:38.393Z|5.8072237|+2.9002843|0.131|0.131|UNK|23.38|Sr||DES exposure c4d_160910_075216; archive image WCS
+P1574|CCD|W84|2016-11-18T02:34:52.701Z|4.6951154|+2.4198454|0.177|0.177|UNK|23.79|Sr||DES exposure c4d_161118_023626; archive image WCS
+P1574|CCD|W84|2018-10-18T04:36:21.572Z|7.5221219|+3.6551491|0.145|0.145|UNK|23.45|Sr||DES exposure c4d_181018_043536; archive image WCS
+P1574|CCD|W84|2023-12-31T01:33:00.000Z|12.7371169|+5.8983477|0.089|0.089|Gaia3|24.36|Sr|K|DECam r+i stack 2023-12-31 (exploratory measurement)
+
+# version=2017
+# observatory
+! mpcCode T09
+! name Subaru Telescope, Maunakea
+# submitter
+! name W. Peng
+# observers
+! name Yoshida
+! name Chang
+! name Ito
+# measurers
+! name W. Peng
+# telescope
+! name Subaru
+! aperture 8.2
+! design Reflector
+! detector CCD
+# comment
+! line DRAFT for exchange, not a submission. Archival measurements of P1-574.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|band|notes|remarks
+P1574|CCD|T09|2020-10-14T11:37:20.792Z|9.9655799|+4.7137745|0.080|0.080|UNK|24.34|Sr|K|HSCLA2020 r2 difference stack; warp WCS, Gaia DR3 check offsets <=0.043 arcsec
+P1574|CCD|T09|2020-10-15T11:59:50.068Z|9.9473766|+4.7060369|0.080|0.080|UNK|24.22|Sr|K|HSCLA2020 r2 difference stack; warp WCS, Gaia DR3 check offsets <=0.043 arcsec
+P1574|CCD|T09|2020-10-16T12:56:44.177Z|9.9288206|+4.6981444|0.080|0.080|UNK|24.23|Sr|K|HSCLA2020 r2 difference stack; warp WCS, Gaia DR3 check offsets <=0.043 arcsec
+P1574|CCD|T09|2020-10-17T10:37:11.669Z|9.9127938|+4.6913204|0.080|0.080|UNK|24.16|Sr|K|HSCLA2020 r2 difference stack; warp WCS, Gaia DR3 check offsets <=0.043 arcsec

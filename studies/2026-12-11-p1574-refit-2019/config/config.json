@@ -1,0 +1,16 @@
+{
+  "study_id": "2026-12-11-p1574-refit-2019",
+  "archived_fit": "archive/euclid-ees/subaru/des/results/joint/refit.json",
+  "archived_added": "archive/euclid-ees/subaru/des/results/joint/added.json",
+  "fit_code": "archive/euclid-ees/subaru/validation/code/refit.py (run unmodified from a copy in $WORK)",
+  "kernel_sha256": "c1c7feeab882263fc493a9d5a5b2ddd71b54826cdf65d8d17a76126b260a49f2",
+  "reproduction_tolerance": {"chi2_abs": 0.01, "a_au_abs": 1e-5},
+  "site_label_2019": "subaru2019",
+  "sigma_model_2019": "hypot(0.12, 0.8 / (2.355 * snr)) arcsec per axis, snr from studies/2026-12-11-p1574-h200024/results/pixels.json",
+  "fwhm_assumed_arcsec": 0.8,
+  "systematic_floor_arcsec": 0.12,
+  "f1_positions": "the five ITF positions of H200024 at their reported UTC (studies/2026-12-11-p1574-h200024/results/tracklet.json)",
+  "f2_positions": "own centroids in the six PDR3 g visits at DATE-AVG (expected position + centroid offset, pixels.json)",
+  "residual_limit_sigma": 3.0,
+  "delta_chi2_limit": {"F1": 23.21, "note": "chi2 0.99 quantile, 10 d.o.f. (5 positions x 2)"}
+}

@@ -1,0 +1,18 @@
+{
+  "study_id": "2026-12-11-p1574-refit-2019",
+  "external_inputs": [
+    {"name": "JPL DE440s", "sha256": "c1c7feeab882263fc493a9d5a5b2ddd71b54826cdf65d8d17a76126b260a49f2", "kept_in_git": false},
+    {"name": "JPL Horizons (Euclid -680 vectors), fetched by the archived orbit.py into the $WORK copy", "kept_in_git": false}
+  ],
+  "repository_inputs": [
+    "archive/euclid-ees/subaru (code, validation/code, validation/results, results, des/results/joint), copied unmodified to $WORK",
+    "archive/euclid-ees/data/single_phase1.json, decam_pilot.json (copied to $WORK/data)",
+    "studies/2026-12-11-p1574-h200024/results/tracklet.json, pixels.json"
+  ],
+  "results": {
+    "reproduce.json": "reproduction of the archived 2016-2023 fit",
+    "f1.json": "fit with the five ITF positions (test)",
+    "f2.json": "fit with the six own PDR3 centroids (descriptive)"
+  },
+  "code": "code/refit2019.py (setup, reproduce, f1, f2)"
+}

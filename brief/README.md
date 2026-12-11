@@ -8,7 +8,9 @@ TNO P1-574.
 - `latex/`: the LaTeX sources (`brief.tex`; `brief_zh.tex`, built with XeLaTeX and the Noto CJK fonts) and the figures as PDF (`figures/`, Chinese labels in `figures/zh/`).
 - `code/make_figures.py`: redraws the figures from data in this repository.
 - `code/make_supplement.py`: builds the supplementary data package.
-- `supplement/`: the supplementary data package; see `supplement/README.md` and `supplement/MISSING.md`.
+- `supplement/`: the supplementary data package as sent; see `supplement/README.md` and `supplement/MISSING.md`.
+- `supplement_addendum/`: added after sending: a draft ADES file of the adopted-orbit astrometry and pointers to the 2019 results; see `supplement_addendum/README.md`.
+- `code/make_ades.py`: builds the draft ADES file.
 
 Build:
 
@@ -16,6 +18,7 @@ Build:
 python brief/code/make_figures.py
 python brief/code/make_figures.py --lang zh
 python brief/code/make_supplement.py --kernel <path to de440s.bsp>
+python brief/code/make_ades.py
 cd brief/latex && pdflatex brief.tex && pdflatex brief.tex
 xelatex brief_zh.tex && xelatex brief_zh.tex
 ```

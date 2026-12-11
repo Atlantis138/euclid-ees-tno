@@ -1,0 +1,13 @@
+{
+ "source": "brief/supplement/astrometry.csv",
+ "source_sha256": "9123d1041108c5139fd908b1b47687a16d8280effe93bcd73080378c97793383",
+ "output": "P1-574_astrometry_ADES_draft.psv",
+ "output_sha256": "db388759ea44781f2862b788e6839acd390e594fcdb64e2cdc88573f6e4c1564",
+ "n_rows": {
+  "273": 11,
+  "W84": 5,
+  "T09": 4
+ },
+ "euclid_positions": "JPL Horizons -680, CENTER 500@399, ICRF, km",
+ "built_utc": "2026-12-11T14:25:03"
+}
