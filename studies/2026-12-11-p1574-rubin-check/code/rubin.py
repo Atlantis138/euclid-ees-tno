@@ -330,9 +330,63 @@ def cmd_fink(a):
                                   failed=[r["night"] for r in recs if not r["checked"]], nights=recs))
 
 
+def cmd_density(a):
+    """Post-hoc, descriptive: are there any Fink/LSST alerts at all near P1-574's sky region?
+    Date-free 1-degree cone searches on a fixed list of points (added after step 4c, see REPORT)."""
+    pts = [(0, 0), (350, 0), (0, 5), (0, -10), (5, 0), (5, 5), (8, 2), (10, 0), (10, 5), (14, 6), (15, -5),
+           (15, 0), (15, 3), (15.4, 7), (16, 7), (17, 7.5), (18, 8), (20, 7), (25, 10), (30, 7), (40, 10)]
+    out = []
+    for ra, dec in pts:
+        r = fink("conesearch", {"ra": ra, "dec": dec, "radius": 3600})
+        data = r.get("data") or []
+        t = sorted(x["r:midpointMjdTai"] for x in data if x.get("r:midpointMjdTai") is not None)
+        out.append(dict(ra=ra, dec=dec, radius_arcsec=3600, http=r.get("http"), n_returned=len(data),
+                        mjd_tai_range=[t[0], t[-1]] if t else None))
+        print(ra, dec, r.get("http"), len(data))
+    save("fink_density_posthoc.json", dict(note="post-hoc descriptive check, not a test", points=out))
+
+
+def cmd_depth(a):
+    """Post-hoc, descriptive: single-visit 5-sigma depth of pre-LSST LSSTCam science visits
+    (prelsst_20260619_visits.db), per band, and the fraction deeper than P1-574's expected magnitude."""
+    import sqlite3
+    con = sqlite3.connect(a.work / "prelsst_20260619_visits.db")
+    rows = con.execute("select band, visitExposureTime, fiveSigmaDepth, observationStartMJD from observations "
+                       "where img_type='science' and fiveSigmaDepth is not null").fetchall()
+    expm = dict(g=25.2, r=24.3, i=24.0, z=23.8)
+    out = {}
+    for b, m in expm.items():
+        for label, t0 in (("all", 0), ("2026", Time("2026-01-01").mjd)):
+            d = np.array([r[2] for r in rows if r[0] == b and 25 <= (r[1] or 0) <= 35 and r[3] >= t0])
+            if len(d) == 0:
+                continue
+            out[f"{b}_{label}"] = dict(n=int(len(d)), expected_mag=m,
+                                       p10_p50_p90=[float(x) for x in np.percentile(d, [10, 50, 90])],
+                                       frac_deeper=float(np.mean(d >= m)),
+                                       frac_deeper_by_0p5=float(np.mean(d >= m + 0.5)))
+            print(b, label, out[f"{b}_{label}"])
+    save("depth_posthoc.json", dict(note="post-hoc descriptive, 25-35 s science visits", bands=out))
+
+
+def cmd_ma127(a):
+    """Post-hoc: the step-3 formal match 2025 MA127. Fetch its JPL SBDB orbit and MPC observations."""
+    sb = requests.get("https://ssd-api.jpl.nasa.gov/sbdb.api", params={"sstr": "2025 MA127"}, timeout=60).json()
+    el = {e["name"]: e["value"] for e in sb["orbit"]["elements"]}
+    obs = requests.get("https://data.minorplanetcenter.net/api/get-obs",
+                       json={"desigs": ["2025 MA127"], "output_format": ["OBS80"]}, timeout=60).json()
+    lines = [l for l in obs[0]["OBS80"].splitlines() if l.strip()]
+    stations = sorted({l[77:80] for l in lines})
+    out = dict(orbit_class=sb["object"]["orbit_class"], a_au=el["a"], e=el["e"], i_deg=el["i"],
+               first_obs=sb["orbit"]["first_obs"], last_obs=sb["orbit"]["last_obs"],
+               condition_code=sb["orbit"]["condition_code"], n_obs=len(lines), stations=stations,
+               first_line=lines[0], last_line=lines[-1], obs80=lines)
+    print({k: v for k, v in out.items() if k != "obs80"})
+    save("ma127_posthoc.json", out)
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("step", choices=["fields", "coverage", "itfx05", "skybot", "control", "fink"])
+    p.add_argument("step", choices=["fields", "coverage", "itfx05", "skybot", "control", "fink", "density", "depth", "ma127"])
     p.add_argument("--kernel", type=Path, required=True)
     p.add_argument("--work", type=Path, default=Path("/tmp/euclid-ees-tno-work/rubin"))
     p.add_argument("--itf", type=Path, default=Path("/tmp/euclid-ees-tno-work/itf/itf.txt.gz"))
