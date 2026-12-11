@@ -128,7 +128,7 @@ footer{margin-top:60px;font-size:12px;color:var(--faint);line-height:1.7}
 <h1>Euclid 黄道巡天：找海王星外天体</h1>
 <p class="en">A trans-Neptunian search in Euclid DR1's Ecliptic Survey — phase 1 (the full survey) and phase 0 (the rehearsal)</p>
 <p class="lead">欧洲空间局的 Euclid 望远镜在 2023 年 12 月底，用 9 天沿黄道拍了一条约 19 平方度的带，称为"黄道巡天"（EES），数据已随 DR1 公开。我想知道：在这么深的图像里（单点能看到 26.5 等），<b>能不能自己找出那些一小时只挪零点几角秒、离太阳 40 AU 上下的海王星外天体（TNO）</b>？12 月 9 日先用 10 个观测做了一次彩排（阶段 0，页面下半部分），12 月 10 日按事先提交的方案跑完了全部数据（阶段 1，紧接着的 A–H 节）。</p>
-<p class="note">完整的技术报告见 <a href="PHASE1_REPORT.md">PHASE1_REPORT.md</a>（阶段 1）和 <a href="PHASE0_REPORT.md">PHASE0_REPORT.md</a>（阶段 0），执行方案见 <a href="PHASE1_PLAN.md">PHASE1_PLAN.md</a>，过程中的每个决定见 <a href="DECISIONS.md">DECISIONS.md</a>。图像是 Euclid 原始叠加图的局部，写这页时从公开存储桶现取；数字来自 <code>data/page1.json</code> 和 <code>data/page.json</code>。<b>页面上所有候选都未经确认，也没有提交给小行星中心。</b></p>
+<p class="note">完整的技术报告见 <a href="PHASE2_REPORT.md">PHASE2_REPORT.md</a>（阶段 2）、<a href="PHASE1_REPORT.md">PHASE1_REPORT.md</a>（阶段 1）和 <a href="PHASE0_REPORT.md">PHASE0_REPORT.md</a>（阶段 0），执行方案见 <a href="PHASE1_PLAN.md">PHASE1_PLAN.md</a>，过程中的每个决定见 <a href="DECISIONS.md">DECISIONS.md</a>。图像是 Euclid 原始叠加图的局部，写这页时从公开存储桶现取；数字来自 <code>data/page1.json</code> 和 <code>data/page.json</code>。<b>页面上所有候选都未经确认，也没有提交给小行星中心。</b></p>
 
 <div class="facts">
   <div class="fact"><b>144 / 149</b><span>阶段 1 处理的观测（5 个 DR1 没有叠加图）</span></div>
@@ -140,7 +140,7 @@ footer{margin-top:60px;font-size:12px;color:var(--faint);line-height:1.7}
 </div>
 
 <nav class="toc">
-  <a href="#qa">A 全巡天</a><a href="#qb">B 审核</a><a href="#qc">C 可信度</a><a href="#qd">D 最亮的候选</a><a href="#qe">E 距离</a><a href="#qf">F 面密度</a><a href="#qg">G 全部候选</a><a href="#qx">H DECam 小试验</a><a href="#qh">I 更正与下一步</a>
+  <a href="#qa">A 全巡天</a><a href="#qb">B 审核</a><a href="#qc">C 可信度</a><a href="#qd">D 最亮的候选</a><a href="#qe">E 距离</a><a href="#qf">F 面密度</a><a href="#qg">G 全部候选</a><a href="#qx">H DECam 小试验</a><a href="#qy">I 阶段 2：两项检验</a><a href="#qh">J 更正与下一步</a>
 </nav>
 <nav class="toc" style="margin-top:0">
   <span class="note" style="margin-right:4px">阶段 0：</span><a href="#s1">1 数据：EES 与 obsID</a><a href="#s2">2 一张叠加图</a><a href="#s3">3 流程</a><a href="#s4">4 精度与深度</a><a href="#s5">5 已知 TNO</a><a href="#s6">6 未登记候选</a><a href="#s7">7 可信吗</a><a href="#s8">8 距离</a><a href="#s9">9 下一步</a><a href="#s10">10 外部核实</a>
@@ -219,11 +219,12 @@ footer{margin-top:60px;font-size:12px;color:var(--faint);line-height:1.7}
 
 <section id="qg">
 <h2><span class="no">G</span>全部 565 条候选</h2>
-<p class="note">都是<b>未确认</b>的：每条只有一个不到一天的弧段，定不出轨道。距离一栏：弯曲 ≥ 3σ 的给出估计和 1σ 区间，其余只给下限。NISP 一栏是 Y/J/H 三个波段合并后的 S/N（原流程，空白处也常有单个波段 S/N ≥ 5，不能逐条当证据，见 C 节）。点表头可排序。</p>
+<p class="note">都是<b>未确认</b>的：每条只有一个不到一天的弧段，定不出轨道。距离一栏：弯曲 ≥ 3σ 的给出估计和 1σ 区间，其余只给下限。NISP 一栏是 Y/J/H 三个波段合并后的 S/N（原流程，空白处也常有单个波段 S/N ≥ 5，不能逐条当证据，见 C 节）。"分级"和"DECam"两栏来自阶段 2（I 节）：B = 所在亮度档 NISP 有分辨力且有支持，C = 这一轮没有有效证据（不等于更可疑）。点表头可排序。</p>
 <div class="row" style="margin:8px 0">
   <input id="q-find" class="btn" placeholder="按名称查找，如 P1-404" style="width:200px">
   <label class="note"><input type="checkbox" id="q-onlyd"> 只看有距离估计的</label>
   <label class="note"><input type="checkbox" id="q-onlyn"> 只看 NISP 某波段 S/N ≥ 5 的（原判据）</label>
+  <label class="note"><input type="checkbox" id="q-onlyb"> 只看 B 级</label>
   <span class="note" id="q-count"></span>
 </div>
 <div class="panel scroll" style="max-height:520px;overflow-y:auto;padding:6px 10px"><table id="q-all"></table></div>
@@ -246,8 +247,39 @@ footer{margin-top:60px;font-size:12px;color:var(--faint);line-height:1.7}
 <p class="note">后续研究在 Subaru/HSC 的 2020 年三夜图像中找回了 P1-574，并与 2023 年观测建立联合轨道。<a href="subaru/">查看 Subaru 历史找回</a>。<a href="subaru/des/">DES 与 CFHT 后续研究</a>将可靠观测弧延长到 19.3 年。</p>
 </section>
 
+<section id="qy">
+<h2><span class="no">I</span>阶段 2：DECam 全量核对和 NISP 重测</h2>
+<p>H 节的小试验之后，我先把判据写死（<a href="PHASE2_PLAN.md">PHASE2_PLAN.md</a>），再对所有够得着的目标一次做完。两项检验的结论方向不同：</p>
+<h3>DECam：方法关卡没过</h3>
+<p>预言位置落在 DECam 图上的有 419 个目标（402 条候选、17 个已知天体）。事先规定：够亮的已知天体要找回 80% 以上，候选的结果才算数。实际只找回 2/6。逐个查原因：2 个当晚正好压在背景星系上，无法检验；1 个（2013 UL49，S/N 9.6）被"1.6″ 内有任何 Legacy Survey 源就算静止"的规则误剔；1 个（2013 TX187）因为 TNO 偏红、r 比 VIS 暗约 0.5 等，正好在探测边缘。漏的都是保守方向——空白对照给出的预期假"再发现"在 402 条候选里合计只有约 0.1 个——但规则就是规则：<b>候选的 DECam 结果一律只算"存疑"</b>（D16）。</p>
+<ul>
+  <li><b>P1-574</b>（VIS 24.21）：S/N 7.0，距离 42.98 ± 0.06 AU，在 Euclid 单独给出的 31.5–45.8 AU 内。它是小试验目标，非盲。</li>
+  <li><b>P1-583</b>（VIS 24.47）：S/N 5.2，距离 34.43 ± 0.05 AU。这是这次新出现的。</li>
+  <li><b>P1-599</b>：S/N 5.8，但 200 个空白窗口里有 4 个达到同样的高度，算存疑。<b>P1-195</b> 被程序判为再发现，目视发现峰落在 CCD 边缘的坏列上，判为假象。</li>
+  <li>其余 386 条候选比当晚的深度暗。12-30 那晚是暮光中的短曝光，连已知的 SE106 都测不出，两晚核对没有检验力。</li>
+</ul>
+<div class="panel" style="background:#fff"><img src="figures/p2_decam_overview.png" alt="419 个目标的 VIS 亮度与 DECam 局部深度，按结果着色" style="width:100%;display:block"></div>
+<p class="note">每个点是一个目标：横轴是 Euclid 测得的亮度，纵轴是 DECam 在该处的 3σ 深度。虚线左上方应当看得见。三角是已知天体。上方 P5 视场每波段 4 张，下方 P1–P4 只有 2 张，浅约 0.7 等。</p>
+<div class="panel" style="background:#fff"><img src="figures/p2_decam_stamps.png" alt="已知天体和候选的 DECam 与 Legacy Survey 截图" style="width:100%;display:block"></div>
+<p class="note">20″ 截图：上为 DECam 叠加图，下为 Legacy Survey（静止的天空）。蓝线是 Euclid 预言的视差线，红十字是已知轨道的位置。QT91 和 QM562 紧挨着背景源；UL49 清楚可见，旁边只有一个很暗的 LS 源；P1-195 的 DECam 图上半部没有数据，下面是坏列。</p>
+<div class="panel" style="background:#fff"><img src="figures/p2_decam_dist.png" alt="DECam 再发现目标的距离" style="width:100%;display:block"></div>
+<p class="note">蓝条：只用 Euclid 测得的距离（1σ）；虚线：没有约束时的搜索范围；点：Euclid 加 DECam 视差（±3σ，比点还小）；红线：已知轨道。P1-195 已判为假象，仍画出以示其距离也不合理。</p>
+<h3>NISP：亮于 26 等的候选，群体上基本都是真的</h3>
+<p>按预注册的新判据（同一观测内对称剔除离群帧；至少两个波段 S/N ≥ 4）重测全部候选，同时对每条轨迹做两条空白平移（共 1186 条）和 200 条注入假源。空白有约 5% 通过，而且在 S/N ≥ 10 时仍有 2%：这不是噪声，是空白随机落在了背景星系上。事先规定只有空白率 &lt; 5% 的亮度档才算数，结果 VIS 24.5–25 和 25.5–26 两档合格：</p>
+<ul>
+  <li>24.5–25 等：55/56 条候选有支持，估计真天体比例 0.98 ± 0.02；</li>
+  <li>25.5–26 等：140/188，和注入假源的 73% 一致，估计真天体比例 1.02 ± 0.13；</li>
+  <li>其余各档空白率 5–10%，不计入（点估计也都在 1 附近）；26 等以暗 NISP 本身就测不到多少。已知 TNO 21 个中 20 个有支持。</li>
+</ul>
+<div class="panel" style="background:#fff"><img src="figures/p2_nisp.png" alt="NISP 支持率：候选、空白、注入；以及估计的真天体比例" style="width:100%;display:block"></div>
+<p class="note">左：各亮度档里有 NISP 支持的比例（橙：候选；蓝：注入的假源；灰：空白）。候选和注入几乎重合，说明候选的表现就像真天体。右：(候选 − 空白) / (注入 − 空白)，即真天体比例的估计；空心点所在档空白率 ≥ 5%，按规则不计。</p>
+<h3>分级</h3>
+<p>A（DECam 再发现）0 条——关卡没过；B（所在档 NISP 有分辨力且有支持）195 条；C 370 条。C 里包括 24.5 等以亮的 27 条和 25–25.5 等的 95 条：它们几乎全有 NISP 信号，只因所在档的空白率超过 5% 才不算，所以 <b>C 不等于更可疑</b>，只是这一轮没有给出有效证据。分级在 G 节总表里可筛选。完整的数字见 <a href="PHASE2_REPORT.md">PHASE2_REPORT.md</a>。</p>
+<p class="note">要真正确认单条候选，还需要另一个晚上（最好是另一年）的观测来定轨道。所有候选仍是"未确认"，没有提交给 MPC。</p>
+</section>
+
 <section id="qh">
-<h2><span class="no">I</span>更正、局限与下一步</h2>
+<h2><span class="no">J</span>更正、局限与下一步</h2>
 <h3>更正阶段 0：2015 VS207 一直都在</h3>
 <p>阶段 0 说它"预报位置空空如也，最可能是轨道误差很大"。阶段 1 有它全部 5 个历元，查明它就在预报位置旁 1.8″，S/N 35–40；中间 3 个历元星表漏检，是因为它正好穿过一颗亮星的长衍射芒（下图斜线）。这也说明衍射芒会让真实天体丢失，而假天体测试没有包括这一项。</p>
 <div class="panel" style="background:#fff"><img src="figures/p1_vs207.png" alt="2015 VS207 五个历元的截图，中间三个压在衍射芒上" style="width:100%;display:block"></div>
@@ -710,8 +742,10 @@ function syncPlay() {
 }
 $("#play1").addEventListener("click", () => { playing = !playing; syncPlay(); });
 
-Promise.all([fetch("data/page1.json").then(r => r.json()), fetch("data/page.json").then(r => r.json())]).then(([Q, P0]) => {
+Promise.all([fetch("data/page1.json").then(r => r.json()), fetch("data/page.json").then(r => r.json()),
+             fetch("data/phase2.json").then(r => r.json())]).then(([Q, P0, G2]) => {
   const T = Q.tracks, S = Q.summary;
+  for (const t of T) { const g = G2.tracks[t.name]; if (g) { t.grade = g.grade; t.decam = g.decam; } }
   const col = { known: C.s1, kept: C.s2, rejected: C.gray };
   const stName = { known: "已知 TNO", kept: "候选", rejected: "已剔除" };
   const ruleName = { "1": "静止残留", "2": "亮星旁", "3": "边缘", "4": "非点源" };
@@ -898,20 +932,22 @@ Promise.all([fetch("data/page1.json").then(r => r.json()), fetch("data/page.json
   {
     const tab = $("#q-all");
     const cols = [
-      ["name", "名称", t => t.name, true], ["vis", "VIS", t => fmt(t.vis, 2)], ["rate", "速度 ″/h", t => fmt(t.rate, 3)],
+      ["name", "名称", t => t.name, true], ["grade", "分级", t => t.grade || "—"],
+      ["decam", "DECam", t => ({"再发现": "再发现（存疑）", "存疑": "存疑", "应可见但未见": "未见", "假象": "假象"}[t.decam] || "—"), true],
+      ["vis", "VIS", t => fmt(t.vis, 2)], ["rate", "速度 ″/h", t => fmt(t.rate, 3)],
       ["n", "历元", t => t.n], ["arc_h", "弧段 h", t => fmt(t.arc_h, 1)],
       ["d", "距离 AU", t => !t.dist ? "—" : (t.dist[3] >= 3 ? `${fmt(t.dist[0])}（${fmt(t.dist[1])}–${t.dist[2] ? fmt(t.dist[2]) : "∞"}）` : (t.dist[1] ? `&gt;${fmt(t.dist[1])}` : "—"))],
       ["ns", "NISP S/N", nispTxt], ["ra", "RA", t => fmt(t.ra, 4)], ["dec", "Dec", t => fmt(t.dec, 4)],
       ["note", "备注", t => [t.maybe ? `可能是 ${t.maybe}` : "", t.note || ""].filter(Boolean).join("；"), true]];
-    const key = { vis: t => t.vis, rate: t => t.rate, n: t => t.n, arc_h: t => t.arc_h, d: t => (t.dist && t.dist[3] >= 3) ? t.dist[0] : 1e9, name: t => t.name, ra: t => t.ra, dec: t => t.dec,
+    const key = { grade: t => t.grade || "Z", decam: t => ({"再发现": 0, "存疑": 1, "应可见但未见": 2, "假象": 3}[t.decam] ?? 9), vis: t => t.vis, rate: t => t.rate, n: t => t.n, arc_h: t => t.arc_h, d: t => (t.dist && t.dist[3] >= 3) ? t.dist[0] : 1e9, name: t => t.name, ra: t => t.ra, dec: t => t.dec,
       ns: t => -Math.max(0, ...Object.values(t.nisp || {}).map(v => v[0] || 0)), note: t => (t.note ? 0 : 1) };
     let sortBy = "vis", dir = 1;
     const K = T.filter(t => t.st === "kept");
     function render() {
       const q = $("#q-find").value.trim().toUpperCase();
-      const onlyd = $("#q-onlyd").checked, onlyn = $("#q-onlyn").checked;
+      const onlyd = $("#q-onlyd").checked, onlyn = $("#q-onlyn").checked, onlyb = $("#q-onlyb").checked;
       let rows = K.filter(t => (!q || t.name.toUpperCase().includes(q)) && (!onlyd || (t.dist && t.dist[3] >= 3)) &&
-        (!onlyn || Object.values(t.nisp || {}).some(v => v[0] >= 5)));
+        (!onlyn || Object.values(t.nisp || {}).some(v => v[0] >= 5)) && (!onlyb || t.grade === "B"));
       rows.sort((a, b) => { const x = key[sortBy](a), y = key[sortBy](b); return (x < y ? -1 : x > y ? 1 : 0) * dir; });
       $("#q-count").textContent = `${rows.length} 条`;
       tab.innerHTML = `<thead><tr>${cols.map(c => `<th class="${c[3] ? "l" : ""}" data-k="${c[0]}" style="cursor:pointer;position:sticky;top:0;background:var(--card)">${c[1]}${sortBy === c[0] ? (dir > 0 ? " ▲" : " ▼") : ""}</th>`).join("")}</tr></thead>` +
@@ -920,7 +956,7 @@ Promise.all([fetch("data/page1.json").then(r => r.json()), fetch("data/page.json
         const k = th.dataset.k; if (k === sortBy) dir = -dir; else { sortBy = k; dir = 1; } render();
       }));
     }
-    for (const id of ["#q-find", "#q-onlyd", "#q-onlyn"]) $(id).addEventListener("input", render);
+    for (const id of ["#q-find", "#q-onlyd", "#q-onlyn", "#q-onlyb"]) $(id).addEventListener("input", render);
     render();
   }
 });

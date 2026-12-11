@@ -1,0 +1,7807 @@
+{
+ "note": "PHASE2_PLAN A2: phase-1 known + kept tracks whose line point at the reference distance falls on a CCD (>=10\" from the edge) of the first UT 2023-12-31 exposure of a DECam field. Written before any pixel.",
+ "t_ref": {
+  "P1": 2460309.57535547,
+  "P2": 2460309.5788598107,
+  "P3": 2460309.582373048,
+  "P4": 2460309.585865398,
+  "P5": 2460309.564210046
+ },
+ "n": 419,
+ "n_known": 17,
+ "targets": [
+  {
+   "name": "P1-003",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.88,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S14",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-004",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.25,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S2",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-006",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 24.65,
+   "dist": [
+    26.05,
+    21.02,
+    34.25,
+    4.18
+   ],
+   "dist_true": null,
+   "window": [
+    15.0,
+    50.65
+   ],
+   "ref_delta": 26.05,
+   "ccd": "S20",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-007",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 24.61,
+   "dist": [
+    36.34,
+    14.33,
+    null,
+    0.65
+   ],
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N15",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-011",
+   "field": "P1",
+   "st": "known",
+   "ident": "2016 QZ134",
+   "vis": 24.06,
+   "dist": [
+    52.33,
+    39.79,
+    76.41,
+    3.17
+   ],
+   "dist_true": 40.82,
+   "window": [
+    15.0,
+    124.57
+   ],
+   "ref_delta": 52.33,
+   "ccd": "S21",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-012",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.36,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S3",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-013",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.98,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N15",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-014",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.9,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S21",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-015",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.79,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S10",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-016",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.15,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S26",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-017",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.25,
+   "dist": [
+    35.41,
+    26.3,
+    54.18,
+    2.89
+   ],
+   "dist_true": null,
+   "window": [
+    26.3,
+    150.0
+   ],
+   "ref_delta": 62.80923498976882,
+   "ccd": "N21",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-020",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 24.65,
+   "dist": [
+    45.53,
+    37.21,
+    58.63,
+    4.47
+   ],
+   "dist_true": null,
+   "window": [
+    20.57,
+    84.83000000000001
+   ],
+   "ref_delta": 45.53,
+   "ccd": "N3",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-022",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.87,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S16",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-023",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.95,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S3",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-024",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.24,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S16",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-026",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 24.44,
+   "dist": [
+    61.24,
+    43.57,
+    103.03,
+    2.47
+   ],
+   "dist_true": null,
+   "window": [
+    43.57,
+    150.0
+   ],
+   "ref_delta": 80.84243934963862,
+   "ccd": "N10",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-028",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.45,
+   "dist": [
+    56.29,
+    35.41,
+    137.12,
+    1.7
+   ],
+   "dist_true": null,
+   "window": [
+    35.41,
+    150.0
+   ],
+   "ref_delta": 72.8800384193093,
+   "ccd": "N10",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-029",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.82,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S22",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-030",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.61,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S4",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-031",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.5,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S4",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-032",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.66,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N22",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-033",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.4,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N16",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-035",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.46,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N10",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-036",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.4,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N16",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-037",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 24.94,
+   "dist": [
+    45.8,
+    36.42,
+    61.67,
+    3.89
+   ],
+   "dist_true": null,
+   "window": [
+    17.66000000000001,
+    93.41000000000001
+   ],
+   "ref_delta": 45.8,
+   "ccd": "N16",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-038",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.34,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N22",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-040",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.14,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S26",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-041",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.31,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S10",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-044",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.53,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S22",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-045",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.88,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S22",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-051",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 24.62,
+   "dist": [
+    38.19,
+    29.87,
+    52.91,
+    3.59
+   ],
+   "dist_true": null,
+   "window": [
+    15.0,
+    82.35
+   ],
+   "ref_delta": 38.19,
+   "ccd": "N11",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-052",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.99,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S17",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-053",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.24,
+   "dist": [
+    61.24,
+    36.43,
+    191.88,
+    1.47
+   ],
+   "dist_true": null,
+   "window": [
+    36.43,
+    150.0
+   ],
+   "ref_delta": 73.9222564590665,
+   "ccd": "S4",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-055",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.05,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N11",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-056",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.11,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N27",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-057",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 24.99,
+   "dist": [
+    34.4,
+    27.77,
+    45.17,
+    4.19
+   ],
+   "dist_true": null,
+   "window": [
+    15.0,
+    66.71000000000001
+   ],
+   "ref_delta": 34.4,
+   "ccd": "N11",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-058",
+   "field": "P1",
+   "st": "known",
+   "ident": "2013 RQ156",
+   "vis": 23.52,
+   "dist": [
+    39.32,
+    35.09,
+    44.71,
+    8.3
+   ],
+   "dist_true": 44.33,
+   "window": [
+    26.63000000000001,
+    55.49
+   ],
+   "ref_delta": 39.32,
+   "ccd": "S11",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-059",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.94,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S27",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-060",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.57,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S27",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-061",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.14,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N17",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-062",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.85,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N27",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-063",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.14,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N27",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-064",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.86,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N17",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-065",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.18,
+   "dist": [
+    11.66,
+    4.24,
+    null,
+    0.57
+   ],
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S23",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-066",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.71,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N5",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-067",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 24.81,
+   "dist": [
+    451.1,
+    45.74,
+    null,
+    0.11
+   ],
+   "dist_true": null,
+   "window": [
+    45.74,
+    150.0
+   ],
+   "ref_delta": 82.83115355951527,
+   "ccd": "N23",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-069",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.79,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N31",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-071",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.95,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N31",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-073",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 24.98,
+   "dist": [
+    48.06,
+    38.63,
+    63.58,
+    4.1
+   ],
+   "dist_true": null,
+   "window": [
+    19.770000000000003,
+    94.61999999999999
+   ],
+   "ref_delta": 48.06,
+   "ccd": "N5",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-074",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.86,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S5",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-076",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.42,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N31",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-077",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.03,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N31",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-078",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.05,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N12",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-080",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.29,
+   "dist": [
+    39.03,
+    31.78,
+    50.56,
+    4.38
+   ],
+   "dist_true": null,
+   "window": [
+    17.28,
+    73.62
+   ],
+   "ref_delta": 39.03,
+   "ccd": "N18",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-081",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.73,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N12",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-082",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.96,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S31",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-083",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.85,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N5",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-084",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.53,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N23",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-085",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.82,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S5",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-086",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.53,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N28",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-087",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.19,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S31",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-088",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.62,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S23",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-089",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.11,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N28",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-091",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.5,
+   "dist": [
+    35.61,
+    28.72,
+    46.84,
+    4.17
+   ],
+   "dist_true": null,
+   "window": [
+    15.0,
+    69.30000000000001
+   ],
+   "ref_delta": 35.61,
+   "ccd": "N12",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-092",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 24.55,
+   "dist": [
+    32.44,
+    20.99,
+    71.33,
+    1.83
+   ],
+   "dist_true": null,
+   "window": [
+    20.99,
+    150.0
+   ],
+   "ref_delta": 56.11149614829389,
+   "ccd": "S18",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-093",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.36,
+   "dist": [
+    23.71,
+    17.97,
+    34.84,
+    3.13
+   ],
+   "dist_true": null,
+   "window": [
+    15.0,
+    57.10000000000001
+   ],
+   "ref_delta": 23.71,
+   "ccd": "N24",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-095",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 24.59,
+   "dist": [
+    41.15,
+    34.13,
+    51.82,
+    4.86
+   ],
+   "dist_true": null,
+   "window": [
+    20.09000000000001,
+    73.16
+   ],
+   "ref_delta": 41.15,
+   "ccd": "N28",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-098",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.14,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S2",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-099",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 24.88,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S6",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-102",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.74,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S24",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-103",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.46,
+   "dist": [
+    40.48,
+    25.25,
+    102.02,
+    1.66
+   ],
+   "dist_true": null,
+   "window": [
+    25.25,
+    150.0
+   ],
+   "ref_delta": 61.542668125455855,
+   "ccd": "S20",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-104",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.69,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N19",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-105",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.25,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N13",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-106",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.63,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N6",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-108",
+   "field": "P2",
+   "st": "known",
+   "ident": "2013 UL49",
+   "vis": 23.18,
+   "dist": [
+    39.62,
+    35.61,
+    44.65,
+    8.88
+   ],
+   "dist_true": 44.46,
+   "window": [
+    27.590000000000003,
+    54.71
+   ],
+   "ref_delta": 39.62,
+   "ccd": "S15",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-109",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.27,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S19",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-111",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 24.58,
+   "dist": [
+    37.85,
+    29.49,
+    52.85,
+    3.53
+   ],
+   "dist_true": null,
+   "window": [
+    15.0,
+    82.85
+   ],
+   "ref_delta": 37.85,
+   "ccd": "S2",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-112",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.96,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S6",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-113",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.17,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N25",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-115",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 24.82,
+   "dist": [
+    34.13,
+    26.92,
+    46.62,
+    3.73
+   ],
+   "dist_true": null,
+   "window": [
+    15.0,
+    71.6
+   ],
+   "ref_delta": 34.13,
+   "ccd": "N2",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-116",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.46,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N9",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-117",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.24,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S19",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-118",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.24,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N7",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-119",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 24.1,
+   "dist": [
+    37.16,
+    34.11,
+    40.79,
+    11.21
+   ],
+   "dist_true": null,
+   "window": [
+    28.010000000000005,
+    48.050000000000004
+   ],
+   "ref_delta": 37.16,
+   "ccd": "N13",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-120",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.61,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S19",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-121",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.64,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S13",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-122",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.31,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S9",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-124",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.13,
+   "dist": [
+    52.76,
+    32.58,
+    138.71,
+    1.61
+   ],
+   "dist_true": null,
+   "window": [
+    32.58,
+    150.0
+   ],
+   "ref_delta": 69.90708118638626,
+   "ccd": "N7",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-125",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.14,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N19",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-126",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.45,
+   "dist": [
+    48.35,
+    37.84,
+    66.92,
+    3.6
+   ],
+   "dist_true": null,
+   "window": [
+    16.820000000000007,
+    104.06
+   ],
+   "ref_delta": 48.35,
+   "ccd": "N19",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-127",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.79,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N3",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-129",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.09,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S7",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-130",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.93,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S25",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-131",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.53,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S16",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-134",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.45,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S10",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-135",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.29,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S10",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-136",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.51,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N7",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-137",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.07,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S29",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-138",
+   "field": "P1",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.62,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N7",
+   "t_ref": 2460309.57535547,
+   "pilot": false
+  },
+  {
+   "name": "P1-139",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.51,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S10",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-141",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.31,
+   "dist": [
+    36.38,
+    23.81,
+    77.01,
+    1.9
+   ],
+   "dist_true": null,
+   "window": [
+    23.81,
+    150.0
+   ],
+   "ref_delta": 59.76202807803631,
+   "ccd": "S10",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-143",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.23,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N16",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-144",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.14,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S10",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-146",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.48,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N22",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-150",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.46,
+   "dist": [
+    99.98,
+    49.15,
+    null,
+    0.97
+   ],
+   "dist_true": null,
+   "window": [
+    49.15,
+    150.0
+   ],
+   "ref_delta": 85.86326339011347,
+   "ccd": "N22",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-151",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.39,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S4",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-153",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.15,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S26",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-155",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.29,
+   "dist": [
+    41.95,
+    34.7,
+    53.03,
+    4.79
+   ],
+   "dist_true": null,
+   "window": [
+    20.200000000000003,
+    75.19
+   ],
+   "ref_delta": 41.95,
+   "ccd": "N27",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-156",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.37,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N17",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-157",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.06,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N22",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-158",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.3,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S4",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-160",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.85,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N17",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-161",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.54,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S17",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-163",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.19,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N4",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-164",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 24.29,
+   "dist": [
+    34.32,
+    24.12,
+    59.5,
+    2.36
+   ],
+   "dist_true": null,
+   "window": [
+    24.12,
+    150.0
+   ],
+   "ref_delta": 60.149812967290266,
+   "ccd": "S22",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-165",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.4,
+   "dist": [
+    35.36,
+    25.27,
+    58.85,
+    2.51
+   ],
+   "dist_true": null,
+   "window": [
+    25.27,
+    150.0
+   ],
+   "ref_delta": 61.567036634874675,
+   "ccd": "S30",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-167",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.28,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S27",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-168",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.5,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S22",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-170",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.83,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N27",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-171",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.82,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S23",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-172",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.36,
+   "dist": [
+    39.92,
+    27.6,
+    72.1,
+    2.24
+   ],
+   "dist_true": null,
+   "window": [
+    27.6,
+    150.0
+   ],
+   "ref_delta": 64.34283176858165,
+   "ccd": "N31",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-173",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.64,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N17",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-174",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 24.57,
+   "dist": [
+    38.42,
+    31.29,
+    49.76,
+    4.39
+   ],
+   "dist_true": null,
+   "window": [
+    17.029999999999994,
+    72.44
+   ],
+   "ref_delta": 38.42,
+   "ccd": "N23",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-176",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 24.94,
+   "dist": [
+    49.08,
+    39.49,
+    64.82,
+    4.12
+   ],
+   "dist_true": null,
+   "window": [
+    20.31000000000001,
+    96.29999999999998
+   ],
+   "ref_delta": 49.08,
+   "ccd": "N11",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-177",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.97,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S17",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-179",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.98,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N27",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-180",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.08,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S11",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-181",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.34,
+   "dist": [
+    100.52,
+    29.15,
+    null,
+    0.41
+   ],
+   "dist_true": null,
+   "window": [
+    29.15,
+    150.0
+   ],
+   "ref_delta": 66.12488185244644,
+   "ccd": "S27",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-182",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.14,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S31",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-183",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.18,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N17",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-191",
+   "field": "P2",
+   "st": "known",
+   "ident": "2015 RZ277",
+   "vis": 25.51,
+   "dist": [
+    101.71,
+    43.59,
+    null,
+    0.75
+   ],
+   "dist_true": 70.0,
+   "window": [
+    43.59,
+    150.0
+   ],
+   "ref_delta": 80.86099183166134,
+   "ccd": "S23",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-192",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.81,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S31",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-195",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 24.43,
+   "dist": [
+    37.4,
+    29.27,
+    51.81,
+    3.6
+   ],
+   "dist_true": null,
+   "window": [
+    15.0,
+    80.63000000000001
+   ],
+   "ref_delta": 37.4,
+   "ccd": "N18",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-196",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.25,
+   "dist": [
+    36.26,
+    27.43,
+    53.45,
+    3.11
+   ],
+   "dist_true": null,
+   "window": [
+    15.0,
+    87.83000000000001
+   ],
+   "ref_delta": 36.26,
+   "ccd": "S12",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-199",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.3,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N18",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-203",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.31,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N28",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-204",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.4,
+   "dist": [
+    11.97,
+    6.42,
+    88.78,
+    1.16
+   ],
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N12",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-205",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 24.59,
+   "dist": [
+    51.63,
+    43.48,
+    63.54,
+    5.33
+   ],
+   "dist_true": null,
+   "window": [
+    27.179999999999986,
+    87.35999999999999
+   ],
+   "ref_delta": 51.63,
+   "ccd": "N24",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-206",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.19,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N12",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-207",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.22,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S18",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-208",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.55,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S28",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-210",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.65,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S28",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-211",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.05,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S24",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-212",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.31,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N12",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-213",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.21,
+   "dist": [
+    66.3,
+    41.6,
+    163.23,
+    1.68
+   ],
+   "dist_true": null,
+   "window": [
+    41.6,
+    150.0
+   ],
+   "ref_delta": 78.99367063252599,
+   "ccd": "N18",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-215",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.76,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S18",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-216",
+   "field": "P3",
+   "st": "known",
+   "ident": "2013 SZ112",
+   "vis": 23.64,
+   "dist": [
+    34.41,
+    29.76,
+    40.77,
+    6.4
+   ],
+   "dist_true": 42.2,
+   "window": [
+    20.46000000000001,
+    53.490000000000016
+   ],
+   "ref_delta": 34.41,
+   "ccd": "N1",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-219",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.12,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N1",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-224",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.14,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N1",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-227",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 24.93,
+   "dist": [
+    50.69,
+    37.42,
+    78.53,
+    2.82
+   ],
+   "dist_true": null,
+   "window": [
+    37.42,
+    150.0
+   ],
+   "ref_delta": 74.91995728776145,
+   "ccd": "N1",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-228",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.45,
+   "dist": [
+    null,
+    6.17,
+    null,
+    -0.35
+   ],
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S19",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-229",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 24.54,
+   "dist": [
+    38.49,
+    27.96,
+    61.74,
+    2.66
+   ],
+   "dist_true": null,
+   "window": [
+    27.96,
+    150.0
+   ],
+   "ref_delta": 64.76109943476871,
+   "ccd": "N1",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-230",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.8,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N1",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-233",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.34,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S7",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-234",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.85,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S19",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-235",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 24.85,
+   "dist": [
+    33.79,
+    29.34,
+    39.85,
+    6.58
+   ],
+   "dist_true": null,
+   "window": [
+    20.44,
+    51.970000000000006
+   ],
+   "ref_delta": 33.79,
+   "ccd": "N19",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-237",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.48,
+   "dist": [
+    38.3,
+    31.39,
+    49.1,
+    4.55
+   ],
+   "dist_true": null,
+   "window": [
+    17.570000000000007,
+    70.70000000000002
+   ],
+   "ref_delta": 38.3,
+   "ccd": "N7",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-238",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.29,
+   "dist": [
+    35.34,
+    27.17,
+    50.56,
+    3.32
+   ],
+   "dist_true": null,
+   "window": [
+    15.0,
+    81.0
+   ],
+   "ref_delta": 35.34,
+   "ccd": "S7",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-240",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.42,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N13",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-241",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.73,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N19",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-242",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.38,
+   "dist": [
+    41.77,
+    34.85,
+    52.12,
+    5.04
+   ],
+   "dist_true": null,
+   "window": [
+    21.009999999999998,
+    72.82
+   ],
+   "ref_delta": 41.77,
+   "ccd": "N7",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-243",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.13,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N19",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-244",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.12,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S7",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-245",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.7,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S14",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-246",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.93,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N14",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-248",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.48,
+   "dist": [
+    38.89,
+    33.13,
+    47.08,
+    5.75
+   ],
+   "dist_true": null,
+   "window": [
+    21.610000000000007,
+    63.459999999999994
+   ],
+   "ref_delta": 38.89,
+   "ccd": "S2",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-249",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.08,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N8",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-250",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.55,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S8",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-252",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.0,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S20",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-253",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.93,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S7",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-254",
+   "field": "P2",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.12,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N7",
+   "t_ref": 2460309.5788598107,
+   "pilot": false
+  },
+  {
+   "name": "P1-259",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.54,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S15",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-260",
+   "field": "P3",
+   "st": "known",
+   "ident": "2013 TK228",
+   "vis": 24.11,
+   "dist": [
+    50.42,
+    43.17,
+    60.6,
+    5.96
+   ],
+   "dist_true": 46.85,
+   "window": [
+    28.67,
+    80.96000000000001
+   ],
+   "ref_delta": 50.42,
+   "ccd": "S15",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-261",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.05,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S9",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-262",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.52,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N25",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-263",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.93,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N20",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-264",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 24.94,
+   "dist": [
+    31.51,
+    23.47,
+    47.93,
+    2.92
+   ],
+   "dist_true": null,
+   "window": [
+    23.47,
+    150.0
+   ],
+   "ref_delta": 59.333801496280344,
+   "ccd": "N25",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-265",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.02,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N20",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-267",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 24.81,
+   "dist": [
+    38.98,
+    28.78,
+    60.38,
+    2.82
+   ],
+   "dist_true": null,
+   "window": [
+    28.78,
+    150.0
+   ],
+   "ref_delta": 65.70388116390082,
+   "ccd": "S3",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-268",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.91,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N21",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-269",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.36,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N21",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-270",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 24.7,
+   "dist": [
+    40.24,
+    32.67,
+    52.36,
+    4.32
+   ],
+   "dist_true": null,
+   "window": [
+    17.53,
+    76.6
+   ],
+   "ref_delta": 40.24,
+   "ccd": "N21",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-271",
+   "field": "P3",
+   "st": "known",
+   "ident": "2015 RH278",
+   "vis": 25.17,
+   "dist": [
+    94.73,
+    50.15,
+    853.13,
+    1.12
+   ],
+   "dist_true": 60.91,
+   "window": [
+    50.15,
+    150.0
+   ],
+   "ref_delta": 86.73234690702195,
+   "ccd": "N9",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-272",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.36,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N25",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-273",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.54,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S15",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-276",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.08,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S15",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-279",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.02,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N25",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-280",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.68,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S9",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-281",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.51,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S25",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-283",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.09,
+   "dist": [
+    62.52,
+    37.33,
+    192.29,
+    1.48
+   ],
+   "dist_true": null,
+   "window": [
+    37.33,
+    150.0
+   ],
+   "ref_delta": 74.82980689538094,
+   "ccd": "S29",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-284",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 23.81,
+   "dist": [
+    36.5,
+    31.37,
+    43.63,
+    6.11
+   ],
+   "dist_true": null,
+   "window": [
+    21.110000000000003,
+    57.89000000000001
+   ],
+   "ref_delta": 36.5,
+   "ccd": "N29",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-287",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.25,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S3",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-288",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 24.28,
+   "dist": [
+    52.97,
+    39.04,
+    82.35,
+    2.8
+   ],
+   "dist_true": null,
+   "window": [
+    39.04,
+    150.0
+   ],
+   "ref_delta": 76.52450587883597,
+   "ccd": "N26",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-289",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.34,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S3",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-291",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 24.62,
+   "dist": [
+    38.42,
+    31.29,
+    49.77,
+    4.39
+   ],
+   "dist_true": null,
+   "window": [
+    17.029999999999994,
+    72.47
+   ],
+   "ref_delta": 38.42,
+   "ccd": "N10",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-292",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.54,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N29",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-293",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.94,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N3",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-295",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.16,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S21",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-298",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.2,
+   "dist": [
+    49.7,
+    35.56,
+    82.52,
+    2.51
+   ],
+   "dist_true": null,
+   "window": [
+    35.56,
+    150.0
+   ],
+   "ref_delta": 73.03423854604085,
+   "ccd": "S22",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-299",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.91,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S10",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-300",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.75,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N26",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-301",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.95,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S16",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-302",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.2,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S10",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-303",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.8,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N4",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-307",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.27,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N27",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-311",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 24.33,
+   "dist": [
+    40.62,
+    36.21,
+    46.26,
+    8.2
+   ],
+   "dist_true": null,
+   "window": [
+    27.390000000000008,
+    57.54
+   ],
+   "ref_delta": 40.62,
+   "ccd": "N17",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-312",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.02,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S11",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-313",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 24.9,
+   "dist": [
+    43.22,
+    33.5,
+    60.9,
+    3.45
+   ],
+   "dist_true": null,
+   "window": [
+    15.0,
+    96.25999999999999
+   ],
+   "ref_delta": 43.22,
+   "ccd": "S27",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-315",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.96,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N22",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-316",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.92,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S17",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-317",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.22,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S17",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-319",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 24.66,
+   "dist": [
+    38.07,
+    29.87,
+    52.49,
+    3.64
+   ],
+   "dist_true": null,
+   "window": [
+    15.0,
+    81.33000000000001
+   ],
+   "ref_delta": 38.07,
+   "ccd": "N17",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-320",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.1,
+   "dist": [
+    40.25,
+    33.1,
+    51.33,
+    4.63
+   ],
+   "dist_true": null,
+   "window": [
+    18.800000000000004,
+    73.49
+   ],
+   "ref_delta": 40.25,
+   "ccd": "S17",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-321",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.37,
+   "dist": [
+    42.18,
+    33.7,
+    56.38,
+    3.97
+   ],
+   "dist_true": null,
+   "window": [
+    16.74000000000001,
+    84.78
+   ],
+   "ref_delta": 42.18,
+   "ccd": "S5",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-322",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 24.93,
+   "dist": [
+    53.17,
+    35.98,
+    101.81,
+    2.09
+   ],
+   "dist_true": null,
+   "window": [
+    35.98,
+    150.0
+   ],
+   "ref_delta": 73.46427703312678,
+   "ccd": "N27",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-323",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.44,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N27",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-324",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 24.67,
+   "dist": [
+    30.17,
+    19.15,
+    71.02,
+    1.74
+   ],
+   "dist_true": null,
+   "window": [
+    19.15,
+    150.0
+   ],
+   "ref_delta": 53.59570878344646,
+   "ccd": "N23",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-325",
+   "field": "P3",
+   "st": "known",
+   "ident": "2013 TM228",
+   "vis": 23.93,
+   "dist": [
+    46.16,
+    30.91,
+    91.11,
+    2.03
+   ],
+   "dist_true": 40.07,
+   "window": [
+    30.91,
+    150.0
+   ],
+   "ref_delta": 68.09184973254875,
+   "ccd": "N17",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-326",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.38,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N11",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-327",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.6,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S31",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-328",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.09,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N11",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-329",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.55,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N27",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-330",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.11,
+   "dist": [
+    47.14,
+    39.38,
+    58.73,
+    5.07
+   ],
+   "dist_true": null,
+   "window": [
+    23.860000000000007,
+    81.91
+   ],
+   "ref_delta": 47.14,
+   "ccd": "N11",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-331",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.03,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S31",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-332",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.86,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N11",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-333",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.01,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S5",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-335",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.9,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S12",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-336",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.21,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N28",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-337",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.28,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N5",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-339",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.22,
+   "dist": [
+    33.92,
+    26.4,
+    47.41,
+    3.51
+   ],
+   "dist_true": null,
+   "window": [
+    15.0,
+    74.38999999999999
+   ],
+   "ref_delta": 33.92,
+   "ccd": "N31",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-340",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.52,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N31",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-342",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.06,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S23",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-344",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.51,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N23",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-345",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.9,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S5",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-346",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 23.65,
+   "dist": [
+    51.85,
+    31.76,
+    141.22,
+    1.58
+   ],
+   "dist_true": null,
+   "window": [
+    31.76,
+    150.0
+   ],
+   "ref_delta": 69.02173570694958,
+   "ccd": "N28",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-349",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.32,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N12",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-350",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.11,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S12",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-351",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.35,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N12",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-352",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 24.46,
+   "dist": [
+    60.53,
+    41.44,
+    112.18,
+    2.17
+   ],
+   "dist_true": null,
+   "window": [
+    41.44,
+    150.0
+   ],
+   "ref_delta": 78.8416133777081,
+   "ccd": "S18",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-353",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.76,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N24",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-354",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.11,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S1",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-360",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.0,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N1",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-361",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.91,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N13",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-362",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.16,
+   "dist": [
+    42.04,
+    34.34,
+    54.19,
+    4.46
+   ],
+   "dist_true": null,
+   "window": [
+    18.940000000000012,
+    78.49
+   ],
+   "ref_delta": 42.04,
+   "ccd": "S19",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-363",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.73,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S6",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-364",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.32,
+   "dist": [
+    40.82,
+    32.89,
+    53.79,
+    4.15
+   ],
+   "dist_true": null,
+   "window": [
+    17.03,
+    79.72999999999999
+   ],
+   "ref_delta": 40.82,
+   "ccd": "N6",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-367",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.92,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N19",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-369",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 24.99,
+   "dist": [
+    46.29,
+    34.37,
+    70.89,
+    2.88
+   ],
+   "dist_true": null,
+   "window": [
+    34.37,
+    150.0
+   ],
+   "ref_delta": 71.80181056212997,
+   "ccd": "N19",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-370",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.5,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S13",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-372",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.66,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S13",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-373",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.63,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N7",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-374",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.07,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S20",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-376",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.6,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N19",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-377",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.25,
+   "dist": [
+    44.79,
+    32.76,
+    70.8,
+    2.72
+   ],
+   "dist_true": null,
+   "window": [
+    32.76,
+    150.0
+   ],
+   "ref_delta": 70.09992867328754,
+   "ccd": "N19",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-379",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.96,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S7",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-381",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.96,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N2",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-382",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.48,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N9",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-386",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.27,
+   "dist": [
+    65.59,
+    40.53,
+    171.75,
+    1.62
+   ],
+   "dist_true": null,
+   "window": [
+    40.53,
+    150.0
+   ],
+   "ref_delta": 77.97114851020216,
+   "ccd": "S20",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-387",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.34,
+   "dist": [
+    38.98,
+    28.67,
+    60.89,
+    2.78
+   ],
+   "dist_true": null,
+   "window": [
+    28.67,
+    150.0
+   ],
+   "ref_delta": 65.57819759645731,
+   "ccd": "S9",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-388",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.47,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S15",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-389",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.02,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S20",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-390",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.91,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S7",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-391",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.78,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S7",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-392",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.19,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S7",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-396",
+   "field": "P3",
+   "st": "known",
+   "ident": "2016 QB135",
+   "vis": 23.67,
+   "dist": [
+    28.63,
+    25.42,
+    32.77,
+    7.91
+   ],
+   "dist_true": 35.8,
+   "window": [
+    19.000000000000007,
+    41.05000000000001
+   ],
+   "ref_delta": 28.63,
+   "ccd": "S7",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-399",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.43,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N7",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-400",
+   "field": "P3",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.25,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N7",
+   "t_ref": 2460309.582373048,
+   "pilot": false
+  },
+  {
+   "name": "P1-401",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.41,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N9",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-402",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.6,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N25",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-407",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.7,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N29",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-410",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.57,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N3",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-411",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.04,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N9",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-414",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.14,
+   "dist": [
+    48.56,
+    34.9,
+    79.83,
+    2.55
+   ],
+   "dist_true": null,
+   "window": [
+    34.9,
+    150.0
+   ],
+   "ref_delta": 72.35329985563892,
+   "ccd": "N29",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-415",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.05,
+   "dist": [
+    45.7,
+    34.86,
+    66.3,
+    3.22
+   ],
+   "dist_true": null,
+   "window": [
+    15.0,
+    107.49999999999999
+   ],
+   "ref_delta": 45.7,
+   "ccd": "N21",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-417",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.45,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S3",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-418",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.8,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N3",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-419",
+   "field": "P4",
+   "st": "known",
+   "ident": "2013 TX187",
+   "vis": 23.35,
+   "dist": [
+    23.5,
+    19.0,
+    30.79,
+    4.22
+   ],
+   "dist_true": 42.06,
+   "window": [
+    15.0,
+    45.37
+   ],
+   "ref_delta": 23.5,
+   "ccd": "N16",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-423",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.86,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N29",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-424",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.21,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S21",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-425",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.44,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N16",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-426",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 23.91,
+   "dist": [
+    42.72,
+    35.51,
+    53.62,
+    4.92
+   ],
+   "dist_true": null,
+   "window": [
+    21.089999999999996,
+    75.41999999999999
+   ],
+   "ref_delta": 42.72,
+   "ccd": "N26",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-427",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.41,
+   "dist": [
+    57.87,
+    34.63,
+    175.88,
+    1.49
+   ],
+   "dist_true": null,
+   "window": [
+    34.63,
+    150.0
+   ],
+   "ref_delta": 72.07287978151005,
+   "ccd": "S26",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-429",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.03,
+   "dist": [
+    38.52,
+    30.49,
+    52.29,
+    3.8
+   ],
+   "dist_true": null,
+   "window": [
+    15.0,
+    79.82999999999998
+   ],
+   "ref_delta": 38.52,
+   "ccd": "N10",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-431",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.89,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N10",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-433",
+   "field": "P4",
+   "st": "known",
+   "ident": "2015 RR277",
+   "vis": 24.41,
+   "dist": [
+    44.8,
+    39.8,
+    51.26,
+    7.94
+   ],
+   "dist_true": 47.78,
+   "window": [
+    29.799999999999997,
+    64.18
+   ],
+   "ref_delta": 44.8,
+   "ccd": "S26",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-434",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.01,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S30",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-436",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.04,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N4",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-437",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.04,
+   "dist": [
+    57.25,
+    36.75,
+    129.46,
+    1.79
+   ],
+   "dist_true": null,
+   "window": [
+    36.75,
+    150.0
+   ],
+   "ref_delta": 74.24621202458749,
+   "ccd": "N4",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-440",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.27,
+   "dist": [
+    43.81,
+    30.05,
+    80.77,
+    2.19
+   ],
+   "dist_true": null,
+   "window": [
+    30.05,
+    150.0
+   ],
+   "ref_delta": 67.13791775144654,
+   "ccd": "N4",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-441",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.62,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S4",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-443",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.39,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N22",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-444",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.75,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S30",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-445",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.95,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N26",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-446",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.61,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N16",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-449",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.77,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S22",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-451",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.28,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S22",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-452",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.28,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N4",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-453",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.62,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S11",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-454",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 24.85,
+   "dist": [
+    39.66,
+    32.6,
+    50.61,
+    4.62
+   ],
+   "dist_true": null,
+   "window": [
+    18.48000000000001,
+    72.51
+   ],
+   "ref_delta": 39.66,
+   "ccd": "N22",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-455",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.27,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N22",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-458",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.86,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S17",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-459",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.49,
+   "dist": [
+    41.53,
+    26.58,
+    94.9,
+    1.78
+   ],
+   "dist_true": null,
+   "window": [
+    26.58,
+    150.0
+   ],
+   "ref_delta": 63.14269553954756,
+   "ccd": "S4",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-460",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.39,
+   "dist": [
+    47.5,
+    32.74,
+    86.51,
+    2.22
+   ],
+   "dist_true": null,
+   "window": [
+    32.74,
+    150.0
+   ],
+   "ref_delta": 70.07852738178792,
+   "ccd": "N17",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-461",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 24.67,
+   "dist": [
+    37.81,
+    33.02,
+    44.23,
+    6.89
+   ],
+   "dist_true": null,
+   "window": [
+    23.440000000000005,
+    57.069999999999986
+   ],
+   "ref_delta": 37.81,
+   "ccd": "N17",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-462",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.56,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N11",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-463",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.23,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N4",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-466",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.96,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N27",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-467",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.29,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S30",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-469",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.13,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N11",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-471",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.11,
+   "dist": [
+    48.05,
+    40.17,
+    59.79,
+    5.09
+   ],
+   "dist_true": null,
+   "window": [
+    24.41000000000001,
+    83.27000000000001
+   ],
+   "ref_delta": 48.05,
+   "ccd": "S11",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-472",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.48,
+   "dist": [
+    46.7,
+    32.25,
+    84.58,
+    2.23
+   ],
+   "dist_true": null,
+   "window": [
+    32.25,
+    150.0
+   ],
+   "ref_delta": 69.55213871621778,
+   "ccd": "N27",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-473",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 24.93,
+   "dist": [
+    55.28,
+    38.29,
+    99.39,
+    2.25
+   ],
+   "dist_true": null,
+   "window": [
+    38.29,
+    150.0
+   ],
+   "ref_delta": 75.78588259036111,
+   "ccd": "S31",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-475",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.1,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N11",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-476",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.3,
+   "dist": [
+    37.45,
+    28.73,
+    53.78,
+    3.29
+   ],
+   "dist_true": null,
+   "window": [
+    15.0,
+    86.44
+   ],
+   "ref_delta": 37.45,
+   "ccd": "S23",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-477",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.62,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S11",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-478",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.13,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S23",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-479",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.99,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S27",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-480",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.81,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N27",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-482",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.12,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S17",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-483",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.64,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N31",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-484",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.11,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N31",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-485",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.27,
+   "dist": [
+    44.8,
+    36.55,
+    57.86,
+    4.43
+   ],
+   "dist_true": null,
+   "window": [
+    20.049999999999997,
+    83.98
+   ],
+   "ref_delta": 44.8,
+   "ccd": "N17",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-486",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.37,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S5",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-487",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 24.35,
+   "dist": [
+    21.53,
+    15.74,
+    34.07,
+    2.72
+   ],
+   "dist_true": null,
+   "window": [
+    15.74,
+    150.0
+   ],
+   "ref_delta": 48.590122453025366,
+   "ccd": "S5",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-488",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.23,
+   "dist": [
+    32.32,
+    19.31,
+    99.01,
+    1.48
+   ],
+   "dist_true": null,
+   "window": [
+    19.31,
+    150.0
+   ],
+   "ref_delta": 53.819141576208736,
+   "ccd": "S5",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-489",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.28,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S27",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-490",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 24.98,
+   "dist": [
+    39.55,
+    33.76,
+    47.72,
+    5.84
+   ],
+   "dist_true": null,
+   "window": [
+    22.18,
+    64.06
+   ],
+   "ref_delta": 39.55,
+   "ccd": "N27",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-494",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.82,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S12",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-495",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.53,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S23",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-496",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.22,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N5",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-497",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.16,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S5",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-498",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.76,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S5",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-499",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.58,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N18",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-502",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 24.5,
+   "dist": [
+    41.88,
+    33.97,
+    54.59,
+    4.3
+   ],
+   "dist_true": null,
+   "window": [
+    18.14999999999999,
+    80.01
+   ],
+   "ref_delta": 41.88,
+   "ccd": "N28",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-503",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 24.38,
+   "dist": [
+    33.93,
+    28.56,
+    41.76,
+    5.33
+   ],
+   "dist_true": null,
+   "window": [
+    17.819999999999997,
+    57.419999999999995
+   ],
+   "ref_delta": 33.93,
+   "ccd": "S5",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-504",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.3,
+   "dist": [
+    35.82,
+    24.44,
+    67.05,
+    2.15
+   ],
+   "dist_true": null,
+   "window": [
+    24.44,
+    150.0
+   ],
+   "ref_delta": 60.54750201288241,
+   "ccd": "N12",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-505",
+   "field": "P4",
+   "st": "known",
+   "ident": "2013 SW112",
+   "vis": 23.71,
+   "dist": [
+    49.57,
+    40.23,
+    64.55,
+    4.31
+   ],
+   "dist_true": 43.36,
+   "window": [
+    21.54999999999999,
+    94.50999999999999
+   ],
+   "ref_delta": 49.57,
+   "ccd": "S31",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-507",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.55,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N18",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-508",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 23.85,
+   "dist": [
+    49.84,
+    37.38,
+    74.74,
+    3.0
+   ],
+   "dist_true": null,
+   "window": [
+    15.0,
+    124.53999999999998
+   ],
+   "ref_delta": 49.84,
+   "ccd": "S12",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-510",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.3,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S28",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-511",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.22,
+   "dist": [
+    47.39,
+    36.03,
+    69.22,
+    3.17
+   ],
+   "dist_true": null,
+   "window": [
+    15.0,
+    112.88
+   ],
+   "ref_delta": 47.39,
+   "ccd": "S24",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-512",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.29,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N12",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-513",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.3,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N18",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-514",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.79,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S8",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-515",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.07,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N12",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-516",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 24.84,
+   "dist": [
+    53.67,
+    38.51,
+    88.52,
+    2.54
+   ],
+   "dist_true": null,
+   "window": [
+    38.51,
+    150.0
+   ],
+   "ref_delta": 76.0032894024989,
+   "ccd": "N24",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-518",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.21,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S24",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-519",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.94,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S13",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-520",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.1,
+   "dist": [
+    24.34,
+    14.83,
+    67.84,
+    1.56
+   ],
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S1",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-522",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.43,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N13",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-523",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.84,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N19",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-525",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.27,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S6",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-526",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.1,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S24",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-527",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.92,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S24",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-528",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.47,
+   "dist": [
+    37.59,
+    30.11,
+    50.02,
+    4.02
+   ],
+   "dist_true": null,
+   "window": [
+    15.149999999999991,
+    74.88
+   ],
+   "ref_delta": 37.59,
+   "ccd": "S19",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-529",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.17,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N19",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-532",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.79,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S8",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-533",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.98,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S14",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-534",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.95,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S19",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-536",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.55,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S20",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-537",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.14,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N7",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-538",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.3,
+   "dist": [
+    37.09,
+    30.13,
+    48.24,
+    4.33
+   ],
+   "dist_true": null,
+   "window": [
+    16.20999999999999,
+    70.53999999999999
+   ],
+   "ref_delta": 37.09,
+   "ccd": "N2",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-539",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.4,
+   "dist": [
+    58.57,
+    42.51,
+    94.16,
+    2.65
+   ],
+   "dist_true": null,
+   "window": [
+    42.51,
+    150.0
+   ],
+   "ref_delta": 79.85298992523698,
+   "ccd": "N7",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-540",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 24.27,
+   "dist": [
+    40.06,
+    35.88,
+    45.34,
+    8.59
+   ],
+   "dist_true": null,
+   "window": [
+    27.520000000000003,
+    55.900000000000006
+   ],
+   "ref_delta": 40.06,
+   "ccd": "S20",
+   "t_ref": 2460309.564210046,
+   "pilot": true
+  },
+  {
+   "name": "P1-542",
+   "field": "P4",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.82,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S7",
+   "t_ref": 2460309.585865398,
+   "pilot": false
+  },
+  {
+   "name": "P1-543",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.93,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S15",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-546",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.27,
+   "dist": [
+    21.02,
+    12.08,
+    80.86,
+    1.35
+   ],
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S25",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-548",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.0,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N9",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-549",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.06,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S21",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-550",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.29,
+   "dist": [
+    42.18,
+    31.66,
+    63.16,
+    3.01
+   ],
+   "dist_true": null,
+   "window": [
+    15.0,
+    105.11999999999999
+   ],
+   "ref_delta": 42.18,
+   "ccd": "S3",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-551",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.55,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N25",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-559",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 24.48,
+   "dist": [
+    33.53,
+    27.27,
+    43.53,
+    4.35
+   ],
+   "dist_true": null,
+   "window": [
+    15.0,
+    63.53
+   ],
+   "ref_delta": 33.53,
+   "ccd": "S26",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-561",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.27,
+   "dist": [
+    61.9,
+    40.32,
+    133.19,
+    1.87
+   ],
+   "dist_true": null,
+   "window": [
+    40.32,
+    150.0
+   ],
+   "ref_delta": 77.76888838089432,
+   "ccd": "S26",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-562",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.33,
+   "dist": [
+    42.11,
+    33.31,
+    57.22,
+    3.79
+   ],
+   "dist_true": null,
+   "window": [
+    15.710000000000008,
+    87.44
+   ],
+   "ref_delta": 42.11,
+   "ccd": "S3",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-563",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.07,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S29",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-565",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.18,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N26",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-566",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.23,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S16",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-567",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.8,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S26",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-570",
+   "field": "P5",
+   "st": "known",
+   "ident": "2013 SE106",
+   "vis": 23.55,
+   "dist": [
+    28.98,
+    24.47,
+    35.54,
+    5.42
+   ],
+   "dist_true": 42.45,
+   "window": [
+    15.449999999999996,
+    48.66
+   ],
+   "ref_delta": 28.98,
+   "ccd": "N4",
+   "t_ref": 2460309.564210046,
+   "pilot": true
+  },
+  {
+   "name": "P1-574",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 24.21,
+   "dist": [
+    37.33,
+    31.52,
+    45.77,
+    5.42
+   ],
+   "dist_true": null,
+   "window": [
+    19.900000000000002,
+    62.65000000000001
+   ],
+   "ref_delta": 37.33,
+   "ccd": "S10",
+   "t_ref": 2460309.564210046,
+   "pilot": true
+  },
+  {
+   "name": "P1-575",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.02,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N10",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-578",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.86,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N26",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-582",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.03,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N26",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-583",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 24.47,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S4",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-584",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.32,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S10",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-589",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 24.79,
+   "dist": [
+    51.69,
+    29.72,
+    198.22,
+    1.35
+   ],
+   "dist_true": null,
+   "window": [
+    29.72,
+    150.0
+   ],
+   "ref_delta": 66.76825593049439,
+   "ccd": "S27",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-591",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 24.29,
+   "dist": [
+    48.06,
+    34.06,
+    81.59,
+    2.43
+   ],
+   "dist_true": null,
+   "window": [
+    34.06,
+    150.0
+   ],
+   "ref_delta": 71.47726911403373,
+   "ccd": "N27",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-592",
+   "field": "P5",
+   "st": "known",
+   "ident": "2015 RN280",
+   "vis": 24.65,
+   "dist": [
+    38.74,
+    29.68,
+    55.73,
+    3.28
+   ],
+   "dist_true": 46.4,
+   "window": [
+    15.0,
+    89.70999999999998
+   ],
+   "ref_delta": 38.74,
+   "ccd": "N4",
+   "t_ref": 2460309.564210046,
+   "pilot": true
+  },
+  {
+   "name": "P1-595",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.93,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N17",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-596",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.57,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N27",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-597",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.16,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S11",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-599",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 24.65,
+   "dist": [
+    52.06,
+    38.89,
+    78.71,
+    2.95
+   ],
+   "dist_true": null,
+   "window": [
+    38.89,
+    150.0
+   ],
+   "ref_delta": 76.37735266425513,
+   "ccd": "N4",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-600",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.52,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N27",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-601",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.2,
+   "dist": [
+    42.53,
+    36.26,
+    51.41,
+    5.79
+   ],
+   "dist_true": null,
+   "window": [
+    23.71999999999999,
+    69.16999999999999
+   ],
+   "ref_delta": 42.53,
+   "ccd": "S11",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-603",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.08,
+   "dist": [
+    44.4,
+    36.84,
+    55.86,
+    4.87
+   ],
+   "dist_true": null,
+   "window": [
+    21.720000000000013,
+    78.78
+   ],
+   "ref_delta": 44.4,
+   "ccd": "N17",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-606",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.73,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S11",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-607",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.86,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N27",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-608",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.02,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S18",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-609",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.28,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N12",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-610",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.17,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N18",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-611",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.08,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N12",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-612",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.21,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N23",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-613",
+   "field": "P5",
+   "st": "known",
+   "ident": "2015 RL279",
+   "vis": 25.32,
+   "dist": [
+    34.45,
+    6.36,
+    null,
+    0.23
+   ],
+   "dist_true": 42.58,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "S23",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-614",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.01,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N18",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-615",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.7,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N31",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-616",
+   "field": "P5",
+   "st": "known",
+   "ident": "2014 QM562",
+   "vis": 24.14,
+   "dist": [
+    39.77,
+    34.88,
+    46.25,
+    7.14
+   ],
+   "dist_true": 37.4,
+   "window": [
+    25.1,
+    59.209999999999994
+   ],
+   "ref_delta": 39.77,
+   "ccd": "N31",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-617",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.39,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N18",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-619",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.21,
+   "dist": [
+    34.37,
+    26.0,
+    50.71,
+    3.1
+   ],
+   "dist_true": null,
+   "window": [
+    15.0,
+    83.39000000000001
+   ],
+   "ref_delta": 34.37,
+   "ccd": "N18",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-620",
+   "field": "P5",
+   "st": "known",
+   "ident": "2003 QT91",
+   "vis": 23.4,
+   "dist": [
+    43.86,
+    36.72,
+    54.44,
+    5.14
+   ],
+   "dist_true": 41.81,
+   "window": [
+    22.439999999999998,
+    75.6
+   ],
+   "ref_delta": 43.86,
+   "ccd": "N6",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-622",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 24.89,
+   "dist": [
+    37.8,
+    19.37,
+    786.78,
+    1.05
+   ],
+   "dist_true": null,
+   "window": [
+    19.37,
+    150.0
+   ],
+   "ref_delta": 53.902690099845664,
+   "ccd": "S6",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-623",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.15,
+   "dist": [
+    37.85,
+    30.01,
+    51.23,
+    3.83
+   ],
+   "dist_true": null,
+   "window": [
+    15.0,
+    77.98999999999998
+   ],
+   "ref_delta": 37.85,
+   "ccd": "N28",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-624",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.91,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N24",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-625",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.14,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N18",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-626",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.41,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N12",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-627",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.36,
+   "dist": [
+    150.8,
+    32.26,
+    null,
+    0.27
+   ],
+   "dist_true": null,
+   "window": [
+    32.26,
+    150.0
+   ],
+   "ref_delta": 69.56292115775473,
+   "ccd": "S6",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-628",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.11,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N6",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-630",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.41,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N24",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-631",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 25.49,
+   "dist": [
+    67.24,
+    38.95,
+    245.81,
+    1.38
+   ],
+   "dist_true": null,
+   "window": [
+    38.95,
+    150.0
+   ],
+   "ref_delta": 76.43624794559189,
+   "ccd": "N24",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  },
+  {
+   "name": "P1-632",
+   "field": "P5",
+   "st": "kept",
+   "ident": null,
+   "vis": 26.2,
+   "dist": null,
+   "dist_true": null,
+   "window": [
+    15.0,
+    150.0
+   ],
+   "ref_delta": 47.43416490252569,
+   "ccd": "N24",
+   "t_ref": 2460309.564210046,
+   "pilot": false
+  }
+ ]
+}
