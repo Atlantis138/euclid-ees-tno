@@ -35,3 +35,12 @@ Before step 4, take one known Solar System object with Fink/LSST alerts (the fir
 
 ## Competition (descriptive, not a test)
 Compare P1-574's brightness (r ≈ 24.2–24.4) with Rubin's single-visit depth and the survey footprint, and state what this implies for an independent Rubin detection. Discovery credit is decided by MPC rules; the study does not judge it.
+
+## Amendment 1 (2026-12-11, before any coverage result was computed)
+
+**Seen so far:** the DP1 and DP2 field tables (step 1) only. The Rubin survey-strategy pages link public visit databases:
+`prelsst/dp2_visits.db` (28 698 visits, the DP2 input) and `prelsst/prelsst_20260619_visits.db` (all pre-LSST LSSTCam visits up to 2026-06-19), on `s3df.slac.stanford.edu/data/rubin/sim-data/`. They list each visit's time, band, footprint (`s_region`) and `fiveSigmaDepth`. Both were downloaded; only their schemas and row counts have been looked at.
+
+**Added step 1b (descriptive, no new test).** For every visit in these databases, predict P1-574's position at the visit mid-time from the X05 site, and record whether it falls inside the visit footprint (`s_region`), with band and 5σ depth. Report, per night, the visits that contain P1-574 and how many have a 5σ depth fainter than P1-574's expected magnitude in that band. Expected magnitudes: r = 24.3, g = r + 0.9, i = r − 0.3, z = r − 0.5, u and y not counted (assumed red TNO colours; stated as an assumption). If a visit database for the LSST period after 2026-06-19 is publicly available, apply the same step to it; otherwise report that period as not covered.
+
+This step says whether Rubin pointed at P1-574 deeply enough to detect it. It does not change the verdict rules of the frozen protocol.
