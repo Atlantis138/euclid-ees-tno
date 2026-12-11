@@ -1,0 +1,209 @@
+{
+ "n_orbits": 9551,
+ "radius_arcsec": 600.0,
+ "mpc_file": "MPC Distant.txt",
+ "epochs": [
+  {
+   "utc": "2004-09-12T10:55:34",
+   "source": "CFHT (Codex claim)",
+   "ra": 351.27410665,
+   "dec": -3.49798893,
+   "within_radius": [
+    {
+     "name": "2015 RY278",
+     "sep_arcsec": 432.8,
+     "a": 38.9539775,
+     "dist_au": 35.99
+    }
+   ],
+   "nearest": [
+    {
+     "name": "2015 RY278",
+     "sep_arcsec": 432.8,
+     "a": 38.9539775,
+     "dist_au": 35.99
+    },
+    {
+     "name": "2015 RT245",
+     "sep_arcsec": 716.6,
+     "a": 44.461504,
+     "dist_au": 40.34
+    },
+    {
+     "name": "2015 RL279",
+     "sep_arcsec": 835.4,
+     "a": 44.2909736,
+     "dist_au": 41.98
+    },
+    {
+     "name": "2015 RD278",
+     "sep_arcsec": 2711.7,
+     "a": 43.7684744,
+     "dist_au": 37.94
+    },
+    {
+     "name": "2013 TA172",
+     "sep_arcsec": 3207.5,
+     "a": 39.5974049,
+     "dist_au": 34.06
+    }
+   ]
+  },
+  {
+   "utc": "2016-09-10T07:48:40",
+   "source": "DES (Codex claim)",
+   "ra": 5.80725779,
+   "dec": 2.90032965,
+   "within_radius": [],
+   "nearest": [
+    {
+     "name": "2013 SX112",
+     "sep_arcsec": 801.3,
+     "a": 53.1119373,
+     "dist_au": 39.53
+    },
+    {
+     "name": "(612793) 2004 PW107",
+     "sep_arcsec": 1078.9,
+     "a": 43.8505605,
+     "dist_au": 37.24
+    },
+    {
+     "name": "2015 RH278",
+     "sep_arcsec": 1101.3,
+     "a": 55.7194278,
+     "dist_au": 62.09
+    },
+    {
+     "name": "2015 RL279",
+     "sep_arcsec": 1225.3,
+     "a": 44.2909736,
+     "dist_au": 41.85
+    },
+    {
+     "name": "2015 RZ277",
+     "sep_arcsec": 1706.9,
+     "a": 62.0706627,
+     "dist_au": 66.87
+    }
+   ]
+  },
+  {
+   "utc": "2018-10-18T04:36:21",
+   "source": "DES (Codex claim)",
+   "ra": 7.52212194,
+   "dec": 3.65514912,
+   "within_radius": [],
+   "nearest": [
+    {
+     "name": "2013 SX112",
+     "sep_arcsec": 1126.3,
+     "a": 53.1119373,
+     "dist_au": 39.84
+    },
+    {
+     "name": "2015 RR277",
+     "sep_arcsec": 1173.5,
+     "a": 39.4043391,
+     "dist_au": 46.47
+    },
+    {
+     "name": "2015 RL279",
+     "sep_arcsec": 1482.8,
+     "a": 44.2909736,
+     "dist_au": 41.82
+    },
+    {
+     "name": "2020 VJ46",
+     "sep_arcsec": 1680.2,
+     "a": 30.6261685,
+     "dist_au": 8.01
+    },
+    {
+     "name": "2013 SE106",
+     "sep_arcsec": 1764.6,
+     "a": 42.8660914,
+     "dist_au": 41.49
+    }
+   ]
+  },
+  {
+   "utc": "2020-10-15T11:59:50",
+   "source": "Subaru (Codex claim)",
+   "ra": 9.94737662,
+   "dec": 4.7060369,
+   "within_radius": [],
+   "nearest": [
+    {
+     "name": "2015 RM279",
+     "sep_arcsec": 1441.2,
+     "a": 44.1791395,
+     "dist_au": 45.9
+    },
+    {
+     "name": "2013 SE106",
+     "sep_arcsec": 1591.4,
+     "a": 42.8660914,
+     "dist_au": 41.53
+    },
+    {
+     "name": "2015 RL279",
+     "sep_arcsec": 1770.2,
+     "a": 44.2909736,
+     "dist_au": 41.79
+    },
+    {
+     "name": "2015 RR277",
+     "sep_arcsec": 1951.6,
+     "a": 39.4043391,
+     "dist_au": 46.65
+    },
+    {
+     "name": "(612579) 2003 QT91",
+     "sep_arcsec": 1983.8,
+     "a": 44.2342249,
+     "dist_au": 40.8
+    }
+   ]
+  },
+  {
+   "utc": "2023-12-31T01:33:00",
+   "source": "DECam 2023 (ours)",
+   "ra": 12.73713334989988,
+   "dec": 5.898395662079166,
+   "within_radius": [],
+   "nearest": [
+    {
+     "name": "2013 SE106",
+     "sep_arcsec": 1397.8,
+     "a": 42.8660914,
+     "dist_au": 42.51
+    },
+    {
+     "name": "2015 RN280",
+     "sep_arcsec": 1557.9,
+     "a": 41.4275003,
+     "dist_au": 46.46
+    },
+    {
+     "name": "2015 RM279",
+     "sep_arcsec": 1952.2,
+     "a": 44.1791395,
+     "dist_au": 46.72
+    },
+    {
+     "name": "2015 RL279",
+     "sep_arcsec": 2184.6,
+     "a": 44.2909736,
+     "dist_au": 42.63
+    },
+    {
+     "name": "(612579) 2003 QT91",
+     "sep_arcsec": 2502.5,
+     "a": 44.2342249,
+     "dist_au": 41.87
+    }
+   ]
+  }
+ ]
+}

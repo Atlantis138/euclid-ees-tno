@@ -1,0 +1,1664 @@
+{
+ "t0_tdb": 2460309.5097416337,
+ "tests": [
+  {
+   "label": "2023 only (Euclid+DECam, ours; rv prior 1 km/s)",
+   "train": [
+    "2023"
+   ],
+   "test": [
+    "2020",
+    "2020-10-14",
+    "2016",
+    "2018",
+    "2017",
+    "2004",
+    "2003"
+   ],
+   "n_train": 12,
+   "chi2": 7.267470014130039,
+   "dof": 18,
+   "prior_rv_au_d": 0.0006,
+   "elements": {
+    "a_au": 42.639704230938115,
+    "e": 0.01013726659246049,
+    "i_deg": 0.6038067055786646
+   },
+   "dist_2023_au": 42.977006394311445,
+   "state": [
+    41.54184491546099,
+    10.31524671947752,
+    4.80249400616853,
+    -0.0006893143135303904,
+    0.0023009326663755367,
+    0.0010198910125463903
+   ],
+   "train_resid_sig": {
+    "2023": 0.78
+   },
+   "predictions": [
+    {
+     "epoch": "2020",
+     "src": "Codex 2020 Subaru baseline",
+     "tdb": 2459138.0006857677,
+     "pred_minus_claim_EN": [
+      -28.457,
+      -53.064
+     ],
+     "sep": 60.213,
+     "pred_sigma_major": 184.31,
+     "pred_sigma_minor": 59.605,
+     "mahal": 0.69
+    },
+    {
+     "epoch": "2020",
+     "src": "Codex 2020 Subaru baseline",
+     "tdb": 2459139.0402009184,
+     "pred_minus_claim_EN": [
+      -28.547,
+      -53.05
+     ],
+     "sep": 60.243,
+     "pred_sigma_major": 185.25,
+     "pred_sigma_minor": 59.546,
+     "mahal": 0.69
+    },
+    {
+     "epoch": "2020",
+     "src": "Codex 2020 Subaru baseline",
+     "tdb": 2459139.9432968907,
+     "pred_minus_claim_EN": [
+      -28.571,
+      -53.044
+     ],
+     "sep": 60.249,
+     "pred_sigma_major": 186.058,
+     "pred_sigma_minor": 59.494,
+     "mahal": 0.69
+    },
+    {
+     "epoch": "2020-10-14",
+     "src": "Codex 2020-10-14 HSC split difference holdout",
+     "tdb": 2459136.9850691473,
+     "pred_minus_claim_EN": [
+      -28.359,
+      -53.066
+     ],
+     "sep": 60.168,
+     "pred_sigma_major": 183.384,
+     "pred_sigma_minor": 59.662,
+     "mahal": 0.69
+    },
+    {
+     "epoch": "2016",
+     "src": "Codex c4d_160910_075017",
+     "tdb": 2457641.826253443,
+     "pred_minus_claim_EN": [
+      22.321,
+      -82.965
+     ],
+     "sep": 85.915,
+     "pred_sigma_major": 1013.24,
+     "pred_sigma_minor": 135.099,
+     "mahal": 0.63
+    },
+    {
+     "epoch": "2016",
+     "src": "Codex c4d_160910_075216",
+     "tdb": 2457641.8276224015,
+     "pred_minus_claim_EN": [
+      22.358,
+      -82.838
+     ],
+     "sep": 85.802,
+     "pred_sigma_major": 1013.243,
+     "pred_sigma_minor": 135.099,
+     "mahal": 0.63
+    },
+    {
+     "epoch": "2016",
+     "src": "Codex c4d_161118_023626",
+     "tdb": 2457710.6083435626,
+     "pred_minus_claim_EN": [
+      28.709,
+      -77.142
+     ],
+     "sep": 82.311,
+     "pred_sigma_major": 1134.831,
+     "pred_sigma_minor": 130.634,
+     "mahal": 0.63
+    },
+    {
+     "epoch": "2018",
+     "src": "Codex c4d_181018_043536",
+     "tdb": 2458409.692717064,
+     "pred_minus_claim_EN": [
+      -16.01,
+      -73.036
+     ],
+     "sep": 74.77,
+     "pred_sigma_major": 543.678,
+     "pred_sigma_minor": 96.417,
+     "mahal": 0.64
+    },
+    {
+     "epoch": "2004",
+     "src": "Codex 761436p",
+     "tdb": 2453260.956001186,
+     "pred_minus_claim_EN": [
+      889.369,
+      150.193
+     ],
+     "sep": 901.962,
+     "pred_sigma_major": 8454.9,
+     "pred_sigma_minor": 350.53,
+     "mahal": 0.63
+    },
+    {
+     "epoch": "2004",
+     "src": "Codex 761448p",
+     "tdb": 2453260.9787718575,
+     "pred_minus_claim_EN": [
+      889.195,
+      150.09
+     ],
+     "sep": 901.773,
+     "pred_sigma_major": 8455.034,
+     "pred_sigma_minor": 350.529,
+     "mahal": 0.63
+    },
+    {
+     "epoch": "2004",
+     "src": "Codex 761661p",
+     "tdb": 2453262.8924082923,
+     "pred_minus_claim_EN": [
+      890.777,
+      150.592
+     ],
+     "sep": 903.417,
+     "pred_sigma_major": 8465.939,
+     "pred_sigma_minor": 350.438,
+     "mahal": 0.63
+    },
+    {
+     "epoch": "2017",
+     "src": "Codex 2184180p",
+     "tdb": 2458019.020207354,
+     "pred_minus_claim_EN": [
+      -0.26,
+      -79.631
+     ],
+     "sep": 79.631,
+     "pred_sigma_major": 747.71,
+     "pred_sigma_minor": 116.229,
+     "mahal": 0.63
+    },
+    {
+     "epoch": "2017",
+     "src": "Codex 2229134p",
+     "tdb": 2458079.876521249,
+     "pred_minus_claim_EN": [
+      2.614,
+      -75.717
+     ],
+     "sep": 75.762,
+     "pred_sigma_major": 834.407,
+     "pred_sigma_minor": 112.085,
+     "mahal": 0.63
+    },
+    {
+     "epoch": "2003",
+     "src": "Codex holdout 727779p",
+     "tdb": 2452965.7926727305,
+     "pred_minus_claim_EN": [
+      1025.529,
+      200.874
+     ],
+     "sep": 1045.016,
+     "pred_sigma_major": 9521.466,
+     "pred_sigma_minor": 359.197,
+     "mahal": 0.62
+    },
+    {
+     "epoch": "2003",
+     "src": "Codex holdout 727793p",
+     "tdb": 2452965.840910809,
+     "pred_minus_claim_EN": [
+      1025.347,
+      200.985
+     ],
+     "sep": 1044.86,
+     "pred_sigma_major": 9521.276,
+     "pred_sigma_minor": 359.188,
+     "mahal": 0.62
+    }
+   ]
+  },
+  {
+   "label": "2020 (3 nights) + 2023 -> others",
+   "train": [
+    "2023",
+    "2020"
+   ],
+   "test": [
+    "2020-10-14",
+    "2016",
+    "2017",
+    "2018",
+    "2004",
+    "2003"
+   ],
+   "n_train": 15,
+   "chi2": 8.018353230200217,
+   "dof": 24,
+   "prior_rv_au_d": null,
+   "elements": {
+    "a_au": 42.51718842087649,
+    "e": 0.02607870600821074,
+    "i_deg": 0.5061948679498997
+   },
+   "dist_2023_au": 42.970250313188835,
+   "state": [
+    41.535289930712175,
+    10.313765756859816,
+    4.801798620431219,
+    -0.0007451370387154079,
+    0.002285825584380846,
+    0.0010057479301290439
+   ],
+   "train_resid_sig": {
+    "2023": 0.81,
+    "2020": 0.17
+   },
+   "predictions": [
+    {
+     "epoch": "2020-10-14",
+     "src": "Codex 2020-10-14 HSC split difference holdout",
+     "tdb": 2459136.9850691473,
+     "pred_minus_claim_EN": [
+      0.035,
+      0.006
+     ],
+     "sep": 0.036,
+     "pred_sigma_major": 0.125,
+     "pred_sigma_minor": 0.047,
+     "mahal": 0.25
+    },
+    {
+     "epoch": "2016",
+     "src": "Codex c4d_160910_075017",
+     "tdb": 2457641.826253443,
+     "pred_minus_claim_EN": [
+      140.529,
+      61.55
+     ],
+     "sep": 153.417,
+     "pred_sigma_major": 77.458,
+     "pred_sigma_minor": 0.114,
+     "mahal": 2.05
+    },
+    {
+     "epoch": "2016",
+     "src": "Codex c4d_160910_075216",
+     "tdb": 2457641.8276224015,
+     "pred_minus_claim_EN": [
+      140.566,
+      61.677
+     ],
+     "sep": 153.502,
+     "pred_sigma_major": 77.458,
+     "pred_sigma_minor": 0.114,
+     "mahal": 1.98
+    },
+    {
+     "epoch": "2016",
+     "src": "Codex c4d_161118_023626",
+     "tdb": 2457710.6083435626,
+     "pred_minus_claim_EN": [
+      156.302,
+      68.516
+     ],
+     "sep": 170.66,
+     "pred_sigma_major": 87.57,
+     "pred_sigma_minor": 0.107,
+     "mahal": 1.97
+    },
+    {
+     "epoch": "2018",
+     "src": "Codex c4d_181018_043536",
+     "tdb": 2458409.692717064,
+     "pred_minus_claim_EN": [
+      52.27,
+      22.808
+     ],
+     "sep": 57.03,
+     "pred_sigma_major": 29.411,
+     "pred_sigma_minor": 0.078,
+     "mahal": 1.95
+    },
+    {
+     "epoch": "2004",
+     "src": "Codex 761436p",
+     "tdb": 2453260.956001186,
+     "pred_minus_claim_EN": [
+      1681.434,
+      735.479
+     ],
+     "sep": 1835.252,
+     "pred_sigma_major": 911.956,
+     "pred_sigma_minor": 0.327,
+     "mahal": 2.11
+    },
+    {
+     "epoch": "2004",
+     "src": "Codex 761448p",
+     "tdb": 2453260.9787718575,
+     "pred_minus_claim_EN": [
+      1681.271,
+      735.38
+     ],
+     "sep": 1835.063,
+     "pred_sigma_major": 911.972,
+     "pred_sigma_minor": 0.327,
+     "mahal": 2.13
+    },
+    {
+     "epoch": "2004",
+     "src": "Codex 761661p",
+     "tdb": 2453262.8924082923,
+     "pred_minus_claim_EN": [
+      1683.787,
+      736.177
+     ],
+     "sep": 1837.687,
+     "pred_sigma_major": 913.208,
+     "pred_sigma_minor": 0.327,
+     "mahal": 2.35
+    },
+    {
+     "epoch": "2017",
+     "src": "Codex 2184180p",
+     "tdb": 2458019.020207354,
+     "pred_minus_claim_EN": [
+      90.455,
+      39.73
+     ],
+     "sep": 98.795,
+     "pred_sigma_major": 50.08,
+     "pred_sigma_minor": 0.096,
+     "mahal": 2.16
+    },
+    {
+     "epoch": "2017",
+     "src": "Codex 2229134p",
+     "tdb": 2458079.876521249,
+     "pred_minus_claim_EN": [
+      99.767,
+      43.71
+     ],
+     "sep": 108.922,
+     "pred_sigma_major": 56.567,
+     "pred_sigma_minor": 0.091,
+     "mahal": 1.95
+    },
+    {
+     "epoch": "2003",
+     "src": "Codex holdout 727779p",
+     "tdb": 2452965.7926727305,
+     "pred_minus_claim_EN": [
+      1908.844,
+      828.519
+     ],
+     "sep": 2080.897,
+     "pred_sigma_major": 1034.692,
+     "pred_sigma_minor": 0.389,
+     "mahal": 2.7
+    },
+    {
+     "epoch": "2003",
+     "src": "Codex holdout 727793p",
+     "tdb": 2452965.840910809,
+     "pred_minus_claim_EN": [
+      1908.647,
+      828.617
+     ],
+     "sep": 2080.755,
+     "pred_sigma_major": 1034.673,
+     "pred_sigma_minor": 0.389,
+     "mahal": 2.44
+    }
+   ]
+  },
+  {
+   "label": "2020 (4 nights) + 2023 -> others",
+   "train": [
+    "2023",
+    "2020",
+    "2020-10-14"
+   ],
+   "test": [
+    "2016",
+    "2017",
+    "2018",
+    "2004",
+    "2003"
+   ],
+   "n_train": 16,
+   "chi2": 8.080718117052953,
+   "dof": 26,
+   "prior_rv_au_d": null,
+   "elements": {
+    "a_au": 42.53372797136655,
+    "e": 0.0285246701392716,
+    "i_deg": 0.5061734987041259
+   },
+   "dist_2023_au": 42.96775613886143,
+   "state": [
+    41.53286985110229,
+    10.313219296960845,
+    4.801542687150634,
+    -0.0007528251378100259,
+    0.002284375568079758,
+    0.001005060242690185
+   ],
+   "train_resid_sig": {
+    "2023": 0.81,
+    "2020": 0.23,
+    "2020-10-14": 0.15
+   },
+   "predictions": [
+    {
+     "epoch": "2016",
+     "src": "Codex c4d_160910_075017",
+     "tdb": 2457641.826253443,
+     "pred_minus_claim_EN": [
+      147.689,
+      64.701
+     ],
+     "sep": 161.24,
+     "pred_sigma_major": 75.455,
+     "pred_sigma_minor": 0.097,
+     "mahal": 2.18
+    },
+    {
+     "epoch": "2016",
+     "src": "Codex c4d_160910_075216",
+     "tdb": 2457641.8276224015,
+     "pred_minus_claim_EN": [
+      147.726,
+      64.828
+     ],
+     "sep": 161.325,
+     "pred_sigma_major": 75.455,
+     "pred_sigma_minor": 0.097,
+     "mahal": 2.15
+    },
+    {
+     "epoch": "2016",
+     "src": "Codex c4d_161118_023626",
+     "tdb": 2457710.6083435626,
+     "pred_minus_claim_EN": [
+      164.863,
+      72.28
+     ],
+     "sep": 180.012,
+     "pred_sigma_major": 84.622,
+     "pred_sigma_minor": 0.092,
+     "mahal": 2.14
+    },
+    {
+     "epoch": "2018",
+     "src": "Codex c4d_181018_043536",
+     "tdb": 2458409.692717064,
+     "pred_minus_claim_EN": [
+      55.164,
+      24.074
+     ],
+     "sep": 60.189,
+     "pred_sigma_major": 28.401,
+     "pred_sigma_minor": 0.067,
+     "mahal": 2.14
+    },
+    {
+     "epoch": "2004",
+     "src": "Codex 761436p",
+     "tdb": 2453260.956001186,
+     "pred_minus_claim_EN": [
+      1765.615,
+      772.343
+     ],
+     "sep": 1927.151,
+     "pred_sigma_major": 887.37,
+     "pred_sigma_minor": 0.29,
+     "mahal": 2.25
+    },
+    {
+     "epoch": "2004",
+     "src": "Codex 761448p",
+     "tdb": 2453260.9787718575,
+     "pred_minus_claim_EN": [
+      1765.454,
+      772.244
+     ],
+     "sep": 1926.963,
+     "pred_sigma_major": 887.385,
+     "pred_sigma_minor": 0.29,
+     "mahal": 2.28
+    },
+    {
+     "epoch": "2004",
+     "src": "Codex 761661p",
+     "tdb": 2453262.8924082923,
+     "pred_minus_claim_EN": [
+      1768.1,
+      773.093
+     ],
+     "sep": 1929.728,
+     "pred_sigma_major": 888.57,
+     "pred_sigma_minor": 0.29,
+     "mahal": 2.51
+    },
+    {
+     "epoch": "2017",
+     "src": "Codex 2184180p",
+     "tdb": 2458019.020207354,
+     "pred_minus_claim_EN": [
+      95.127,
+      41.78
+     ],
+     "sep": 103.897,
+     "pred_sigma_major": 48.734,
+     "pred_sigma_minor": 0.083,
+     "mahal": 2.37
+    },
+    {
+     "epoch": "2017",
+     "src": "Codex 2229134p",
+     "tdb": 2458079.876521249,
+     "pred_minus_claim_EN": [
+      105.441,
+      46.199
+     ],
+     "sep": 115.118,
+     "pred_sigma_major": 54.444,
+     "pred_sigma_minor": 0.079,
+     "mahal": 2.15
+    },
+    {
+     "epoch": "2003",
+     "src": "Codex holdout 727779p",
+     "tdb": 2452965.7926727305,
+     "pred_minus_claim_EN": [
+      2004.82,
+      870.248
+     ],
+     "sep": 2185.552,
+     "pred_sigma_major": 1006.251,
+     "pred_sigma_minor": 0.354,
+     "mahal": 2.92
+    },
+    {
+     "epoch": "2003",
+     "src": "Codex holdout 727793p",
+     "tdb": 2452965.840910809,
+     "pred_minus_claim_EN": [
+      2004.622,
+      870.346
+     ],
+     "sep": 2185.408,
+     "pred_sigma_major": 1006.233,
+     "pred_sigma_minor": 0.354,
+     "mahal": 2.64
+    }
+   ]
+  },
+  {
+   "label": "+2016 -> 2018 and older",
+   "train": [
+    "2023",
+    "2020",
+    "2020-10-14",
+    "2016"
+   ],
+   "test": [
+    "2018",
+    "2017",
+    "2004",
+    "2003"
+   ],
+   "n_train": 19,
+   "chi2": 13.156664556158086,
+   "dof": 32,
+   "prior_rv_au_d": null,
+   "elements": {
+    "a_au": 42.74388764161894,
+    "e": 0.04034065512991372,
+    "i_deg": 0.5063944124248039
+   },
+   "dist_2023_au": 43.138898841405336,
+   "state": [
+    41.698927180191085,
+    10.350720210659617,
+    4.819105988744924,
+    -0.0005896321857787397,
+    0.0023201723761161804,
+    0.0010218549885243748
+   ],
+   "train_resid_sig": {
+    "2023": 1.02,
+    "2020": 0.23,
+    "2020-10-14": 0.2,
+    "2016": 0.41
+   },
+   "predictions": [
+    {
+     "epoch": "2018",
+     "src": "Codex c4d_181018_043536",
+     "tdb": 2458409.692717064,
+     "pred_minus_claim_EN": [
+      -0.053,
+      0.041
+     ],
+     "sep": 0.067,
+     "pred_sigma_major": 0.077,
+     "pred_sigma_minor": 0.047,
+     "mahal": 0.43
+    },
+    {
+     "epoch": "2004",
+     "src": "Codex 761436p",
+     "tdb": 2453260.956001186,
+     "pred_minus_claim_EN": [
+      0.547,
+      0.629
+     ],
+     "sep": 0.834,
+     "pred_sigma_major": 1.477,
+     "pred_sigma_minor": 0.173,
+     "mahal": 1.58
+    },
+    {
+     "epoch": "2004",
+     "src": "Codex 761448p",
+     "tdb": 2453260.9787718575,
+     "pred_minus_claim_EN": [
+      0.357,
+      0.519
+     ],
+     "sep": 0.63,
+     "pred_sigma_major": 1.477,
+     "pred_sigma_minor": 0.173,
+     "mahal": 1.46
+    },
+    {
+     "epoch": "2004",
+     "src": "Codex 761661p",
+     "tdb": 2453262.8924082923,
+     "pred_minus_claim_EN": [
+      0.646,
+      0.444
+     ],
+     "sep": 0.784,
+     "pred_sigma_major": 1.476,
+     "pred_sigma_minor": 0.173,
+     "mahal": 0.82
+    },
+    {
+     "epoch": "2017",
+     "src": "Codex 2184180p",
+     "tdb": 2458019.020207354,
+     "pred_minus_claim_EN": [
+      -0.126,
+      0.155
+     ],
+     "sep": 0.2,
+     "pred_sigma_major": 0.061,
+     "pred_sigma_minor": 0.057,
+     "mahal": 1.23
+    },
+    {
+     "epoch": "2017",
+     "src": "Codex 2229134p",
+     "tdb": 2458079.876521249,
+     "pred_minus_claim_EN": [
+      -0.27,
+      -0.034
+     ],
+     "sep": 0.272,
+     "pred_sigma_major": 0.177,
+     "pred_sigma_minor": 0.055,
+     "mahal": 1.22
+    },
+    {
+     "epoch": "2003",
+     "src": "Codex holdout 727779p",
+     "tdb": 2452965.7926727305,
+     "pred_minus_claim_EN": [
+      0.489,
+      0.338
+     ],
+     "sep": 0.594,
+     "pred_sigma_major": 1.629,
+     "pred_sigma_minor": 0.177,
+     "mahal": 0.59
+    },
+    {
+     "epoch": "2003",
+     "src": "Codex holdout 727793p",
+     "tdb": 2452965.840910809,
+     "pred_minus_claim_EN": [
+      0.327,
+      0.452
+     ],
+     "sep": 0.558,
+     "pred_sigma_major": 1.629,
+     "pred_sigma_minor": 0.177,
+     "mahal": 1.16
+    }
+   ]
+  },
+  {
+   "label": "+2018 (not 2016) -> 2016 and older",
+   "train": [
+    "2023",
+    "2020",
+    "2020-10-14",
+    "2018"
+   ],
+   "test": [
+    "2016",
+    "2017",
+    "2004",
+    "2003"
+   ],
+   "n_train": 17,
+   "chi2": 12.560922081072373,
+   "dof": 28,
+   "prior_rv_au_d": null,
+   "elements": {
+    "a_au": 42.71162246259851,
+    "e": 0.03988473494217113,
+    "i_deg": 0.5064207931188636
+   },
+   "dist_2023_au": 43.12883333993339,
+   "state": [
+    41.68916079370927,
+    10.348514534968292,
+    4.818073027119881,
+    -0.0005911752558761654,
+    0.0023194771089677726,
+    0.001021540903857832
+   ],
+   "train_resid_sig": {
+    "2023": 1.0,
+    "2020": 0.25,
+    "2020-10-14": 0.52,
+    "2018": 0.29
+   },
+   "predictions": [
+    {
+     "epoch": "2016",
+     "src": "Codex c4d_160910_075017",
+     "tdb": 2457641.826253443,
+     "pred_minus_claim_EN": [
+      0.964,
+      0.333
+     ],
+     "sep": 1.02,
+     "pred_sigma_major": 2.122,
+     "pred_sigma_minor": 0.089,
+     "mahal": 0.66
+    },
+    {
+     "epoch": "2016",
+     "src": "Codex c4d_160910_075216",
+     "tdb": 2457641.8276224015,
+     "pred_minus_claim_EN": [
+      1.001,
+      0.46
+     ],
+     "sep": 1.102,
+     "pred_sigma_major": 2.122,
+     "pred_sigma_minor": 0.089,
+     "mahal": 0.54
+    },
+    {
+     "epoch": "2016",
+     "src": "Codex c4d_161118_023626",
+     "tdb": 2457710.6083435626,
+     "pred_minus_claim_EN": [
+      0.238,
+      0.052
+     ],
+     "sep": 0.243,
+     "pred_sigma_major": 0.541,
+     "pred_sigma_minor": 0.086,
+     "mahal": 0.48
+    },
+    {
+     "epoch": "2004",
+     "src": "Codex 761436p",
+     "tdb": 2453260.956001186,
+     "pred_minus_claim_EN": [
+      12.747,
+      5.88
+     ],
+     "sep": 14.038,
+     "pred_sigma_major": 26.665,
+     "pred_sigma_minor": 0.233,
+     "mahal": 1.19
+    },
+    {
+     "epoch": "2004",
+     "src": "Codex 761448p",
+     "tdb": 2453260.9787718575,
+     "pred_minus_claim_EN": [
+      12.557,
+      5.769
+     ],
+     "sep": 13.819,
+     "pred_sigma_major": 26.665,
+     "pred_sigma_minor": 0.233,
+     "mahal": 1.11
+    },
+    {
+     "epoch": "2004",
+     "src": "Codex 761661p",
+     "tdb": 2453262.8924082923,
+     "pred_minus_claim_EN": [
+      12.836,
+      5.69
+     ],
+     "sep": 14.041,
+     "pred_sigma_major": 26.64,
+     "pred_sigma_minor": 0.233,
+     "mahal": 0.62
+    },
+    {
+     "epoch": "2017",
+     "src": "Codex 2184180p",
+     "tdb": 2458019.020207354,
+     "pred_minus_claim_EN": [
+      0.427,
+      0.372
+     ],
+     "sep": 0.566,
+     "pred_sigma_major": 1.178,
+     "pred_sigma_minor": 0.076,
+     "mahal": 1.12
+    },
+    {
+     "epoch": "2017",
+     "src": "Codex 2229134p",
+     "tdb": 2458079.876521249,
+     "pred_minus_claim_EN": [
+      -0.396,
+      -0.11
+     ],
+     "sep": 0.411,
+     "pred_sigma_major": 0.56,
+     "pred_sigma_minor": 0.074,
+     "mahal": 0.79
+    },
+    {
+     "epoch": "2003",
+     "src": "Codex holdout 727779p",
+     "tdb": 2452965.7926727305,
+     "pred_minus_claim_EN": [
+      13.681,
+      5.979
+     ],
+     "sep": 14.93,
+     "pred_sigma_major": 28.717,
+     "pred_sigma_minor": 0.238,
+     "mahal": 0.56
+    },
+    {
+     "epoch": "2003",
+     "src": "Codex holdout 727793p",
+     "tdb": 2452965.840910809,
+     "pred_minus_claim_EN": [
+      13.518,
+      6.093
+     ],
+     "sep": 14.828,
+     "pred_sigma_major": 28.716,
+     "pred_sigma_minor": 0.238,
+     "mahal": 0.92
+    }
+   ]
+  },
+  {
+   "label": "+DES -> CFHT",
+   "train": [
+    "2023",
+    "2020",
+    "2020-10-14",
+    "2016",
+    "2018"
+   ],
+   "test": [
+    "2017",
+    "2004",
+    "2003"
+   ],
+   "n_train": 20,
+   "chi2": 13.34662634455781,
+   "dof": 34,
+   "prior_rv_au_d": null,
+   "elements": {
+    "a_au": 42.74438111630777,
+    "e": 0.04034352661826971,
+    "i_deg": 0.5064015906230995
+   },
+   "dist_2023_au": 43.13905152958645,
+   "state": [
+    41.69907533218097,
+    10.35075366182721,
+    4.819121663182745,
+    -0.0005896196785681617,
+    0.0023201804996954927,
+    0.0010218592388660116
+   ],
+   "train_resid_sig": {
+    "2023": 1.02,
+    "2020": 0.21,
+    "2020-10-14": 0.23,
+    "2016": 0.42,
+    "2018": 0.41
+   },
+   "predictions": [
+    {
+     "epoch": "2004",
+     "src": "Codex 761436p",
+     "tdb": 2453260.956001186,
+     "pred_minus_claim_EN": [
+      0.507,
+      0.592
+     ],
+     "sep": 0.779,
+     "pred_sigma_major": 1.455,
+     "pred_sigma_minor": 0.166,
+     "mahal": 1.53
+    },
+    {
+     "epoch": "2004",
+     "src": "Codex 761448p",
+     "tdb": 2453260.9787718575,
+     "pred_minus_claim_EN": [
+      0.317,
+      0.482
+     ],
+     "sep": 0.576,
+     "pred_sigma_major": 1.455,
+     "pred_sigma_minor": 0.166,
+     "mahal": 1.4
+    },
+    {
+     "epoch": "2004",
+     "src": "Codex 761661p",
+     "tdb": 2453262.8924082923,
+     "pred_minus_claim_EN": [
+      0.606,
+      0.407
+     ],
+     "sep": 0.73,
+     "pred_sigma_major": 1.455,
+     "pred_sigma_minor": 0.166,
+     "mahal": 0.75
+    },
+    {
+     "epoch": "2017",
+     "src": "Codex 2184180p",
+     "tdb": 2458019.020207354,
+     "pred_minus_claim_EN": [
+      -0.122,
+      0.15
+     ],
+     "sep": 0.194,
+     "pred_sigma_major": 0.06,
+     "pred_sigma_minor": 0.054,
+     "mahal": 1.2
+    },
+    {
+     "epoch": "2017",
+     "src": "Codex 2229134p",
+     "tdb": 2458079.876521249,
+     "pred_minus_claim_EN": [
+      -0.254,
+      -0.033
+     ],
+     "sep": 0.256,
+     "pred_sigma_major": 0.159,
+     "pred_sigma_minor": 0.053,
+     "mahal": 1.2
+    },
+    {
+     "epoch": "2003",
+     "src": "Codex holdout 727779p",
+     "tdb": 2452965.7926727305,
+     "pred_minus_claim_EN": [
+      0.452,
+      0.301
+     ],
+     "sep": 0.543,
+     "pred_sigma_major": 1.612,
+     "pred_sigma_minor": 0.17,
+     "mahal": 0.52
+    },
+    {
+     "epoch": "2003",
+     "src": "Codex holdout 727793p",
+     "tdb": 2452965.840910809,
+     "pred_minus_claim_EN": [
+      0.29,
+      0.416
+     ],
+     "sep": 0.507,
+     "pred_sigma_major": 1.612,
+     "pred_sigma_minor": 0.17,
+     "mahal": 1.11
+    }
+   ]
+  },
+  {
+   "label": "+2017 -> 2004/2003",
+   "train": [
+    "2023",
+    "2020",
+    "2020-10-14",
+    "2016",
+    "2018",
+    "2017"
+   ],
+   "test": [
+    "2004",
+    "2003"
+   ],
+   "n_train": 22,
+   "chi2": 16.16990967269938,
+   "dof": 38,
+   "prior_rv_au_d": null,
+   "elements": {
+    "a_au": 42.74875312107685,
+    "e": 0.040358365282246816,
+    "i_deg": 0.5064296803473592
+   },
+   "dist_2023_au": 43.14037328812002,
+   "state": [
+    41.70035781469978,
+    10.35104326332594,
+    4.819257365746804,
+    -0.0005895370709325459,
+    0.002320249364827125,
+    0.001021892445345344
+   ],
+   "train_resid_sig": {
+    "2023": 1.02,
+    "2020": 0.25,
+    "2020-10-14": 0.31,
+    "2016": 0.67,
+    "2018": 0.3,
+    "2017": 0.98
+   },
+   "predictions": [
+    {
+     "epoch": "2004",
+     "src": "Codex 761436p",
+     "tdb": 2453260.956001186,
+     "pred_minus_claim_EN": [
+      0.354,
+      0.448
+     ],
+     "sep": 0.571,
+     "pred_sigma_major": 1.404,
+     "pred_sigma_minor": 0.15,
+     "mahal": 1.25
+    },
+    {
+     "epoch": "2004",
+     "src": "Codex 761448p",
+     "tdb": 2453260.9787718575,
+     "pred_minus_claim_EN": [
+      0.164,
+      0.338
+     ],
+     "sep": 0.375,
+     "pred_sigma_major": 1.404,
+     "pred_sigma_minor": 0.15,
+     "mahal": 1.13
+    },
+    {
+     "epoch": "2004",
+     "src": "Codex 761661p",
+     "tdb": 2453262.8924082923,
+     "pred_minus_claim_EN": [
+      0.457,
+      0.264
+     ],
+     "sep": 0.527,
+     "pred_sigma_major": 1.404,
+     "pred_sigma_minor": 0.15,
+     "mahal": 0.46
+    },
+    {
+     "epoch": "2003",
+     "src": "Codex holdout 727779p",
+     "tdb": 2452965.7926727305,
+     "pred_minus_claim_EN": [
+      0.37,
+      0.186
+     ],
+     "sep": 0.414,
+     "pred_sigma_major": 1.568,
+     "pred_sigma_minor": 0.154,
+     "mahal": 0.28
+    },
+    {
+     "epoch": "2003",
+     "src": "Codex holdout 727793p",
+     "tdb": 2452965.840910809,
+     "pred_minus_claim_EN": [
+      0.208,
+      0.301
+     ],
+     "sep": 0.366,
+     "pred_sigma_major": 1.568,
+     "pred_sigma_minor": 0.154,
+     "mahal": 0.84
+    }
+   ]
+  },
+  {
+   "label": "all claims except 2003 -> 2003 (Codex's holdout)",
+   "train": [
+    "2004",
+    "2016",
+    "2017",
+    "2018",
+    "2020",
+    "2020-10-14",
+    "2023"
+   ],
+   "test": [
+    "2003"
+   ],
+   "n_train": 25,
+   "chi2": 19.88320524492411,
+   "dof": 44,
+   "prior_rv_au_d": null,
+   "elements": {
+    "a_au": 42.74935253335281,
+    "e": 0.04037433018655783,
+    "i_deg": 0.5064826326817929
+   },
+   "dist_2023_au": 43.140579767529736,
+   "state": [
+    41.70055816743085,
+    10.351088318436208,
+    4.819278876339663,
+    -0.0005894890137080523,
+    0.002320263619664942,
+    0.0010219033357653003
+   ],
+   "train_resid_sig": {
+    "2004": 0.96,
+    "2016": 0.86,
+    "2017": 0.81,
+    "2018": 0.22,
+    "2020": 0.46,
+    "2020-10-14": 0.58,
+    "2023": 1.02
+   },
+   "predictions": [
+    {
+     "epoch": "2003",
+     "src": "Codex holdout 727779p",
+     "tdb": 2452965.7926727305,
+     "pred_minus_claim_EN": [
+      -0.022,
+      -0.131
+     ],
+     "sep": 0.133,
+     "pred_sigma_major": 0.155,
+     "pred_sigma_minor": 0.085,
+     "mahal": 0.68
+    },
+    {
+     "epoch": "2003",
+     "src": "Codex holdout 727793p",
+     "tdb": 2452965.840910809,
+     "pred_minus_claim_EN": [
+      -0.184,
+      -0.017
+     ],
+     "sep": 0.185,
+     "pred_sigma_major": 0.155,
+     "pred_sigma_minor": 0.085,
+     "mahal": 0.79
+    }
+   ]
+  },
+  {
+   "label": "leave out 2004",
+   "train": [
+    "2016",
+    "2017",
+    "2018",
+    "2020",
+    "2020-10-14",
+    "2023"
+   ],
+   "test": [
+    "2004"
+   ],
+   "n_train": 22,
+   "chi2": 16.16990920804727,
+   "dof": 38,
+   "prior_rv_au_d": null,
+   "elements": {
+    "a_au": 42.74875495688754,
+    "e": 0.040358378570475056,
+    "i_deg": 0.5064296801890288
+   },
+   "dist_2023_au": 43.14037384872861,
+   "state": [
+    41.700358358652274,
+    10.351043386158773,
+    4.819257423277381,
+    -0.0005895370176763942,
+    0.0023202493976878305,
+    0.0010218924601627516
+   ],
+   "train_resid_sig": {
+    "2016": 0.67,
+    "2017": 0.98,
+    "2018": 0.3,
+    "2020": 0.25,
+    "2020-10-14": 0.31,
+    "2023": 1.02
+   },
+   "predictions": [
+    {
+     "epoch": "2004",
+     "src": "Codex 761436p",
+     "tdb": 2453260.956001186,
+     "pred_minus_claim_EN": [
+      0.354,
+      0.447
+     ],
+     "sep": 0.57,
+     "pred_sigma_major": 1.404,
+     "pred_sigma_minor": 0.15,
+     "mahal": 1.25
+    },
+    {
+     "epoch": "2004",
+     "src": "Codex 761448p",
+     "tdb": 2453260.9787718575,
+     "pred_minus_claim_EN": [
+      0.163,
+      0.337
+     ],
+     "sep": 0.375,
+     "pred_sigma_major": 1.404,
+     "pred_sigma_minor": 0.15,
+     "mahal": 1.13
+    },
+    {
+     "epoch": "2004",
+     "src": "Codex 761661p",
+     "tdb": 2453262.8924082923,
+     "pred_minus_claim_EN": [
+      0.456,
+      0.264
+     ],
+     "sep": 0.527,
+     "pred_sigma_major": 1.404,
+     "pred_sigma_minor": 0.15,
+     "mahal": 0.46
+    }
+   ]
+  },
+  {
+   "label": "leave out 2016",
+   "train": [
+    "2004",
+    "2017",
+    "2018",
+    "2020",
+    "2020-10-14",
+    "2023"
+   ],
+   "test": [
+    "2016"
+   ],
+   "n_train": 22,
+   "chi2": 17.094872929450116,
+   "dof": 38,
+   "prior_rv_au_d": null,
+   "elements": {
+    "a_au": 42.75256722285713,
+    "e": 0.04037862598098814,
+    "i_deg": 0.5064951087896563
+   },
+   "dist_2023_au": 43.141526700268024,
+   "state": [
+    41.70147695020006,
+    10.351295888644112,
+    4.819376007438801,
+    -0.0005894460267072923,
+    0.0023203121678399253,
+    0.0010219260648968807
+   ],
+   "train_resid_sig": {
+    "2004": 0.91,
+    "2017": 0.58,
+    "2018": 0.41,
+    "2020": 0.52,
+    "2020-10-14": 0.59,
+    "2023": 1.02
+   },
+   "predictions": [
+    {
+     "epoch": "2016",
+     "src": "Codex c4d_160910_075017",
+     "tdb": 2457641.826253443,
+     "pred_minus_claim_EN": [
+      -0.016,
+      -0.172
+     ],
+     "sep": 0.172,
+     "pred_sigma_major": 0.065,
+     "pred_sigma_minor": 0.034,
+     "mahal": 1.18
+    },
+    {
+     "epoch": "2016",
+     "src": "Codex c4d_160910_075216",
+     "tdb": 2457641.8276224015,
+     "pred_minus_claim_EN": [
+      0.02,
+      -0.044
+     ],
+     "sep": 0.049,
+     "pred_sigma_major": 0.065,
+     "pred_sigma_minor": 0.034,
+     "mahal": 0.36
+    },
+    {
+     "epoch": "2016",
+     "src": "Codex c4d_161118_023626",
+     "tdb": 2457710.6083435626,
+     "pred_minus_claim_EN": [
+      0.247,
+      -0.021
+     ],
+     "sep": 0.248,
+     "pred_sigma_major": 0.141,
+     "pred_sigma_minor": 0.033,
+     "mahal": 1.16
+    }
+   ]
+  },
+  {
+   "label": "leave out 2017",
+   "train": [
+    "2004",
+    "2016",
+    "2018",
+    "2020",
+    "2020-10-14",
+    "2023"
+   ],
+   "test": [
+    "2017"
+   ],
+   "n_train": 23,
+   "chi2": 17.91571883753678,
+   "dof": 40,
+   "prior_rv_au_d": null,
+   "elements": {
+    "a_au": 42.74548653409595,
+    "e": 0.04036686848325234,
+    "i_deg": 0.5064783371065475
+   },
+   "dist_2023_au": 43.13941997090622,
+   "state": [
+    41.69943283706474,
+    10.350834152892412,
+    4.81915988199967,
+    -0.0005895470281330235,
+    0.0023202047634626813,
+    0.0010218766381598526
+   ],
+   "train_resid_sig": {
+    "2004": 0.98,
+    "2016": 0.73,
+    "2018": 0.12,
+    "2020": 0.42,
+    "2020-10-14": 0.57,
+    "2023": 1.02
+   },
+   "predictions": [
+    {
+     "epoch": "2017",
+     "src": "Codex 2184180p",
+     "tdb": 2458019.020207354,
+     "pred_minus_claim_EN": [
+      -0.109,
+      0.089
+     ],
+     "sep": 0.14,
+     "pred_sigma_major": 0.047,
+     "pred_sigma_minor": 0.029,
+     "mahal": 0.9
+    },
+    {
+     "epoch": "2017",
+     "src": "Codex 2229134p",
+     "tdb": 2458079.876521249,
+     "pred_minus_claim_EN": [
+      -0.22,
+      -0.083
+     ],
+     "sep": 0.235,
+     "pred_sigma_major": 0.148,
+     "pred_sigma_minor": 0.028,
+     "mahal": 1.11
+    }
+   ]
+  },
+  {
+   "label": "leave out 2018",
+   "train": [
+    "2004",
+    "2016",
+    "2017",
+    "2020",
+    "2020-10-14",
+    "2023"
+   ],
+   "test": [
+    "2018"
+   ],
+   "n_train": 24,
+   "chi2": 19.828657787155027,
+   "dof": 42,
+   "prior_rv_au_d": null,
+   "elements": {
+    "a_au": 42.74953171753767,
+    "e": 0.04037491076909118,
+    "i_deg": 0.5064826417682958
+   },
+   "dist_2023_au": 43.140635483670415,
+   "state": [
+    41.700612228071805,
+    10.35110052674949,
+    4.819284594076897,
+    -0.0005894857160055817,
+    0.0023202663689456866,
+    0.001021904570444618
+   ],
+   "train_resid_sig": {
+    "2004": 0.96,
+    "2016": 0.87,
+    "2017": 0.78,
+    "2020": 0.46,
+    "2020-10-14": 0.58,
+    "2023": 1.02
+   },
+   "predictions": [
+    {
+     "epoch": "2018",
+     "src": "Codex c4d_181018_043536",
+     "tdb": 2458409.692717064,
+     "pred_minus_claim_EN": [
+      0.033,
+      0.014
+     ],
+     "sep": 0.036,
+     "pred_sigma_major": 0.048,
+     "pred_sigma_minor": 0.024,
+     "mahal": 0.23
+    }
+   ]
+  },
+  {
+   "label": "leave out 2020",
+   "train": [
+    "2004",
+    "2016",
+    "2017",
+    "2018",
+    "2020-10-14",
+    "2023"
+   ],
+   "test": [
+    "2020"
+   ],
+   "n_train": 22,
+   "chi2": 19.191721647200705,
+   "dof": 38,
+   "prior_rv_au_d": null,
+   "elements": {
+    "a_au": 42.749056180166605,
+    "e": 0.0403749446673379,
+    "i_deg": 0.5064880421099945
+   },
+   "dist_2023_au": 43.140500861290676,
+   "state": [
+    41.7004816012104,
+    10.351071132330027,
+    4.819270600545718,
+    -0.0005894903386642279,
+    0.0023202590143492053,
+    0.0010219017539868278
+   ],
+   "train_resid_sig": {
+    "2004": 0.93,
+    "2016": 0.89,
+    "2017": 0.78,
+    "2018": 0.25,
+    "2020-10-14": 0.65,
+    "2023": 1.02
+   },
+   "predictions": [
+    {
+     "epoch": "2020",
+     "src": "Codex 2020 Subaru baseline",
+     "tdb": 2459138.0006857677,
+     "pred_minus_claim_EN": [
+      0.021,
+      -0.032
+     ],
+     "sep": 0.038,
+     "pred_sigma_major": 0.041,
+     "pred_sigma_minor": 0.017,
+     "mahal": 0.47
+    },
+    {
+     "epoch": "2020",
+     "src": "Codex 2020 Subaru baseline",
+     "tdb": 2459139.0402009184,
+     "pred_minus_claim_EN": [
+      0.007,
+      -0.023
+     ],
+     "sep": 0.025,
+     "pred_sigma_major": 0.04,
+     "pred_sigma_minor": 0.017,
+     "mahal": 0.3
+    },
+    {
+     "epoch": "2020",
+     "src": "Codex 2020 Subaru baseline",
+     "tdb": 2459139.9432968907,
+     "pred_minus_claim_EN": [
+      0.049,
+      -0.023
+     ],
+     "sep": 0.054,
+     "pred_sigma_major": 0.039,
+     "pred_sigma_minor": 0.017,
+     "mahal": 0.64
+    }
+   ]
+  },
+  {
+   "label": "leave out 2020-10-14",
+   "train": [
+    "2004",
+    "2016",
+    "2017",
+    "2018",
+    "2020",
+    "2023"
+   ],
+   "test": [
+    "2020-10-14"
+   ],
+   "n_train": 24,
+   "chi2": 19.52393957271483,
+   "dof": 42,
+   "prior_rv_au_d": null,
+   "elements": {
+    "a_au": 42.74904170738566,
+    "e": 0.04037464854793907,
+    "i_deg": 0.5064848064777844
+   },
+   "dist_2023_au": 43.140494305068856,
+   "state": [
+    41.7004752413461,
+    10.351069637979947,
+    4.819270036418065,
+    -0.0005894912576592912,
+    0.0023202588740101377,
+    0.0010219014110799786
+   ],
+   "train_resid_sig": {
+    "2004": 0.95,
+    "2016": 0.86,
+    "2017": 0.8,
+    "2018": 0.24,
+    "2020": 0.48,
+    "2023": 1.02
+   },
+   "predictions": [
+    {
+     "epoch": "2020-10-14",
+     "src": "Codex 2020-10-14 HSC split difference holdout",
+     "tdb": 2459136.9850691473,
+     "pred_minus_claim_EN": [
+      0.042,
+      -0.026
+     ],
+     "sep": 0.05,
+     "pred_sigma_major": 0.035,
+     "pred_sigma_minor": 0.016,
+     "mahal": 0.6
+    }
+   ]
+  }
+ ]
+}
