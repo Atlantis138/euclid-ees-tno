@@ -532,11 +532,14 @@ def cmd_scan():
     lovfile = os.path.join(RES, "r3_lov.json" if lov == "true" else f"r3_lov_{lov}.json")
     nblank = int(os.environ.get("NBLANK", "200"))
     seasons = sorted({e["season"] for e in jload(os.path.join(RES, "r3_des_exposures.json"))["exposures"]})
+    if os.environ.get("SEASONS"):
+        seasons = [x for x in seasons if x in os.environ["SEASONS"].split(",")]
     rng = np.random.default_rng(SEED)
     ang = rng.uniform(0, 2 * np.pi, nblank); rad = rng.uniform(30, 150, nblank)
     shifts = [(0.0, 0.0)] + [(r * np.cos(a), r * np.sin(a)) for r, a in zip(rad, ang)]
     out = dict(lov=lov, rule=RULE, seasons={})
     curves = {}
+    blank_curves = {}
     for se in seasons:
         chips = load_chips(se)
         if not chips:
@@ -565,11 +568,14 @@ def cmd_scan():
                 print(se, "peak", pk, "usable", rec["frac_s_usable"], flush=True)
             else:
                 rec["blanks"].append(pk)
+                blank_curves.setdefault(se, []).append(np.asarray(snr, np.float32))
             if b and b % 50 == 0:
                 print(se, "blank", b, flush=True)
         out["seasons"][se] = rec
-        json.dump(out, open(os.path.join(RES, f"r3_scan_{lov}_{RULE}.json"), "w"), indent=1)
+        json.dump(out, open(os.path.join(WORK, f"r3_scan_{lov}_{RULE}.partial.json"), "w"), indent=1)
     np.savez(os.path.join(WORK, f"curves_{lov}_{RULE}.npz"), **{f"{k}_{q}": v[q] for k, v in curves.items() for q in v})
+    if blank_curves:
+        np.savez(os.path.join(WORK, f"blankcurves_{lov}_{RULE}.npz"), **{k: np.array(v) for k, v in blank_curves.items()})
     json.dump(out, open(os.path.join(RES, f"r3_scan_{lov}_{RULE}.json"), "w"), indent=1)
 
 
