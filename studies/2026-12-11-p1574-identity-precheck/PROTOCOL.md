@@ -53,3 +53,9 @@ Any match is reported to the owner as a lead to follow up by hand. A match is no
 
 ## Amendments
 <!-- Append only. Each amendment: UTC time, what had been seen, the change, why. -->
+
+### Amendment 1: 2026-12-11 (UTC), after the ITF step
+- **Already seen:** the ITF step's output (`results/itf.json`). One tracklet, H200024 (5 observations, 2019-11-01, code T09 Subaru, g ≈ 24.4–25.4), lies 9″ from the frozen-orbit prediction and moves at 2.58″/h, PA 248°, against a predicted 2.53″/h, PA 247°. It meets the frozen criteria.
+- **Change (post hoc, labelled; G-03):** also compute the nominal offsets of this tracklet from the archived 2016–2023 (project-quoted) and 2004–2023 (Codex) orbit states. Positions only, no refit (`code/posthoc_tracklet.py`). This adds no new verdict; it only tells the owner how far a longer-arc orbit puts the tracklet from the prediction.
+- **Why:** the frozen 2020–2023 orbit's along-track uncertainty in 2019 is about 10″ (1σ). A longer-arc orbit makes 2019 an interpolation, which is a sharper check of whether the tracklet is consistent.
+- The sb_ident/SkyBoT step was still running when this amendment was written; its output had not been seen.
