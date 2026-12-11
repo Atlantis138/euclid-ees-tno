@@ -184,11 +184,19 @@ def main():
     print("peak", peak, flush=True)
     rng = np.random.default_rng(SEED)
     bl = []
+    blM = []
+    with np.errstate(all="ignore"):
+        mn0 = np.min(np.array([np.where(np.isfinite(v), v, -np.inf) for v in pn.values()]), 0)
+    M_true = float(np.max(mn0)); s_M = float(sf[int(np.argmax(mn0))])
+    print("M_true", M_true, "at s", s_M, flush=True)
     for b in range(nblank):
         a = rng.uniform(0, 2 * np.pi); r = rng.uniform(10, 40)
-        s_, _, _ = curve((r * np.cos(a), r * np.sin(a)))
+        s_, pn_, _ = curve((r * np.cos(a), r * np.sin(a)))
         if np.isfinite(s_).any():
             bl.append(float(np.nanmax(s_)))
+            with np.errstate(all="ignore"):
+                mn = np.min(np.array([np.where(np.isfinite(v), v, -np.inf) for v in pn_.values()]), 0)
+            blM.append(float(np.max(mn)))
         if b % 25 == 24:
             print("blank", b + 1, flush=True)
     bl = np.array(bl)
@@ -205,11 +213,13 @@ def main():
     out = dict(peak=peak, n_warps=len(W), arcsec_per_sigma=float(scale), frac_usable=float(np.mean(np.isfinite(snr))),
                blank=dict(n=len(bl), median=float(np.median(bl)), q95=float(np.percentile(bl, 95)), q99=float(np.percentile(bl, 99)),
                           p_ge_peak=float(np.mean(bl >= peak["snr"]))),
-               H1=H1, H2=bool(H2), verdict="支持" if H1 and H2 else ("弱支持" if H1 or H2 else "不支持"), codex_on_lov=cl)
+               H1=H1, H2=bool(H2),
+               HA2=dict(M_true=M_true, s=s_M, blank_median=float(np.median(blM)), blank_q99=float(np.percentile(blM, 99)),
+                        blank_max=float(np.max(blM)), p_ge=float(np.mean(np.array(blM) >= M_true)), n=len(blM), posthoc=True), verdict="支持" if H1 and H2 else ("弱支持" if H1 or H2 else "不支持"), codex_on_lov=cl)
     print(json.dumps({k: v for k, v in out.items() if k != "codex_on_lov"}, ensure_ascii=False))
     for c in cl:
         print("codex", c)
-    json.dump(out, open(os.path.join(D.RES, "r3_subaru.json"), "w"), indent=1, ensure_ascii=False)
+    json.dump(out, open(os.path.join(D.RES, os.environ.get("SUBARU_OUT", "r3_subaru.json")), "w"), indent=1, ensure_ascii=False)
     np.savez(os.path.join(D.WORK, "subaru_curve.npz"), s=sf, snr=snr, **{f"n_{n}": v for n, v in pn.items()})
 
 
