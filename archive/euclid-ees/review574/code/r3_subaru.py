@@ -189,16 +189,29 @@ def main():
         mn0 = np.min(np.array([np.where(np.isfinite(v), v, -np.inf) for v in pn.values()]), 0)
     M_true = float(np.max(mn0)); s_M = float(sf[int(np.argmax(mn0))])
     print("M_true", M_true, "at s", s_M, flush=True)
+    shifts = []
     for b in range(nblank):
         a = rng.uniform(0, 2 * np.pi); r = rng.uniform(10, 40)
-        s_, pn_, _ = curve((r * np.cos(a), r * np.sin(a)))
+        shifts.append((r * np.cos(a), r * np.sin(a)))
+    lo, hi = [int(x) for x in os.environ.get("BLANK_RANGE", f"0,{nblank}").split(",")]
+    perrec = []
+    for b in range(lo, hi):
+        sh = shifts[b]
+        s_, pn_, _ = curve(sh)
         if np.isfinite(s_).any():
             bl.append(float(np.nanmax(s_)))
             with np.errstate(all="ignore"):
                 mn = np.min(np.array([np.where(np.isfinite(v), v, -np.inf) for v in pn_.values()]), 0)
             blM.append(float(np.max(mn)))
+            perrec.append(dict(i=b, shift=list(sh), max_snr=bl[-1], M=blM[-1]))
+        if os.environ.get("BLANK_RANGE"):
+            json.dump(perrec, open(os.path.join(D.WORK, f"subaru_blanks_{lo}_{hi}.json"), "w"))
+            print("blank", b + 1, flush=True)
+            continue
         if b % 25 == 24:
             print("blank", b + 1, flush=True)
+    if os.environ.get("BLANK_RANGE"):
+        return
     bl = np.array(bl)
     # H3: Codex claims on this LOV (read only after the blind peak is fixed above)
     obs = json.load(open(os.path.join(D.RES, "r2_obs.json")))
