@@ -1,0 +1,89 @@
+{
+ "night_records": 17546,
+ "night_tracklets": 4539,
+ "night_ra_range": [
+  2.9932499999999997,
+  353.7605
+ ],
+ "night_dec_range": [
+  -5.99025,
+  4.743555555555556
+ ],
+ "rate_percentiles_arcsec_h": [
+  7.175264404364194,
+  21.123182544728976,
+  24.523733451861474,
+  27.746483554529974,
+  38.47555229033793
+ ],
+ "n_slow_lt_5arcsec_h": 177,
+ "id_prefixes": [
+  "H"
+ ],
+ "predicted": {
+  "ra": 8.485033509770972,
+  "dec": 4.074720141493902,
+  "rate": 2.5718411109024597,
+  "pa": 247.02721551462272
+ },
+ "ellipse_semi_axes_arcsec": [
+  30.90217075411271,
+  67.44238586428368
+ ],
+ "ellipse_area_deg2": 0.0005052040049784766,
+ "radii": {
+  "1.0": {
+   "n_records": 1049,
+   "n_tracklets_other": 280,
+   "n_motion_matched": 0,
+   "matched": [],
+   "covered_area_deg2": 1.9800000000000004,
+   "density_per_deg2": 0.505050505050505,
+   "lambda_frozen_ellipse": 0.00025515353786791746,
+   "p_chance": 0.00025512098897240154,
+   "lambda_1arcsec_circle": 1.224276972498828e-07,
+   "density_all_tracklets_per_deg2": 141.4141414141414
+  },
+  "2.0": {
+   "n_records": 3527,
+   "n_tracklets_other": 922,
+   "n_motion_matched": 3,
+   "matched": [
+    {
+     "id": "H241170",
+     "n": 6,
+     "ra": 10.006916666666688,
+     "dec": 3.489166666666678,
+     "rate": 2.9585535392073523,
+     "pa": 241.75515580914734,
+     "motion_match": true
+    },
+    {
+     "id": "H301796",
+     "n": 5,
+     "ra": 7.642974999999973,
+     "dec": 3.471338888888879,
+     "rate": 2.5096703731583334,
+     "pa": 246.40068414226764,
+     "motion_match": true
+    },
+    {
+     "id": "H451960",
+     "n": 3,
+     "ra": 7.1779583333332635,
+     "dec": 2.6469351851851552,
+     "rate": 2.3657012250782152,
+     "pa": 247.04257267639952,
+     "motion_match": true
+    }
+   ],
+   "covered_area_deg2": 5.750000000000001,
+   "density_per_deg2": 0.5217391304347825,
+   "lambda_frozen_ellipse": 0.0002635846982496399,
+   "p_chance": 0.0002635499628550475,
+   "lambda_1arcsec_circle": 1.264731342024876e-07,
+   "density_all_tracklets_per_deg2": 160.3478260869565
+  }
+ },
+ "verdict": "coincidence unlikely"
+}

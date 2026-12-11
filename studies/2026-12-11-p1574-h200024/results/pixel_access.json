@@ -1,0 +1,14 @@
+{
+  "checked_utc": "2026-12-11",
+  "attempts": [
+    {"source": "HSCLA la2020 file tree", "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/", "http": 200,
+     "result": "night directories: 02854 = 2019-10-25 (HSC-G, o19319), 02855 = 2019-10-26, 02857 = 2019-10-28, 02858 = 2019-10-29, 02867 = 2019-11-07, 02868 = 2019-11-08; 02860 and 02863 hold NB0816 only; 02859, 02861, 02862 absent. No broad-band data for 2019-11-01."},
+    {"source": "HSCLA la2020 warp cut-out at (8.4836, +4.0742), header only", "http": {"HSC-G": 404, "HSC-R": 200, "HSC-I": 404, "HSC-Z": 404},
+     "result": "only HSC-R warps exist here (tract 9960; the archived probes list one r2 visit on 2019-10-02)"},
+    {"source": "HSC-SSP PDR3 cut-out and data search", "url": "https://hsc-release.mtk.nao.ac.jp/das_cutout/pdr3/", "http": 401,
+     "result": "account required (free registration for non-commercial scientific/educational use); no credential in this environment"},
+    {"source": "SMOKA", "url": "https://smoka.nao.ac.jp/", "http": "no response (connection failed), two attempts",
+     "result": "not reachable"}
+  ],
+  "step_c_status": "pixels not available (so far)"
+}

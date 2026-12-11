@@ -1,0 +1,14 @@
+{
+  "study_id": "2026-12-11-p1574-h200024",
+  "external_inputs": [
+    {"name": "MPC Isolated Tracklet File", "note": "same file as the identity pre-check (downloaded 2026-12-11 05:46 UTC); sha256 in its results/MANIFEST.json", "kept_in_git": false},
+    {"name": "JPL DE440s", "sha256": "c1c7feeab882263fc493a9d5a5b2ddd71b54826cdf65d8d17a76126b260a49f2", "kept_in_git": false},
+    {"name": "HSCLA / HSC-SSP / SMOKA access attempts", "responses": "results/pixel_access.json"}
+  ],
+  "results": {
+    "tracklet.json": "step A",
+    "chance.json": "step B",
+    "pixel_access.json": "step C access log"
+  },
+  "code": "code/h200024.py"
+}
