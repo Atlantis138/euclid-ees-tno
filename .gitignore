@@ -15,3 +15,4 @@ brief/latex/*.aux
 brief/latex/*.log
 brief/latex/*.out
 brief/latex/brief.pdf
+brief/latex/brief_zh.pdf

@@ -4,8 +4,10 @@ Every number plotted here is read from files already in the repository (archive,
 or the 2026-12-11 identity pre-check study). Nothing is re-measured or re-fitted.
 Image panels are crops of archived display figures and of the site's Euclid stamps.
 
-Usage: python brief/code/make_figures.py   (writes brief/latex/figures/*.pdf)
+Usage: python brief/code/make_figures.py [--lang zh]
+       (writes brief/latex/figures/*.pdf; with --lang zh, brief/latex/figures/zh/*.pdf)
 """
+import argparse
 import csv
 import json
 from pathlib import Path
@@ -20,7 +22,7 @@ from PIL import Image
 REPO = Path(__file__).resolve().parents[2]
 A = REPO / "archive/euclid-ees"
 OUT = REPO / "brief/latex/figures"
-OUT.mkdir(parents=True, exist_ok=True)
+LANG = "en"
 
 plt.rcParams.update({
     "font.family": "serif", "font.serif": ["Times New Roman", "Times", "DejaVu Serif"],
@@ -30,6 +32,40 @@ plt.rcParams.update({
     "xtick.top": True, "ytick.right": True, "savefig.dpi": 300,
 })
 INK, GREY, ACCENT, KNOWN = "#1a1a1a", "#9a9a9a", "#c0392b", "#2c6fbb"
+
+ZH = {
+    "Fraser et al. (2008), VIS $\\approx R+0.4\\pm0.2$": "Fraser 等 (2008)，VIS $\\approx R+0.4\\pm0.2$",
+    "This search, efficiency-corrected": "本次搜索（效率改正后）",
+    "VIS limiting magnitude $m$": "VIS 极限星等 $m$",
+    "50% completeness": "50% 完备度",
+    "(a) Cumulative surface density, 16.01 deg$^2$": "(a) 累积面密度，16.01 deg$^2$",
+    "Unidentified candidates": "未证认候选体",
+    "Known TNOs recovered": "找回的已知 TNO",
+    "Mean VIS magnitude": "VIS 平均星等",
+    "Sky rate  [arcsec h$^{-1}$]": "天球运动速率  [arcsec h$^{-1}$]",
+    "(b) Tracks kept after vetting": "(b) 目视审核后保留的轨迹",
+    "image": "图像", "difference": "差分",
+    "Euclid VIS\n2023-12-30/31": "Euclid VIS\n2023-12-30/31",
+    "Subaru HSC $r2$\n2020 October": "Subaru HSC $r2$\n2020 年 10 月",
+    "Subaru 2020": "Subaru 2020", "MPC tracklet 2019": "MPC 小轨迹 2019",
+    " (disputed,\nnot used)": "（有争议，\n未采用）",
+    "RA  [deg]": "赤经  [deg]", "Dec  [deg]": "赤纬  [deg]",
+    "(a) Positions along the orbit, 2004–2023": "(a) 沿轨道的各历元位置，2004–2023",
+    "Subaru 2020-10-14 held-out night vs.\norbit frozen before inspection [pre-reg.]":
+        "Subaru 2020-10-14 留出夜\n对 查看前冻结的轨道 [预注册]",
+    "DES 2018 vs. orbit fitted\nwithout 2018 [pre-reg.]": "DES 2018 对 未含 2018\n的拟合轨道 [预注册]",
+    "CFHT 2017 vs. re-analysis orbit with\nno CFHT input [independent; upper bound]":
+        "CFHT 2017 对 复核分析中未用\nCFHT 的轨道 [独立；上限]",
+    "MPC isolated tracklet 2019-11-01\nvs. 2016–2023 orbit [post hoc]": "MPC 孤立小轨迹 2019-11-01\n对 2016–2023 轨道 [事后]",
+    "typical single-epoch error": "典型单历元误差",
+    "Offset from prediction  [arcsec]": "与预报位置的偏差  [arcsec]",
+    "(b) Out-of-sample position tests": "(b) 样本外位置检验",
+    "(in fit)": "（参与拟合）", "MPC tracklet 2019 (not in fit)": "MPC 小轨迹 2019（未参与拟合）",
+}
+
+
+def T(s):
+    return ZH.get(s, s) if LANG == "zh" else s
 
 
 def load(p):
@@ -48,30 +84,30 @@ def fig_survey():
     mm = np.linspace(23.3, 26.7, 100)
     fr = 10 ** (0.65 * ((mm - 0.4) - 23.42))  # Fraser et al. 2008, R = VIS - 0.4
     a1.fill_between(mm, fr / 1.35, fr * 1.35, color=GREY, alpha=0.25, lw=0,
-                    label="Fraser et al. (2008), VIS $\\approx R+0.4\\pm0.2$")
+                    label=T("Fraser et al. (2008), VIS $\\approx R+0.4\\pm0.2$"))
     a1.plot(mm, fr, color=GREY, lw=0.8)
     a1.errorbar(m, n, yerr=e, fmt="o", ms=3.2, color=INK, elinewidth=0.8, capsize=1.5,
-                label="This search, efficiency-corrected")
-    a1.set(yscale="log", xlabel="VIS limiting magnitude $m$", ylabel="$N(<m)$  [deg$^{-2}$]",
+                label=T("This search, efficiency-corrected"))
+    a1.set(yscale="log", xlabel=T("VIS limiting magnitude $m$"), ylabel="$N(<m)$  [deg$^{-2}$]",
            xlim=(23.3, 26.7))
     a1.axvline(26.49, color=GREY, ls=":", lw=0.8)
-    a1.text(26.45, 0.5, "50% completeness", rotation=90, ha="right", va="bottom", fontsize=6, color="#666")
+    a1.text(26.45, 0.5, T("50% completeness"), rotation=90, ha="right", va="bottom", fontsize=6, color="#666")
     a1.legend(loc="upper left", frameon=False)
-    a1.set_title("(a) Cumulative surface density, 16.01 deg$^2$", loc="left")
+    a1.set_title(T("(a) Cumulative surface density, 16.01 deg$^2$"), loc="left")
 
     vet = load(A / "data/phase1_vet.json")["tracks"]
     kept = [t for t in vet if t["verdict"] == "kept"]
     known = [t for t in vet if t["verdict"] == "identified"]
     a2.scatter([np.mean(t["mags"]) for t in kept], [t["rate"] for t in kept], s=3, color=GREY,
-               lw=0, label=f"Unidentified candidates ({len(kept)})")
+               lw=0, label=f"{T('Unidentified candidates')} ({len(kept)})")
     a2.scatter([np.mean(t["mags"]) for t in known], [t["rate"] for t in known], s=10, marker="s",
-               facecolor="none", edgecolor=KNOWN, lw=0.7, label=f"Known TNOs recovered ({len(known)})")
+               facecolor="none", edgecolor=KNOWN, lw=0.7, label=f"{T('Known TNOs recovered')} ({len(known)})")
     p = [t for t in vet if t["name"] == "P1-574"][0]
     a2.scatter([np.mean(p["mags"])], [p["rate"]], s=60, marker="*", color=ACCENT, lw=0, zorder=5,
                label="P1-574")
-    a2.set(xlabel="Mean VIS magnitude", ylabel="Sky rate  [arcsec h$^{-1}$]", ylim=(0, 0.42))
+    a2.set(xlabel=T("Mean VIS magnitude"), ylabel=T("Sky rate  [arcsec h$^{-1}$]"), ylim=(0, 0.42))
     a2.legend(loc="upper left", frameon=False)
-    a2.set_title("(b) Tracks kept after vetting", loc="left")
+    a2.set_title(T("(b) Tracks kept after vetting"), loc="left")
     fig.savefig(OUT / "fig1_survey.pdf")
     plt.close(fig)
 
@@ -113,9 +149,9 @@ def fig_images():
             ax = fig.add_subplot(bot[2 * j + k])
             ax.imshow(im, cmap="gray")
             ax.set(xticks=[], yticks=[])
-            ax.set_title(f"{label.splitlines()[0]}  {name}" if k == 0 else name, fontsize=6.3, pad=2)
+            ax.set_title(f"{label.splitlines()[0]}  {T(name)}" if k == 0 else T(name), fontsize=6.3, pad=2)
             if j == 0 and k == 0:
-                ax.set_ylabel("Subaru HSC $r2$\n2020 October", fontsize=7)
+                ax.set_ylabel(T("Subaru HSC $r2$\n2020 October"), fontsize=7)
             if label.endswith("(held out)"):
                 for sp in ax.spines.values():
                     sp.set_color(ACCENT); sp.set_linewidth(1.2)
@@ -171,12 +207,12 @@ def fig_orbit():
         x = x - 360 if x > 180 else x
         a1.scatter([x], [y], s=34 if key != "Euclid 2023" else 70, lw=0.8, zorder=3, **style[key])
         lx, ly = lab[key]
-        a1.annotate(key + (" (disputed,\nnot used)" if key == "CFHT 2004" else ""), (x, y), (lx, ly),
+        a1.annotate(T(key) + (T(" (disputed,\nnot used)") if key == "CFHT 2004" else ""), (x, y), (lx, ly),
                     fontsize=6.3, ha="left" if lx > x else "left", va="center", color="#333",
                     arrowprops=dict(arrowstyle="-", lw=0.4, color="#777", shrinkA=0, shrinkB=3))
     a1.invert_xaxis()
-    a1.set(xlabel="RA  [deg]", ylabel="Dec  [deg]")
-    a1.set_title("(a) Positions along the orbit, 2004–2023", loc="left")
+    a1.set(xlabel=T("RA  [deg]"), ylabel=T("Dec  [deg]"))
+    a1.set_title(T("(a) Positions along the orbit, 2004–2023"), loc="left")
 
     tests = [
         ("Subaru 2020-10-14 held-out night vs.\norbit frozen before inspection [pre-reg.]", 0.023, "pre-registered"),
@@ -191,10 +227,10 @@ def fig_orbit():
         a2.text(v * 1.08, y, f"{v:.3f}″" if v < 0.1 else (f"$\\leq${v:.1f}″" if kind.startswith("indep") else f"{v:.2f}″"),
                 va="center", fontsize=6.5)
     a2.axvspan(0.08, 0.16, color=GREY, alpha=0.2, lw=0)
-    a2.text(0.115, -0.52, "typical single-epoch error", ha="center", va="bottom", fontsize=5.6, color="#555")
-    a2.set_yticks(yy, [t[0] for t in tests], fontsize=6.3)
-    a2.set(xscale="log", xlim=(0.01, 1.0), xlabel="Offset from prediction  [arcsec]", ylim=(-0.65, len(tests) - 0.4))
-    a2.set_title("(b) Out-of-sample position tests", loc="left")
+    a2.text(0.115, -0.52, T("typical single-epoch error"), ha="center", va="bottom", fontsize=5.6, color="#555")
+    a2.set_yticks(yy, [T(t[0]) for t in tests], fontsize=6.3)
+    a2.set(xscale="log", xlim=(0.01, 1.0), xlabel=T("Offset from prediction  [arcsec]"), ylim=(-0.65, len(tests) - 0.4))
+    a2.set_title(T("(b) Out-of-sample position tests"), loc="left")
     fig.savefig(OUT / "fig3_orbit.pdf")
     plt.close(fig)
 
@@ -210,10 +246,10 @@ def residual_panel(ax):
     mk = {"Subaru 2020": ("o", ACCENT), "DES 2016": ("s", INK), "DES 2018": ("s", "#777")}
     for k, v in groups.items():
         v = -np.array(v)  # observed minus calculated
-        ax.scatter(v[:, 0], v[:, 1], marker=mk[k][0], color=mk[k][1], s=13, lw=0, label=f"{k} (in fit)")
+        ax.scatter(v[:, 0], v[:, 1], marker=mk[k][0], color=mk[k][1], s=13, lw=0, label=f"{T(k)} {T('(in fit)')}" if LANG == "zh" else f"{k} (in fit)")
     off = np.array(post["fits"]["2016-2023 (project-quoted, R-02)"]["offsets_en_arcsec"])
     ax.scatter(off[:, 0], off[:, 1], marker="^", facecolor="none", edgecolor=KNOWN, s=18, lw=0.8,
-               label="MPC tracklet 2019 (not in fit)")
+               label=T("MPC tracklet 2019 (not in fit)"))
     for r in (0.1, 0.2):
         ax.add_patch(Circle((0, 0), r, fill=False, ls=":", lw=0.6, color=GREY))
         ax.text(r * 0.71, -r * 0.71, f"{r}\u2033", fontsize=5.8, color="#666", va="top")
@@ -232,6 +268,14 @@ def fig_residuals():
 
 
 if __name__ == "__main__":
+    cli = argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("--lang", choices=("en", "zh"), default="en")
+    LANG = cli.parse_args().lang
+    if LANG == "zh":
+        OUT = OUT / "zh"
+        plt.rcParams["font.family"] = ["Noto Serif CJK SC"]
+        plt.rcParams["axes.unicode_minus"] = False
+    OUT.mkdir(parents=True, exist_ok=True)
     fig_survey()
     fig_images()
     fig_orbit()
