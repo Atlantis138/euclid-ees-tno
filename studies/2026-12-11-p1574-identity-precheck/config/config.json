@@ -1,0 +1,46 @@
+{
+  "study_id": "2026-12-11-p1574-identity-precheck",
+  "ephemeris": {
+    "orbit_snapshot": "archive/euclid-ees/subaru/validation/results/frozen_orbit.json",
+    "orbit_snapshot_note": "Frozen 2020-2023 orbit (source commit e29e545). It has 13 symmetric states, so it carries a covariance; the project-quoted 2016-2023 fit is used only for comparison, because it is tighter and the identity test should not depend on the disputed linkage.",
+    "kernel": "JPL DE440s",
+    "kernel_sha256": "c1c7feeab882263fc493a9d5a5b2ddd71b54826cdf65d8d17a76126b260a49f2",
+    "propagation_code": "archive/euclid-ees/subaru/code/orbit.py and validation/code/frozen.py (copied, not modified)",
+    "sanity_check": {
+      "description": "Before any external query, the copied propagator must reproduce the archived frozen prediction for 2020-10-14T11:37:20.792 (Subaru) and the archived frozen_ephemerides.csv rows for 2024-01-01 and 2025-12-30 (DECam) to within 0.05 arcsec.",
+      "tolerance_arcsec": 0.05
+    }
+  },
+  "sb_ident_epochs": [
+    {"label": "CFHT 2004 (disputed)", "utc": "2004-09-12T10:55:34", "mpc_code": "568"},
+    {"label": "DES 2016",             "utc": "2016-09-10T07:48:40", "mpc_code": "W84"},
+    {"label": "CFHT 2017",            "utc": "2017-09-22T12:27:56", "mpc_code": "568"},
+    {"label": "DES 2018",             "utc": "2018-10-18T04:36:21", "mpc_code": "W84"},
+    {"label": "Subaru 2020-10-14",    "utc": "2020-10-14T11:37:20", "mpc_code": "568"},
+    {"label": "Subaru 2020-10-17",    "utc": "2020-10-17T10:37:11", "mpc_code": "568"},
+    {"label": "Euclid 2023-12-30",    "utc": "2023-12-30T19:00:00", "mpc_code": "500"},
+    {"label": "Predicted 2024 opposition season", "utc": "2024-10-15T00:00:00", "mpc_code": "500"},
+    {"label": "Predicted 2025 opposition season", "utc": "2025-10-15T00:00:00", "mpc_code": "500"},
+    {"label": "Predicted 2026 opposition season", "utc": "2026-10-15T00:00:00", "mpc_code": "500"},
+    {"label": "Today",                "utc": "2026-12-11T00:00:00", "mpc_code": "500"}
+  ],
+  "field_half_width_deg": 0.1,
+  "skybot_radius_deg": 0.1,
+  "match": {
+    "position_extra_arcsec": 30.0,
+    "rate_fraction_tolerance": 0.2,
+    "pa_tolerance_deg": 20.0
+  },
+  "itf": {
+    "url": "https://www.minorplanetcenter.net/iau/ITF/itf.txt.gz",
+    "time_range_utc": ["2003-01-01", "2026-12-31"],
+    "position_extra_arcsec": 30.0,
+    "rate_tolerance_arcsec_per_hour": 0.5,
+    "pa_tolerance_deg": 20.0
+  },
+  "provenance_sources": {
+    "subaru_2020": "Subaru Telescope public telescope schedule for 2020 October 14-17 UT (subarutelescope.org)",
+    "cfht": "proposal_id in the archived CADC metadata (validation/results/archive/cfht-exposures.json, cfht-retry-exposures.json), PI and title from CADC TAP caom2.Observation",
+    "des": "proposal in the archived NOIRLab metadata (des/code/fetch.py outputs)"
+  }
+}
