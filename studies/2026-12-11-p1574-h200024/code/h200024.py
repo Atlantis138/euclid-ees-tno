@@ -5,6 +5,7 @@ Steps: tracklet (A), chance (B). Uses the identity pre-check helpers and its unm
 import argparse
 import json
 import sys
+import time
 from pathlib import Path
 
 import numpy as np
@@ -139,11 +140,225 @@ def cmd_chance(a):
     save("chance.json", out)
 
 
+# ---------------- step C (amendment 1) ----------------
+VISITS = {190194: "2019-11-01T06:09:36.0015", 190250: "2019-11-01T07:18:46.2065", 190262: "2019-11-01T07:37:09.6245",
+          190336: "2019-11-01T09:43:45.901", 190348: "2019-11-01T10:02:04.188", 190402: "2019-11-01T11:38:15.879"}
+REPORTED = {190250: 0, 190262: 1, 190336: 2, 190348: 3, 190402: 4}  # visit -> ITF line index
+PDR3 = "https://hsc-release.mtk.nao.ac.jp/das_cutout/pdr3/cgi-bin/cutout"
+HSCLA = "https://hscla.mtk.nao.ac.jp/das_cutout/la2020/cgi-bin/cutout"
+AUTH = ("proxy-injected", "proxy-injected")  # credentials are injected by the network proxy
+
+
+def expected_positions(a):
+    tr = json.loads((OUT / "tracklet.json").read_text())
+    mjd_itf, ra_itf, dec_itf = [], [], []
+    for L in tr["lines"]:
+        y, mo, d = int(L[15:19]), int(L[20:22]), float(L[23:32])
+        mjd_itf.append(Time(f"{y}-{mo:02d}-{int(d):02d}", scale="utc").mjd + d - int(d))
+        r, dd = precheck.parse_sexa(L[32:44], L[44:56])
+        ra_itf.append(r); dec_itf.append(dd)
+    re_, rn = None, None
+    # step-A linear motion
+    f = fit(np.array(mjd_itf), np.array(ra_itf), np.array(dec_itf))
+    re_, rn = f["rate_en"]
+    d16 = json.loads((REPO / CFG["orbit_2016_2023"]).read_text())
+    snap16 = dict(t0_tdb=d16["t0_tdb"], symmetric_states=[d16["state"]] * 13, alternatives={})
+    times = Time(list(VISITS.values()), scale="utc")
+    p16, _, _ = frozen.project(snap16, a.kernel, times, "subaru", alternatives=False)
+    out = {}
+    for (v, iso), q16 in zip(VISITS.items(), p16):
+        t = Time(iso, scale="utc").mjd
+        if v in REPORTED:
+            k = REPORTED[v]; t0, r0, d0 = mjd_itf[k], ra_itf[k], dec_itf[k]; src = "ITF position moved to DATE-AVG"
+        else:
+            t0, r0, d0 = f["t"], f["ra"], f["dec"]; src = "step-A linear motion extrapolated"
+        dt = (t - t0) * 24
+        ra = r0 + re_ * dt / 3600 / np.cos(np.deg2rad(d0)); dec = d0 + rn * dt / 3600
+        out[v] = dict(utc=iso, ra=float(ra), dec=float(dec), source=src,
+                      orbit_2016_2023=[float(q16[0]), float(q16[1])],
+                      orbit_minus_expected_en_arcsec=offset_en(q16[0], q16[1], ra, dec).tolist())
+    return out
+
+
+def fetch_warps(url, ra, dec, filt, rerun, dest, semi=20):
+    import io, tarfile
+    import requests
+    from astropy.io import fits
+    for attempt in range(4):
+        try:
+            r = requests.get(url, auth=AUTH, timeout=600, params=dict(
+                ra=f"{ra}deg", dec=f"{dec}deg", sw=f"{semi}arcsec", sh=f"{semi}arcsec", type="warp",
+                filter=filt, rerun=rerun, image="true", mask="true", variance="true"))
+            if r.status_code == 404:
+                return 404, {}
+            if r.status_code == 200:
+                break
+        except requests.RequestException:
+            pass
+        time.sleep(10 * (attempt + 1))
+    else:
+        return getattr(r, "status_code", None), {}
+    dest.mkdir(parents=True, exist_ok=True)
+    out = {}
+    with tarfile.open(fileobj=io.BytesIO(r.content)) as tf:
+        for m in tf.getmembers():
+            if m.isfile() and m.name.endswith(".fits"):
+                b = tf.extractfile(m).read()
+                v = int(Path(m.name).stem.split("-")[-1])
+                (dest / Path(m.name).name).write_bytes(b)
+                out[v] = fits.open(io.BytesIO(b))
+    return 200, out
+
+
+def measure(hdul, ra, dec, exclude=(), seed=0):
+    """Amendment-1 aperture photometry and centroid at (ra, dec)."""
+    from astropy.wcs import WCS
+    from astropy.stats import sigma_clipped_stats
+    img = hdul[1].data.astype(float)
+    msk = hdul[2].data if len(hdul) > 2 else np.zeros_like(img, dtype=int)
+    w = WCS(hdul[1].header)
+    scale = float(np.sqrt(abs(np.linalg.det(w.pixel_scale_matrix))) * 3600)
+    yy, xx = np.indices(img.shape)
+    x0, y0 = w.world_to_pixel_values(ra, dec)
+    x0, y0 = float(x0), float(y0)
+    inside = 0 <= x0 < img.shape[1] and 0 <= y0 < img.shape[0]
+    if not inside:
+        return dict(inside=False)
+    rpix = 1.0 / scale
+
+    def phot(xc, yc):
+        r = np.hypot(xx - xc, yy - yc)
+        ann = (r >= 3 / scale) & (r <= 5 / scale) & np.isfinite(img)
+        _, bkg, _ = sigma_clipped_stats(img[ann], sigma=3)
+        ap = r <= rpix
+        return float(np.nansum(img[ap] - bkg)), bkg, ap
+    flux, bkg, ap0 = phot(x0, y0)
+    bad_ap = bool(np.any(~np.isfinite(img[ap0])))
+    # random apertures
+    rng = np.random.default_rng(seed)
+    excl = [(x0, y0)] + [tuple(map(float, w.world_to_pixel_values(r, d))) for r, d in exclude]
+    fluxes = []
+    hard = (msk & ~0) != 0
+    tries = 0
+    while len(fluxes) < 300 and tries < 20000:
+        tries += 1
+        xc, yc = rng.uniform(rpix + 1, img.shape[1] - rpix - 2), rng.uniform(rpix + 1, img.shape[0] - rpix - 2)
+        if np.hypot(xc - x0, yc - y0) * scale <= 3:
+            continue
+        r = np.hypot(xx - xc, yy - yc); ap = r <= rpix
+        if np.any(hard[ap]) or np.any(~np.isfinite(img[ap])):
+            continue
+        fluxes.append(float(np.sum(img[ap] - bkg)))
+    noise = float(np.std(fluxes, ddof=1)) if len(fluxes) >= 30 else np.nan
+    # centroid
+    xc, yc = x0, y0
+    for _ in range(3):
+        r = np.hypot(xx - xc, yy - yc); win = (r <= 1.5 / scale) & np.isfinite(img)
+        wt = np.clip(img[win] - bkg, 0, None)
+        if wt.sum() <= 0:
+            break
+        xc, yc = float(np.sum(xx[win] * wt) / wt.sum()), float(np.sum(yy[win] * wt) / wt.sum())
+    cra, cdec = w.pixel_to_world_values(xc, yc)
+    off = offset_en(float(cra), float(cdec), ra, dec)
+    snr = flux / noise if noise and np.isfinite(noise) else np.nan
+    h0 = hdul[0].header; h1 = hdul[1].header
+    fm0 = h0.get("FLUXMAG0", h1.get("FLUXMAG0"))
+    bunit = h1.get("BUNIT", h0.get("BUNIT"))
+    mag = None
+    if flux > 0 and fm0:
+        mag = float(-2.5 * np.log10(flux / fm0))
+    elif flux > 0 and bunit and "nJy" in str(bunit):
+        mag = float(31.4 - 2.5 * np.log10(flux))
+    return dict(inside=True, pixel_scale=scale, flux=flux, noise=noise, n_random=len(fluxes), snr=float(snr),
+                centroid_offset_en_arcsec=off.tolist(), centroid_offset_arcsec=float(np.hypot(*off)),
+                aperture_has_nan=bad_ap, mag_ab=mag, fluxmag0=fm0, bunit=bunit,
+                detected=bool(np.isfinite(snr) and snr >= CFG["pixel_detection_snr"]
+                              and np.hypot(*off) <= CFG["pixel_position_tolerance_arcsec"]))
+
+
+def stamp(hdul, ra, dec, path, title):
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    from astropy.wcs import WCS
+    img = hdul[1].data.astype(float); w = WCS(hdul[1].header)
+    x0, y0 = map(float, w.world_to_pixel_values(ra, dec))
+    h = int(round(8 / 0.168))
+    sub = img[max(0, int(y0) - h):int(y0) + h, max(0, int(x0) - h):int(x0) + h]
+    v = np.nanpercentile(sub, [5, 99.5])
+    fig, ax = plt.subplots(figsize=(2.6, 2.8), dpi=150)
+    ax.imshow(sub, origin="lower", cmap="gray_r", vmin=v[0], vmax=v[1])
+    cx, cy = x0 - max(0, int(x0) - h), y0 - max(0, int(y0) - h)
+    ax.add_patch(plt.Circle((cx, cy), 1.0 / 0.168 * 2.0, fill=False, color="tab:red", lw=0.8))
+    ax.set_title(title, fontsize=6); ax.set_xticks([]); ax.set_yticks([])
+    fig.tight_layout(); fig.savefig(path); plt.close(fig)
+
+
+def cmd_pixels(a):
+    exp = expected_positions(a)
+    rows = {}
+    others = {v: (e["ra"], e["dec"]) for v, e in exp.items()}
+    for v, e in exp.items():
+        st, warps = fetch_warps(PDR3, e["ra"], e["dec"], "HSC-G", "pdr3_wide", a.work / "pdr3" / str(v))
+        if v not in warps:
+            rows[v] = dict(expected=e, http=st, error="visit warp not returned"); print(v, st, "missing"); continue
+        h = warps[v]
+        excl = [p for k, p in others.items() if k != v]
+        m = measure(h, e["ra"], e["dec"], exclude=excl, seed=v)
+        # same-night empty-sky control: other visits' expected positions >= 3" away
+        ctrl = {}
+        for k, (ra2, dec2) in others.items():
+            if k == v or np.hypot(*offset_en(ra2, dec2, e["ra"], e["dec"])) < 3:
+                continue
+            mm = measure(h, ra2, dec2, exclude=[(e["ra"], e["dec"])], seed=v + k)
+            if mm.get("inside"):
+                ctrl[str(k)] = dict(snr=mm["snr"], flux=mm["flux"])
+        stamp(h, e["ra"], e["dec"], OUT / f"stamp_{v}.png",
+              f"{v} {e['utc'][11:19]} UTC\nS/N {m.get('snr', float('nan')):.1f}" + ("" if v in REPORTED else " (not reported)"))
+        rows[v] = dict(expected=e, reported_in_itf=v in REPORTED, **m, empty_sky_control=ctrl)
+        print(v, e["utc"][11:19], "S/N %.2f" % m["snr"], "off %.2f" % m["centroid_offset_arcsec"], "det", m["detected"],
+              "mag", m["mag_ab"], "ctrl", {k: round(c["snr"], 1) for k, c in ctrl.items()})
+    rep = [v for v in REPORTED if rows.get(v, {}).get("detected")]
+    save("pixels.json", dict(visits={str(k): v for k, v in rows.items()}, n_reported_detected=len(rep),
+                             unreported_190194_detected=bool(rows.get(190194, {}).get("detected"))))
+
+
+def cmd_stationary(a):
+    exp = expected_positions(a)
+    ra_c = np.mean([e["ra"] for e in exp.values()]); dec_c = np.mean([e["dec"] for e in exp.values()])
+    res = dict(source="HSCLA la2020 warps, all bands tried", filters={}, measurements={})
+    for filt in ["HSC-G", "HSC-R", "HSC-R2", "HSC-I", "HSC-I2", "HSC-Z", "HSC-Y"]:
+        st, warps = fetch_warps(HSCLA, ra_c, dec_c, filt, "la2020", a.work / "hscla" / filt, semi=30)
+        res["filters"][filt] = dict(http=st, visits=sorted(warps))
+        for v, h in warps.items():
+            hdr = h[1].header; d = str(hdr.get("DATE-AVG", h[0].header.get("DATE-AVG", "")))
+            if d.startswith("2019-11-01"):
+                continue
+            ms = {}
+            for k, e in exp.items():
+                m = measure(h, e["ra"], e["dec"], seed=v + k)
+                if m.get("inside"):
+                    ms[str(k)] = dict(snr=m["snr"], flux=m["flux"], centroid_offset_arcsec=m["centroid_offset_arcsec"],
+                                      aperture_has_nan=m["aperture_has_nan"])
+            res["measurements"][f"{filt}:{v}"] = dict(date_avg=d, positions=ms)
+            if 190336 in exp:
+                stamp(h, exp[190336]["ra"], exp[190336]["dec"], OUT / f"stationary_{filt}_{v}.png", f"{filt} {v} {d[:10]}")
+            print(filt, v, d[:19], {k: round(x["snr"], 1) for k, x in ms.items()})
+    snrs = [x["snr"] for m in res["measurements"].values() for x in m["positions"].values()]
+    res["n_warps"] = len(res["measurements"])
+    res["max_snr"] = float(np.nanmax(snrs)) if snrs else None
+    res["passed"] = bool(snrs) and all(s < CFG["pixel_detection_snr"] for s in snrs)
+    res["status"] = "not done" if not snrs else ("passed" if res["passed"] else "failed")
+    print("stationary", res["status"], res["max_snr"])
+    save("stationary.json", res)
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("step", choices=["tracklet", "chance"])
+    p.add_argument("step", choices=["tracklet", "chance", "pixels", "stationary"])
     p.add_argument("--kernel", type=Path, default=Path("/tmp/euclid-ees-tno-work/kernels/de440s.bsp"))
     p.add_argument("--itf", type=Path, default=Path("/tmp/euclid-ees-tno-work/itf/itf.txt.gz"))
+    p.add_argument("--work", type=Path, default=Path("/tmp/euclid-ees-tno-work/h2019"))
     a = p.parse_args()
     globals()["cmd_" + a.step](a)
 
