@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Euclid EES TNO search — overview</title>
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/charts.js"></script>
+</head>
+<body>
+<header class="top"><nav>
+  <a class="brand" href="index.html">Euclid EES TNO search</a>
+  <a class="nl" href="index.html" aria-current="page">Overview</a>
+  <a class="nl" href="survey.html">Survey (Phases 0–2)</a>
+  <a class="nl" href="p1574.html">P1-574 follow-up</a>
+  <a class="nl" href="candidates.html">Candidates</a>
+  <a class="nl" href="process.html">Methods &amp; records</a>
+</nav></header>
+<main>
+<h1>A search for trans-Neptunian objects in the Euclid DR1 Ecliptic Survey</h1>
+<p class="lede">An independent, pre-registered search of the public Euclid DR1 Ecliptic Euclid Survey (EES) for slow-moving
+outer Solar System objects, followed by archival tests with DECam, NISP, Subaru HSC, DES and CFHT. This site summarises
+the whole research process and its current state. It is generated from the archived results and the formal documents
+in the <a href="https://github.com/Atlantis138/euclid-ess-tno">repository</a>; it adds no new analysis.</p>
+
+<div class="banner"><b>Status:</b> no object found in this project is confirmed. P1-574 is an <b>unconfirmed candidate</b>;
+nothing has been submitted to the Minor Planet Center. Every statement on this site carries one of four evidence labels:
+<span class="label">OBS</span> observation, <span class="label">CALC</span> computation,
+<span class="label">STAT</span> statistical inference, <span class="label">HYP</span> hypothesis.</div>
+
+<div class="tiles">
+  <div class="tile"><div class="v">16.01 deg²</div><div class="k">searched area, 144 of 149 EES observations, depth m50 = 26.49 VIS</div></div>
+  <div class="tile"><div class="v">633</div><div class="k">linked tracks: 21 known TNOs recovered, 612 unidentified</div></div>
+  <div class="tile"><div class="v">565</div><div class="k">unidentified candidates kept after frozen vetting</div></div>
+  <div class="tile"><div class="v">0 / 195 / 370</div><div class="k">Phase 2 grades A / B / C. No grade A: the DECam method gate failed</div></div>
+  <div class="tile"><div class="v">7.0 ± 0.7</div><div class="k">deg⁻² with VIS &lt; 25 (efficiency-corrected surface density) <span class="label">STAT</span></div></div>
+  <div class="tile"><div class="v">≈ 43.08 AU</div><div class="k">P1-574 semi-major axis, conditional on a disputed multi-year linkage <span class="label">CALC</span></div></div>
+</div>
+
+<h2>The research process at a glance</h2>
+<p>From 633 linked tracks to the evidence actually available for individual objects. Hover a bar for details.</p>
+<div class="card"><div id="funnel" class="chart"></div>
+<p class="small muted">Sources: <code>docs/RESULTS.md</code> §3–4; <code>archive/euclid-ees/data/phase1_vet.json</code>, <code>phase2.json</code>, <code>single_phase1.json</code>.
+Grade B is evidence at the population level (NISP purity ≈ 1 in two magnitude bins), not confirmation of individual objects.</p></div>
+
+<h2>Timeline</h2>
+<p class="muted small">All times UTC. Two AI agents did the work under the owner's direction:
+<span class="legend" style="display:inline-flex"><span><i class="dot" style="background:var(--c1)"></i>Claude (pipeline, Phases 0–2)</span>
+<span><i class="dot" style="background:var(--c2)"></i>Codex (P1-574 archival follow-up)</span>
+<span><i class="dot" style="background:var(--c3)"></i>Claude (independent zero-trust review)</span></span></p>
+<ul class="timeline">
+  <li><span class="when">2026-12-09 15:32</span><span class="who">Claude</span><br><b>Phase 0 plan</b> committed before any processing; sub-area chosen before download. Timing offset +9.3 s, observer-acceleration model.</li>
+  <li><span class="when">12-09 23:29</span><span class="who">Claude</span><br><b>Phase 0 report</b>: 10 observations, 23 tracks (5 known, 18 candidates), astrometry 6–7 mas, 50 % completeness at VIS 26.5.</li>
+  <li><span class="when">12-10 01:52</span><span class="who">Claude</span><br><b>Phase 1 pre-registration</b>, committed before the new data were processed.</li>
+  <li><span class="when">12-10 03:35–05:25</span><span class="who">Claude</span><br><b>External verification</b> of the Phase 0 candidates: no MPC matches; DECam method gate <span class="chip crit">failed 2/4</span>; NISP blank control <span class="chip crit">criterion not met</span>.</li>
+  <li><span class="when">12-10 13:23–15:17</span><span class="who">Claude</span><br><b>Phase 1 survey</b>: 633 tracks frozen, 565 candidates kept, 86 single-exposure distances at ≥ 3σ, surface density measured.</li>
+  <li><span class="when">12-10 16:03</span><span class="who">Claude</span><br><b>DECam pilot</b> (exploratory): P1-574 seen on its parallax line at 43.09 AU. This singled out P1-574.</li>
+  <li><span class="when">12-10 16:12–20:40</span><span class="who">Claude</span><br><b>Phase 2</b>: DECam method gate <span class="chip crit">failed 2/6</span>, so DECam results stay "doubtful"; NISP valid in two bins; grades B 195 / C 370.</li>
+  <li class="codex"><span class="when">12-10 18:33–19:16</span><span class="who">Codex</span><br><b>Subaru HSC 2020</b> recovery of P1-574; frozen orbit predicts the held-out 2020-10-14 night to 0.023″.</li>
+  <li class="codex"><span class="when">12-10 19:40–20:09</span><span class="who">Codex</span><br><b>DES 2016/2018 and CFHT 2004/2017</b> recoveries; claimed 19.3-year arc, a = 43.081 AU.</li>
+  <li class="review"><span class="when">12-11 00:41–04:00</span><span class="who">Claude review</span><br><b>Zero-trust review</b> with independent code and downloads: supports Subaru 2020, CFHT 2017 and (post hoc) DES 2016–2018; CFHT 2004 <span class="chip serious">insufficient</span>, 2003 <span class="chip crit">not supported</span>.</li>
+  <li><span class="when">12-11</span><span class="who">migration</span><br>Research assets migrated with full history into <code>euclid-ess-tno</code>; formal documents written.</li>
+</ul>
+
+<h2>What is established, and what is not</h2>
+<div class="grid2">
+<div class="card"><h3 style="margin-top:0">Established (with its label)</h3>
+<ul>
+<li><span class="label">OBS</span> A deep, well-characterised VIS moving-object search: 6–7 mas astrometry, 50 % completeness at VIS 26.49.</li>
+<li><span class="label">OBS</span> 21 known TNOs recovered (93.9 % object × stack recovery).</li>
+<li><span class="label">STAT</span> 565 candidates; expected chance tracks about 0.25 for the whole survey; surface density consistent with the literature.</li>
+<li><span class="label">STAT</span> NISP purity ≈ 1 in the VIS 24.5–25 and 25.5–26 bins.</li>
+<li><span class="label">OBS+CALC</span> P1-574 is a real moving object in 2023 (Euclid) and 2020 (Subaru), with an out-of-sample prediction met to 0.023″.</li>
+</ul></div>
+<div class="card"><h3 style="margin-top:0">Not established — claims we do not make</h3>
+<ul>
+<li>That any candidate, including P1-574, is "confirmed", "discovered" or "a new TNO".</li>
+<li>That NISP detections confirm individual candidates or show motion.</li>
+<li>That DECam "rediscovered" a candidate without the qualifier "doubtful, method gate failed".</li>
+<li>That P1-574 has a reliable 19.3-year arc, or orbital elements at the 10⁻⁵ level (the 2004 epoch is disputed).</li>
+<li>That a peak S/N converts into a global false-alarm probability.</li>
+</ul></div>
+</div>
+
+<h2>Where to go next</h2>
+<div class="grid3">
+<a class="card" href="survey.html" style="text-decoration:none;color:inherit"><h3 style="margin-top:0">Survey: Phases 0–2 →</h3><p class="muted small">The pipeline rehearsal, external verification, full survey, DECam and NISP tests, with the original figures.</p></a>
+<a class="card" href="p1574.html" style="text-decoration:none;color:inherit"><h3 style="margin-top:0">P1-574 follow-up →</h3><p class="muted small">The Codex archival chain (Subaru → validation → DES → CFHT), the independent review, and the evidence epoch by epoch.</p></a>
+<a class="card" href="candidates.html" style="text-decoration:none;color:inherit"><h3 style="margin-top:0">Candidate table →</h3><p class="muted small">All 633 tracks, searchable and sortable: grade, DECam outcome, NISP, distances.</p></a>
+<a class="card" href="process.html" style="text-decoration:none;color:inherit"><h3 style="margin-top:0">Methods &amp; records →</h3><p class="muted small">How the work was governed, the constraint register, open questions, data storage and the archived original pages.</p></a>
+</div>
+</main>
+<footer>Built from <a href="https://github.com/Atlantis138/euclid-ess-tno">Atlantis138/euclid-ess-tno</a> by <code>tools/build_site_data.py</code> and the Pages workflow.
+Euclid data: ESA Euclid DR1 public release. Original Chinese pages are preserved under <a href="process.html#archived-pages">archived pages</a>.</footer>
+<script>chartFunnel("funnel");</script>
+</body>
+</html>

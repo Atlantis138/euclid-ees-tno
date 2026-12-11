@@ -26,6 +26,9 @@ disputed. **It remains an unconfirmed candidate.** Nothing has been submitted to
 6. [`docs/METHODS.md`](docs/METHODS.md), [`docs/RESULTS.md`](docs/RESULTS.md): methods and the full results, failures included.
 7. [`docs/DATA.md`](docs/DATA.md), [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md): data provenance, storage, environment.
 
+A browsable summary with figures and interactive charts is published at
+<https://atlantis138.github.io/euclid-ess-tno/> (source in `site/`; see below).
+
 You should not need to read the archived reports to continue the work. When you need the
 details, `docs/` cites the exact archived file.
 
@@ -42,9 +45,17 @@ archive/             READ-ONLY original record, with full git history
   provenance/          commit map (original ↔ migrated SHAs), source refs, cache anchors
   translations/        English translations of the frozen protocols
   SHA256SUMS           byte-integrity manifest of archive/euclid-ees
+site/                project website (presentation only; built by .github/workflows/pages.yml)
 env/                 Python requirements
 tools/verify_archive.py
+tools/build_site_data.py   derives site/data/*.json from archived results (read-only)
 ```
+
+**Website.** `site/` is presentation only. It never feeds back into the research: the
+workflow copies `site/` and a read-only copy of `archive/euclid-ees/` into a temporary
+directory and publishes that. It adds no new results; the only drawing not in the archive
+is a two-body orbit illustration, labelled as such. If the site and `docs/` disagree,
+`docs/` is authoritative. Rebuild the data with `python3 tools/build_site_data.py`.
 
 ## Provenance
 

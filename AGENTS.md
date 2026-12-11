@@ -29,6 +29,7 @@ Applies to every agent (Codex, Claude Code, others) in any environment. Read thi
 | Owner decisions needed / open questions | `docs/OPEN_ISSUES.md` (`R-`, `Q-`) |
 | New analysis | `studies/YYYY-MM-DD-name/` (copy `studies/_template/`) |
 | Large data | `$WORK` (default `/tmp/euclid-ess-tno-work`) or external caches (`docs/DATA.md`), never git |
+| Website (presentation only) | `site/`; data via `tools/build_site_data.py`. Never put new results there first: a result enters `docs/` through a study, then the site may show it. When `docs/STATUS.md` changes, check the site's wording still matches |
 
 ## 4. Working in ephemeral cloud environments
 
