@@ -1,6 +1,6 @@
 # P1-574 research brief: supplementary data
 
-This folder supports the research brief `brief/P1-574_research_brief.pdf`. Every file is built by
+This folder supports the research brief `brief/Peng_2026_Euclid-EES_slow-movers_P1-574.pdf`. Every file is built by
 `brief/code/make_supplement.py` from data already in this repository; nothing here is a new measurement.
 `MANIFEST.json` lists the SHA-256 of each input and output file. `MISSING.md` lists what is not available.
 

@@ -31,19 +31,16 @@ candidate trans-Neptunian object, \Pobj, recovered in archival data from 2016 to
 \end{center}
 \vspace{-4pt}
 \begin{quote}\small
-\textbf{Summary.} I searched the public Euclid DR1 Ecliptic Euclid Survey (EES), 144 VIS observations covering
-16.01\,deg$^2$ near the ecliptic, for slowly moving objects ($\le1\asec$\,h$^{-1}$). The search recovered 21 known
-trans-Neptunian objects (TNOs) and kept 565 unidentified candidate tracks, most of them faint (VIS\,$\approx$\,25--26.5).
-Their efficiency-corrected surface density agrees with published TNO luminosity functions. One of the brighter candidates,
-\Pobj\ (VIS\,$=24.2$, 0.20\asec\,h$^{-1}$), was followed back through archival images. It is detected on four
-consecutive nights in Subaru Hyper Suprime-Cam (HSC) data from October 2020. An orbit fixed before the October 14
-images were inspected predicted that night's position to 0.023\asec. Detections in DES (2016, 2018) and CFHT (2017) images fit the same
-orbit, and an independent re-analysis with separate code reproduced the Subaru and CFHT detections. A 2016--2023 fit gives
-$a=43.08$\,au, $e=0.038$, $i=0.51^\circ$, which would place \Pobj\ in the cold classical Kuiper belt. There are also
-signs that the object was already recorded once: an unlinked tracklet in the Minor Planet Center's Isolated Tracklet File
-(Subaru, 2019 November 1, reported by another observer) lies $0.10\asec$ from this orbit's prediction. \Pobj\ is not a known object and nothing
-has been submitted to the MPC. The work was done by a non-professional with AI coding assistants; I would be grateful for
-an independent professional assessment (Sect.~\ref{sec:ask}).
+\textbf{Summary.} I searched the public Euclid DR1 Ecliptic Euclid Survey (EES) for slowly moving objects
+($\le1\asec$\,h$^{-1}$) in 144 of its 149 visits (16.01\,deg$^2$). The search recovered 21 known trans-Neptunian objects (TNOs)
+and kept 565 unidentified candidate tracks, most of them faint, with an efficiency-corrected surface density consistent with
+published TNO luminosity functions. One brighter candidate, \Pobj\ (VIS\,$=24.2$), is detected on four consecutive nights in
+archival Subaru Hyper Suprime-Cam data from October 2020; an orbit fixed before the October 14 images were inspected predicted
+that night's position to 0.023\asec. DES (2016, 2018) and CFHT (2017) detections fit the same orbit, and an independent
+re-analysis reproduced the Subaru and CFHT detections. The 2016--2023 orbit ($a=43.08$\,au, $e=0.038$, $i=0.51^\circ$)
+would place \Pobj\ in the cold classical Kuiper belt. An unlinked 2019 tracklet in the Minor Planet Center's files, reported by
+another observer, lies $0.10\asec$ from the prediction. Nothing has been submitted to the MPC. The work was done by a
+non-professional with AI coding assistants; I would welcome an independent assessment (Sect.~\ref{sec:ask}).
 \end{quote}
 \vspace{6pt}
 \end{@twocolumnfalse}
@@ -52,8 +49,10 @@ an independent professional assessment (Sect.~\ref{sec:ask}).
 \section{How the search came about, and what it found}\label{sec:search}
 
 The Euclid Ecliptic Survey was a calibration-phase campaign in late December 2023 that pointed Euclid at the ecliptic,
-mainly to study asteroids \citep{EuclidDR1surveys,Pontinen2020,Pontinen2023}. Its public DR1 release made me wonder
-whether it also contained TNOs. Each field is covered by several VIS stacks within less than a day, so I first assumed
+mainly to study asteroids \citep{EuclidDR1surveys,Pontinen2020,Pontinen2023}. The Euclid team's detection pipeline finds
+the streaks of moving objects; Kuiper belt objects move less than a pixel during an exposure, and the team recovered 29 known
+ones from the DR1 source catalogues at their predicted positions \citep{Pontinen2026}. The public DR1 release made me wonder
+whether a blind search for such point-like slow movers would find more. Each field is covered by several VIS stacks within less than a day, so I first assumed
 that such short arcs could not say anything about distance. Because Euclid orbits the Sun--Earth L2 point, its own motion
 adds a parallax signal, and over 4--18\,h this is enough to measure a rough distance from the track curvature.
 
@@ -72,9 +71,31 @@ Two follow-up routes were tried. DECam happened to image part of the field on 20
 along their predicted parallax lines in those images was suggestive for a few. For \Pobj\ it gave a peak with S/N\,7
 at $r\approx24.4$, consistent with a distance of 43\,au, but the method failed its own test on known objects (2 of 6
 recovered), so I do not count it as independent evidence. Its position was nevertheless used, with Euclid, to steer the
-archival search, and it is included in every orbit fit below. Euclid NISP photometry supports the
+archival search, and it is included in every orbit fit below. Leaving it out, an orbit from Euclid and Subaru
+(October 15--17, Sect.~\ref{sec:recovery}) predicts the DECam position to about 0.25\asec. Euclid NISP photometry supports the
 candidates statistically in two magnitude bins but cannot show motion. The more useful route turned out to be older
 archival images, which is the subject of the rest of this brief.
+
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig2_images.pdf}
+\vspace{-14pt}
+\caption{\Pobj\ in Euclid and Subaru images. \emph{Top:} the six Euclid VIS stacks of 2023 December 30--31, $9.1\asec$
+on a side (inverted grey scale; not north-up), with hours since the first stack. \emph{Bottom:} Subaru HSC $r2$, $8.2\asec$
+on a side, centred on the object: stacked image and difference image after removing a static template for each night.
+The October~14 panels (red frame) are the held-out night, shown unsmoothed; October 15--17 are shown after the matched
+filter used in the search. Panels are crops of figures in the archived analysis.}
+\label{fig:images}
+\end{figure*}
+
+\section{\Pobj\ in the Euclid data}\label{sec:euclid}
+
+\Pobj\ is a point source in all six VIS stacks of its field, taken over 12.5\,h on 2023 December~30--31
+(Fig.~\ref{fig:images}, top), at VIS\,$=24.21$ (range 24.10--24.37) and moving at 0.198\asec\,h$^{-1}$. Fitting 11
+single exposures gives a distance of 37.3\,au (range 31.5--45.8\,au). No known object within $5'$ is consistent with it
+(SkyBoT). NISP detects it in $Y$, $J$ and $H$. Its brightness and the DECam hint made it the natural first target for an
+archival search.
 
 \begin{figure*}[t]
 \centering
@@ -85,14 +106,6 @@ compared with the TNO luminosity function of \citet{Fraser2008}, shifted to VIS 
 Not corrected for losses on diffraction spikes. (b) Sky rate against mean VIS magnitude for the tracks kept after vetting.}
 \label{fig:survey}
 \end{figure*}
-
-\section{\Pobj\ in the Euclid data}\label{sec:euclid}
-
-\Pobj\ is a point source in all six VIS stacks of its field, taken over 12.5\,h on 2023 December~30--31
-(Fig.~\ref{fig:images}, top), at VIS\,$=24.21$ (range 24.10--24.37) and moving at 0.198\asec\,h$^{-1}$. Fitting 11
-single exposures gives a distance of 37.3\,au (range 31.5--45.8\,au). No known object within $5'$ is consistent with it
-(SkyBoT). NISP detects it in $Y$, $J$ and $H$. Its brightness and the DECam hint made it the natural first target for an
-archival search.
 
 \section{Recovery in archival data}\label{sec:recovery}
 
@@ -141,17 +154,6 @@ made after the fact, so I regard it as an indication rather than a test, and I h
 themselves. Queries of the JPL and IMCCE services at ten epochs from 2016
 to 2026 found no designated object matching \Pobj.
 
-\begin{figure*}[t]
-\centering
-\includegraphics[width=\textwidth]{figures/fig2_images.pdf}
-\vspace{-14pt}
-\caption{\Pobj\ in Euclid and Subaru images. \emph{Top:} the six Euclid VIS stacks of 2023 December 30--31, $9.1\asec$
-on a side (inverted grey scale; not north-up), with hours since the first stack. \emph{Bottom:} Subaru HSC $r2$, $8.2\asec$
-on a side, centred on the object: stacked image and difference image after removing a static template for each night.
-The October~14 panels (red frame) are the held-out night, shown unsmoothed; October 15--17 are shown after the matched
-filter used in the search. Panels are crops of figures in the archived analysis.}
-\label{fig:images}
-\end{figure*}
 
 \begin{figure*}[t]
 \centering
@@ -268,6 +270,7 @@ Subaru Telescope observes from Maunakea, which has cultural, historical and natu
 \bibitem[Miyazaki et al.(2018)]{Miyazaki2018} Miyazaki, S., Komiyama, Y., Kawanomoto, S., et al. 2018, PASJ, 70, S1
 \bibitem[P\"ontinen et al.(2020)]{Pontinen2020} P\"ontinen, M., Granvik, M., Nucita, A.~A., et al. 2020, A\&A, 644, A35
 \bibitem[P\"ontinen et al.(2023)]{Pontinen2023} P\"ontinen, M., Granvik, M., Nucita, A.~A., et al. 2023, A\&A, 679, A135
+\bibitem[P\"ontinen et al.(2026)]{Pontinen2026} P\"ontinen, M., Granvik, M., Nucita, A.~A., et al. 2026, Euclid: Asteroid and comet detections from the Euclid Ecliptic Survey, arXiv:2612.13845
 \bibitem[Tanaka et al.(2021)]{Tanaka2021} Tanaka, M., Koike, M., Naito, S., et al. 2021, PASJ, 73, 735
 \end{thebibliography}
 \endgroup

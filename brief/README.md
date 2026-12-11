@@ -3,8 +3,8 @@
 A short research brief for professional astronomers. It covers the Euclid EES slow-mover search and the candidate
 TNO P1-574.
 
-- `P1-574_research_brief.pdf`: the brief (4 pages).
-- `P1-574_research_brief_zh.pdf`: Chinese translation of the brief, for the author's reference. The English version is authoritative.
+- `Peng_2026_Euclid-EES_slow-movers_P1-574.pdf`: the brief (4 pages).
+- `Peng_2026_Euclid-EES_slow-movers_P1-574_zh.pdf`: Chinese translation of the brief, for the author's reference. The English version is authoritative.
 - `latex/`: the LaTeX sources (`brief.tex`; `brief_zh.tex`, built with XeLaTeX and the Noto CJK fonts) and the figures as PDF (`figures/`, Chinese labels in `figures/zh/`).
 - `code/make_figures.py`: redraws the figures from data in this repository.
 - `code/make_supplement.py`: builds the supplementary data package.
