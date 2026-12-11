@@ -59,3 +59,7 @@ Any match is reported to the owner as a lead to follow up by hand. A match is no
 - **Change (post hoc, labelled; G-03):** also compute the nominal offsets of this tracklet from the archived 2016–2023 (project-quoted) and 2004–2023 (Codex) orbit states. Positions only, no refit (`code/posthoc_tracklet.py`). This adds no new verdict; it only tells the owner how far a longer-arc orbit puts the tracklet from the prediction.
 - **Why:** the frozen 2020–2023 orbit's along-track uncertainty in 2019 is about 10″ (1σ). A longer-arc orbit makes 2019 an interpolation, which is a sharper check of whether the tracklet is consistent.
 - The sb_ident/SkyBoT step was still running when this amendment was written; its output had not been seen.
+
+### Amendment 2: 2026-12-11 (UTC), correction to the "Already seen" disclosure
+- **Correction:** the disclosure said "the MPC ITF has never been examined by the project". That is wrong. Phase 0/EXT (`EXT_REPORT.md`) and Phase 1 (`PHASE1_PLAN.md`, `PHASE1_REPORT.md`) compared candidates with the ITF, but only in the Euclid window (2023-12-20 to 2024-01-10). They found 0 matching rows. No earlier work compared ITF observations from other years with P1-574's path.
+- **Effect:** none on the method or the verdict. The 2019 tracklet lies outside the earlier windows, and this study's finding that the 2023 window has no match agrees with Phase 1. Found while checking the site wording after the results.

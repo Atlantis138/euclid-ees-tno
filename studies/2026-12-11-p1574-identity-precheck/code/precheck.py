@@ -97,7 +97,7 @@ def get(url, params, tries=4):
     last = None
     for k in range(tries):
         try:
-            resp = requests.get(url, params=params, timeout=(15, 120))
+            resp = requests.get(url, params=params, timeout=(15, 300))
             last = dict(http=resp.status_code, text=resp.text)
             if resp.status_code == 200:
                 return last
@@ -120,9 +120,20 @@ def cmd_sbident(a):
     # Service control: archived 2020-10-14 field, where known asteroids were previously returned.
     epochs = [dict(label="CONTROL archived 2020-10-14 field", utc="2020-10-14T11:37:20",
                    mpc_code="568", control=True)] + CONFIG["sb_ident_epochs"]
-    for ep in epochs:
-        site = CODE_SITE[ep["mpc_code"]]
-        pos, cov, rate = predict(snap, a.kernel, [ep["utc"]], site)
+    # One integration per site (re-integrating per epoch was too slow).
+    pred = {}
+    for site in sorted(set(CODE_SITE[e["mpc_code"]] for e in epochs)):
+        group = [e for e in epochs if CODE_SITE[e["mpc_code"]] == site]
+        P, Cv, R = predict(snap, a.kernel, [e["utc"] for e in group], site)
+        for e, p_, c_, r_ in zip(group, P, Cv, R):
+            pred[e["label"]] = (p_, c_, r_)
+    print("predictions done", flush=True)
+    from concurrent.futures import ThreadPoolExecutor
+    partial = a.out / "sbident_skybot.partial.json"
+
+    def one(ep):
+        p_, c_, r_ = pred[ep["label"]]
+        pos, cov, rate = p_[None], c_[None], r_[None]
         ra0, dec0 = pos[0]
         c = SkyCoord(ra0 * u.deg, dec0 * u.deg)
         rec = dict(epoch=ep, predicted_radec_deg=[ra0, dec0], predicted_rate_en=rate[0].tolist(),
@@ -179,9 +190,15 @@ def cmd_sbident(a):
                               rate_en=r.tolist(), in_ellipse=in_ell, rate_ok=r_ok, rate_info=rinfo,
                               match=bool(in_ell and r_ok)))
         rec["skybot"]["objects"] = sobjs
-        out.append(rec)
         print(ep["label"], "sb_ident http", jr.get("http"), "n", len(objs), "| skybot http", sr.get("http"),
               "n", len(sobjs), "| matches", sum(o["match"] for o in objs), sum(o["match"] for o in sobjs))
+        return rec
+
+    with ThreadPoolExecutor(4) as pool:
+        futures = [pool.submit(one, ep) for ep in epochs]
+        for f in futures:
+            out.append(f.result())
+            partial.write_text(json.dumps(out, indent=2) + "\n")
     (a.out / "sbident_skybot.json").write_text(json.dumps(out, indent=2) + "\n")
 
 
