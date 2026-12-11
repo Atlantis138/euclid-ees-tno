@@ -1,0 +1,23 @@
+{
+  "study_id": "2026-12-11-p1574-rubin-check",
+  "orbit_snapshot": "archive/euclid-ees/subaru/validation/results/frozen_orbit.json",
+  "kernel_sha256": "c1c7feeab882263fc493a9d5a5b2ddd71b54826cdf65d8d17a76126b260a49f2",
+  "precheck_code": "studies/2026-12-11-p1574-identity-precheck/code",
+  "dp1_period_utc": ["2024-10-24", "2024-12-11"],
+  "dp2_period_utc": ["2025-04-15", "2026-01-31"],
+  "itf_window_utc": ["2025-01-01", "2026-12-31"],
+  "skybot_seasons_utc": [["2025-07-01", "2026-01-31"], ["2026-07-01", "2026-12-11"]],
+  "skybot_days": [1, 15],
+  "query_hour_utc": 4,
+  "skybot_radius_deg": 0.1,
+  "fink_api": "https://api.lsst.fink-portal.org/api/v1",
+  "fink_nights_utc": ["2025-09-06", "2026-12-10"],
+  "min_solar_elongation_deg": 60,
+  "fink_radius_base_arcsec": 90,
+  "ellipse_sigma": 3.44,
+  "skybot_widening_arcsec": 30,
+  "fink_widening_arcsec": 5,
+  "rate_tolerance_fraction": 0.2,
+  "pa_tolerance_deg": 20,
+  "expected_r_mag": [23.2, 25.2]
+}
