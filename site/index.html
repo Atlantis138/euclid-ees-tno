@@ -40,8 +40,8 @@ nothing has been submitted to the Minor Planet Center. Every statement on this s
 </div>
 
 <h2>The research process at a glance</h2>
-<p>From 633 linked tracks to the evidence actually available for individual objects. Hover a bar for details.</p>
-<div class="card"><div id="funnel" class="chart"></div>
+<p>How many tracks reach each kind of evidence. This is not one funnel: distances and NISP grades are two separate tests, each applied to the 565 kept candidates. Hover a bar for details.</p>
+<div class="card"><div class="legend"><span><i style="background:var(--c1)"></i>Survey selection</span><span><i style="background:var(--c2)"></i>Distance test</span><span><i style="background:var(--c3)"></i>Phase 2 grades</span></div><div id="funnel" class="chart"></div>
 <p class="small muted">Sources: <code>docs/RESULTS.md</code> §3–4; <code>archive/euclid-ees/data/phase1_vet.json</code>, <code>phase2.json</code>, <code>single_phase1.json</code>.
 Grade B is evidence at the population level (NISP purity ≈ 1 in two magnitude bins), not confirmation of individual objects.</p></div>
 
@@ -67,13 +67,13 @@ Grade B is evidence at the population level (NISP purity ≈ 1 in two magnitude 
 
 <h2>What is established, and what is not</h2>
 <div class="grid2">
-<div class="card"><h3 style="margin-top:0">Established (with its label)</h3>
+<div class="card"><h3 style="margin-top:0">What the evidence supports (with its label)</h3>
 <ul>
 <li><span class="label">OBS</span> A deep, well-characterised VIS moving-object search: 6–7 mas astrometry, 50 % completeness at VIS 26.49.</li>
 <li><span class="label">OBS</span> 21 known TNOs recovered (93.9 % object × stack recovery).</li>
 <li><span class="label">STAT</span> 565 candidates; expected chance tracks about 0.25 for the whole survey; surface density consistent with the literature.</li>
 <li><span class="label">STAT</span> NISP purity ≈ 1 in the VIS 24.5–25 and 25.5–26 bins.</li>
-<li><span class="label">OBS+CALC</span> P1-574 is a real moving object in 2023 (Euclid) and 2020 (Subaru), with an out-of-sample prediction met to 0.023″.</li>
+<li><span class="label">OBS+CALC</span> Strong evidence (not confirmation) that P1-574 is one real moving object seen in 2023 (Euclid) and 2020 (Subaru): an out-of-sample prediction was met to 0.023″.</li>
 </ul></div>
 <div class="card"><h3 style="margin-top:0">Not established — claims we do not make</h3>
 <ul>

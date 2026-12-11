@@ -82,7 +82,7 @@ function chartFunnel(id) {
     const y = 6 + i * rowH;
     txt(svg, L - 10, y + 17, lab, { "text-anchor": "end", class: "lbl" });
     const w = Math.max(0, x(v) - L);
-    const bar = el("path", { d: roundedBar(L, y + 6, w, 16), fill: i >= 5 ? C.c3 : C.c1 }, svg);
+    const bar = el("path", { d: roundedBar(L, y + 6, w, 16), fill: i >= 5 ? C.c3 : i >= 3 ? C.c2 : C.c1 }, svg);
     txt(svg, L + w + 6, y + 18, v, { class: "lbl" });
     const hit = el("rect", { x: 0, y, width: W, height: rowH, fill: "transparent" }, svg);
     hover(hit, `<b>${lab}</b>: ${v}<br>${note}`);
@@ -178,11 +178,11 @@ function chartOrbit(id, o) {
   txt(svg, tx - 12, ty + 4, tr("claimed arc", "声称的观测弧"), { "text-anchor": "end", class: "lbl" });
   const verdict = ZH ? { "2003": "Codex 留作检验；复核不支持；不声称", "2004": "在 Codex 最终轨道中；复核：证据不足（p ≈ 0.08）；不声称",
     "2016": "DES：Codex 用于定轨；复核支持为事后统计", "2017": "CFHT：两方分析均支持", "2018": "DES：Codex 用于定轨；复核支持为事后统计",
-    "2019": "Subaru：无约束", "2020": "Subaru HSC：强；留出的一夜预报误差 0.023″", "2023": "Euclid 发现历元（+ DECam 小试验）",
+    "2019": "Subaru：无约束", "2020": "Subaru HSC：证据强；留出的一夜预报误差 0.023″。复核：冻结规则下弱支持，事后统计支持", "2023": "Euclid 发现历元（+ DECam 小试验）",
     "2024": "DECam：留作检验，弱", "2025": "DECam：无约束（深度不足）" } :
     { "2003": "Held out by Codex; not supported by the review; not claimed", "2004": "In Codex final orbit; review: insufficient evidence (p ≈ 0.08); not claimed",
     "2016": "DES: Codex in orbit; review support post hoc", "2017": "CFHT: supported by both analyses", "2018": "DES: Codex in orbit; review support post hoc",
-    "2019": "Subaru: no constraint", "2020": "Subaru HSC: strong; held-out night predicted to 0.023″", "2023": "Euclid discovery epoch (+ DECam pilot)",
+    "2019": "Subaru: no constraint", "2020": "Subaru HSC: strong evidence; held-out night predicted to 0.023″. Review: weak (frozen), support (post hoc)", "2023": "Euclid discovery epoch (+ DECam pilot)",
     "2024": "DECam: held out, weak", "2025": "DECam: no constraint (too shallow)" };
   o.epochs.forEach((p, i) => {
     const [x, y] = Z(p.x, p.y);
