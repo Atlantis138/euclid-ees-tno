@@ -44,16 +44,14 @@
 \end{center}
 \vspace{-4pt}
 \begin{quote}\small
-\textbf{摘要。}我在公开的 Euclid DR1 黄道巡天（Ecliptic Euclid Survey，EES）数据中搜索了慢速移动天体
-（${\le}1\asec$\,h$^{-1}$）。这批数据共 144 次 VIS 观测，覆盖黄道附近 16.01\,deg$^2$。搜索找回了 21 颗已知海王星外天体（TNO），
-另保留 565 条未证认的候选轨迹，其中大多数较暗（VIS\,$\approx$\,25--26.5）。经效率改正后的面密度与已发表的 TNO 光度函数一致。
-较亮的候选体之一 \Pobj（VIS\,$=24.2$，0.20\asec\,h$^{-1}$）被追溯到档案图像中：它在 2020 年 10 月 Subaru Hyper Suprime-Cam（HSC）
-连续四夜的数据中均被检测到。在查看 10 月 14 日图像之前固定下来的轨道，对该夜位置的预报误差为 0.023\asec。
-DES（2016、2018 年）和 CFHT（2017 年）图像中的检测与同一轨道相符；另一套独立代码的复核分析重现了 Subaru 与 CFHT 的检测。
-2016--2023 年轨道拟合给出 $a=43.08$\,au，$e=0.038$，$i=0.51^\circ$，若成立则属于冷经典柯伊伯带。另有迹象表明它此前已被记录过一次：
-小行星中心（MPC）孤立小轨迹文件中有一条未关联的小轨迹（Subaru，2019 年 11 月 1 日，由其他观测者上报），
-与该轨道的预报位置相差 0.10\asec。\Pobj 不是已知天体，也尚未向 MPC 提交任何数据。这项工作由非专业人员借助 AI 编程助手完成，
-恳请专业人士给予独立评估（\sect{sec:ask}）。
+\textbf{摘要。}我在公开的 Euclid DR1 黄道巡天（EES）149 次观测中的 144 次（16.01\,deg$^2$）里搜索了慢速移动天体
+（${\le}1\asec$\,h$^{-1}$）。搜索找回了 21 颗已知海王星外天体（TNO），另保留 565 条未证认的候选轨迹，其中大多数较暗；
+经效率改正后的面密度与已发表的 TNO 光度函数一致。较亮的候选体之一 \Pobj（VIS\,$=24.2$）在 2020 年 10 月 Subaru Hyper Suprime-Cam
+档案数据的连续四夜中均被检测到；在查看 10 月 14 日图像之前固定下来的轨道，对该夜位置的预报误差为 0.023\asec。
+DES（2016、2018 年）和 CFHT（2017 年）的检测与同一轨道相符，独立复核分析重现了 Subaru 与 CFHT 的检测。
+2016--2023 年轨道（$a=43.08$\,au，$e=0.038$，$i=0.51^\circ$）若成立，\Pobj 属于冷经典柯伊伯带。
+小行星中心（MPC）数据中一条由其他观测者上报的 2019 年未关联小轨迹，与预报位置相差 0.10\asec。尚未向 MPC 提交任何数据。
+这项工作由非专业人员借助 AI 编程助手完成，恳请专业人士给予独立评估（\sect{sec:ask}）。
 \end{quote}
 \vspace{6pt}
 \end{@twocolumnfalse}
@@ -62,7 +60,9 @@ DES（2016、2018 年）和 CFHT（2017 年）图像中的检测与同一轨道�
 \section{搜索的缘起与结果}\label{sec:search}
 
 欧几里得黄道巡天是 2023 年 12 月下旬校准阶段的一次观测，将 Euclid 指向黄道，主要用于研究小行星
-\citep{EuclidDR1surveys,Pontinen2020,Pontinen2023}。DR1 公开后，我好奇其中是否也有 TNO。每个天区在不到一天内有若干次 VIS 叠加观测，
+\citep{EuclidDR1surveys,Pontinen2020,Pontinen2023}。Euclid 团队的探测流程寻找移动天体的拖尾；柯伊伯带天体在一次曝光中移动不到一个像素，
+团队在 DR1 源表中按预报位置找回了 29 颗已知柯伊伯带天体 \citep{Pontinen2026}。DR1 公开后，我好奇对这类点状慢速移动天体做一次盲搜，
+能否找到更多。每个天区在不到一天内有若干次 VIS 叠加观测，
 所以我起初以为这样短的弧段无法给出距离。但 Euclid 位于日地 L2 点附近，它自身的运动会带来视差信号；在 4--18\,h 内，
 这足以从轨迹的弯曲中测出粗略的距离。
 
@@ -76,18 +76,11 @@ ${\ge}3\sigma$ 的弯曲距离（24--59\,au，$\pm25$\,\%）。
 仅凭 Euclid 数据无法确认这 565 个候选体中的任何一个：EES 没有任何天区在一天之后被重访。我尝试了两条后续途径。
 DECam 恰好在 2023 年 12 月 30--31 日拍摄了部分天区。沿各候选体预测的视差线在这些图像中测距，对其中几个给出了提示。
 对 \Pobj，它给出了一个 S/N\,7、$r\approx24.4$ 的峰，对应约 43\,au 的距离；但该方法没有通过自身对已知天体的检验（6 个中只找回 2 个），
-因此我不把它算作独立证据。尽管如此，它的位置与 Euclid 一起被用来引导档案搜索，并包含在下文所有的轨道拟合中。
+因此我不把它算作独立证据。尽管如此，它的位置与 Euclid 一起被用来引导档案搜索，并包含在下文所有的轨道拟合中。若去掉它，仅用 Euclid 与 Subaru（10 月 15--17 日，\sect{sec:recovery}）拟合的轨道，
+对 DECam 位置的预报偏差约为 0.25\asec。
 Euclid NISP 测光在两个星等区间内从统计上支持这些候选体，但无法显示运动。事实证明，更有用的途径是更早的档案图像，
 这也是本简报其余部分的内容。
 
-\begin{figure*}[t]
-\centering
-\includegraphics[width=\textwidth]{figures/zh/fig1_survey.pdf}
-\vspace{-14pt}
-\caption{Euclid EES 搜索。(a) 慢速移动天体经效率改正后的累积面密度（点，$1\sigma$），与 \citet{Fraser2008} 的 TNO 光度函数比较；
-后者按估计颜色换算到 VIS（灰带：$\pm0.2$\,mag）。未对衍射芒线造成的损失作改正。(b) 审核后保留轨迹的天球运动速率与 VIS 平均星等。}
-\label{fig:survey}
-\end{figure*}
 
 \begin{table*}[b]
 \centering\footnotesize
@@ -114,11 +107,40 @@ Euclid NISP 测光在两个星等区间内从统计上支持这些候选体，�
 CFHT 2004 与 2017 年只进入备选的 2004--2023 年拟合（\sect{sec:orbit}）。
 \end{table*}
 
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/zh/fig2_images.pdf}
+\vspace{-14pt}
+\caption{Euclid 与 Subaru 图像中的 \Pobj。\emph{上排：}2023 年 12 月 30--31 日的六张 Euclid VIS 叠加图，边长 $9.1\asec$
+（反转灰度；非北朝上），标注距第一张叠加图的小时数。\emph{下排：}Subaru HSC $r2$，边长 $8.2\asec$，以天体为中心：每夜的叠加图像，
+以及扣除静止模板后的差分图像。10 月 14 日（红框）为留出夜，未经平滑；10 月 15--17 日为搜索所用匹配滤波后的图像。
+各子图裁自存档分析中的图。}
+\label{fig:images}
+\end{figure*}
+
 \section{Euclid 数据中的 \Pobj}\label{sec:euclid}
 
 \Pobj 在其天区全部六张 VIS 叠加图中都是点源。这些图像于 2023 年 12 月 30--31 日在 12.5\,h 内拍摄（\fig{fig:images} 上排）。
 它的亮度为 VIS\,$=24.21$（范围 24.10--24.37），运动速率 0.198\asec\,h$^{-1}$。拟合 11 次单次曝光给出 37.3\,au 的距离（范围 31.5--45.8\,au）。
 $5'$ 内没有与之相符的已知天体（SkyBoT）。NISP 在 $Y$、$J$、$H$ 波段都检测到它。它的亮度加上 DECam 的提示，使它自然成为档案搜索的首选目标。
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/zh/fig1_survey.pdf}
+\vspace{-14pt}
+\caption{Euclid EES 搜索。(a) 慢速移动天体经效率改正后的累积面密度（点，$1\sigma$），与 \citet{Fraser2008} 的 TNO 光度函数比较；
+后者按估计颜色换算到 VIS（灰带：$\pm0.2$\,mag）。未对衍射芒线造成的损失作改正。(b) 审核后保留轨迹的天球运动速率与 VIS 平均星等。}
+\label{fig:survey}
+\end{figure*}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/zh/fig3_orbit.pdf}
+\vspace{-14pt}
+\caption{(a) \Pobj 在各历元的位置（符号）与预报路径（线）。(b) 各位置与未使用它们的轨道之间的偏差。颜色表示检验的设置方式；
+灰带为典型的单历元天体测量误差。}
+\label{fig:orbit}
+\end{figure*}
 
 \section{在档案数据中找回}\label{sec:recovery}
 
@@ -159,25 +181,7 @@ DES 的 DECam 图像 \citep{Flaugher2015} 在 2016 年 9 月和 11 月显示了�
 这说明 \Pobj 可能已经被记录过一次，只是没有与任何天体关联。这一比较是事后做的，所以我把它看作一个迹象而不是检验，
 而且我没有查看过 2019 年的 HSC 图像本身。在 2016--2026 年的十个历元查询 JPL 与 IMCCE 服务，均没有与 \Pobj 相符的已编号或已命名天体。
 
-\begin{figure*}[t]
-\centering
-\includegraphics[width=\textwidth]{figures/zh/fig2_images.pdf}
-\vspace{-14pt}
-\caption{Euclid 与 Subaru 图像中的 \Pobj。\emph{上排：}2023 年 12 月 30--31 日的六张 Euclid VIS 叠加图，边长 $9.1\asec$
-（反转灰度；非北朝上），标注距第一张叠加图的小时数。\emph{下排：}Subaru HSC $r2$，边长 $8.2\asec$，以天体为中心：每夜的叠加图像，
-以及扣除静止模板后的差分图像。10 月 14 日（红框）为留出夜，未经平滑；10 月 15--17 日为搜索所用匹配滤波后的图像。
-各子图裁自存档分析中的图。}
-\label{fig:images}
-\end{figure*}
 
-\begin{figure*}[t]
-\centering
-\includegraphics[width=\textwidth]{figures/zh/fig3_orbit.pdf}
-\vspace{-14pt}
-\caption{(a) \Pobj 在各历元的位置（符号）与预报路径（线）。(b) 各位置与未使用它们的轨道之间的偏差。颜色表示检验的设置方式；
-灰带为典型的单历元天体测量误差。}
-\label{fig:orbit}
-\end{figure*}
 
 
 \section{连接各历元：轨道}\label{sec:orbit}
@@ -242,6 +246,7 @@ Subaru 的主档案（SMOKA）在本工作期间无法访问，并已公告自 2
 \bibitem[Miyazaki et al.(2018)]{Miyazaki2018} Miyazaki, S., Komiyama, Y., Kawanomoto, S., et al. 2018, PASJ, 70, S1
 \bibitem[P\"ontinen et al.(2020)]{Pontinen2020} P\"ontinen, M., Granvik, M., Nucita, A.~A., et al. 2020, A\&A, 644, A35
 \bibitem[P\"ontinen et al.(2023)]{Pontinen2023} P\"ontinen, M., Granvik, M., Nucita, A.~A., et al. 2023, A\&A, 679, A135
+\bibitem[P\"ontinen et al.(2026)]{Pontinen2026} P\"ontinen, M., Granvik, M., Nucita, A.~A., et al. 2026, Euclid: Asteroid and comet detections from the Euclid Ecliptic Survey, arXiv:2612.13845
 \bibitem[Tanaka et al.(2021)]{Tanaka2021} Tanaka, M., Koike, M., Naito, S., et al. 2021, PASJ, 73, 735
 \end{thebibliography}
 \endgroup
