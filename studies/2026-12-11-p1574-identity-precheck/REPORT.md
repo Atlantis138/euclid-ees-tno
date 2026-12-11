@@ -92,10 +92,10 @@ main-belt asteroids. **No designated or numbered object, including any designate
 | CFHT 2017-09-22 | CADC | 17BC09 | Brett Gladman, OSSOS (*Resonant amplitude libration measurement in the OSSOS sample*) | **[OBS]** |
 | CFHT 2017-11-22 | CADC | 17BF14 | Jean-Marc Petit, OSSOS (same title) | **[OBS]** |
 | DES 2016, 2018 | archived NOIRLab metadata | 2012B-0001 | Dark Energy Survey | **[OBS]** |
-| Subaru HSC 2020-10-14…17 | — | **not determined** | — | SMOKA unreachable (connection failed); the Subaru schedule page returned HTTP 403; HSCLA needs credentials that are not set in this environment. The S20B accepted-proposal list has one HSC Kuiper-belt programme, S20B-081 (T. Terai, *Planetesimals in the Kuiper belt…*, 1 night). It is **not** shown to be the source of these frames: the frames span 4 nights. Lead only. |
+| Subaru HSC 2020-10-14…17 | CORR frame headers in HSCLA (one per night; `results/subaru2020_headers.json`) | **PROP-ID `o20121`** | OBSERVER `[GERS] Yoshida, Chang [Zoom] Ito`; field name `FSOC01` (all four nights) | **[OBS]** for the header values. **[HYP]** The programme is consistent with FOSSIL (*Formation of the Outer Solar System: An Icy Legacy*), a Subaru HSC intensive survey of outer-solar-system small bodies with PI Fumi Yoshida and team member Chan-Kao Chang, but no official table mapping `o20121` to FOSSIL was found. The earlier lead S20B-081 does not apply. |
 | Subaru HSC 2019-11-01 (ITF tracklet) | ITF | programme code `4` at T09 | **not determined** | [HYP] The observer-ID pattern (`H` + digits) and the volume (872 287 ITF observations from T09 with `H`-prefixed IDs, almost all with programme code `4`) fit a high-volume HSC moving-object programme. One candidate is the COIAS citizen-science project, whose candidate IDs reportedly start with "H" (secondary source). Not verified. The MPC programme-code list returned HTTP 404. |
 
-**[HYP]** The CFHT 2017 images come from OSSOS follow-up programmes. OSSOS is a TNO survey
+**[HYP]** The Subaru 2020 images, the project's strongest evidence, were taken by a team that surveys outer-solar-system objects, and the field name `FSOC01` suggests a dedicated survey field. That team may have detected P1-574 in its own data. This is not known. The CFHT 2017 images come from OSSOS follow-up programmes. OSSOS is a TNO survey
 collaboration that knows these images well. Its members are natural people to consult, but the
 project's known-object checks show that P1-574 is not an OSSOS object.
 
@@ -103,7 +103,7 @@ project's known-object checks show that P1-574 is not an OSSOS object.
 - `config.json` names a `frozen_ephemerides.csv` row for 2025-12-30. The file has rows every 2 days, so the 2025-12-31 row was used.
 - The ITF parser was vectorised and corrected before the ITF step was run. It now skips only lower-case second lines (s/r/v) and keeps space-based first lines with a flag, as the protocol says. No ITF result had been seen before the correction.
 - The sb_ident/SkyBoT step was first run with one orbit integration per epoch. It hit the 30-minute background limit before writing output (no results seen), and was rerun with one integration per site and parallel queries. Same queries, same criteria.
-- Provenance of the Subaru 2020 frames could not be established (§5).
+- Provenance of the Subaru 2020 frames was first not established (SMOKA unreachable, schedule HTTP 403). After the owner supplied HSCLA credentials, it was read from the CORR frame headers (§5).
 - Amendment 2 corrects the protocol's disclosure: Phase 0/EXT and Phase 1 had checked the ITF, but only in the Euclid window around 2023-12-30.
 - CFHT 2004 sb_ident timed out on all 4 tries (300 s each). That epoch's designated-object check is SkyBoT-only.
 
