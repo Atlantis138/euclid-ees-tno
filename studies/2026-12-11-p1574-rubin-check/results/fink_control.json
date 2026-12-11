@@ -1,0 +1,39 @@
+{
+ "frozen_control_gonggong": {
+  "alert": {
+   "r:dec": -9.9789719552,
+   "r:diaObjectId": 0,
+   "r:midpointMjdTai": 61217.3735661969,
+   "r:packed_primary_provisional_designation": "K07O10R",
+   "r:ra": 338.1905878215,
+   "r:ssObjectId": 21163637363257426,
+   "f:sso_name": "Gonggong"
+  },
+  "conesearch_http": 200,
+  "n_returned": 0,
+  "passed": false
+ },
+ "amendment2_control_sn": {
+  "object": {
+   "r:dec": 1.158331034,
+   "r:diaObjectId": 170028510695916335,
+   "r:midpointMjdTai": 61383.3311341837,
+   "r:ra": 151.5925804792
+  },
+  "first_detection_mjd": 61090.1970199476,
+  "conesearch_http": 200,
+  "n_returned": 0,
+  "columns": [],
+  "passed": false
+ },
+ "amendment3_control_single": {
+  "diaObjectId": "170050503475462838",
+  "expected_mjd_tai": 61095.1636475177,
+  "conesearch_http": 200,
+  "n_returned": 3,
+  "found_mjd": [
+   61095.1636475177
+  ],
+  "passed": true
+ }
+}

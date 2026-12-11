@@ -1,0 +1,750 @@
+{
+ "epochs": [
+  {
+   "utc": "2025-07-01T04:00:00.000",
+   "pred": [
+    16.94315548237635,
+    7.645661990505141
+   ],
+   "http": 200,
+   "error": null,
+   "checked": true,
+   "n": 7,
+   "matches": [],
+   "nearest": {
+    "name": "2014 ST220",
+    "num": "863100",
+    "cls": "Trojan",
+    "vmag": "22.6",
+    "sep_arcsec": 201.219619121624,
+    "in_ellipse": false,
+    "rate_ok": false,
+    "rate_info": {
+     "rate": 17.606084776576534,
+     "rate_ref": 1.0704587953842892,
+     "pa": 87.58132424484234,
+     "pa_ref": 66.10403068054083,
+     "dpa": 21.477293564301505
+    },
+    "match": false
+   }
+  },
+  {
+   "utc": "2025-07-15T04:00:00.000",
+   "pred": [
+    17.0005296425612,
+    7.671759380528333
+   ],
+   "http": 200,
+   "error": null,
+   "checked": true,
+   "n": 13,
+   "matches": [],
+   "nearest": {
+    "name": "2002 RW282",
+    "num": "287186",
+    "cls": "MB>Middle",
+    "vmag": "22.2",
+    "sep_arcsec": 42.336834470459586,
+    "in_ellipse": true,
+    "rate_ok": false,
+    "rate_info": {
+     "rate": 27.59777531341974,
+     "rate_ref": 0.27738088637840463,
+     "pa": 63.03524322177568,
+     "pa_ref": 60.65578652061537,
+     "dpa": 2.379456701160308
+    },
+    "match": false
+   }
+  },
+  {
+   "utc": "2025-08-01T04:00:00.000",
+   "pred": [
+    16.977746549286543,
+    7.665732114293153
+   ],
+   "http": 200,
+   "error": null,
+   "checked": true,
+   "n": 5,
+   "matches": [],
+   "nearest": {
+    "name": "2006 DU3",
+    "num": "240873",
+    "cls": "MB>Inner",
+    "vmag": "21.8",
+    "sep_arcsec": 180.39410491248432,
+    "in_ellipse": false,
+    "rate_ok": false,
+    "rate_info": {
+     "rate": 23.34266356181316,
+     "rate_ref": 0.6934119875085201,
+     "pa": 77.78966248549206,
+     "pa_ref": 250.7133472031797,
+     "dpa": 172.92368471768765
+    },
+    "match": false
+   }
+  },
+  {
+   "utc": "2025-08-15T04:00:00.000",
+   "pred": [
+    16.885485959177792,
+    7.63061562652035
+   ],
+   "http": 200,
+   "error": null,
+   "checked": true,
+   "n": 3,
+   "matches": [],
+   "nearest": {
+    "name": "2024 JF16",
+    "num": "-",
+    "cls": "MB>Inner",
+    "vmag": "23.8",
+    "sep_arcsec": 200.61891828908256,
+    "in_ellipse": false,
+    "rate_ok": false,
+    "rate_info": {
+     "rate": 2.9876822120165323,
+     "rate_ref": 1.4304922538309863,
+     "pa": 287.65261620755524,
+     "pa_ref": 249.1571762892787,
+     "dpa": 38.49543991827653
+    },
+    "match": false
+   }
+  },
+  {
+   "utc": "2025-09-01T04:00:00.000",
+   "pred": [
+    16.69415796189948,
+    7.555111857958793
+   ],
+   "http": 200,
+   "error": null,
+   "checked": true,
+   "n": 2,
+   "matches": [],
+   "nearest": {
+    "name": "2011 BD154",
+    "num": "634112",
+    "cls": "MB>Outer",
+    "vmag": "22.1",
+    "sep_arcsec": 42.93404209584016,
+    "in_ellipse": false,
+    "rate_ok": false,
+    "rate_info": {
+     "rate": 14.262070678551554,
+     "rate_ref": 2.19584262417897,
+     "pa": 251.50178530788537,
+     "pa_ref": 248.5485505270122,
+     "dpa": 2.9532347808731743
+    },
+    "match": false
+   }
+  },
+  {
+   "utc": "2025-09-15T04:00:00.000",
+   "pred": [
+    16.484186914480524,
+    7.470930329513878
+   ],
+   "http": 200,
+   "error": null,
+   "checked": true,
+   "n": 3,
+   "matches": [],
+   "nearest": {
+    "name": "2019 SN278",
+    "num": "-",
+    "cls": "MB>Outer",
+    "vmag": "22.0",
+    "sep_arcsec": 204.83568728842482,
+    "in_ellipse": false,
+    "rate_ok": false,
+    "rate_info": {
+     "rate": 28.01745445271572,
+     "rate_ref": 2.661666131983143,
+     "pa": 276.97843103959775,
+     "pa_ref": 248.27328176443274,
+     "dpa": 28.705149275165013
+    },
+    "match": false
+   }
+  },
+  {
+   "utc": "2025-10-01T04:00:00.000",
+   "pred": [
+    16.205692801093306,
+    7.358075468503702
+   ],
+   "http": 200,
+   "error": null,
+   "checked": true,
+   "n": 3,
+   "matches": [],
+   "nearest": {
+    "name": "2009 DH32",
+    "num": "518717",
+    "cls": "Mars-Crosser",
+    "vmag": "22.2",
+    "sep_arcsec": 133.67354380660572,
+    "in_ellipse": false,
+    "rate_ok": false,
+    "rate_info": {
+     "rate": 35.92744522631689,
+     "rate_ref": 2.9685055568256193,
+     "pa": 250.95417070570502,
+     "pa_ref": 248.03888189472383,
+     "dpa": 2.9152888109811954
+    },
+    "match": false
+   }
+  },
+  {
+   "utc": "2025-10-15T04:00:00.000",
+   "pred": [
+    15.947812635714,
+    7.252662934471729
+   ],
+   "http": 200,
+   "error": null,
+   "checked": true,
+   "n": 1,
+   "matches": [],
+   "nearest": {
+    "name": "2014 QA568",
+    "num": "862746",
+    "cls": "MB>Outer",
+    "vmag": "20.9",
+    "sep_arcsec": 252.9776952331836,
+    "in_ellipse": false,
+    "rate_ok": false,
+    "rate_info": {
+     "rate": 35.03232672675339,
+     "rate_ref": 3.0123392025283438,
+     "pa": 225.2552362889546,
+     "pa_ref": 247.85501259631206,
+     "dpa": 22.599776307357473
+    },
+    "match": false
+   }
+  },
+  {
+   "utc": "2025-11-01T04:00:00.000",
+   "pred": [
+    15.64445202046645,
+    7.127565181476386
+   ],
+   "http": 200,
+   "error": null,
+   "checked": true,
+   "n": 5,
+   "matches": [],
+   "nearest": {
+    "name": "2011 RR11",
+    "num": "353456",
+    "cls": "MB>Middle",
+    "vmag": "20.5",
+    "sep_arcsec": 126.49325002143476,
+    "in_ellipse": false,
+    "rate_ok": false,
+    "rate_info": {
+     "rate": 26.261534156442575,
+     "rate_ref": 2.7692373176320944,
+     "pa": 241.6164214050349,
+     "pa_ref": 247.63946940515814,
+     "dpa": 6.023048000123225
+    },
+    "match": false
+   }
+  },
+  {
+   "utc": "2025-11-15T04:00:00.000",
+   "pred": [
+    15.424716198268014,
+    7.036088788430195
+   ],
+   "http": 200,
+   "error": null,
+   "checked": true,
+   "n": 3,
+   "matches": [],
+   "nearest": {
+    "name": "2025 SG70",
+    "num": "-",
+    "cls": "MB>Outer",
+    "vmag": "21.8",
+    "sep_arcsec": 140.67790143027688,
+    "in_ellipse": false,
+    "rate_ok": false,
+    "rate_info": {
+     "rate": 19.815701981004864,
+     "rate_ref": 2.3432284471411946,
+     "pa": 287.65864066756006,
+     "pa_ref": 247.42099972249622,
+     "dpa": 40.237640945063845
+    },
+    "match": false
+   }
+  },
+  {
+   "utc": "2025-12-01T04:00:00.000",
+   "pred": [
+    15.229390072759195,
+    6.953783627543368
+   ],
+   "http": 200,
+   "error": null,
+   "checked": true,
+   "n": 2,
+   "matches": [],
+   "nearest": {
+    "name": "2013 HE121",
+    "num": "486565",
+    "cls": "MB>Outer",
+    "vmag": "21.5",
+    "sep_arcsec": 119.44881691127338,
+    "in_ellipse": false,
+    "rate_ok": false,
+    "rate_info": {
+     "rate": 10.502906647209619,
+     "rate_ref": 1.634959246830606,
+     "pa": 338.3799197714919,
+     "pa_ref": 247.05484959232967,
+     "dpa": 91.32507017916225
+    },
+    "match": false
+   }
+  },
+  {
+   "utc": "2025-12-15T04:00:00.000",
+   "pred": [
+    15.122183367895104,
+    6.907566803590962
+   ],
+   "http": 200,
+   "error": null,
+   "checked": true,
+   "n": 8,
+   "matches": [],
+   "nearest": {
+    "name": "2021 EV",
+    "num": "-",
+    "cls": "NEA>Amor",
+    "vmag": "26.2",
+    "sep_arcsec": 77.2052116234596,
+    "in_ellipse": true,
+    "rate_ok": false,
+    "rate_info": {
+     "rate": 3.0934866752581947,
+     "rate_ref": 0.8798310398821116,
+     "pa": 319.57689778067527,
+     "pa_ref": 246.22413327592088,
+     "dpa": 73.35276450475439
+    },
+    "match": false
+   }
+  },
+  {
+   "utc": "2026-01-01T04:00:00.000",
+   "pred": [
+    15.085069327749004,
+    6.8895573978745945
+   ],
+   "http": 200,
+   "error": null,
+   "checked": true,
+   "n": 4,
+   "matches": [],
+   "nearest": {
+    "name": "2006 QG41",
+    "num": "291949",
+    "cls": "MB>Inner",
+    "vmag": "22.2",
+    "sep_arcsec": 179.668595028822,
+    "in_ellipse": false,
+    "rate_ok": false,
+    "rate_info": {
+     "rate": 31.131127930899005,
+     "rate_ref": 0.14350760312481958,
+     "pa": 63.608207716278926,
+     "pa_ref": 77.5837176128948,
+     "dpa": 13.975509896615876
+    },
+    "match": false
+   }
+  },
+  {
+   "utc": "2026-01-15T04:00:00.000",
+   "pred": [
+    15.13532143992059,
+    6.908018418638812
+   ],
+   "http": 200,
+   "error": null,
+   "checked": true,
+   "n": 10,
+   "matches": [],
+   "nearest": {
+    "name": "2003 SP199",
+    "num": "158801",
+    "cls": "MB>Outer",
+    "vmag": "20.8",
+    "sep_arcsec": 156.52710686220007,
+    "in_ellipse": false,
+    "rate_ok": false,
+    "rate_info": {
+     "rate": 32.283072871088336,
+     "rate_ref": 0.9935635176233144,
+     "pa": 77.24962037687072,
+     "pa_ref": 69.10766001909718,
+     "dpa": 8.141960357773542
+    },
+    "match": false
+   }
+  },
+  {
+   "utc": "2026-07-01T04:00:00.000",
+   "pred": [
+    18.11186659618247,
+    8.126884783728848
+   ],
+   "http": 200,
+   "error": null,
+   "checked": true,
+   "n": 6,
+   "matches": [],
+   "nearest": {
+    "name": "2011 US278",
+    "num": "-",
+    "cls": "MB>Inner",
+    "vmag": "23.6",
+    "sep_arcsec": 180.48311730732033,
+    "in_ellipse": false,
+    "rate_ok": false,
+    "rate_info": {
+     "rate": 51.546198479034324,
+     "rate_ref": 1.1576479977972653,
+     "pa": 65.8621037080562,
+     "pa_ref": 66.3574339855028,
+     "dpa": 0.4953302774466124
+    },
+    "match": false
+   }
+  },
+  {
+   "utc": "2026-07-15T04:00:00.000",
+   "pred": [
+    18.177043241269445,
+    8.155956475391097
+   ],
+   "http": 200,
+   "error": null,
+   "checked": true,
+   "n": 8,
+   "matches": [],
+   "nearest": {
+    "name": "2025 NQ51",
+    "num": "-",
+    "cls": "MB>Middle",
+    "vmag": "25.0",
+    "sep_arcsec": 220.61510359554717,
+    "in_ellipse": false,
+    "rate_ok": false,
+    "rate_info": {
+     "rate": 24.125457943840154,
+     "rate_ref": 0.3641867713784962,
+     "pa": 63.5762071782335,
+     "pa_ref": 62.48119429647006,
+     "dpa": 1.095012881763438
+    },
+    "match": false
+   }
+  },
+  {
+   "utc": "2026-08-01T04:00:00.000",
+   "pred": [
+    18.16332087363548,
+    8.153715942358142
+   ],
+   "http": 200,
+   "error": null,
+   "checked": true,
+   "n": 4,
+   "matches": [],
+   "nearest": {
+    "name": "2012 DU92",
+    "num": "668665",
+    "cls": "MB>Outer",
+    "vmag": "22.7",
+    "sep_arcsec": 235.2321065214934,
+    "in_ellipse": false,
+    "rate_ok": false,
+    "rate_info": {
+     "rate": 11.139700807921189,
+     "rate_ref": 0.6054968524448192,
+     "pa": 69.73706390916568,
+     "pa_ref": 251.37193771473449,
+     "dpa": 178.36512619443118
+    },
+    "match": false
+   }
+  },
+  {
+   "utc": "2026-08-15T04:00:00.000",
+   "pred": [
+    18.077918810171777,
+    8.121745905527007
+   ],
+   "http": 200,
+   "error": null,
+   "checked": true,
+   "n": 6,
+   "matches": [
+    {
+     "name": "2025 MA127",
+     "num": "-",
+     "cls": "MB>Outer",
+     "vmag": "23.9",
+     "sep_arcsec": 106.50050801448505,
+     "in_ellipse": true,
+     "rate_ok": true,
+     "rate_info": {
+      "rate": 1.563001282788981,
+      "rate_ref": 1.3558262873315254,
+      "pa": 233.71443364522784,
+      "pa_ref": 249.40877290527112,
+      "dpa": 15.694339260043279
+     },
+     "match": true
+    }
+   ],
+   "nearest": {
+    "name": "2025 MA127",
+    "num": "-",
+    "cls": "MB>Outer",
+    "vmag": "23.9",
+    "sep_arcsec": 106.50050801448505,
+    "in_ellipse": true,
+    "rate_ok": true,
+    "rate_info": {
+     "rate": 1.563001282788981,
+     "rate_ref": 1.3558262873315254,
+     "pa": 233.71443364522784,
+     "pa_ref": 249.40877290527112,
+     "dpa": 15.694339260043279
+    },
+    "match": true
+   }
+  },
+  {
+   "utc": "2026-09-01T04:00:00.000",
+   "pred": [
+    17.89343914407431,
+    8.049785121263696
+   ],
+   "http": 200,
+   "error": null,
+   "checked": true,
+   "n": 3,
+   "matches": [],
+   "nearest": {
+    "name": "2001 SB179",
+    "num": "64035",
+    "cls": "MB>Middle",
+    "vmag": "19.0",
+    "sep_arcsec": 179.80390782521454,
+    "in_ellipse": false,
+    "rate_ok": false,
+    "rate_info": {
+     "rate": 19.881792153626392,
+     "rate_ref": 2.1331941844287257,
+     "pa": 211.46145072866562,
+     "pa_ref": 248.74874728187424,
+     "dpa": 37.28729655320862
+    },
+    "match": false
+   }
+  },
+  {
+   "utc": "2026-09-15T04:00:00.000",
+   "pred": [
+    17.687319169484418,
+    7.967965721736719
+   ],
+   "http": 200,
+   "error": null,
+   "checked": true,
+   "n": 9,
+   "matches": [],
+   "nearest": {
+    "name": "3140 T-3",
+    "num": "18273",
+    "cls": "MB>Inner",
+    "vmag": "18.8",
+    "sep_arcsec": 67.46124701353746,
+    "in_ellipse": false,
+    "rate_ok": false,
+    "rate_info": {
+     "rate": 27.10613595553597,
+     "rate_ref": 2.621625321381823,
+     "pa": 248.17802273842213,
+     "pa_ref": 248.45025868485826,
+     "dpa": 0.27223594643612614
+    },
+    "match": false
+   }
+  },
+  {
+   "utc": "2026-10-01T04:00:00.000",
+   "pred": [
+    17.411185190481504,
+    7.8571456412720115
+   ],
+   "http": 200,
+   "error": null,
+   "checked": true,
+   "n": 3,
+   "matches": [],
+   "nearest": {
+    "name": "2025 MK143",
+    "num": "-",
+    "cls": "MB>Middle",
+    "vmag": "22.6",
+    "sep_arcsec": 82.87746360345966,
+    "in_ellipse": true,
+    "rate_ok": false,
+    "rate_info": {
+     "rate": 32.49579993183735,
+     "rate_ref": 2.951092675099679,
+     "pa": 251.513141880886,
+     "pa_ref": 248.20349500745255,
+     "dpa": 3.3096468734334508
+    },
+    "match": false
+   }
+  },
+  {
+   "utc": "2026-10-15T04:00:00.000",
+   "pred": [
+    17.152977063946658,
+    7.75254809931592
+   ],
+   "http": 200,
+   "error": null,
+   "checked": true,
+   "n": 3,
+   "matches": [],
+   "nearest": {
+    "name": "2015 FM525",
+    "num": "-",
+    "cls": "MB>Middle",
+    "vmag": "23.0",
+    "sep_arcsec": 146.12972331801757,
+    "in_ellipse": true,
+    "rate_ok": false,
+    "rate_info": {
+     "rate": 33.62612291374074,
+     "rate_ref": 3.020051729025332,
+     "pa": 246.02979497904676,
+     "pa_ref": 248.01577467971248,
+     "dpa": 1.9859797006657232
+    },
+    "match": false
+   }
+  },
+  {
+   "utc": "2026-11-01T04:00:00.000",
+   "pred": [
+    16.846777628630104,
+    7.627406107311645
+   ],
+   "http": 200,
+   "error": null,
+   "checked": true,
+   "n": 2,
+   "matches": [],
+   "nearest": {
+    "name": "2006 WM4",
+    "num": "278030",
+    "cls": "MB>Inner",
+    "vmag": "20.0",
+    "sep_arcsec": 317.61582561632264,
+    "in_ellipse": false,
+    "rate_ok": false,
+    "rate_info": {
+     "rate": 35.8387247877209,
+     "rate_ref": 2.806689352442285,
+     "pa": 263.4823947399858,
+     "pa_ref": 247.7871765506823,
+     "dpa": 15.695218189303517
+    },
+    "match": false
+   }
+  },
+  {
+   "utc": "2026-11-15T04:00:00.000",
+   "pred": [
+    16.622414403301903,
+    7.534811777082953
+   ],
+   "http": 200,
+   "error": null,
+   "checked": true,
+   "n": 4,
+   "matches": [],
+   "nearest": {
+    "name": "2015 DU313",
+    "num": "-",
+    "cls": "MB>Middle",
+    "vmag": "22.0",
+    "sep_arcsec": 182.8121678649532,
+    "in_ellipse": false,
+    "rate_ok": false,
+    "rate_info": {
+     "rate": 18.877681962836434,
+     "rate_ref": 2.398816271927554,
+     "pa": 253.90018268102887,
+     "pa_ref": 247.57680489651173,
+     "dpa": 6.323377784517135
+    },
+    "match": false
+   }
+  },
+  {
+   "utc": "2026-12-01T04:00:00.000",
+   "pred": [
+    16.420137357446528,
+    7.450328056972993
+   ],
+   "http": 200,
+   "error": null,
+   "checked": true,
+   "n": 3,
+   "matches": [],
+   "nearest": {
+    "name": "2008 BL53",
+    "num": "305367",
+    "cls": "MB>Outer",
+    "vmag": "20.6",
+    "sep_arcsec": 234.84123279421385,
+    "in_ellipse": false,
+    "rate_ok": false,
+    "rate_info": {
+     "rate": 9.10266820278538,
+     "rate_ref": 1.7139727110514047,
+     "pa": 298.7192681618301,
+     "pa_ref": 247.20756284077396,
+     "dpa": 51.51170532105613
+    },
+    "match": false
+   }
+  }
+ ],
+ "n_epochs": 25,
+ "n_checked": 25,
+ "n_matches": 1
+}

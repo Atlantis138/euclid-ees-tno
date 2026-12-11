@@ -1,0 +1,286 @@
+{
+ "dp2_visits.db": {
+  "n_visits": 28698,
+  "first_utc": "2025-04-25T02:48:48.447",
+  "last_utc": "2026-01-07T08:29:55.847",
+  "n_within_2p2deg": 9,
+  "n_containing": 7,
+  "n_deep_enough": 0,
+  "nights": [
+   20250709,
+   20250710,
+   20250721,
+   20250722
+  ],
+  "visits": [
+   {
+    "id": 2025070900699,
+    "day_obs": 20250709,
+    "utc": "2025-07-10T08:16:37.489",
+    "band": "r",
+    "exptime": 30.0,
+    "m5": 22.942082696252122,
+    "img_type": "science",
+    "program": "BLOCK-365",
+    "reason": "template_blob_r_33.0",
+    "edge_arcsec": 475.8598839134421,
+    "pred": [
+     16.988446265370452,
+     7.665885334836957
+    ],
+    "expected_mag": 24.3,
+    "deep_enough": false
+   },
+   {
+    "id": 2025070900700,
+    "day_obs": 20250709,
+    "utc": "2025-07-10T08:17:17.076",
+    "band": "r",
+    "exptime": 30.0,
+    "m5": 22.84408725750835,
+    "img_type": "science",
+    "program": "BLOCK-365",
+    "reason": "template_blob_r_33.0",
+    "edge_arcsec": 2819.3906515026606,
+    "pred": [
+     16.98844779107671,
+     7.665886045918192
+    ],
+    "expected_mag": 24.3,
+    "deep_enough": false
+   },
+   {
+    "id": 2025071000636,
+    "day_obs": 20250710,
+    "utc": "2025-07-11T08:03:57.299",
+    "band": "z",
+    "exptime": 30.0,
+    "m5": 22.41415647772132,
+    "img_type": "science",
+    "program": "BLOCK-365",
+    "reason": "template_blob_z_33.0",
+    "edge_arcsec": 321.9116482361992,
+    "pred": [
+     16.991585461314298,
+     7.66735798952509
+    ],
+    "expected_mag": 23.8,
+    "deep_enough": false
+   },
+   {
+    "id": 2025071000637,
+    "day_obs": 20250710,
+    "utc": "2025-07-11T08:04:36.708",
+    "band": "z",
+    "exptime": 30.0,
+    "m5": 22.436879928638113,
+    "img_type": "science",
+    "program": "BLOCK-365",
+    "reason": "template_blob_z_33.0",
+    "edge_arcsec": 28.403626977669024,
+    "pred": [
+     16.991586820420448,
+     7.667358632433197
+    ],
+    "expected_mag": 23.8,
+    "deep_enough": false
+   },
+   {
+    "id": 2025071000651,
+    "day_obs": 20250710,
+    "utc": "2025-07-11T08:15:25.842",
+    "band": "z",
+    "exptime": 30.0,
+    "m5": 22.281312463329286,
+    "img_type": "science",
+    "program": "BLOCK-365",
+    "reason": "singles_z",
+    "edge_arcsec": 3727.0241433156193,
+    "pred": [
+     16.991609207696484,
+     7.6673692224531464
+    ],
+    "expected_mag": 23.8,
+    "deep_enough": false
+   },
+   {
+    "id": 2025072100568,
+    "day_obs": 20250721,
+    "utc": "2025-07-22T07:58:53.502",
+    "band": "r",
+    "exptime": 30.0,
+    "m5": 23.815393972212085,
+    "img_type": "science",
+    "program": "BLOCK-365",
+    "reason": "template_blob_r_33.0",
+    "edge_arcsec": 3066.3177795413276,
+    "pred": [
+     17.003236819169008,
+     7.674249592637967
+    ],
+    "expected_mag": 24.3,
+    "deep_enough": false
+   },
+   {
+    "id": 2025072200490,
+    "day_obs": 20250722,
+    "utc": "2025-07-23T07:37:52.472",
+    "band": "z",
+    "exptime": 30.0,
+    "m5": 22.625905699780247,
+    "img_type": "science",
+    "program": "BLOCK-365",
+    "reason": "template_blob_z_33.0",
+    "edge_arcsec": 3023.3758086784105,
+    "pred": [
+     17.00219910401239,
+     7.674016406539274
+    ],
+    "expected_mag": 23.8,
+    "deep_enough": false
+   }
+  ]
+ },
+ "prelsst_20260619_visits.db": {
+  "n_visits": 83986,
+  "first_utc": "2025-04-25T02:48:48.447",
+  "last_utc": "2026-06-20T10:24:21.575",
+  "n_within_2p2deg": 11,
+  "n_containing": 7,
+  "n_deep_enough": 0,
+  "nights": [
+   20250709,
+   20250710,
+   20250721,
+   20250722
+  ],
+  "visits": [
+   {
+    "id": 2025070900699,
+    "day_obs": 20250709,
+    "utc": "2025-07-10T08:16:37.489",
+    "band": "r",
+    "exptime": 30.0,
+    "m5": 22.942082696252122,
+    "img_type": "science",
+    "program": "BLOCK-365",
+    "reason": "template_blob_r_33.0",
+    "edge_arcsec": 475.8598839134421,
+    "pred": [
+     16.988446265370452,
+     7.665885334836957
+    ],
+    "expected_mag": 24.3,
+    "deep_enough": false
+   },
+   {
+    "id": 2025070900700,
+    "day_obs": 20250709,
+    "utc": "2025-07-10T08:17:17.076",
+    "band": "r",
+    "exptime": 30.0,
+    "m5": 22.84408725750835,
+    "img_type": "science",
+    "program": "BLOCK-365",
+    "reason": "template_blob_r_33.0",
+    "edge_arcsec": 2819.3906515026606,
+    "pred": [
+     16.98844779107671,
+     7.665886045918192
+    ],
+    "expected_mag": 24.3,
+    "deep_enough": false
+   },
+   {
+    "id": 2025071000636,
+    "day_obs": 20250710,
+    "utc": "2025-07-11T08:03:57.299",
+    "band": "z",
+    "exptime": 30.0,
+    "m5": 22.41415647772132,
+    "img_type": "science",
+    "program": "BLOCK-365",
+    "reason": "template_blob_z_33.0",
+    "edge_arcsec": 321.9116482361992,
+    "pred": [
+     16.991585461314298,
+     7.66735798952509
+    ],
+    "expected_mag": 23.8,
+    "deep_enough": false
+   },
+   {
+    "id": 2025071000637,
+    "day_obs": 20250710,
+    "utc": "2025-07-11T08:04:36.708",
+    "band": "z",
+    "exptime": 30.0,
+    "m5": 22.436879928638113,
+    "img_type": "science",
+    "program": "BLOCK-365",
+    "reason": "template_blob_z_33.0",
+    "edge_arcsec": 28.403626977669024,
+    "pred": [
+     16.991586820420448,
+     7.667358632433197
+    ],
+    "expected_mag": 23.8,
+    "deep_enough": false
+   },
+   {
+    "id": 2025071000651,
+    "day_obs": 20250710,
+    "utc": "2025-07-11T08:15:25.842",
+    "band": "z",
+    "exptime": 30.0,
+    "m5": 22.281312463329286,
+    "img_type": "science",
+    "program": "BLOCK-365",
+    "reason": "singles_z",
+    "edge_arcsec": 3727.0241433156193,
+    "pred": [
+     16.991609207696484,
+     7.6673692224531464
+    ],
+    "expected_mag": 23.8,
+    "deep_enough": false
+   },
+   {
+    "id": 2025072100568,
+    "day_obs": 20250721,
+    "utc": "2025-07-22T07:58:53.502",
+    "band": "r",
+    "exptime": 30.0,
+    "m5": 23.815393972212085,
+    "img_type": "science",
+    "program": "BLOCK-365",
+    "reason": "template_blob_r_33.0",
+    "edge_arcsec": 3066.3177795413276,
+    "pred": [
+     17.003236819169008,
+     7.674249592637967
+    ],
+    "expected_mag": 24.3,
+    "deep_enough": false
+   },
+   {
+    "id": 2025072200490,
+    "day_obs": 20250722,
+    "utc": "2025-07-23T07:37:52.472",
+    "band": "z",
+    "exptime": 30.0,
+    "m5": 22.625905699780247,
+    "img_type": "science",
+    "program": "BLOCK-365",
+    "reason": "template_blob_z_33.0",
+    "edge_arcsec": 3023.3758086784105,
+    "pred": [
+     17.00219910401239,
+     7.674016406539274
+    ],
+    "expected_mag": 23.8,
+    "deep_enough": false
+   }
+  ]
+ }
+}

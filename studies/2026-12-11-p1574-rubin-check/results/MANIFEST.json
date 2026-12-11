@@ -1,0 +1,29 @@
+{
+  "study_id": "2026-12-11-p1574-rubin-check",
+  "external_inputs": [
+    {"name": "Rubin DP2 visit database", "url": "https://s3df.slac.stanford.edu/data/rubin/sim-data/prelsst/dp2_visits.db",
+     "downloaded_utc": "2026-12-11T11:05Z", "bytes": 117837824,
+     "sha256": "3ff666cbfe4052db82b864cafdd85332fb55b47e7d7f80e5276866811e3afba6", "kept_in_git": false},
+    {"name": "Rubin pre-LSST visit database (to 2026-06-19)", "url": "https://s3df.slac.stanford.edu/data/rubin/sim-data/prelsst/prelsst_20260619_visits.db",
+     "downloaded_utc": "2026-12-11T11:11Z", "bytes": 338767872,
+     "sha256": "6c75d1683e0682737d16d44de20545ef4b3e6d29f9f401fd619904975e331c49", "kept_in_git": false},
+    {"name": "MPC Isolated Tracklet File", "note": "same file as the identity pre-check; sha256 in its results/MANIFEST.json", "kept_in_git": false},
+    {"name": "JPL DE440s", "sha256": "c1c7feeab882263fc493a9d5a5b2ddd71b54826cdf65d8d17a76126b260a49f2", "kept_in_git": false},
+    {"name": "IMCCE SkyBoT (observer X05)", "queried_utc": "2026-12-11", "responses": "results/skybot_x05.json"},
+    {"name": "Fink/LSST API", "url": "https://api.lsst.fink-portal.org/api/v1", "queried_utc": "2026-12-11",
+     "responses": "results/fink_control.json, results/fink_nights.json, results/fink_density_posthoc.json"},
+    {"name": "JPL SBDB and MPC get-obs for 2025 MA127", "queried_utc": "2026-12-11", "responses": "results/ma127_posthoc.json"}
+  ],
+  "results": {
+    "fields.json": "step 1, DP1/DP2 field centres vs predicted path",
+    "coverage.json": "step 1b (Amendment 1), visits containing the predicted position",
+    "itf_x05.json": "step 2, X05 ITF observations near the path",
+    "skybot_x05.json": "step 3, SkyBoT cone searches from X05",
+    "fink_control.json": "controls: frozen, Amendment 2, Amendment 3",
+    "fink_nights.json": "step 4c (Amendment 3), one date-free cone search per night",
+    "fink_density_posthoc.json": "post-hoc, descriptive: Fink alerts within 1 deg of fixed points",
+    "depth_posthoc.json": "post-hoc, descriptive: single-visit 5-sigma depths of pre-LSST visits",
+    "ma127_posthoc.json": "post-hoc: orbit and observations of the step-3 formal match"
+  },
+  "code": "code/rubin.py (steps fields, coverage, itfx05, skybot, control, fink; post-hoc density, depth, ma127)"
+}
