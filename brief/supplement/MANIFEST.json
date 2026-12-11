@@ -1,0 +1,29 @@
+{
+ "generated_by": "brief/code/make_supplement.py",
+ "kernel_sha256": "c1c7feeab882263fc493a9d5a5b2ddd71b54826cdf65d8d17a76126b260a49f2",
+ "subaru_residual_reproduction_max_arcsec": 6.504192401904294e-11,
+ "inputs": {
+  "archive/euclid-ees/data/single_phase1.json": "c0c9ba7925334cd3f8a2c810fe0a447d777ab5fbd4eaef7dd4425090c75e1731",
+  "archive/euclid-ees/data/decam_pilot.json": "02a9a8f4949648be3123c5b850205a6d363b02a1ca3090922e47c7b3309bf6f6",
+  "site/data/p1574_euclid.json": "3a1d0a3e28e4a90199564986817e4b339fc310e36dac881daf229eef4862fd78",
+  "archive/euclid-ees/subaru/des/results/joint/refit.json": "ea8a44cf8c8fef3e355eda3f63caea0f7a42ba22b1a52188cd922eaf6ec00ba3",
+  "archive/euclid-ees/subaru/des/results/joint/refit_state_source.json": "1b102c1216c14e50d10ef65df8e81366b552035594e7eacc05f1ea8ad39554e3",
+  "archive/euclid-ees/subaru/des/results/cfht/fit-joint/refit.json": "5532b7514b6ef9669d710f4df39cab2902715acd1ee3c79e50884941cfd5f8c9",
+  "archive/euclid-ees/subaru/validation/results/frozen_orbit.json": "ff4a64152351d015856e8cdbd49c930fc02485637b5eed564082cf2accd7473d",
+  "archive/euclid-ees/subaru/des/results/frozen_orbit.json": "93782b9345977f3d6d86d994fbffb37a2b51a4354d738d798294f077432e0cbf",
+  "archive/euclid-ees/subaru/results/linked_orbit.json": "c71e7e8953ab4e8638ebaec62b2d4ff910671fafd7979778433fd76a23b4a1fb",
+  "archive/euclid-ees/subaru/results/visits.csv": "b46a76d0847699053c0d47352a738950cb7fbb8b4eb171643415e143bb278737",
+  "archive/euclid-ees/subaru/des/results/observations.csv": "d600435b0d37520e8614d5e1baee53205be846ab04d759c7b8be9130f75f3c60",
+  "studies/2026-12-11-p1574-identity-precheck/results/itf.json": "9e528b3f10a48d972324f98790afd3764be1339b2eb6bebea13ec8b49e4533fa",
+  "studies/2026-12-11-p1574-identity-precheck/results/posthoc_tracklet_H200024.json": "fd6c4e32cd05a355fe60028e10f02846a775646028718094c615ec65181dcc55",
+  "studies/2026-12-11-p1574-identity-precheck/results/subaru2020_headers.json": "9aa257b92b7ae6882619f8f4338cb3eb599ae5d4677894c21e595ee1f3847200"
+ },
+ "outputs": {
+  "astrometry.csv": "9123d1041108c5139fd908b1b47687a16d8280effe93bcd73080378c97793383",
+  "itf_H200024.txt": "a94ea3f4d388797a699217c01561119d59adcb89c0c3561300c4921505157494",
+  "observation_index.csv": "63a9db1d2f545644553da2e15d73a5cfc179fd2981f4eb17ecf2f7704f6116db",
+  "orbits.json": "b61a6a6a906dee354b815938abb92724a9c05d48d0f99b767c1bf0eaca5b5075",
+  "subaru2020_headers.json": "9aa257b92b7ae6882619f8f4338cb3eb599ae5d4677894c21e595ee1f3847200",
+  "subaru2020_visit_predictions.csv": "c18972489240588e54064e1c00a9a8604515b064bb63ce8ef435ede367c07d6e"
+ }
+}
