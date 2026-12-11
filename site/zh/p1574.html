@@ -23,7 +23,7 @@
 <h1>P1-574：Euclid 中的发现与跨年度存档找回</h1>
 <p class="lede">P1-574 是在 Euclid 黄道巡天中发现的海王星外天体候选。以 Euclid 观测弧为起点，它在 Subaru HSC、DES 和 CFHT 的存档影像中被找回，
 随后各历元位置又经过一项独立复核重新测量。采用的轨道基于 2016–2023 年的观测。</p>
-<p class="note">P1-574 为项目内部编号，尚未提交小行星中心。采用的观测弧与轨道依据项目负责人的决定 R-02；2016 年以前的 CFHT 历元及其结果在下文中一并列出。</p>
+<p class="note">P1-574 为项目内部编号，本项目尚未向小行星中心提交。不过，他人在 2019 年用 Subaru 拍到的一组观测已经存在于 MPC 的未关联短轨迹文件中（见<a href="#hsc2019">下文</a>）。采用的观测弧与轨道依据项目负责人的决定 R-02；2016 年以前的 CFHT 历元及其结果在下文中一并列出。</p>
 <p class="small muted">章节：<a href="#euclid">发现</a> · <a href="#record">观测记录</a> · <a href="#prediction">样本外预测</a> · <a href="#orbit">轨道</a> · <a href="#images">存档影像</a> · <a href="#review">独立复核</a> · <a href="#survey">与巡天检验的关系</a> · <a href="#open">未决问题</a> · <a href="#originals">原始页面</a></p>
 
 <div class="tiles">
@@ -46,7 +46,7 @@
     <dt>运动</dt><dd>0.198″/h，位置角 76°</dd>
     <dt>仅凭 Euclid 的距离</dt><dd>37.3 AU（31.5–45.8），弯曲检测 5.4σ <span class="label">CALC</span></dd>
     <dt>近红外</dt><dd>NISP Y/J/H 检出，S/N 21/23/15 <span class="label">OBS</span></dd>
-    <dt>已知天体</dt><dd>无匹配；全部 9 551 条 MPC 远距天体轨道在 2004、2016、2018、2020 与 2023 历元均距其 600″ 以上 <span class="label">CALC</span></dd>
+    <dt>已知天体</dt><dd>无匹配；全部 9 551 条 MPC 远距天体轨道在 2004、2016、2018、2020 与 2023 历元均距其 600″ 以上 <span class="label">CALC</span>。MPC 中有一条未关联短轨迹 H200024（Subaru，2019-11-01）就是 P1-574 本身（见<a href="#hsc2019">下文</a>）</dd>
   </dl>
   <p class="small muted">截图：Euclid DR1 VIS 叠加图，由 <code>tools/make_p1574_stamps.py</code> 按原页面设置生成（仅用于展示）。
   数值：<code>docs/P1-574.md</code> §1。</p>
@@ -65,11 +65,12 @@
 <tr><td>2017-09/11</td><td>CFHT MegaPrime</td><td>联合 S/N 17.1；距一条使用 2004 但未用 2017 的试验轨道 0.13″ 和 0.23″</td><td>扩展拟合</td></tr>
 <tr><td>2018-10-18</td><td>DES（DECam）</td><td>距由 2016 年预测的位置 0.067″；S/N 5.2</td><td><b>采用的轨道</b></td></tr>
 <tr><td>2020-10-15/16/17</td><td>Subaru HSC</td><td>联合 S/N 27.8（各晚 21.5 / 11.7 / 10.6），每晚在两组独立曝光中均可见；r ≈ 24.2</td><td><b>采用的轨道</b></td></tr>
+<tr><td>2019-11-01</td><td>Subaru HSC-SSP g（PDR3）</td><td>MPC 孤立短轨迹 H200024，由他人报告；像素显示 6 次曝光中都有该移动源（S/N 4.2–6.1，偏差 ≤ 0.28″），其中包括一次未列入该短轨迹的曝光；2019-10-02 同一天区没有静止源</td><td>独立支持（未用于任何拟合）</td></tr>
 <tr><td>2020-10-14</td><td>Subaru HSC</td><td>冻结预测误差 0.023″；两组独立曝光 S/N 26.1</td><td><b>采用的轨道</b>（检验之后）</td></tr>
 <tr><td>2023-12-30/31</td><td>Euclid VIS</td><td>发现：六张叠加，11 次单曝光</td><td><b>采用的轨道</b></td></tr>
 <tr><td>2023-12-31</td><td>DECam（试点）</td><td>视差线上 43.09 ± 0.06 AU 处的源，S/N 7.0</td><td>距离核对（探索性）</td></tr>
 <tr><td>2024-10/12</td><td>DECam</td><td>预测位置 S/N 5.58；残差呈延展状</td><td>留出</td></tr>
-<tr><td>2006、2010、2015、2019、2025</td><td>CFHT、Subaru、DECam</td><td>没有可用位置（深度、定标或残差所限）；2010 年存在亮度张力（R-08）</td><td>—</td></tr>
+<tr><td>2006、2010、2015、2019-10-02、2025</td><td>CFHT、Subaru、DECam</td><td>没有可用位置（深度、定标或残差所限）；2010 年存在亮度张力（R-08）</td><td>—</td></tr>
 <tr><td>2021</td><td>Subaru</td><td>没有可用的科学影像（HSCLA2020 截止于 2020 年；SMOKA 无法访问）</td><td>—</td></tr>
 </tbody></table>
 <p class="small muted">来源：<code>docs/P1-574.md</code> §2，其中引用了每份报告和结果文件。</p>
@@ -114,6 +115,13 @@
 <figure><img src="../archive/euclid-ees/subaru/results/search.png" alt="搜寻覆盖与匹配滤波得分" loading="lazy"><figcaption>沿轨道网格覆盖的夜晚（上）与匹配滤波得分（下）。</figcaption></figure>
 <figure><img src="../archive/euclid-ees/subaru/results/linked_orbit.png" alt="关联轨道残差" loading="lazy"><figcaption>逐夜残差（左）与 2020–2023 年 a、e 的抽样（右）。</figcaption></figure>
 </div>
+<h3 id="hsc2019">Subaru HSC-SSP，2019 年 11 月 1 日：已在 MPC 中的短轨迹</h3>
+<p>MPC 的孤立短轨迹文件中有一条 <b>H200024</b>：2019 年 11 月 1 日 Subaru（代码 T09）的 5 个 g 波段位置，由第三方根据本项目从未使用过的影像报告。
+采用的 2016–2023 轨道在拟合时并未用到这些位置，却能把它们预测到 0.10″ 以内 <span class="label">CALC</span>。这些影像属于 HSC-SSP 巡天（第三次公开数据发布）。
+在一项预注册研究中，该晚全部 6 次 g 波段曝光都在预期位置检测到了 P1-574（S/N 4.2–6.1，质心偏差 ≤ 0.28″，g ≈ 25.0–25.4）<span class="label">OBS</span>。
+其中 06:09 UTC 那次曝光不在报告的短轨迹里，那里同样能看到 P1-574。同一天区 2019-10-02 的影像中没有静止源，深度约 r 26。
+那一晚任何无关短轨迹的位置与运动恰好吻合 P1-574 的概率约为 3 × 10⁻⁴ <span class="label">STAT</span>。因此 H200024 很可能就是 P1-574 <span class="label">HYP</span>。提交者尚未查明。</p>
+<figure><img src="../img/p1574/hsc_ssp_2019-11-01.png" alt="2019-11-01 HSC-SSP g 波段六次曝光" loading="lazy"><figcaption>HSC-SSP PDR3 2019-11-01 的 g 波段 warp，16″ 方框，天区相同。红圈为每次曝光时的预期位置；第一格是短轨迹中缺少的那次曝光。<span class="src">来源：<code>studies/2026-12-11-p1574-h200024/REPORT.md</code></span></figcaption></figure>
 <h3>DES 2016–2018 与 CFHT</h3>
 <p>按冻结的 DES 协议（<code>db917a1</code>），在 DES 2016 中测得 P1-574，并据此预测 2018 年位置，误差 0.067″。随后在预测位置测量了 CFHT MegaPrime
 2017 和 2004 年的影像；2003 年与 DECam 2024 年作为检验留出。</p>
@@ -123,7 +131,7 @@
 <figure><img src="../archive/euclid-ees/subaru/des/results/cfht/difference-2017/stacks.png" alt="CFHT 2017 叠加" loading="lazy"><figcaption>CFHT 2017 科学与差分叠加（联合 S/N 17.1）。</figcaption></figure>
 <figure><img src="../archive/euclid-ees/subaru/des/results/cfht/difference-2004/stacks.png" alt="CFHT 2004 叠加" loading="lazy"><figcaption>CFHT 2004 联合与逐夜叠加（联合 S/N 10.9）。</figcaption></figure>
 </div>
-<details><summary>更多存档影像：DES 2013/2015/2018、CFHT 2003 与 2010、Subaru 2019、DECam 2024–2025</summary>
+<details><summary>更多存档影像：DES 2013/2015/2018、CFHT 2003 与 2010、Subaru 2019-10-02、DECam 2024–2025</summary>
 <div class="gallery" style="margin-top:10px">
 <figure><img src="../archive/euclid-ees/subaru/des/results/forced-2018/stamps.png" alt="DES 2018" loading="lazy"><figcaption>DES 2018</figcaption></figure>
 <figure><img src="../archive/euclid-ees/subaru/des/results/difference-2018/stamps.png" alt="DES 2018 差分" loading="lazy"><figcaption>DES 2018 差分影像</figcaption></figure>
@@ -132,7 +140,7 @@
 <figure><img src="../archive/euclid-ees/subaru/des/results/forced-2013/stamps.png" alt="DES 2013" loading="lazy"><figcaption>DES 2013</figcaption></figure>
 <figure><img src="../archive/euclid-ees/subaru/des/results/forced-2015/stamps.png" alt="DES 2015" loading="lazy"><figcaption>DES 2015</figcaption></figure>
 <figure><img src="../archive/euclid-ees/subaru/des/results/cfht/difference-2010/stacks.png" alt="CFHT 2010" loading="lazy"><figcaption>CFHT 2010</figcaption></figure>
-<figure><img src="../archive/euclid-ees/subaru/results/epoch_2019.png" alt="Subaru 2019" loading="lazy"><figcaption>Subaru 2019</figcaption></figure>
+<figure><img src="../archive/euclid-ees/subaru/results/epoch_2019.png" alt="Subaru 2019-10-02" loading="lazy"><figcaption>Subaru 2019-10-02</figcaption></figure>
 <figure><img src="../archive/euclid-ees/subaru/des/results/revisit-decam-2025.png" alt="DECam 2025" loading="lazy"><figcaption>DECam 2025</figcaption></figure>
 <figure><img src="../archive/euclid-ees/subaru/validation/results/epoch_sensitivity.png" alt="历元灵敏度" loading="lazy"><figcaption>历元灵敏度汇总（验证报告）</figcaption></figure>
 </div></details>
@@ -175,7 +183,8 @@
 <li><b>CFHT 2004（Q-03）。</b>一项新的预注册检验可以确定观测弧能否延伸到 2004 年。</li>
 <li><b>经定标的 Subaru S/N（Q-02）。</b>用方差平面重建 HSC 缓存。</li>
 <li><b>来源记录（R-04）。</b>第一份 Subaru 搜寻协议与其结果在同一次提交中；之后的协议均先行提交。</li>
-<li><b>报告（Q-01）。</b>向小行星中心提交有待项目负责人决定。</li>
+<li><b>报告（Q-01、R-12）。</b>向小行星中心提交有待项目负责人决定。2019 年的短轨迹 H200024 已以他人的观测存在于 MPC；如何报告这一认证，正在向专家咨询。</li>
+<li><b>Rubin（R-14）。</b>截至 2026 年 12 月，没有公开记录显示 Rubin 观测到 P1-574。它的 r ≈ 24.3，处在 Rubin 单次曝光的极限附近，且位于巡天覆盖区内，因此 Rubin 有可能独立检测到它。</li>
 </ul>
 
 <h2 id="originals">原始后续页面（中文，原样存档）</h2>

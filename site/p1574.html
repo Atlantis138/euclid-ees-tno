@@ -23,7 +23,7 @@
 <p class="lede">P1-574 is a candidate trans-Neptunian object found in the Euclid Ecliptic Survey. Starting from the Euclid arc, it was
 recovered in archival Subaru HSC, DES and CFHT images, and its positions were then re-measured in an independent analysis. The adopted
 orbit uses the 2016–2023 observations.</p>
-<p class="note">P1-574 is a project designation; the object has not yet been submitted to the Minor Planet Center. The adopted arc and
+<p class="note">P1-574 is a project designation; the project has not submitted the object to the Minor Planet Center. One 2019 Subaru observation of it, made by others, is already in the MPC's file of unlinked tracklets (see <a href="#hsc2019">below</a>). The adopted arc and
 orbit follow owner decision R-02; CFHT epochs before 2016 are documented below with their results.</p>
 <p class="small muted">Sections: <a href="#euclid">Discovery</a> · <a href="#record">Observation record</a> · <a href="#prediction">Out-of-sample prediction</a> · <a href="#orbit">Orbit</a> · <a href="#images">Archival images</a> · <a href="#review">Independent re-analysis</a> · <a href="#survey">Relation to the survey tests</a> · <a href="#open">Open questions</a> · <a href="#originals">Original pages</a></p>
 
@@ -47,7 +47,7 @@ orbit follow owner decision R-02; CFHT epochs before 2016 are documented below w
     <dt>Motion</dt><dd>0.198″/h, position angle 76°</dd>
     <dt>Distance from Euclid alone</dt><dd>37.3 AU (31.5–45.8), curvature detected at 5.4σ <span class="label">CALC</span></dd>
     <dt>Near-infrared</dt><dd>detected in NISP Y/J/H, S/N 21/23/15 <span class="label">OBS</span></dd>
-    <dt>Known objects</dt><dd>none matches; all 9 551 MPC distant orbits stay more than 600″ away at the 2004, 2016, 2018, 2020 and 2023 epochs <span class="label">CALC</span></dd>
+    <dt>Known objects</dt><dd>none matches; all 9 551 MPC distant orbits stay more than 600″ away at the 2004, 2016, 2018, 2020 and 2023 epochs <span class="label">CALC</span>. One unlinked MPC tracklet, H200024 (Subaru, 2019-11-01), is P1-574 itself (<a href="#hsc2019">below</a>)</dd>
   </dl>
   <p class="small muted">Stamps: Euclid DR1 VIS stacks, made with the original page's settings by <code>tools/make_p1574_stamps.py</code> (display only).
   Values: <code>docs/P1-574.md</code> §1.</p>
@@ -66,12 +66,13 @@ measurements and how each epoch is used; the independent re-analysis of the same
 <tr><td>2016-09/11</td><td>DES (DECam)</td><td>Three measurements under the frozen DES protocol</td><td><b>adopted orbit</b></td></tr>
 <tr><td>2017-09/11</td><td>CFHT MegaPrime</td><td>Joint S/N 17.1; within 0.13″ and 0.23″ of a trial orbit that used 2004 but not 2017</td><td>extended fit</td></tr>
 <tr><td>2018-10-18</td><td>DES (DECam)</td><td>Found 0.067″ from the position predicted from 2016; S/N 5.2</td><td><b>adopted orbit</b></td></tr>
+<tr><td>2019-11-01</td><td>Subaru HSC-SSP g (PDR3)</td><td>MPC isolated tracklet H200024, reported by others; the pixels show the moving source in all six visits (S/N 4.2–6.1, within 0.28″), including one visit not in the tracklet; no static source there on 2019-10-02</td><td>independent support (not in any fit)</td></tr>
 <tr><td>2020-10-15/16/17</td><td>Subaru HSC</td><td>Joint S/N 27.8 (nights 21.5 / 11.7 / 10.6), seen in two independent exposure groups each night; r ≈ 24.2</td><td><b>adopted orbit</b></td></tr>
 <tr><td>2020-10-14</td><td>Subaru HSC</td><td>Frozen prediction met to 0.023″; S/N 26.1 in two independent groups</td><td><b>adopted orbit</b> (after the test)</td></tr>
 <tr><td>2023-12-30/31</td><td>Euclid VIS</td><td>Discovery: six stacks, 11 single exposures</td><td><b>adopted orbit</b></td></tr>
 <tr><td>2023-12-31</td><td>DECam (pilot)</td><td>Source on the parallax line at 43.09 ± 0.06 AU, S/N 7.0</td><td>distance check (exploratory)</td></tr>
 <tr><td>2024-10/12</td><td>DECam</td><td>S/N 5.58 at the predicted position; extended residual</td><td>held out</td></tr>
-<tr><td>2006, 2010, 2015, 2019, 2025</td><td>CFHT, Subaru, DECam</td><td>No usable position (depth, calibration or residuals); 2010 shows a brightness tension (R-08)</td><td>—</td></tr>
+<tr><td>2006, 2010, 2015, 2019-10-02, 2025</td><td>CFHT, Subaru, DECam</td><td>No usable position (depth, calibration or residuals); 2010 shows a brightness tension (R-08)</td><td>—</td></tr>
 <tr><td>2021</td><td>Subaru</td><td>No science images available (HSCLA2020 ends in 2020; SMOKA unavailable)</td><td>—</td></tr>
 </tbody></table>
 <p class="small muted">Source: <code>docs/P1-574.md</code> §2, which cites every report and result file.</p>
@@ -119,6 +120,15 @@ P1-574 appears on all three nights, in two independent exposure groups per night
 <figure><img src="archive/euclid-ees/subaru/results/search.png" alt="Search coverage and matched-filter score" loading="lazy"><figcaption>Nights covered along the orbit grid (top) and the matched-filter score (bottom).</figcaption></figure>
 <figure><img src="archive/euclid-ees/subaru/results/linked_orbit.png" alt="Linked orbit residuals" loading="lazy"><figcaption>Per-night residuals (left) and samples of the 2020–2023 a and e (right).</figcaption></figure>
 </div>
+<h3 id="hsc2019">Subaru HSC-SSP, 1 November 2019: a tracklet already at the MPC</h3>
+<p>The MPC's file of isolated tracklets contains <b>H200024</b>, five g-band positions from Subaru (code T09) on 1 November 2019,
+reported by a third party from images this project had never used. Its positions lie 0.10″ from the adopted 2016–2023 orbit, which
+was fitted without them <span class="label">CALC</span>. The images are HSC-SSP survey data (Public Data Release 3). In a
+pre-registered study, P1-574 is detected at the expected position in all six g visits of that night (S/N 4.2–6.1, centroid within 0.28″,
+g ≈ 25.0–25.4) <span class="label">OBS</span>. One of the six visits (06:09 UTC) is not in the reported tracklet; P1-574 is there too. The same
+sky shows no static source in 2019-10-02 images, to r ≈ 26. An unrelated tracklet from that night would match P1-574's position and
+motion with probability ≈ 3 × 10⁻⁴ <span class="label">STAT</span>. So H200024 is very probably P1-574 <span class="label">HYP</span>. The submitter has not been identified.</p>
+<figure><img src="img/p1574/hsc_ssp_2019-11-01.png" alt="Six HSC-SSP g visits on 2019-11-01" loading="lazy"><figcaption>HSC-SSP PDR3 g warps from 2019-11-01, 16″ boxes, same sky area. The red circle marks the expected position in each visit; the first frame is the visit missing from the tracklet.<span class="src">Source: <code>studies/2026-12-11-p1574-h200024/REPORT.md</code></span></figcaption></figure>
 <h3>DES 2016–2018 and CFHT</h3>
 <p>Under the frozen DES protocol (<code>db917a1</code>), P1-574 was measured in DES 2016 and the 2018 position predicted from it to
 0.067″. CFHT MegaPrime images from 2017 and 2004 were then measured at the predicted positions; 2003 and DECam 2024 were held out
@@ -129,7 +139,7 @@ as tests.</p>
 <figure><img src="archive/euclid-ees/subaru/des/results/cfht/difference-2017/stacks.png" alt="CFHT 2017 stacks" loading="lazy"><figcaption>CFHT 2017 science and difference stacks (joint S/N 17.1).</figcaption></figure>
 <figure><img src="archive/euclid-ees/subaru/des/results/cfht/difference-2004/stacks.png" alt="CFHT 2004 stacks" loading="lazy"><figcaption>CFHT 2004 joint and per-night stacks (joint S/N 10.9).</figcaption></figure>
 </div>
-<details><summary>More archival images: DES 2013/2015/2018, CFHT 2003 and 2010, Subaru 2019, DECam 2024–2025</summary>
+<details><summary>More archival images: DES 2013/2015/2018, CFHT 2003 and 2010, Subaru 2019-10-02, DECam 2024–2025</summary>
 <div class="gallery" style="margin-top:10px">
 <figure><img src="archive/euclid-ees/subaru/des/results/forced-2018/stamps.png" alt="DES 2018" loading="lazy"><figcaption>DES 2018</figcaption></figure>
 <figure><img src="archive/euclid-ees/subaru/des/results/difference-2018/stamps.png" alt="DES 2018 difference" loading="lazy"><figcaption>DES 2018 difference images</figcaption></figure>
@@ -138,7 +148,7 @@ as tests.</p>
 <figure><img src="archive/euclid-ees/subaru/des/results/forced-2013/stamps.png" alt="DES 2013" loading="lazy"><figcaption>DES 2013</figcaption></figure>
 <figure><img src="archive/euclid-ees/subaru/des/results/forced-2015/stamps.png" alt="DES 2015" loading="lazy"><figcaption>DES 2015</figcaption></figure>
 <figure><img src="archive/euclid-ees/subaru/des/results/cfht/difference-2010/stacks.png" alt="CFHT 2010" loading="lazy"><figcaption>CFHT 2010</figcaption></figure>
-<figure><img src="archive/euclid-ees/subaru/results/epoch_2019.png" alt="Subaru 2019" loading="lazy"><figcaption>Subaru 2019</figcaption></figure>
+<figure><img src="archive/euclid-ees/subaru/results/epoch_2019.png" alt="Subaru 2019-10-02" loading="lazy"><figcaption>Subaru 2019-10-02</figcaption></figure>
 <figure><img src="archive/euclid-ees/subaru/des/results/revisit-decam-2025.png" alt="DECam 2025" loading="lazy"><figcaption>DECam 2025</figcaption></figure>
 <figure><img src="archive/euclid-ees/subaru/validation/results/epoch_sensitivity.png" alt="Epoch sensitivity" loading="lazy"><figcaption>Epoch sensitivity summary (validation report)</figcaption></figure>
 </div></details>
@@ -184,7 +194,8 @@ P1-574 was the pilot target. These survey-stage ratings are separate from the ar
 <li><b>CFHT 2004 (Q-03).</b> A new pre-registered test could decide whether the arc extends to 2004.</li>
 <li><b>Calibrated Subaru S/N (Q-02).</b> Rebuilding the HSC cache with variance planes.</li>
 <li><b>Provenance (R-04).</b> The first Subaru search protocol shares a commit with its results; the later protocols were committed first.</li>
-<li><b>Reporting (Q-01).</b> Submission to the Minor Planet Center awaits an owner decision.</li>
+<li><b>Reporting (Q-01, R-12).</b> Submission to the Minor Planet Center awaits an owner decision. The 2019 tracklet H200024 is already at the MPC under someone else's observations; how to report the identification is being asked of experts.</li>
+<li><b>Rubin (R-14).</b> No public Rubin record of P1-574 as of December 2026. At r ≈ 24.3 it is at Rubin's single-visit limit and inside the survey footprint, so an independent Rubin detection is possible.</li>
 </ul>
 
 <h2 id="originals">Original follow-up pages (Chinese, archived unchanged)</h2>
