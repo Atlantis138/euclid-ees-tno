@@ -383,29 +383,45 @@ def load_chips(season):
     return chips
 
 
+_BRICKS = None
+
+
 def ls_query(ralo, rahi, declo, dechi):
-    import csv, io, time, urllib.parse
-    p = os.path.join(WORK, f"ls_{ralo:.4f}_{rahi:.4f}_{declo:.4f}_{dechi:.4f}.csv")
-    if not os.path.exists(p):
-        q = (f"SELECT ra,dec,flux_r,flux_i FROM ls_dr10.tractor WHERE ra BETWEEN {ralo} AND {rahi} "
-             f"AND dec BETWEEN {declo} AND {dechi} AND (flux_r > 0.24 OR flux_i > 0.3)")
-        url = "https://datalab.noirlab.edu/tap/sync?" + urllib.parse.urlencode(
-            dict(REQUEST="doQuery", LANG="ADQL", FORMAT="csv", MAXREC=2000000, QUERY=q))
-        for k in range(12):
-            try:
-                raw = urllib.request.urlopen(url, timeout=300).read().decode()
-                if raw.startswith("ra,dec"):
-                    open(p, "w").write(raw)
+    """LS DR10 south tractor sources (ra, dec, flux_r, flux_i) in a box, from per-brick catalogue files
+    (the Data Lab TAP service was down with connection-pool errors)."""
+    global _BRICKS
+    from astropy.io import fits
+    if _BRICKS is None:
+        bp = os.path.join(os.path.dirname(WORK), "survey-bricks.fits.gz")
+        if not os.path.exists(bp):
+            urllib.request.urlretrieve("https://portal.nersc.gov/cfs/cosmo/data/legacysurvey/dr10/survey-bricks.fits.gz", bp)
+        _BRICKS = fits.getdata(bp)
+    B = _BRICKS
+    sel = (B["ra2"] > ralo) & (B["ra1"] < rahi) & (B["dec2"] > declo) & (B["dec1"] < dechi)
+    out = []
+    for name in B["brickname"][sel]:
+        name = name.strip() if isinstance(name, str) else name.decode().strip()
+        cp = os.path.join(WORK, f"lsb_{name}.npy")
+        if not os.path.exists(cp):
+            url = f"https://portal.nersc.gov/cfs/cosmo/data/legacysurvey/dr10/south/tractor/{name[:3]}/tractor-{name}.fits"
+            tmp = os.path.join(WORK, f"lsb_{name}.fits")
+            for k in range(5):
+                try:
+                    urllib.request.urlretrieve(url, tmp)
                     break
-                print("ls tap error", raw[:150].replace("\n", " "))
-            except Exception as ex:     # noqa: BLE001
-                print("ls retry", k, ex)
-            time.sleep(10 * (k + 1))
-        else:
-            raise RuntimeError("LS TAP failed")
-    rows = list(csv.DictReader(open(p)))
-    f = lambda v: float(v) if v not in ("", None) else 0.0
-    return np.array([[f(r["ra"]), f(r["dec"]), f(r["flux_r"]), f(r["flux_i"])] for r in rows]).reshape(-1, 4)
+                except Exception as ex:     # noqa: BLE001
+                    if "404" in str(ex):
+                        np.save(cp, np.zeros((0, 4)))
+                        tmp = None
+                        break
+                    print("brick retry", k, name, ex)
+            if tmp:
+                d = fits.getdata(tmp)
+                keep = d["brick_primary"] & ((d["flux_r"] > 0.24) | (d["flux_i"] > 0.3))
+                np.save(cp, np.c_[d["ra"][keep], d["dec"][keep], d["flux_r"][keep], d["flux_i"][keep]])
+                os.remove(tmp)
+        out.append(np.load(cp))
+    return np.concatenate(out) if out else np.zeros((0, 4))
 
 
 class LSVeto:

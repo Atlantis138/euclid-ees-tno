@@ -1,0 +1,123 @@
+{
+ "lov": "true",
+ "rule": "FROZEN",
+ "seasons": {
+  "2013": {
+   "peak": {
+    "s": -2.5652977914883373,
+    "snr": 20.859984471570268,
+    "flux": 15.3220789365283,
+    "rmag": 27.03670576146352,
+    "sig_s": 0.00010584670569323955
+   },
+   "blank_q95": 661.1457417186532,
+   "blank_median": 33.17516650876628,
+   "p_blank_ge_peak": 0.6,
+   "n_blank": 200,
+   "frac_usable": 0.9008764607679466,
+   "arcsec_per_sigma": 215.62662841441744
+  },
+  "2015": {
+   "peak": null,
+   "blank_q95": null,
+   "blank_median": null,
+   "p_blank_ge_peak": null,
+   "n_blank": 0,
+   "frac_usable": 0.0,
+   "arcsec_per_sigma": 121.04489240227365
+  },
+  "2016": {
+   "peak": {
+    "s": -0.5249866908441421,
+    "snr": 3.09668272554942,
+    "flux": 10.025926442378301,
+    "rmag": 27.497188715043098,
+    "sig_s": 0.0018121849633555794
+   },
+   "blank_q95": 112.7879909198611,
+   "blank_median": 3.2684126157376987,
+   "p_blank_ge_peak": 0.525,
+   "n_blank": 200,
+   "frac_usable": 0.46990084985835695,
+   "arcsec_per_sigma": 84.70758924128147
+  },
+  "2017": {
+   "peak": {
+    "s": 2.435760338991316,
+    "snr": 2.8336146738331855,
+    "flux": 8.726287428280358,
+    "rmag": 27.647926215577826,
+    "sig_s": 0.0032215472740725545
+   },
+   "blank_q95": 23.256127965586,
+   "blank_median": 2.666953283967469,
+   "p_blank_ge_peak": 0.4068965517241379,
+   "n_blank": 145,
+   "frac_usable": 0.1984469370146678,
+   "arcsec_per_sigma": 52.152346004326226
+  },
+  "2018": {
+   "peak": null,
+   "blank_q95": null,
+   "blank_median": null,
+   "p_blank_ge_peak": null,
+   "n_blank": 0,
+   "frac_usable": 0.0,
+   "arcsec_per_sigma": 29.52249835442482
+  }
+ },
+ "pairs": {
+  "2013-2016": {
+   "ds": -2.040311100644195,
+   "tol": 0.005445820489023079,
+   "consistent": false,
+   "chance_blank": 0.000925
+  },
+  "2013-2017": {
+   "ds": -5.001058130479653,
+   "tol": 0.009669856941946647,
+   "consistent": false,
+   "chance_blank": 0.001379310344827586
+  },
+  "2016-2017": {
+   "ds": -2.960747029835458,
+   "tol": 0.011088797528337658,
+   "consistent": false,
+   "chance_blank": 0.0024827586206896553
+  }
+ },
+ "joint_peak": {
+  "s": -2.565499999999521,
+  "snr": 20.297370196495173
+ },
+ "codex_on_lov": [
+  {
+   "src": "Codex c4d_160910_075017",
+   "epoch": "2016",
+   "s": 2.1643600000000003,
+   "perp_arcsec": 0.05877515825970008,
+   "our_season_snr_there": null
+  },
+  {
+   "src": "Codex c4d_160910_075216",
+   "epoch": "2016",
+   "s": 2.1655040000000003,
+   "perp_arcsec": 0.04300452503163059,
+   "our_season_snr_there": null
+  },
+  {
+   "src": "Codex c4d_161118_023626",
+   "epoch": "2016",
+   "s": 2.1688920000000005,
+   "perp_arcsec": 0.030318270094646285,
+   "our_season_snr_there": null
+  },
+  {
+   "src": "Codex c4d_181018_043536",
+   "epoch": "2018",
+   "s": 2.1684520000000003,
+   "perp_arcsec": 0.05495350411330039,
+   "our_season_snr_there": null
+  }
+ ]
+}
