@@ -1,0 +1,55 @@
+{
+  "source": "HSCLA la2020 directory tree, CORR-<visit>-050.fits primary header (first 300 kB via HTTP Range), retrieved 2026-12-11 with the owner's HSCLA account (proxy-injected; not stored)",
+  "paths": [
+    "la2020/03209/HSC-R2/corr/CORR-0229756-050.fits",
+    "la2020/03210/HSC-R2/corr/CORR-0230166-050.fits",
+    "la2020/03211/HSC-R2/corr/CORR-0230486-050.fits",
+    "la2020/03212/HSC-R2/corr/CORR-0230796-050.fits"
+  ],
+  "headers": [
+    {
+      "DATE-OBS": "2020-10-14",
+      "PROP-ID": "o20121",
+      "OBSERVER": "[GERS] Yoshida, Chang [Zoom] Ito",
+      "FRAMEID": "HSCA22975712",
+      "EXP-ID": "HSCE00229756",
+      "OBS-MOD": "IMAG",
+      "OBJECT": "FSOC01",
+      "FILTER01": "HSC-r2",
+      "EXPTIME": "30."
+    },
+    {
+      "DATE-OBS": "2020-10-15",
+      "PROP-ID": "o20121",
+      "OBSERVER": "[GERS] Yoshida, Chang [Zoom] Ito",
+      "FRAMEID": "HSCA23016712",
+      "EXP-ID": "HSCE00230166",
+      "OBS-MOD": "IMAG",
+      "OBJECT": "FSOC01",
+      "FILTER01": "HSC-r2",
+      "EXPTIME": "30."
+    },
+    {
+      "DATE-OBS": "2020-10-16",
+      "PROP-ID": "o20121",
+      "OBSERVER": "[GERS] Yoshida, Chang [Zoom] Ito",
+      "FRAMEID": "HSCA23048712",
+      "EXP-ID": "HSCE00230486",
+      "OBS-MOD": "IMAG",
+      "OBJECT": "FSOC01",
+      "FILTER01": "HSC-r2",
+      "EXPTIME": "30."
+    },
+    {
+      "DATE-OBS": "2020-10-17",
+      "PROP-ID": "o20121",
+      "OBSERVER": "[GERS] Yoshida, Chang [Zoom] Ito",
+      "FRAMEID": "HSCA23079712",
+      "EXP-ID": "HSCE00230796",
+      "OBS-MOD": "IMAG_VGW",
+      "OBJECT": "FSOC01",
+      "FILTER01": "HSC-r2",
+      "EXPTIME": "150."
+    }
+  ]
+}

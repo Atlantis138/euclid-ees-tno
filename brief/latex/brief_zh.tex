@@ -1,0 +1,249 @@
+% Chinese translation of brief.tex. Build with xelatex. Keep in step with brief.tex.
+\documentclass[10pt,twocolumn]{article}
+\usepackage[a4paper,top=1.7cm,bottom=1.9cm,left=1.6cm,right=1.6cm,columnsep=0.6cm]{geometry}
+\usepackage{mathptmx}
+\usepackage{xeCJK}
+\setmainfont{TeX Gyre Termes}
+% Noto CJK collections: face index 2 is Simplified Chinese (SC).
+\setCJKmainfont{NotoSerifCJK-Regular.ttc}[FontIndex=2, BoldFont=NotoSerifCJK-Bold.ttc, BoldFeatures={FontIndex=2}]
+\setCJKsansfont{NotoSansCJK-Regular.ttc}[FontIndex=2, BoldFont=NotoSansCJK-Bold.ttc, BoldFeatures={FontIndex=2}]
+\xeCJKsetup{CJKecglue={\hskip 0.2em plus 0.08\baselineskip}}
+\usepackage{graphicx,booktabs,amsmath,amssymb,xcolor,caption,enumitem}
+\usepackage[authoryear,round]{natbib}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor={rgb:red,0.1;green,0.25;blue,0.55}]{hyperref}
+\usepackage{titlesec}
+\usepackage{stfloats}% allows [b] for two-column floats
+\titleformat{\section}{\normalfont\bfseries\normalsize}{\thesection.}{0.5em}{}
+\titlespacing*{\section}{0pt}{1.1ex plus .3ex}{0.5ex}
+\titleformat{\subsection}{\normalfont\bfseries\normalsize}{\thesubsection}{0.5em}{}
+\titlespacing*{\subsection}{0pt}{0.8ex plus .2ex}{0.3ex}
+\captionsetup{font=footnotesize,labelfont=bf,labelsep=quad}
+\renewcommand{\figurename}{图}
+\renewcommand{\tablename}{表}
+\renewcommand{\refname}{参考文献}
+\setlength{\parindent}{2em}
+\setlength{\parskip}{0pt}
+\setlength{\bibsep}{1pt}
+\setlist{nosep,leftmargin=1.2em}
+\newcommand{\asec}{\ensuremath{^{\prime\prime}}}
+\newcommand{\Pobj}{P1-574}
+\newcommand{\sect}[1]{第~\ref{#1}~节}
+\newcommand{\fig}[1]{图~\ref{#1}}
+
+\begin{document}
+
+\twocolumn[{
+\begin{@twocolumnfalse}
+\begin{center}
+{\large\bfseries 欧几里得黄道巡天中的慢速移动天体搜索，\\[2pt]
+以及在 2016--2023 年档案数据中找回的海王星外天体候选体 \Pobj}\\[8pt]
+{\normalsize Wenhan Peng}\\[1pt]
+{\small 独立研究者}\\[1pt]
+{\small 研究简报，2026 年 12 月 \;$\cdot$\; 数据与代码：\url{https://github.com/Atlantis138/euclid-ees-tno}}\\[1pt]
+{\footnotesize（英文原版的中文译本；如有出入，以英文版为准）}
+\end{center}
+\vspace{-4pt}
+\begin{quote}\small
+\textbf{摘要。}我在公开的 Euclid DR1 黄道巡天（Ecliptic Euclid Survey，EES）数据中搜索了慢速移动天体
+（${\le}1\asec$\,h$^{-1}$）。这批数据共 144 次 VIS 观测，覆盖黄道附近 16.01\,deg$^2$。搜索找回了 21 颗已知海王星外天体（TNO），
+另保留 565 条未证认的候选轨迹，其中大多数较暗（VIS\,$\approx$\,25--26.5）。经效率改正后的面密度与已发表的 TNO 光度函数一致。
+较亮的候选体之一 \Pobj（VIS\,$=24.2$，0.20\asec\,h$^{-1}$）被追溯到档案图像中：它在 2020 年 10 月 Subaru Hyper Suprime-Cam（HSC）
+连续四夜的数据中均被检测到。在查看 10 月 14 日图像之前固定下来的轨道，对该夜位置的预报误差为 0.023\asec。
+DES（2016、2018 年）和 CFHT（2017 年）图像中的检测与同一轨道相符；另一套独立代码的复核分析重现了 Subaru 与 CFHT 的检测。
+2016--2023 年轨道拟合给出 $a=43.08$\,au，$e=0.038$，$i=0.51^\circ$，若成立则属于冷经典柯伊伯带。另有迹象表明它此前已被记录过一次：
+小行星中心（MPC）孤立小轨迹文件中有一条未关联的小轨迹（Subaru，2019 年 11 月 1 日，由其他观测者上报），
+与该轨道的预报位置相差 0.10\asec。\Pobj 不是已知天体，也尚未向 MPC 提交任何数据。这项工作由非专业人员借助 AI 编程助手完成，
+恳请专业人士给予独立评估（\sect{sec:ask}）。
+\end{quote}
+\vspace{6pt}
+\end{@twocolumnfalse}
+}]
+
+\section{搜索的缘起与结果}\label{sec:search}
+
+欧几里得黄道巡天是 2023 年 12 月下旬校准阶段的一次观测，将 Euclid 指向黄道，主要用于研究小行星
+\citep{EuclidDR1surveys,Pontinen2020,Pontinen2023}。DR1 公开后，我好奇其中是否也有 TNO。每个天区在不到一天内有若干次 VIS 叠加观测，
+所以我起初以为这样短的弧段无法给出距离。但 Euclid 位于日地 L2 点附近，它自身的运动会带来视差信号；在 4--18\,h 内，
+这足以从轨迹的弯曲中测出粗略的距离。
+
+搜索把 VIS 叠加图中的检测连接成运动速率 ${\le}1\asec$\,h$^{-1}$ 的轨迹，并考虑了 Euclid 的观测者位置。检测列表在查看候选体之前即已冻结。
+完备度用 1\,890 个注入的移动假源测定（找回 94\,\%；50\,\% 完备度对应 VIS\,$=26.49\pm0.03$），假轨迹用时间平移的零检验估计
+（整个巡天预计约 0.25 条偶然轨迹）。在 633 条轨迹中，21 条是已知 TNO（按天体和叠加图计找回率 93.9\,\%），565 条未证认轨迹通过了目视审核
+（\fig{fig:survey}b）。经效率改正后，累积面密度为 $N({<}25)=7.0\pm0.7$、$N({<}26)=27.5\pm1.4$\,deg$^{-2}$，斜率 $0.66$\,mag$^{-1}$；
+按估计的颜色换算 VIS\,$\approx R+0.4\pm0.2$ 后，与 \citet{Fraser2008} 一致（\fig{fig:survey}a）。单次曝光天体测量为 86 个候选体给出
+${\ge}3\sigma$ 的弯曲距离（24--59\,au，$\pm25$\,\%）。
+
+仅凭 Euclid 数据无法确认这 565 个候选体中的任何一个：EES 没有任何天区在一天之后被重访。我尝试了两条后续途径。
+DECam 恰好在 2023 年 12 月 30--31 日拍摄了部分天区。沿各候选体预测的视差线在这些图像中测距，对其中几个给出了提示。
+对 \Pobj，它给出了一个 S/N\,7、$r\approx24.4$ 的峰，对应约 43\,au 的距离；但该方法没有通过自身对已知天体的检验（6 个中只找回 2 个），
+因此我不把它算作独立证据。尽管如此，它的位置与 Euclid 一起被用来引导档案搜索，并包含在下文所有的轨道拟合中。
+Euclid NISP 测光在两个星等区间内从统计上支持这些候选体，但无法显示运动。事实证明，更有用的途径是更早的档案图像，
+这也是本简报其余部分的内容。
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/zh/fig1_survey.pdf}
+\vspace{-14pt}
+\caption{Euclid EES 搜索。(a) 慢速移动天体经效率改正后的累积面密度（点，$1\sigma$），与 \citet{Fraser2008} 的 TNO 光度函数比较；
+后者按估计颜色换算到 VIS（灰带：$\pm0.2$\,mag）。未对衍射芒线造成的损失作改正。(b) 审核后保留轨迹的天球运动速率与 VIS 平均星等。}
+\label{fig:survey}
+\end{figure*}
+
+\begin{table*}[b]
+\centering\footnotesize
+\caption{\Pobj 逐历元的证据。“预注册”指规则或预报在查看图像之前已提交到仓库。独立分析：由第二次 AI 辅助分析以独立代码和独立下载完成。}
+\label{tab:evidence}
+\vspace{-4pt}
+\begin{tabular}{@{}lllll@{}}
+\toprule
+历元 & 数据 & 结果 & 检验类型 & 独立分析 \\
+\midrule
+2023 年 12 月 30--31 日 & Euclid VIS & 6 张叠加图；每张 S/N 35--46 & 发现 & -- \\
+2023 年 12 月 31 日 & DECam & Euclid 视差线上 S/N 7.0 的峰 & 探索性 & -- \\
+2020 年 10 月 15--17 日 & Subaru HSC $r2$ & S/N 21.5、11.7、10.6；$r2\approx24.2$ & 搜索 & 重现 \\
+2020 年 10 月 14 日 & Subaru HSC $r2$ & 与冻结预报相差 0.023\asec；S/N 26.1 & \textbf{预注册} & 重现 \\
+2019 年 11 月 1 日 & Subaru（MPC ITF） & 其他观测者 5 次观测；与轨道相差 0.10\asec & 事后 & -- \\
+2018 年 10 月 18 日 & DES DECam & 与含 2016 年的轨道相差 0.067\asec；S/N 5.2 & 预注册 & 弱（事后） \\
+2016 年 9 月 10 日、11 月 18 日 & DES DECam & 预报线上的 3 个位置 & 预注册 & 弱（事后） \\
+2017 年 9 月 22 日、11 月 22 日 & CFHT MegaPrime & 联合 S/N 17.1 & -- & 重现，${\le}0.2\asec$ \\
+2004 年 7--9 月 & CFHT MegaPrime & 联合 S/N 10.9 & -- & 不显著（$p\approx0.08$） \\
+2003 年 11 月 22 日 & CFHT MegaPrime & 边缘 & -- & 不支持 \\
+\bottomrule
+\end{tabular}\\[2pt]
+\raggedright 文中给出的 2016--2023 年轨道使用 2023 年 Euclid（11 次曝光）和一个 DECam 位置、Subaru 2020 年以及 DES 2016/2018 年数据；
+CFHT 2004 与 2017 年只进入备选的 2004--2023 年拟合（\sect{sec:orbit}）。
+\end{table*}
+
+\section{Euclid 数据中的 \Pobj}\label{sec:euclid}
+
+\Pobj 在其天区全部六张 VIS 叠加图中都是点源。这些图像于 2023 年 12 月 30--31 日在 12.5\,h 内拍摄（\fig{fig:images} 上排）。
+它的亮度为 VIS\,$=24.21$（范围 24.10--24.37），运动速率 0.198\asec\,h$^{-1}$。拟合 11 次单次曝光给出 37.3\,au 的距离（范围 31.5--45.8\,au）。
+$5'$ 内没有与之相符的已知天体（SkyBoT）。NISP 在 $Y$、$J$、$H$ 波段都检测到它。它的亮度加上 DECam 的提示，使它自然成为档案搜索的首选目标。
+
+\section{在档案数据中找回}\label{sec:recovery}
+
+\subsection{Subaru HSC，2020 年 10 月 14--17 日}
+HSC Legacy Archive 中的 HSC $r2$ 档案图像 \citep{Tanaka2021,Miyazaki2018} 在连续四夜覆盖了预报天区（项目编号 o20121）。
+沿 Euclid 弧段与 DECam 位置所允许的轨道族搜索 10 月 15--17 日，找到一个点源：联合 S/N\,$\approx28$（逐夜 21.5、11.7、10.6），
+$r2\approx24.2$，每夜在两组互不重叠的曝光中分别可见（\fig{fig:images} 下排）。这三夜的搜索规则没有在得到结果之前提交，
+因此我把它们视为发现步骤，而不是检验。
+
+检验是 10 月 14 日。用 Euclid、2023 年 DECam 位置和 10 月 15--17 日拟合的轨道，在查看任何 10 月 14 日图像之前被冻结。
+10 月 14 日的检测（S/N 26.1，两组独立曝光分别为 22.3 和 22.0）与冻结预报相差 0.023\asec；测得的运动
+（赤经、赤纬方向 $-2.730$、$-1.155$\asec\,h$^{-1}$）与预报（$-2.725$、$-1.148$）相符。
+另一项独立分析（独立代码、自行下载数据，并把 Euclid 与 2020 年 10 月的结果都当作待检验的论断）对四夜做了盲扫，
+峰值落在同一轨道上，与最初的位置相差 0.05--0.07\asec。它预先设定的显著性检验结果只是“弱”，因为其空白窗口被静止源残差主导。
+运行后另选的一组更干净的空白窗口能清楚地区分该天体：在共同位置上，逐夜信号的最小值对 \Pobj 为 20.9，而 181 个空白窗口最多为 1.8。
+
+\subsection{DES 与 CFHT，2016--2018 年}
+向更早年份外推时，冻结轨道沿轨迹方向的不确定度在 2016 年增大到约 60\asec，因此这些历元是沿预报线搜索的。
+DES 的 DECam 图像 \citep{Flaugher2015} 在 2016 年 9 月和 11 月显示了该天体；加入 2016 年拟合的轨道随后预报 2018 年 10 月 18 日的位置，
+误差 0.067\asec（S/N 5.2）。CFHT MegaPrime 图像 \citep{Boulade2003}（2017 年 9 月 22 日与 11 月 22 日，由 OSSOS 项目拍摄）
+给出联合 S/N\,17。独立分析用不含 CFHT 的轨道预报 2017 年，在 ${\le}0.2\asec$ 内以 S/N 13.2 和 19.6 找到该天体（空白叠加 $p\approx0.007$）。
+它在一条共同轨道上也看到了 DES 2016、2017 和 2018 年的信号（各约 S/N\,6），但所用统计量是事后定义的。
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.86\columnwidth]{figures/zh/fig4_residuals.pdf}
+\vspace{-6pt}
+\caption{2016--2023 年轨道的观测减计算位置：参与拟合的档案历元（实心）以及未参与拟合的 2019 年 MPC 小轨迹五个位置（空心）。
+2023 年 Euclid 与 DECam 位置的残差未随拟合保存，故未画出。}
+\label{fig:resid}
+\end{figure}
+
+\subsection{可能更早的记录：MPC 数据中的 2019 年小轨迹}
+在核查 \Pobj 是否为已知天体时，我把 MPC 孤立小轨迹文件（ITF，未关联观测；876 万条，2003--2026 年）与预报路径作了比较。
+有一条小轨迹相符：2019 年 11 月 1 日 Subaru（代码 T09）的五次观测，$g\approx24.4$--25.4，由其他观测者以临时编号上报。
+它的速率（2.58\asec\,h$^{-1}$，位置角 248$^\circ$）与预报（2.53\asec\,h$^{-1}$，位置角 247$^\circ$）一致。
+从未使用这条小轨迹的 2016--2023 年轨道，对其位置的预报误差为 0.10\asec（五个点全部在 0.23\asec 以内；\fig{fig:resid}）。
+这说明 \Pobj 可能已经被记录过一次，只是没有与任何天体关联。这一比较是事后做的，所以我把它看作一个迹象而不是检验，
+而且我没有查看过 2019 年的 HSC 图像本身。在 2016--2026 年的十个历元查询 JPL 与 IMCCE 服务，均没有与 \Pobj 相符的已编号或已命名天体。
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/zh/fig2_images.pdf}
+\vspace{-14pt}
+\caption{Euclid 与 Subaru 图像中的 \Pobj。\emph{上排：}2023 年 12 月 30--31 日的六张 Euclid VIS 叠加图，边长 $9.1\asec$
+（反转灰度；非北朝上），标注距第一张叠加图的小时数。\emph{下排：}Subaru HSC $r2$，边长 $8.2\asec$，以天体为中心：每夜的叠加图像，
+以及扣除静止模板后的差分图像。10 月 14 日（红框）为留出夜，未经平滑；10 月 15--17 日为搜索所用匹配滤波后的图像。
+各子图裁自存档分析中的图。}
+\label{fig:images}
+\end{figure*}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/zh/fig3_orbit.pdf}
+\vspace{-14pt}
+\caption{(a) \Pobj 在各历元的位置（符号）与预报路径（线）。(b) 各位置与未使用它们的轨道之间的偏差。颜色表示检验的设置方式；
+灰带为典型的单历元天体测量误差。}
+\label{fig:orbit}
+\end{figure*}
+
+
+\section{连接各历元：轨道}\label{sec:orbit}
+
+\fig{fig:orbit}a 显示了各历元沿路径的位置，表~\ref{tab:evidence} 汇总了每个历元的证据。每个档案历元都是用此前的轨道预报后找到的；
+\fig{fig:orbit}b 汇集了四种情形，即把某个位置与未使用它的预报进行比较。四者的偏差都 $\lesssim0.2\asec$，与单历元天体测量误差（0.08--0.15\asec）相当。
+
+文中给出的轨道使用 2023 年的位置（11 次 Euclid 曝光和 DECam 峰）、Subaru 2020 年和 DES 2016/2018 年数据，用 N 体模型
+（太阳与巨行星，DE440s，含光行时）拟合站心方向：$a=43.077\pm0.006$\,au，$e=0.0377\pm0.0001$，$i=0.506^\circ$，
+$\chi^2=16.5$，自由度 34。残差均小于 0.08\asec（\fig{fig:resid}）。形式误差假定关联正确、测量误差建模良好；真实不确定度可能更大。
+若关联成立，\Pobj 是一颗位于 $a\approx43$\,au、低倾角、低偏心率的天体，是冷经典带的典型特征；其动力学分类尚未正式判定。
+加入 CFHT 2004 与 2017 年后得到几乎相同的轨道（$a=43.081$\,au，$\chi^2=22.7/44$），但我不依赖它，因为 2004 年的检测在第二次分析中没有站住。
+
+\section{局限}\label{sec:limits}
+
+\begin{itemize}
+\item \textbf{工作方式。}我是有一定背景知识的业余爱好者，不是专业天文学家。分析是在我的指导下由 AI 编程助手完成的：
+Claude（Anthropic）负责 Euclid 搜索，GPT/Codex（OpenAI）负责 \Pobj 的档案后续追踪，之后又由 Claude 做了一次独立复核分析，
+把后续追踪的结果当作待检验的论断。因此本简报中的“独立分析”是指代码和数据处理上的独立，而不是参与者的独立。
+这个项目起初只是一次非正式的测试，想看看 AI 辅助分析能走多远；我现在分享出来，是因为结果似乎值得专家一看。
+\item \textbf{事后统计。}Subaru 10 月 15--17 日的搜索规则没有在得到结果之前提交；Subaru 的干净空白窗口统计量、DES 2016--2018 年共同轨道统计量
+以及 2019 年小轨迹的比较，都是在看过数据后定义的。10 月 14 日和 DES 2018 年的预报检验是事先设定的。
+\item \textbf{S/N 绝对值偏乐观。}复核分析所用的 HSC 缓存裁图没有方差平面，重采样图像存在相关噪声，空白窗口的分布是重尾的，
+因此峰值 S/N 不应被解读为误报概率。
+\item \textbf{有争议和缺失的历元。}CFHT 2004 年有争议，CFHT 2003 年不受支持；DECam 2024 年的弱信号未纳入。
+对 2019 年 10 月 2 日 Subaru $r2$ 图像的搜索没有找到可信的源（受亮星残差影响）。CFHT 2010 年的未检出与预期亮度存在轻微矛盾（零点仅取自文件头）。
+\item \textbf{测光。}DES 的测量给出 $r\approx23.4$--23.8，第二次分析给出 $r\approx24.7$--25.0，其他历元为 $r\approx24.2$--24.4。
+这一差异尚未通过统一定标解决。
+\item \textbf{档案搜索不完整。}Subaru 数据只搜索了 $r$ 波段，且只通过 HSC Legacy Archive 获取，该服务经常返回服务器错误。
+Subaru 的主档案（SMOKA）在本工作期间无法访问，并已公告自 2026 年 12 月起暂停服务。2019 年 11 月及 2021 年的 Subaru 图像没有查看。
+\end{itemize}
+
+\section{希望专家帮忙看的内容}\label{sec:ask}
+
+我认为凭公开数据和我自己的经验，已经大致做到了力所能及的程度，因此希望在以下方面得到指导：
+
+\begin{enumerate}[label=\arabic*.]
+\item \textbf{Subaru 2020 年的像素。}补充数据包列出了 HSC 各次曝光和预报位置，直接查看这四夜应该花不了多少时间。
+\item \textbf{2016--2023 年的关联是否令人信服，}以及对轨道及其不确定度的解读是否合理。
+\item \textbf{如何向 MPC 报告，}考虑到部分天体测量来自 Euclid，而且一条其他观测者上报的 2019 年未关联小轨迹似乎属于同一天体。我有意没有提交任何数据。
+\item \textbf{EES 慢速移动候选体列表}（565 条轨迹，含位置、速率和粗略距离）对 Euclid 太阳系方面的工作是否有用。
+\end{enumerate}
+
+\section*{数据、代码与致谢}
+\small
+本简报中的所有内容都可以追溯到公开仓库 \url{https://github.com/Atlantis138/euclid-ees-tno}
+（项目文档在 \texttt{docs/}，存档分析在 \texttt{archive/euclid-ees/}）；可浏览的摘要见
+\url{https://atlantis138.github.io/euclid-ees-tno/}。补充数据包（\texttt{brief/supplement/}，英文）包含天体测量、轨道解、
+观测文件索引以及缺失项目清单。本工作使用了 ESA Euclid DR1 数据（经 NASA/IPAC IRSA 与 ESA 科学数据中心获取）；
+由 Subaru 望远镜与日本国立天文台天文数据中心运营的 Hyper Suprime-Cam Legacy Archive 数据；NOIRLab Astro Data Archive 的 DECam 数据，
+包括暗能量巡天（DES）；经加拿大天文数据中心获取的 CFHT MegaPrime 数据；Gaia DR3 \citep{Gaia2023}；以及 JPL Horizons 与
+小天体证认服务、IMCCE SkyBoT \citep{Berthier2006} 和小行星中心。Subaru 望远镜在莫纳克亚山观测，该地对夏威夷具有文化、历史和自然意义。
+
+\begingroup\footnotesize
+\begin{thebibliography}{99}
+\bibitem[Berthier et al.(2006)]{Berthier2006} Berthier, J., Vachier, F., Thuillot, W., et al. 2006, ASP Conf.\ Ser., 351, 367
+\bibitem[Boulade et al.(2003)]{Boulade2003} Boulade, O., Charlot, X., Abbon, P., et al. 2003, Proc.\ SPIE, 4841, 72
+\bibitem[Euclid Collaboration(2026)]{EuclidDR1surveys} Euclid Collaboration 2026, Euclid Data Release 1 (DR1): The Euclid surveys at DR1, arXiv:2611.17040
+\bibitem[Flaugher et al.(2015)]{Flaugher2015} Flaugher, B., Diehl, H.~T., Honscheid, K., et al. 2015, AJ, 150, 150
+\bibitem[Fraser et al.(2008)]{Fraser2008} Fraser, W.~C., Kavelaars, J.~J., Holman, M.~J., et al. 2008, Icarus, 195, 827
+\bibitem[Gaia Collaboration(2023)]{Gaia2023} Gaia Collaboration, Vallenari, A., Brown, A.~G.~A., et al. 2023, A\&A, 674, A1
+\bibitem[Miyazaki et al.(2018)]{Miyazaki2018} Miyazaki, S., Komiyama, Y., Kawanomoto, S., et al. 2018, PASJ, 70, S1
+\bibitem[P\"ontinen et al.(2020)]{Pontinen2020} P\"ontinen, M., Granvik, M., Nucita, A.~A., et al. 2020, A\&A, 644, A35
+\bibitem[P\"ontinen et al.(2023)]{Pontinen2023} P\"ontinen, M., Granvik, M., Nucita, A.~A., et al. 2023, A\&A, 679, A135
+\bibitem[Tanaka et al.(2021)]{Tanaka2021} Tanaka, M., Koike, M., Naito, S., et al. 2021, PASJ, 73, 735
+\end{thebibliography}
+\endgroup
+
+\end{document}

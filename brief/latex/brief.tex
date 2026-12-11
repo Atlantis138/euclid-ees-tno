@@ -1,0 +1,275 @@
+\documentclass[10pt,twocolumn]{article}
+\usepackage[a4paper,top=1.7cm,bottom=1.9cm,left=1.6cm,right=1.6cm,columnsep=0.6cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx}
+\usepackage{graphicx,booktabs,amsmath,amssymb,xcolor,microtype,caption,enumitem}
+\usepackage[authoryear,round]{natbib}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor={rgb:red,0.1;green,0.25;blue,0.55}]{hyperref}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\bfseries\normalsize}{\thesection.}{0.5em}{}
+\titlespacing*{\section}{0pt}{1.1ex plus .3ex}{0.5ex}
+\titleformat{\subsection}{\normalfont\itshape\normalsize}{\thesubsection.}{0.5em}{}
+\titlespacing*{\subsection}{0pt}{0.8ex plus .2ex}{0.3ex}
+\captionsetup{font=footnotesize,labelfont=bf,labelsep=period}
+\setlength{\parskip}{0pt}
+\setlength{\bibsep}{1pt}
+\setlist{nosep,leftmargin=1.2em}
+\newcommand{\asec}{\ensuremath{^{\prime\prime}}}
+\newcommand{\Pobj}{P1-574}
+\renewcommand{\abstractname}{}
+
+\begin{document}
+
+\twocolumn[{
+\begin{@twocolumnfalse}
+\begin{center}
+{\large\bfseries A slow-moving-object search of the Euclid Ecliptic Survey and a\\[2pt]
+candidate trans-Neptunian object, \Pobj, recovered in archival data from 2016 to 2023}\\[8pt]
+{\normalsize Wenhan Peng}\\[1pt]
+{\small Independent Researcher}\\[1pt]
+{\small Research brief, December 2026 \;$\cdot$\; data and code: \url{https://github.com/Atlantis138/euclid-ees-tno}}
+\end{center}
+\vspace{-4pt}
+\begin{quote}\small
+\textbf{Summary.} I searched the public Euclid DR1 Ecliptic Euclid Survey (EES), 144 VIS observations covering
+16.01\,deg$^2$ near the ecliptic, for slowly moving objects ($\le1\asec$\,h$^{-1}$). The search recovered 21 known
+trans-Neptunian objects (TNOs) and kept 565 unidentified candidate tracks, most of them faint (VIS\,$\approx$\,25--26.5).
+Their efficiency-corrected surface density agrees with published TNO luminosity functions. One of the brighter candidates,
+\Pobj\ (VIS\,$=24.2$, 0.20\asec\,h$^{-1}$), was followed back through archival images. It is detected on four
+consecutive nights in Subaru Hyper Suprime-Cam (HSC) data from October 2020. An orbit fixed before the October 14
+images were inspected predicted that night's position to 0.023\asec. Detections in DES (2016, 2018) and CFHT (2017) images fit the same
+orbit, and an independent re-analysis with separate code reproduced the Subaru and CFHT detections. A 2016--2023 fit gives
+$a=43.08$\,au, $e=0.038$, $i=0.51^\circ$, which would place \Pobj\ in the cold classical Kuiper belt. There are also
+signs that the object was already recorded once: an unlinked tracklet in the Minor Planet Center's Isolated Tracklet File
+(Subaru, 2019 November 1, reported by another observer) lies $0.10\asec$ from this orbit's prediction. \Pobj\ is not a known object and nothing
+has been submitted to the MPC. The work was done by a non-professional with AI coding assistants; I would be grateful for
+an independent professional assessment (Sect.~\ref{sec:ask}).
+\end{quote}
+\vspace{6pt}
+\end{@twocolumnfalse}
+}]
+
+\section{How the search came about, and what it found}\label{sec:search}
+
+The Euclid Ecliptic Survey was a calibration-phase campaign in late December 2023 that pointed Euclid at the ecliptic,
+mainly to study asteroids \citep{EuclidDR1surveys,Pontinen2020,Pontinen2023}. Its public DR1 release made me wonder
+whether it also contained TNOs. Each field is covered by several VIS stacks within less than a day, so I first assumed
+that such short arcs could not say anything about distance. Because Euclid orbits the Sun--Earth L2 point, its own motion
+adds a parallax signal, and over 4--18\,h this is enough to measure a rough distance from the track curvature.
+
+The search linked detections in the VIS stacks into tracks moving at $\le1\asec$\,h$^{-1}$, with the Euclid
+observer position taken into account. Detection lists were frozen before candidates were looked at. Completeness was
+measured with 1\,890 injected moving sources (94\,\% recovered; 50\,\% completeness at VIS\,$=26.49\pm0.03$), and false
+tracks with time-shifted null tests (about 0.25 chance tracks expected over the survey). Of 633 tracks, 21 are known TNOs
+(93.9\,\% recovered per object and stack) and 565 unidentified tracks survived visual vetting (Fig.~\ref{fig:survey}b).
+Corrected for efficiency, the cumulative surface density is $N({<}25)=7.0\pm0.7$ and $N({<}26)=27.5\pm1.4$\,deg$^{-2}$,
+with a slope of $0.66$\,mag$^{-1}$, in line with \citet{Fraser2008} after an estimated colour shift VIS\,$\approx R+0.4\pm0.2$
+(Fig.~\ref{fig:survey}a). Single-exposure astrometry gives curvature distances at ${\ge}3\sigma$ for 86 candidates
+(24--59\,au, $\pm25$\,\%).
+
+None of the 565 candidates can be confirmed from Euclid alone: no EES field was revisited more than a day later.
+Two follow-up routes were tried. DECam happened to image part of the field on 2023 December~30--31. Ranging the candidates
+along their predicted parallax lines in those images was suggestive for a few. For \Pobj\ it gave a peak with S/N\,7
+at $r\approx24.4$, consistent with a distance of 43\,au, but the method failed its own test on known objects (2 of 6
+recovered), so I do not count it as independent evidence. Its position was nevertheless used, with Euclid, to steer the
+archival search, and it is included in every orbit fit below. Euclid NISP photometry supports the
+candidates statistically in two magnitude bins but cannot show motion. The more useful route turned out to be older
+archival images, which is the subject of the rest of this brief.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig1_survey.pdf}
+\vspace{-14pt}
+\caption{The Euclid EES search. (a) Efficiency-corrected cumulative surface density of slow movers (points, $1\sigma$)
+compared with the TNO luminosity function of \citet{Fraser2008}, shifted to VIS with an estimated colour (band: $\pm0.2$\,mag).
+Not corrected for losses on diffraction spikes. (b) Sky rate against mean VIS magnitude for the tracks kept after vetting.}
+\label{fig:survey}
+\end{figure*}
+
+\section{\Pobj\ in the Euclid data}\label{sec:euclid}
+
+\Pobj\ is a point source in all six VIS stacks of its field, taken over 12.5\,h on 2023 December~30--31
+(Fig.~\ref{fig:images}, top), at VIS\,$=24.21$ (range 24.10--24.37) and moving at 0.198\asec\,h$^{-1}$. Fitting 11
+single exposures gives a distance of 37.3\,au (range 31.5--45.8\,au). No known object within $5'$ is consistent with it
+(SkyBoT). NISP detects it in $Y$, $J$ and $H$. Its brightness and the DECam hint made it the natural first target for an
+archival search.
+
+\section{Recovery in archival data}\label{sec:recovery}
+
+\subsection{Subaru HSC, 2020 October 14--17}
+Archival HSC $r2$ images from the HSC Legacy Archive \citep{Tanaka2021,Miyazaki2018} cover the predicted region on four
+consecutive nights (programme o20121). A search of October 15--17 along the family of orbits allowed by the Euclid
+arc and the DECam position found a point source with joint S/N\,$\approx28$ (21.5, 11.7 and 10.6 per night) at $r2\approx24.2$, visible
+separately in two disjoint exposure groups each night (Fig.~\ref{fig:images}, bottom). The search rules for these three
+nights were not committed before the results, so I treat them as the discovery step rather than as a test.
+
+The test is October~14. An orbit fitted to Euclid, the DECam 2023 position and October 15--17 was frozen before any October~14 image was
+examined. The October~14 detection (S/N 26.1, two independent exposure groups at 22.3 and 22.0) lies 0.023\asec\ from the
+frozen prediction, and its measured motion ($-2.730$, $-1.155$\asec\,h$^{-1}$ in RA, Dec) matches the predicted
+($-2.725$, $-1.148$). A second, independent analysis (separate code, own downloads, Euclid+October 2020 data treated as
+claims to test) blind-scanned the four nights and peaked at the same orbit, within 0.05--0.07\asec\ of the first
+positions. Its pre-set significance test came out only ``weak'', because its blank windows were dominated by residuals
+of static sources. A cleaner blank set, chosen after the first run, separates the object clearly: the minimum per-night
+signal at a common position is 20.9 for \Pobj\ against at most 1.8 for 181 blanks.
+
+\subsection{DES and CFHT, 2016--2018}
+Extrapolating to earlier years, the frozen orbit's along-track uncertainty grows to about 60\asec\ in 2016, so these
+epochs were searched along the predicted line. DES DECam images \citep{Flaugher2015} show the object in 2016 September
+and November; an orbit fitted with 2016 then predicted the 2018 October~18 position to 0.067\asec\
+(S/N 5.2). CFHT MegaPrime images \citep{Boulade2003} from 2017 September~22 and November~22 (taken by OSSOS
+programmes) give joint S/N\,17. The independent analysis predicted 2017 from an orbit with no CFHT input and found the
+object at S/N 13.2 and 19.6 within $\le0.2\asec$ (blank-stack $p\approx0.007$). It also sees DES 2016, 2017 and 2018
+at a common orbit (S/N\,$\approx6$ each), but only with a statistic defined after the fact.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.86\columnwidth]{figures/fig4_residuals.pdf}
+\vspace{-6pt}
+\caption{Observed minus computed positions for the 2016--2023 orbit: archival epochs in the fit (filled) and the five
+2019 MPC tracklet positions, which were not used (open). Residuals of the 2023 Euclid and DECam positions are not stored with the fit and are not shown.}
+\label{fig:resid}
+\end{figure}
+
+\subsection{A possible earlier record: a 2019 tracklet in MPC data}
+While checking whether \Pobj\ is already known, I compared the MPC Isolated Tracklet File (ITF, unlinked observations;
+8.76 million entries, 2003--2026) with the predicted path. One tracklet matched: five Subaru (code T09) observations
+on 2019 November~1, $g\approx24.4$--25.4, reported by another observer under a temporary designation. Its rate
+(2.58\asec\,h$^{-1}$, PA 248$^\circ$) agrees with the prediction (2.53\asec\,h$^{-1}$, PA 247$^\circ$). The 2016--2023
+orbit, which never used it, predicts its position to 0.10\asec\ (all five points within 0.23\asec; Fig.~\ref{fig:resid}).
+This suggests that \Pobj\ may already have been recorded once, without being linked to anything. The comparison was
+made after the fact, so I regard it as an indication rather than a test, and I have not looked at the 2019 HSC images
+themselves. Queries of the JPL and IMCCE services at ten epochs from 2016
+to 2026 found no designated object matching \Pobj.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig2_images.pdf}
+\vspace{-14pt}
+\caption{\Pobj\ in Euclid and Subaru images. \emph{Top:} the six Euclid VIS stacks of 2023 December 30--31, $9.1\asec$
+on a side (inverted grey scale; not north-up), with hours since the first stack. \emph{Bottom:} Subaru HSC $r2$, $8.2\asec$
+on a side, centred on the object: stacked image and difference image after removing a static template for each night.
+The October~14 panels (red frame) are the held-out night, shown unsmoothed; October 15--17 are shown after the matched
+filter used in the search. Panels are crops of figures in the archived analysis.}
+\label{fig:images}
+\end{figure*}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig3_orbit.pdf}
+\vspace{-14pt}
+\caption{(a) Positions of \Pobj\ at each epoch (symbols) along the predicted path (line). (b) Offsets of positions
+from orbits that did not use them. Colours indicate how the test was set up; the grey band marks typical single-epoch
+astrometric errors.}
+\label{fig:orbit}
+\end{figure*}
+
+
+\begin{table*}[t]
+\centering\footnotesize
+\caption{Evidence for \Pobj\ by epoch. ``Pre-registered'' means the rule or prediction was committed to the repository
+before the images were examined. Independent analysis: separate code and downloads by a second AI-assisted analysis.}
+\label{tab:evidence}
+\vspace{-4pt}
+\begin{tabular}{@{}lllll@{}}
+\toprule
+Epoch & Data & Result & Test type & Independent analysis \\
+\midrule
+2023 Dec 30--31 & Euclid VIS & 6 stacks; S/N 35--46 per stack & discovery & -- \\
+2023 Dec 31 & DECam & S/N 7.0 peak on the Euclid parallax line & exploratory & -- \\
+2020 Oct 15--17 & Subaru HSC $r2$ & S/N 21.5, 11.7, 10.6; $r2\approx24.2$ & search & reproduced \\
+2020 Oct 14 & Subaru HSC $r2$ & 0.023\asec\ from frozen prediction; S/N 26.1 & \textbf{pre-registered} & reproduced \\
+2019 Nov 1 & Subaru (MPC ITF) & 5 obs., other observer; 0.10\asec\ from orbit & post hoc & -- \\
+2018 Oct 18 & DES DECam & 0.067\asec\ from orbit fitted with 2016; S/N 5.2 & pre-registered & weak (post hoc) \\
+2016 Sep 10, Nov 18 & DES DECam & 3 positions on the predicted line & pre-registered & weak (post hoc) \\
+2017 Sep 22, Nov 22 & CFHT MegaPrime & joint S/N 17.1 & -- & reproduced, $\le0.2\asec$ \\
+2004 Jul--Sep & CFHT MegaPrime & joint S/N 10.9 & -- & not significant ($p\approx0.08$) \\
+2003 Nov 22 & CFHT MegaPrime & marginal & -- & not supported \\
+\bottomrule
+\end{tabular}\\[2pt]
+\raggedright The quoted 2016--2023 orbit uses Euclid (11 exposures) and one DECam position from 2023, Subaru 2020 and DES 2016/2018; CFHT 2004 and 2017 enter only the alternative 2004--2023 fit (Sect.~\ref{sec:orbit}).
+\end{table*}
+
+\section{Linking the epochs: orbit}\label{sec:orbit}
+
+Figure~\ref{fig:orbit}a shows the epochs along the path, and Table~\ref{tab:evidence} summarises the evidence for each. Each archival epoch was found by predicting from the earlier
+orbit, and Fig.~\ref{fig:orbit}b collects the four cases where a position was compared with a prediction that did not use
+it. All four agree to $\lesssim0.2\asec$, comparable to single-epoch astrometric errors (0.08--0.15\asec).
+
+The orbit I quote uses the 2023 positions (11 Euclid exposures and the DECam peak), Subaru 2020 and DES 2016/2018, and is fitted with an N-body model (Sun and giant
+planets, DE440s, light time) to topocentric directions: $a=43.077\pm0.006$\,au, $e=0.0377\pm0.0001$, $i=0.506^\circ$,
+$\chi^2=16.5$ for 34 degrees of freedom. Residuals are below 0.08\asec\ (Fig.~\ref{fig:resid}). The formal errors assume
+the linkage is correct and the measurement errors are well modelled; the real uncertainties are likely larger.
+If the linkage holds, \Pobj\ is a low-inclination, low-eccentricity object at $a\approx43$\,au, typical of the cold
+classical belt; its dynamical class has not been determined formally. Adding CFHT 2004 and 2017 gives almost the same
+orbit ($a=43.081$\,au, $\chi^2=22.7/44$), but I do not rely on it, because the 2004 detection did not hold up in
+the second analysis.
+
+
+
+\section{Limitations}\label{sec:limits}
+
+\begin{itemize}
+\item \textbf{How the work was done.} I am an amateur with some background knowledge, not a professional astronomer.
+The analysis was done with AI coding assistants under my direction: Claude (Anthropic) for the Euclid search, GPT/Codex
+(OpenAI) for the archival follow-up of \Pobj, and Claude again for an independent re-analysis that treated the
+follow-up results as claims to test. The ``independent analysis'' in this brief is therefore independent in code and
+data handling, not in the people involved. The project began as an informal test of how far AI-assisted analysis
+could go; I am sharing it because the result now seems worth an expert's look.
+\item \textbf{Post-hoc statistics.} The rules for the Subaru October 15--17 search were not committed before the results;
+the clean-blank Subaru statistic, the DES 2016--2018 common-orbit statistic and the 2019 tracklet comparison were all
+defined after seeing data. The October~14 and DES 2018 prediction tests were set up in advance.
+\item \textbf{Absolute S/N values are optimistic.} The cached HSC cutouts used in the re-analysis lack variance planes, warped images have correlated noise,
+and blank-window distributions are heavy-tailed, so peak S/N should not be read as a false-alarm probability.
+\item \textbf{Disputed and missing epochs.} CFHT 2004 is disputed and CFHT 2003 is not supported; a weak DECam 2024
+signal is left out. A search of Subaru $r2$ images from 2019 October~2 found no credible source (bright-star residuals). A CFHT 2010 non-detection is in mild tension with the expected brightness (zero point from headers only).
+\item \textbf{Photometry.} The DES measurements suggest $r\approx23.4$--23.8, the second analysis $r\approx24.7$--25.0,
+and other epochs $r\approx24.2$--24.4. This has not been resolved with a common calibration.
+\item \textbf{Incomplete archive search.} Subaru data were searched only in the $r$ band and only through the HSC
+Legacy Archive, which often returned server errors. The main Subaru archive (SMOKA) was unavailable during this work and
+has announced a suspension of service from December 2026. Subaru images from 2019 November and from 2021 were not examined.
+\end{itemize}
+
+\section{What I would like an expert to look at}\label{sec:ask}
+
+I think I have taken this about as far as I sensibly can with public data and my own experience, so I would value
+guidance on the following:
+
+\begin{enumerate}[label=\arabic*.]
+\item \textbf{The Subaru 2020 pixels.} The supplementary package lists the HSC visits and predicted positions, so a
+direct look at the four nights should take little time.
+\item \textbf{Whether the 2016--2023 linkage is convincing,} and whether the orbit and its uncertainties are being
+interpreted sensibly.
+\item \textbf{How to report this to the MPC,} given that part of the astrometry comes from Euclid and that an unlinked
+2019 tracklet from another observer appears to belong to the same object. I have deliberately submitted nothing.
+\item \textbf{Whether the EES slow-mover candidate list} (565 tracks with positions, rates and rough distances) is of
+any use to the Euclid Solar System work.
+\end{enumerate}
+
+\section*{Data, code and acknowledgements}
+\small
+Everything in this brief can be traced to the public repository \url{https://github.com/Atlantis138/euclid-ees-tno}
+(project documents in \texttt{docs/}, archived analysis in \texttt{archive/euclid-ees/}); a browsable summary is at
+\url{https://atlantis138.github.io/euclid-ees-tno/}. The supplementary package (\texttt{brief/supplement/}) contains the
+astrometry, orbit solutions, an index of observation files and a list of what is missing. This work uses ESA Euclid DR1
+data (via NASA/IPAC IRSA and the ESA Science Data Centre); data from the Hyper Suprime-Cam Legacy Archive, operated by
+the Subaru Telescope and the Astronomy Data Center of NAOJ; DECam data from the NOIRLab Astro Data Archive, including the
+Dark Energy Survey; CFHT MegaPrime data via the Canadian Astronomy Data Centre; Gaia DR3 \citep{Gaia2023}; and the JPL
+Horizons and Small-Body Identification services, IMCCE SkyBoT \citep{Berthier2006} and the Minor Planet Center. The
+Subaru Telescope observes from Maunakea, which has cultural, historical and natural significance in Hawaii.
+
+\begingroup\footnotesize
+\begin{thebibliography}{99}
+\bibitem[Berthier et al.(2006)]{Berthier2006} Berthier, J., Vachier, F., Thuillot, W., et al. 2006, ASP Conf.\ Ser., 351, 367
+\bibitem[Boulade et al.(2003)]{Boulade2003} Boulade, O., Charlot, X., Abbon, P., et al. 2003, Proc.\ SPIE, 4841, 72
+\bibitem[Euclid Collaboration(2026)]{EuclidDR1surveys} Euclid Collaboration 2026, Euclid Data Release 1 (DR1): The Euclid surveys at DR1, arXiv:2611.17040
+\bibitem[Flaugher et al.(2015)]{Flaugher2015} Flaugher, B., Diehl, H.~T., Honscheid, K., et al. 2015, AJ, 150, 150
+\bibitem[Fraser et al.(2008)]{Fraser2008} Fraser, W.~C., Kavelaars, J.~J., Holman, M.~J., et al. 2008, Icarus, 195, 827
+\bibitem[Gaia Collaboration(2023)]{Gaia2023} Gaia Collaboration, Vallenari, A., Brown, A.~G.~A., et al. 2023, A\&A, 674, A1
+\bibitem[Miyazaki et al.(2018)]{Miyazaki2018} Miyazaki, S., Komiyama, Y., Kawanomoto, S., et al. 2018, PASJ, 70, S1
+\bibitem[P\"ontinen et al.(2020)]{Pontinen2020} P\"ontinen, M., Granvik, M., Nucita, A.~A., et al. 2020, A\&A, 644, A35
+\bibitem[P\"ontinen et al.(2023)]{Pontinen2023} P\"ontinen, M., Granvik, M., Nucita, A.~A., et al. 2023, A\&A, 679, A135
+\bibitem[Tanaka et al.(2021)]{Tanaka2021} Tanaka, M., Koike, M., Naito, S., et al. 2021, PASJ, 73, 735
+\end{thebibliography}
+\endgroup
+
+\end{document}

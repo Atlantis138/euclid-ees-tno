@@ -1,0 +1,22 @@
+{
+  "external_inputs": [
+    {"name": "MPC Isolated Tracklet File", "url": "https://www.minorplanetcenter.net/iau/ITF/itf.txt.gz",
+     "downloaded_utc": "2026-12-11T05:46Z", "last_modified": "Fri, 11 Dec 2026 05:27:11 GMT",
+     "bytes": 129545645, "sha256": "f310bece2d7226de3af54fb1d381f9e1c6d7ff605b4d9370a3b3a33e633e3479",
+     "kept_in_git": false},
+    {"name": "JPL DE440s", "url": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de440s.bsp",
+     "sha256": "c1c7feeab882263fc493a9d5a5b2ddd71b54826cdf65d8d17a76126b260a49f2", "kept_in_git": false},
+    {"name": "JPL Small-Body Identification API and IMCCE SkyBoT", "queried_utc": "2026-12-11 06:33-07:00",
+     "responses": "results/sbident_skybot.json (raw sb_ident JSON and SkyBoT text kept)"},
+    {"name": "CADC TAP caom2.Observation (CFHT proposals)", "queried_utc": "2026-12-11 ~06:05",
+     "query": "SELECT DISTINCT proposal_id, proposal_pi, proposal_title, proposal_project FROM caom2.Observation WHERE collection='CFHT' AND proposal_id IN ('03BL03','04AT03','04BL06','17BC09','17BF14')"},
+    {"name": "Subaru S20B accepted proposals", "url": "https://subarutelescope.org/Proposals/Pastinfo/s20b.html", "queried_utc": "2026-12-11 ~06:10"},
+    {"name": "MPC observatory codes", "url": "https://www.minorplanetcenter.net/iau/lists/ObsCodes.html"}
+  ],
+  "unreachable": [
+    "smoka.nao.ac.jp (connection failed)",
+    "www.naoj.org/Observing/Schedule/ (HTTP 403 from the site)",
+    "www.minorplanetcenter.net/iau/lists/ProgramCodes.html (HTTP 404)",
+    "hscla.mtk.nao.ac.jp metadata (credentials not set)"
+  ]
+}

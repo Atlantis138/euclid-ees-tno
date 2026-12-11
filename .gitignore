@@ -9,3 +9,10 @@ __pycache__/
 *.pyc
 # review574 regenerates this cache on demand
 archive/euclid-ees/review574/results/r2_horizons_cache.json
+
+# brief/ LaTeX build products (the PDF is copied to brief/P1-574_research_brief.pdf)
+brief/latex/*.aux
+brief/latex/*.log
+brief/latex/*.out
+brief/latex/brief.pdf
+brief/latex/brief_zh.pdf
