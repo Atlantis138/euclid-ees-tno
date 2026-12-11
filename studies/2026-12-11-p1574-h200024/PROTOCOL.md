@@ -51,3 +51,38 @@ Try the sources in this order: HSCLA `la2020`, HSC-SSP PDR3, SMOKA.
 ## What this study does not decide
 - Whether H200024 should be linked to P1-574 at the MPC, or who holds discovery credit. Those decisions belong to the MPC.
 - No MPC submission is made.
+
+## Amendment 1 (2026-12-11, after pixel access was obtained; before any pixel was read)
+
+**Seen so far.**
+- Steps A and B are complete (commit 1cf7545).
+- The owner then supplied an HSC-SSP PDR account (proxy-injected). The PDR3 file tree has night directory `pdr3_wide/02861/HSC-G`.
+- Warp cut-out *headers only* (`nodata=true`) at the H200024 position show six HSC-G visits from tract 9960, all on 2019-11-01, 150 s each. Their DATE-AVG (UTC) times are:
+  - 190194 at 06:09:36;
+  - 190250 at 07:18:46;
+  - 190262 at 07:37:10;
+  - 190336 at 09:43:46;
+  - 190348 at 10:02:04;
+  - 190402 at 11:38:16.
+- The five ITF observations match the last five visits in time. Visit 190194 was **not reported** in H200024.
+- No other PDR3 band has a warp at this position (R, R2, I, I2, Z, Y all return 404).
+- No pixel values have been read.
+
+**Procedure for step C**, fixed here. Code: `code/h200024.py` steps `pixels` and `stationary`.
+1. **Cut-outs.** For each of the six visits, a 40″ × 40″ PDR3 warp cut-out (image, mask, variance), `rerun=pdr3_wide`, `filter=HSC-G`, centred on the expected position.
+2. **Expected positions.**
+   - For the five reported visits: the ITF position of the matching observation, moved to the warp's DATE-AVG with the step-A linear motion.
+   - For visit 190194: the step-A linear motion extrapolated to its DATE-AVG, 1.15 h before the first reported point. Also listed: the prediction of the 2016–2023 orbit (`orbit_2016_2023`, site Subaru).
+3. **Photometry.**
+   - Background: sigma-clipped (3σ) median in an annulus of 3″–5″.
+   - Flux: summed in a circular aperture of radius 1.0″.
+   - Noise: standard deviation of the fluxes of 300 apertures of the same size placed at random in the cut-out, more than 3″ from the expected position, rejecting those that touch a masked or NaN pixel. This includes correlated noise from resampling.
+   - S/N = flux / noise.
+4. **Centroid.** Background-subtracted first moment within 1.5″ of the expected position, iterated three times from the expected position. Offset = centroid − expected.
+5. **Detection.** S/N ≥ 4 and centroid offset ≤ 1.0″ (frozen values).
+6. **Stationary check.** HSCLA `la2020` HSC-R warp cut-outs at the same six sky positions, from every visit not taken on 2019-11-01 (the earlier metadata probe listed a 2019-10-02 r2 visit). Same photometry. The check passes if no position has S/N ≥ 4 in any of those warps. If no such warp can be fetched, the stationary check is "not done" and the step-C verdict is "incomplete".
+7. **Same-night empty-sky control (descriptive).** In each g visit, measure the same aperture at the expected positions of the other visits that are at least 3″ away. This shows that the sky there is empty when the object is elsewhere.
+8. **Magnitudes (descriptive).** If the warp header gives a zero point (`FLUXMAG0`, or a calibrated-flux unit), convert the flux to an AB magnitude.
+9. **Images.** A PNG stamp per visit, with the expected position marked.
+
+**Verdict:** the frozen step-C rule. Visit 190194 is reported separately as an out-of-sample check: the tracklet's submitter did not report it, so a detection there at the extrapolated position is independent of the ITF positions.
