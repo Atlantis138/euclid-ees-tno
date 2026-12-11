@@ -1,0 +1,207 @@
+{
+ "source": "github.com/Atlantis138/hscla-cache",
+ "commit": "01ca995",
+ "archives": [
+  {
+   "name": "warps-center20",
+   "restore_root": "p1574",
+   "n_files": 133,
+   "compressed_bytes": 14894041,
+   "uncompressed_bytes": 46789869,
+   "parts": [
+    "archives/warps-center20.tar.zst.part-000"
+   ],
+   "archive_sha256": "cdc7ad83e89e77dd50a46e5dbdde00a34a2da9ed096483f5397cb3ed1fe38e5b"
+  },
+  {
+   "name": "warps-core00",
+   "restore_root": "p1574",
+   "n_files": 133,
+   "compressed_bytes": 65477558,
+   "uncompressed_bytes": 274885401,
+   "parts": [
+    "archives/warps-core00.tar.zst.part-000",
+    "archives/warps-core00.tar.zst.part-001"
+   ],
+   "archive_sha256": "537407e56bf75aca72214199bec7a072451dc2bf330dad61c6d2054c8fb1bd86"
+  },
+  {
+   "name": "warps-core01",
+   "restore_root": "p1574",
+   "n_files": 133,
+   "compressed_bytes": 60623043,
+   "uncompressed_bytes": 274885445,
+   "parts": [
+    "archives/warps-core01.tar.zst.part-000",
+    "archives/warps-core01.tar.zst.part-001"
+   ],
+   "archive_sha256": "d6dc342c6e6f58797b0638f8e4b76d6632468c639cc1866a5e47900b59430ea3"
+  },
+  {
+   "name": "warps-core02",
+   "restore_root": "p1574",
+   "n_files": 133,
+   "compressed_bytes": 73174352,
+   "uncompressed_bytes": 274505241,
+   "parts": [
+    "archives/warps-core02.tar.zst.part-000",
+    "archives/warps-core02.tar.zst.part-001"
+   ],
+   "archive_sha256": "c86bb4d33e8f642d3e87762554e23118ea6bd358cb3e9d7bc6e650391b6bfff0"
+  },
+  {
+   "name": "warps-core03",
+   "restore_root": "p1574",
+   "n_files": 133,
+   "compressed_bytes": 82760935,
+   "uncompressed_bytes": 274885445,
+   "parts": [
+    "archives/warps-core03.tar.zst.part-000",
+    "archives/warps-core03.tar.zst.part-001"
+   ],
+   "archive_sha256": "35d47f1bc2ae000f732dc51087ec77c9696815e3b4de608db8707a6a82cf369a"
+  },
+  {
+   "name": "warps-core04",
+   "restore_root": "p1574",
+   "n_files": 133,
+   "compressed_bytes": 72859065,
+   "uncompressed_bytes": 274885401,
+   "parts": [
+    "archives/warps-core04.tar.zst.part-000",
+    "archives/warps-core04.tar.zst.part-001"
+   ],
+   "archive_sha256": "5c36922819fd7ff1595a0387dfe6d68ce6380b330f78cfe64cd761955b34561c"
+  },
+  {
+   "name": "warps-core05",
+   "restore_root": "p1574",
+   "n_files": 133,
+   "compressed_bytes": 98840929,
+   "uncompressed_bytes": 274505285,
+   "parts": [
+    "archives/warps-core05.tar.zst.part-000",
+    "archives/warps-core05.tar.zst.part-001",
+    "archives/warps-core05.tar.zst.part-002"
+   ],
+   "archive_sha256": "fc14e5c2ee2151f6f607adede2378a3abffed421c586977dded26616d7c577d4"
+  },
+  {
+   "name": "warps-core06",
+   "restore_root": "p1574",
+   "n_files": 133,
+   "compressed_bytes": 64443537,
+   "uncompressed_bytes": 275265561,
+   "parts": [
+    "archives/warps-core06.tar.zst.part-000",
+    "archives/warps-core06.tar.zst.part-001"
+   ],
+   "archive_sha256": "2b072cd19b2d4d22c3d923253cf4da9706995b3a21885041b3ff14c76cb5d5c7"
+  },
+  {
+   "name": "warps-outer01",
+   "restore_root": "p1574",
+   "n_files": 133,
+   "compressed_bytes": 41015103,
+   "uncompressed_bytes": 389693722,
+   "parts": [
+    "archives/warps-outer01.tar.zst.part-000"
+   ],
+   "archive_sha256": "5fe34c02ded3aa2bf3522d5e058b55c730a587b0619970ecb07204d9503081d7"
+  },
+  {
+   "name": "warps-outer02",
+   "restore_root": "p1574",
+   "n_files": 133,
+   "compressed_bytes": 129768996,
+   "uncompressed_bytes": 390073927,
+   "parts": [
+    "archives/warps-outer02.tar.zst.part-000",
+    "archives/warps-outer02.tar.zst.part-001",
+    "archives/warps-outer02.tar.zst.part-002",
+    "archives/warps-outer02.tar.zst.part-003"
+   ],
+   "archive_sha256": "1438b21e1b25824fcaa5d7cdbf7e7048801b38d1af92bc53a1f120143dff4b1a"
+  },
+  {
+   "name": "2019-warps",
+   "restore_root": "p1574",
+   "n_files": 294,
+   "compressed_bytes": 9887871,
+   "uncompressed_bytes": 35270317,
+   "parts": [
+    "archives/2019-warps.tar.zst.part-000"
+   ],
+   "archive_sha256": "1705ac3067c890ef097a7df30f6f3ca09cdee39a790c39ad33ca96bfd1cee15b"
+  },
+  {
+   "name": "known-warps",
+   "restore_root": "p1574",
+   "n_files": 45,
+   "compressed_bytes": 8999,
+   "uncompressed_bytes": 14283336,
+   "parts": [
+    "archives/known-warps.tar.zst.part-000"
+   ],
+   "archive_sha256": "e34b91f32ecbd482978efbb3953097172a72d5d76119a297b417f61ee6984f69"
+  },
+  {
+   "name": "linked-warps",
+   "restore_root": "p1574",
+   "n_files": 29,
+   "compressed_bytes": 13606945,
+   "uncompressed_bytes": 32423713,
+   "parts": [
+    "archives/linked-warps.tar.zst.part-000"
+   ],
+   "archive_sha256": "a78de70dbf296aaedfee01d2c919d055704e755cefe2a8804d6c9a33f468c2f0"
+  },
+  {
+   "name": "known-control",
+   "restore_root": "p1574",
+   "n_files": 53,
+   "compressed_bytes": 3517669,
+   "uncompressed_bytes": 17683458,
+   "parts": [
+    "archives/known-control.tar.zst.part-000"
+   ],
+   "archive_sha256": "7eb76acdf9beba447d85ab5152e8002d71a76301588f9c25a250cc585bd47e67"
+  },
+  {
+   "name": "archive-responses",
+   "restore_root": "p1574",
+   "n_files": 3,
+   "compressed_bytes": 16269100,
+   "uncompressed_bytes": 50349506,
+   "parts": [
+    "archives/archive-responses.tar.zst.part-000"
+   ],
+   "archive_sha256": "03c0ea13a63dbed48ebd7e3736686c86a532fa867082355601fddce0c0cb1a6d"
+  },
+  {
+   "name": "holdout-hsc",
+   "restore_root": "p1574holdout",
+   "n_files": 66,
+   "compressed_bytes": 50583843,
+   "uncompressed_bytes": 172810693,
+   "parts": [
+    "archives/holdout-hsc.tar.zst.part-000",
+    "archives/holdout-hsc.tar.zst.part-001"
+   ],
+   "archive_sha256": "da9b85da178eb6b0de41e87dc0c1ebd4dff2d4ab830ea8bfca9ad9395a7cdf64"
+  },
+  {
+   "name": "oct14-only",
+   "restore_root": "p1574holdout",
+   "n_files": 50,
+   "compressed_bytes": 37948949,
+   "uncompressed_bytes": 104123145,
+   "parts": [
+    "archives/oct14-only.tar.zst.part-000"
+   ],
+   "archive_sha256": "919f8fa2e24ca7b816667205460606c4ea0e17e30c43e731629e17ce3a946fd2"
+  }
+ ],
+ "total_files": 1870,
+ "total_uncompressed_bytes": 3177319465
+}

@@ -1,0 +1,11 @@
+# Large or regenerable data never enters git (docs/DATA.md)
+*.fits
+*.fits.gz
+*.fz
+work/
+**/pipeline/work/
+.venv/
+__pycache__/
+*.pyc
+# review574 regenerates this cache on demand
+archive/euclid-ees/review574/results/r2_horizons_cache.json

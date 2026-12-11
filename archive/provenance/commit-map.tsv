@@ -1,0 +1,153 @@
+original_sha	migrated_sha	date_utc	author	subject
+3a2eab06be2bcc96e47b0f8da4c1c25e57da7970	f2a79de781799f671a7bc675e6132aa41cc97870	2026-12-09T15:32:22+00:00	Claude	euclid-ees: phase 0 plan, committed before any processing
+ddd17e7b69db2e0df6955d86f1d4087a6b6b456a	70fb4ab3ba39f37a173342279ea02b27e6f8c14b	2026-12-09T15:43:56+00:00	Claude	euclid-ees: S1 inventory, S2 predictions from Euclid, phase-0 subset (frozen before any image download)
+4698912ee21d1ebfc210f406578c64b22385b1c0	b7c76c558c8232d614ffa4f5e68933211ec27778	2026-12-09T16:38:52+00:00	Claude	euclid-ees: timing check, extraction, Gaia astrometry, first recovery and motion-search rehearsal
+1beb17b9b95de5cf5d9180027c89ba4a22a5042c	0caa4d0fd1c74b13c3d4cf5e9b322b751e0ab5a6	2026-12-09T17:54:10+00:00	Claude	euclid-ees: acceleration-aware motion search, null and fake tests, vetting, NISP photometry, report script
+31c39d3e2c203d94bd33fbb1e3ec0aa8d0898988	75b6020fc180b24962f1113048ae99af638a9da9	2026-12-09T23:29:28+00:00	Claude	euclid-ees: phase 0 report, candidate strip figure
+6324e1a2dc24d4653587c7214cc7f3500f4f8d41	887e06b0c60af1af2b521f43c26e465f4a802e47	2026-12-10T01:22:22+00:00	Claude	euclid-ees: phase 0 web page with sky coverage, field preview, blink stamps and test charts
+edbe97abdc7b313376afddca53c47245ef4f8501	dec2109cc71553c1f60c0870719d774ffd3ec50c	2026-12-10T01:52:31+00:00	Claude	euclid-ees: phase 1 pre-registration, per-observation Gaia astrometry, survey driver
+00734a80da075946ae6cf611d9c050f7d43af371	0f0ad190a2f956aa27f0630fa5ed805f601a3614	2026-12-10T01:59:25+00:00	Claude	euclid-ees: decision D7 (static rule A kept), tiled search script
+da8237b7051fccc00382b3d28923d677d74eb4a0	3a980a56d2a9bc817ac1c07e8aad9275157e3784	2026-12-10T02:09:56+00:00	Claude	EES phase 1: single-exposure astrometry (validated on known TNOs), injection-set driver, recovery over all obs
+e29a92b23c548c348a13c1558725afe007c1f193	736bbeec05389ab9e3f443769142457ef9950142	2026-12-10T02:11:39+00:00	Claude	EES phase 1: distance-pull validation of single-exposure astrometry (p = 0.44, passes)
+4e0ce0302014c97f3fd8f18b0ab26f8df36da81a	dc642c9053424041c05eb45be695af726b5e750a	2026-12-10T02:14:42+00:00	Claude	EES phase 1: collector, blind-reveal vetting, NISP and MPC ITF steps for the full survey
+c2ce96c4f36f0c156b1c19b3f6c167af769aced1	e026559e3a6c5cbc81cbe2993c9a4407b2c0326a	2026-12-10T02:18:18+00:00	Claude	EES phase 1: surface-density step; survey progress checkpoint
+1c18b6fa3ba292fb236d96c6ddbaf56bc5e1f0c2	3359faa144ef1ee0786f34e66efa92174fd08218	2026-12-10T02:22:12+00:00	Claude	EES phase 1: survey progress checkpoint
+99b6c8143d5c20f4862c40e7f7d4f0822050f759	b8aa771d370a5c6fdee129fd67b46928c0a30a1e	2026-12-10T02:27:11+00:00	Claude	EES phase 1: survey progress checkpoint
+f82073b15006105d0264bb5b838aed2ed0560217	ca7e679beda89b501dbab4622ee4cb53f9a424d0	2026-12-10T02:34:15+00:00	Claude	EES phase 1: cap fake placement at the strip ends; tile 0 (no area covered 3 times)
+d08a7d86fd6d750bbffbb86f8d7f8de635f5e3bc	426ad43d5dd4285fa950e35ca029423efc360b08	2026-12-10T02:38:44+00:00	Claude	EES phase 1: survey progress checkpoint
+611b388a6e9032357d68c128e5e9ac94385729b3	b068eea58ce04de70f2c21ed82cc63568cb18849	2026-12-10T02:43:46+00:00	Claude	EES phase 1: survey progress checkpoint
+6198236cafa814fae2194767c5f275173d65265d	9ba1ce2d4c80327fdf3d8a505cc9ad458cbbf634	2026-12-10T02:48:27+00:00	Claude	EES phase 1: survey progress checkpoint
+c802d9d8ed140bb742aae3757a5bd310892e1b13	02b041399b5c0665c811bfe01b262f7cc486a53a	2026-12-10T02:53:13+00:00	Claude	EES phase 1: survey progress checkpoint
+d1ef58cfaea4c032668c2af09d7d30c5f9a72f88	19666068ee3e85a4a0990f384aa820a305c8d5ef	2026-12-10T02:53:38+00:00	Claude	EES phase 1: injection driver re-downloads images whose download markers survived extraction
+5cd872fce528a524068d367b6ce444fc4cccae87	f7751ba7a1c0e910037837cb64f0b8b1dce475a6	2026-12-10T02:57:19+00:00	Claude	EES phase 1: injection depth on 66211 (m50 26.47, phase-0 66306: 26.51)
+4a58222381ca20b07cf305a8c834f2e98a31b232	b8ddd4359f0f27b2fb69a1f2c04cdbb396c7a5b2	2026-12-10T02:58:57+00:00	Claude	EES phase 1: survey progress checkpoint
+e32fca9973e97a2a24ecf9be98c4299b9aec1198	a88a16e8be31c2a4ee3c82c3fbb20ee39352d6f7	2026-12-10T03:00:42+00:00	Claude	EES phase 1: tile 1 searched
+aef1db692583f1af8f68c02bfe71f36059b58d03	243100d4e222f6651b16ce1bb53cd8af7b9b6bec	2026-12-10T03:03:48+00:00	Claude	EES phase 1: survey progress checkpoint
+bd10156388e6a89142e043c31cc490b347feefe4	a7c26a6f37a9893802578db93aff3eb5ca7ba350	2026-12-10T03:13:37+00:00	Claude	EES phase 1: D9, five observations without DR1 VIS stacks are left out of the tiles
+e03f64a60c93aef1683a0b64e2233b061c5b36b1	3c7d189373c544882875bf2091dd33ef706760db	2026-12-10T03:14:53+00:00	Claude	EES phase 1: tile 2 searched
+f31fbb710b4e2404309c02e132859c3b079ce452	7dcdb37fc66cd11ef0425d9b5ab408b4e56e09db	2026-12-10T03:18:37+00:00	Claude	EES phase 1: survey progress checkpoint
+1e3eb3318ec89dd5e8164e3fb285c46a00a17672	becd73c97ea5b08e3d2ad23bc2a3d488ec5eae52	2026-12-10T03:34:38+00:00	Claude	EES phase 1: survey progress checkpoint
+f20c92d8a25c47553f90e849beb11f2ba7b57da6	28b83b0a822f94a13e63aecaa05dee0400c2187a	2026-12-10T03:35:14+00:00	Claude	euclid-ees: external verification plan (criteria fixed before looking at data)
+4360ab2d86e7efcf2214e0ff07fb562248c92286	ab873bbd9084e11865cda8884ff8fcfaa331862b	2026-12-10T03:37:18+00:00	Claude	euclid-ees: D7, fix JD conversion in external-verification plan (before any data)
+55fe39d0ce9d38d9812532df19430d27d4d54bf9	e1f676b4816980e8082f174e5a3b8cdb730644c4	2026-12-10T03:59:40+00:00	Claude	euclid-ees ext: A/B/C/D scripts, D8-D10, D3 ghost check
+8cb333bc076ef6bdc330d05a9efa377d2f8dbba0	33cffb5249d3ab9515fdf0a165c4cd15c69ae347	2026-12-10T04:04:40+00:00	Claude	EES phase 1: survey progress checkpoint
+803ae085690cc68e61024c67b852dc726e918ed1	5158c7160e091df73005a2a16cc5458c24625b6d	2026-12-10T04:06:20+00:00	Claude	euclid-ees ext: step A results (mpc_match.json), stack refactor, report script
+ae7d04b3ad6008b03a7250dcfb22763d2910c221	35cebf3f60d1ecff62273644c6922530bed30a03	2026-12-10T04:07:33+00:00	Claude	EES phase 1: tile 3 searched
+c9d7fbb2b56b56a188f94af51137d8ed80cc536a	d03f0279eaaf9f1c916ac30d97c870ddd2bb0a8e	2026-12-10T04:14:15+00:00	Claude	euclid-ees ext: zero-point fallback fix, riz supplementary search for candidates
+262660d768747507dc43d0214b61e03fc22e043c	c7751d34fcf8a78c6cc568e0f227c6e936f2043f	2026-12-10T04:16:06+00:00	Claude	EES phase 1: injection depth on 66229
+167b9494be6594774703a5bfa917892e14387012	0b220da7d174582a624c2baf5ed9ea1c4cd28518	2026-12-10T04:17:16+00:00	Claude	euclid-ees ext: D2 NISP blank control result, D11 post-hoc script
+da07c881ac7d398e1ad7f0d3499ad071250bc003	c30640ef5dc549a8560590d315bd99aa497a20b0	2026-12-10T04:17:20+00:00	Claude	euclid-ees ext: D11 post-hoc NISP blank result
+8b28620c4ed3100d9fc5de672f5f3d0bc39741d6	684e41a04bd650efae3cf206b0959bfb265f8ae0	2026-12-10T04:22:51+00:00	Claude	EES phase 1: tile 4 searched
+afed021d3256ac18a76fc03c598fe671b0511c9c	df67c03a81c5af6fc8a6a9ccb3c99dd1413b9c38	2026-12-10T04:34:45+00:00	Claude	EES phase 1: survey progress checkpoint
+47152a4ae8e954c2c4b50a03c3cf4cde621159a6	277d249e3210a39da7dacb12819ce1e0f9191997	2026-12-10T04:34:55+00:00	Claude	EES phase 1: survey progress checkpoint
+9d111b1779ccbe78019ba80985b2c9a686b91988	30e90880f81e0565ae7fc48e054f2e344f95c373	2026-12-10T04:56:48+00:00	Claude	ext_report: show QT91 vetoed peak distance as reference (not counted)
+0a1c586c86ce07b4bf491f2ed7249c7397890202	e1a0487c28628d34839102593f4c7e48010b1a0d	2026-12-10T04:57:47+00:00	Claude	ext_report: handle unrecovered known objects
+05820e88a848e9ba826eaeeb22a162d3f18c61e3	03ceca0eeab88bd4cf47a3c2546d515c972f54b8	2026-12-10T05:04:47+00:00	Claude	EES phase 1: tile 5 searched
+a1f1c10883aa95f62eca150b88d13dc68a8e7286	de1ef503bba6cc551a1cd337fb0dfd0177fef54a	2026-12-10T05:22:14+00:00	Claude	External verification: B/C results, EXT_REPORT.md, data/ext.json, figures, page section 10
+b21df9c1a244974ec3e1e70e3620d2594d7a8478	d4ba1ed913cc461397a25c2535db4b4d83dbdb79	2026-12-10T05:30:38+00:00	Claude	Merge branch 'claude/ees-phase0-external-verification-4kq3tl': EES phase 0 external verification
+33a545133eea3bd33f3830ed7145d7d9b576925a	48c6da0299ecdf535669627697222350ddcca05f	2026-12-10T05:32:11+00:00	Claude	EES phase 1: tile 6 searched
+0312e1bfa368c7119f5d1b625371362cc4fea403	f144dcfd7e09262175c293dd6a721621bf3caafd	2026-12-10T05:35:04+00:00	Claude	EES phase 1: survey progress checkpoint
+7bbab4bc05d9f301eb48f97a67aae8b4eff3d73e	4eb7ec57235fed7e6ab85bb0d5df5a93e33a69a1	2026-12-10T05:40:08+00:00	Claude	EES phase 1: injection depth on 66247
+f895fa52cdcbcb1cb4b66bb5f1f6175689c868e5	79374317e9c2208fa17cf35bdb385d2c3a79c420	2026-12-10T06:03:31+00:00	Claude	EES phase 1: tile 7 searched
+da691868a7174457026a9529c7418a3f3b647c3e	5c12e5cf92f9ae5c45e28410a446aa24a8ddec1b	2026-12-10T06:05:39+00:00	Claude	EES phase 1: D10, known-body identifications need a good orbit and consistent motion
+a0853ffd79e0193625efa1f9078ea823bb8ad39b	c3700e6d3a8f26ffc85cf7b193eb70b7b8e9fc45	2026-12-10T06:32:41+00:00	Claude	EES phase 1: tile 8 searched
+ca7ec5bd666b1725459194604e96a7b83711c3ec	c5512e58eb7c72e7d3cf8e1d57dd72951461e5f8	2026-12-10T06:35:46+00:00	Claude	EES phase 1: survey progress checkpoint
+bc7859689e1acd0100b8884719bd36a9a4226184	d8bc47c739f8343275564dd717352218a204b739	2026-12-10T07:04:56+00:00	Claude	EES phase 1: tile 9 searched
+e03ef959d3c49a102552ec0c0ef068ee94485558	90c95cc0063a084b2b9c52252a9c2788d445b472	2026-12-10T07:09:24+00:00	Claude	EES phase 1: injection depth on 66265
+a29e1f85f2e7441861894e4e7194760cc7d347b5	58190a872b076ac587f75d3faae36977246f871a	2026-12-10T07:35:58+00:00	Claude	EES phase 1: survey progress checkpoint
+a11daed71c3d0ee9495c223eb4c68ba56e05ddf8	0448be19a13e413790102a482b8a7dd9548493e7	2026-12-10T07:36:44+00:00	Claude	EES phase 1: tile 10 searched
+53bfc8210751b5b3a1f5b2c323b2991cf42932cf	1669fe34b38cdb108d01cb5127e5e4858fff7a8e	2026-12-10T08:06:03+00:00	Claude	EES phase 1: survey progress checkpoint
+358454937aa839ac8e8070cf58198cab0b2ed1dd	9cbf4c26b1a65ce70993872bf85d5a23233eec3f	2026-12-10T08:08:04+00:00	Claude	EES phase 1: tile 11 searched
+55675b8e7f7f2829b435bd38ef1c83b54ad804d9	ab009e3a0b90e242956ffe83dafe6b75aa7be516	2026-12-10T08:36:09+00:00	Claude	EES phase 1: survey progress checkpoint
+4c01e3d18be4521b1291ce9a1e5b58a6a42e1c4c	3af7b6ac31017d866889a5817e363605276bd66e	2026-12-10T08:39:53+00:00	Claude	EES phase 1: tile 12 searched
+d4b31c2d5010ad1ae6b65dd74ac949731f92c569	d6b6f2bbb350f1bb1324e3dffd4b7ce2c46a4e97	2026-12-10T08:48:31+00:00	Claude	EES phase 1: injection depth on 66283
+803e188db12d0e05438d73fabdc34bb18851d9e7	b47d6a0bc0bb832694a164781cd9ca23d372cb0f	2026-12-10T09:06:14+00:00	Claude	EES phase 1: survey progress checkpoint
+a812440d229d79af98d4b8e6ed612fa5c5e6e6ea	c5b30b65a89c9a5c6d345de1fb128b1129eb3b8a	2026-12-10T09:11:54+00:00	Claude	EES phase 1: tile 13 searched
+cb2d2bf6140b0028344241d1e422f7a6c4050a66	b60ca92fa79353d5154533633b40084b0cd320ca	2026-12-10T09:36:20+00:00	Claude	EES phase 1: survey progress checkpoint
+569165cdbad602036720c676a755b30bdfc23a99	ad36ff147939545e2f52410236cf1dafd61e3a6a	2026-12-10T09:43:31+00:00	Claude	EES phase 1: tile 14 searched
+f4ec664bbbb1bc78607c0dcd21efc3a4c6f95428	7386eac4d2274231dd0143b6075af8ba719e5f24	2026-12-10T09:49:37+00:00	Claude	EES phase 1: survey progress checkpoint (before container restart)
+ba54e35d568b9d9ff79833521fb23223d8ec7424	774bd5a7ba258134fefc985d66cd7e877c813274	2026-12-10T09:50:28+00:00	Claude	EES phase 1: survey progress checkpoint
+8d5ab75e297325ccab28df81c6854812db777978	847027c0fb14499eeb70e3df2eec7eeebab5b075	2026-12-10T09:56:33+00:00	Claude	EES phase 1: survey progress checkpoint
+e424f609b2c7af93f26c6f685a04221ddf86f46e	afed2663da171817a120ee44d3a9ec0b6346e8df	2026-12-10T10:16:19+00:00	Claude	EES phase 1: tile 15 searched
+48d10ea46fb82e74b7950261becf46be97896337	44b5b8f33744daf8586b75f7534b4e8358ead75e	2026-12-10T10:23:12+00:00	Claude	EES phase 1: injection depth on 66301
+0f56bd2e67f37684f6f80e9ad240ba83231041f2	1f8f6b1fa43a2cc938124368f94a9d3f20313e89	2026-12-10T10:26:38+00:00	Claude	EES phase 1: survey progress checkpoint
+651ae40b181db6325ca6db874a9348105d2051b4	dd73955a8ac86eaf985e36441b22062e8d4b9e64	2026-12-10T10:31:40+00:00	Claude	EES phase 1: tile 16 searched
+7868cc25ffb155b02d50796442c946185e47aee3	80c53f75cf50c9db583095dcfe86ce089585de6a	2026-12-10T10:49:36+00:00	Claude	EES phase 1: tile 17 searched
+4416c2491a5e76701a1f4ba5aa40601c2ee984c3	87e12f4cfc7930fbfa83c4fd98df8fa8e0c452c0	2026-12-10T10:56:45+00:00	Claude	EES phase 1: survey progress checkpoint
+5a77e8e161671db3bdf3ea445dd4e9ecf16eaabb	b2cf10ad08dc32ddbc93a13c111fbea1f855e730	2026-12-10T10:57:51+00:00	Claude	EES phase 1: report collector and figures script
+1c48e81e5ecc3dfc0f63533d05c26f77abaab231	9c61077138cbfd2ec01223a0ab0e0e9be0de4bec	2026-12-10T10:59:13+00:00	Claude	EES phase 1: single-exposure astrometry phase-1 mode (known TNOs as validation set, kept candidates <= 25.5)
+14f10b872f55714f1090e6409227f805dbb3dc31	b656303c685618a99f700d75e40f6975b7cdf226	2026-12-10T11:26:53+00:00	Claude	EES phase 1: survey progress checkpoint
+b844436f944ac612f6e4a587b87414e1caa1afdc	a011f00445e49a4298e6d0f9160c79a71dfc1316	2026-12-10T11:29:52+00:00	Claude	EES phase 1: tile 18 searched
+df59992d8458095864db284148e899e807fa8f68	8460495dcbceab56e89bb7fb1ec37b5d572bd824	2026-12-10T11:37:17+00:00	Claude	EES phase 1: injection depth on 66319
+871bca59e90876a17b0786676f3139abd84a8b93	0e7b639157ec0f35b6ce22ebb991f016f0effadb	2026-12-10T11:46:07+00:00	Claude	EES phase 1: tile 19, survey extraction through 66322
+21d27b6e90fd8d0b3b724f453716cdd5564c2685	157ebab6518286fe6823631bee993669004e0d28	2026-12-10T11:57:01+00:00	Claude	EES phase 1: survey extraction through 66325
+9b048e7a5c1ba7fc2246b4a4677098aba2f2ab10	6293da7d7ebe88f68ef893c951582077fa1e52e0	2026-12-10T12:16:42+00:00	Claude	EES phase 1: tile 20 and survey progress
+14798681ceb708fb65cd8d0794bf9bbad7741e08	1715a3a48af99b237e333719f90d77cfd38e583f	2026-12-10T12:27:09+00:00	Claude	EES phase 1: survey extraction through 66334
+556a13a604950e4f6562c03dcdae862ae48dbf1e	d67fc1f57880ce65dafa2dcb1baf436ae7bff29f	2026-12-10T12:35:44+00:00	Claude	EES phase 1: injection depth on 66337 (pre-registered set complete)
+11d31b88dd81404f7b8fa18832074afc84d50c6f	125c7bb57e604a6de25ad0443eb87081659b1cee	2026-12-10T12:40:47+00:00	Claude	EES phase 1: survey progress
+fe1721a7359a170fefc3ed82c67206a92ad93457	d71dd3d70f481eb0e431d23ea3e6c11ce7e04280	2026-12-10T12:41:30+00:00	Claude	EES phase 1: tile 21
+2b5b37655ae6e4d44163b83bc52fa942bd002358	3367ba581c8a4478e95bba11969d26a85e102ed9	2026-12-10T13:03:50+00:00	Claude	EES phase 1: tile 22 and survey progress
+2850f2a5d173e0855911e35d482d749c013d68c9	f6652feb89d34806078c3e0221dd6eba8e6e0621	2026-12-10T13:10:51+00:00	Claude	EES phase 1: survey extraction through 66348
+6dd02ddca677f11f3d8ec75fa76ab877c1fdab71	ad5767c17b4e87ce8107769d6ea75d4801073c9e	2026-12-10T13:14:38+00:00	Claude	EES phase 1: tile 23
+a767d64d293dc25308d27d38a585d901fe04cf33	c847edcb3f4420020bc092cd00789deb038a0c7d	2026-12-10T13:16:03+00:00	Claude	EES phase 1: survey processing complete (144 of 149 observations; 5 without stacks per D9)
+2cc93cb648608fd2e1d6a7532712eb6ac088d45c	c2dbaf211e4447b8e27983fda58ff5ffd29bb8e8	2026-12-10T13:18:23+00:00	Claude	EES phase 1: known-object recovery over all 144 observations; tile 24
+ada214342bc0cf205f5f235b49faef1dbca52f71	4bb9a104d587a4f2081f4ae606c66a9bc28c55ea	2026-12-10T13:20:07+00:00	Claude	EES phase 1: tile 25
+2e0e7a649d2ae17fdff1eaee2c9f92cac7184848	abaf6bf4e82180e1e8d299b4e6faf544d3c65e68	2026-12-10T13:21:27+00:00	Claude	EES phase 1: tile 26
+5413d4b465b75253d9a92e23a5b6e9cd79940ce2	0588471e832adcfd376c189e474cdef74c981d8f	2026-12-10T13:21:49+00:00	Claude	EES phase 1: tile 27
+65e147b0cbeb435a68cbf7024be4d10ec43957cf	8d2a5201befbe258f1df43cb8fe8fc8875f90778	2026-12-10T13:23:30+00:00	Claude	EES phase 1: frozen track list (all 29 tiles; 633 tracks, 21 identified)
+7fb8c2ea344882a7e1590e417d144a7118dffb39	7ccbc0a96b6beb09ed22343669011bd99f3182e4	2026-12-10T13:27:47+00:00	Claude	EES phase 1: parallel reveal, shared Gaia box for phase-0 observations, weight-map scan, contact sheets
+651b89eaf656c69115ea9a0d993ac4a4c2e40dab	9b41554192b0ff795d030b5eec6f8c268b202e29	2026-12-10T13:40:55+00:00	Claude	EES phase 1: re-freeze track list with correct per-detection rows (D11)
+733a9fdc9b2c8756ca6f6c68f8a7908f94c1c6fb	17a103a48d48b31c0acb609c7a85ec73c3e43f31	2026-12-10T13:55:01+00:00	Claude	EES phase 1: automatic vetting at corrected positions; rule 3 limited to edges and gaps (D12)
+08abf60e9aefcd5ae0c1c2fde75009abcf35166d	a643fb138d7dd2eddd6223edeaf95c6ea176cbcf	2026-12-10T13:59:19+00:00	Claude	EES phase 1: vetting complete (565 kept, 47 rejected by rules 1-2, 0 by eye)
+501e3b67d16a3c64aa0716eb3a45ccb75f85bc1e	6370c2e4e664d5a7604de0bcd4e4091828f2cbc1	2026-12-10T14:02:17+00:00	Claude	EES phase 1: MPC ITF comparison; density over the area actually searched (16.01 deg2) with vetting completeness
+f2776b258901d4a571e66f68edbfa03c75d7e980	c949a912451e6268df6f0c9d27c45081b805fa52	2026-12-10T14:06:50+00:00	Claude	EES phase 1: README for phase-1 scripts; report script updates; 2015 VS207 crossing a spike
+521713f7a6e0129346837dbce5618fa4dcdd39e4	aa707dc1e0c288dc8da9a33d6b781f79fba29bbc	2026-12-10T14:37:06+00:00	Claude	EES phase 1: single-exposure astrometry (validation p=0.64 on 21 known TNOs; 86 candidate distances at >=3 sigma)
+07319f41feb7ccca8d8d6f9f309293b952edee7b	d1912cfd23726ae0a272f11ee247bd3cf355d5ff	2026-12-10T14:50:16+00:00	Claude	Phase 1: density consistency fixes (D13), distance figure, readable log-axis ticks, faster NISP indexing
+d1b2656f90c619f1d4929855980dfffccb2184d4	a50dd0727a4c46d586c98caff08dd1626c75a05e	2026-12-10T15:08:46+00:00	Claude	Phase 1: report draft, page section for the full survey, dev-set-excluded density, D13 wrel lookup radius
+f4eff74873bac459dfa941f953e3525558b135e3	fac85d0616fd6bd0418be93a7499ef8862e4724d	2026-12-10T15:09:24+00:00	Claude	Phase 1: Chinese notes in candidate table, combined NISP S/N column
+dcaa2dc9aad072aa55d07b834c91be8816449ee8	05e888f4bda4fd508a6c08b7c50a182391484f84	2026-12-10T15:17:48+00:00	Claude	Euclid EES phase 1: NISP forced photometry results, report and page
+59768333a3a303a01880cb954998c2336c85dcfe	582d44511f7262f98520f9bf3dddbfb17a157484	2026-12-10T15:25:17+00:00	Claude	Merge main (EES phase-0 external verification) into phase-1 branch
+e4596a515f472fc7a2fe24f9ef8048afbb23b77f	a4b77e5729df37f657420e52491b9f362da5947e	2026-12-10T15:33:30+00:00	Claude	Phase 1: withdraw NISP as independent confirmation (D14)
+a52292212c9c2ff7daf2983a5ddf90e530f3d038	04228b4f70e18738fdbed0d7e03a21c52837c178	2026-12-10T15:47:30+00:00	Claude	DECam pilot script (work in progress): parallax-line look for 2 known TNOs and 2 phase-1 candidates
+bbfbca1aac60990c5ec1297f9a22aeff3cdd07b9	39f3954b700e8f1359664d34b1fdd49e00bc48f2	2026-12-10T16:03:41+00:00	Claude	DECam pilot (D15): 2 known TNOs and 2 phase-1 candidates on the Euclid parallax line
+14f0537528e4e0dde4af6d7b4d7e602f3e98dd8a	2cad35aaee75450df463abfd27c2f9e15de35859	2026-12-10T16:07:41+00:00	Claude	Page: section H, DECam pilot (2 known TNOs, P1-574 found again, P1-540 not found)
+5b9db200d8ac707d08df10fad8640a5e279c93ce	3dcd8ee24b2540120f7bfbcefb2641062aeddba8	2026-12-10T16:12:35+00:00	Claude	Phase 2 plan: DECam and NISP verification criteria, committed before looking at new data
+73b46af7b0622888a813ce4c60c5548b3be7e6d7	20f7aeb4a2343860894aa88f613b5a7c8f909bf2	2026-12-10T16:18:24+00:00	Claude	Phase 2 A2: DECam target list (419 tracks, 17 known) from archive headers, before any pixel
+a2da6d93d5b946043592b95350be558d9f664cab	7b5bf8b10aa53c55667cb672858562dafc5d4cbc	2026-12-10T16:21:03+00:00	Claude	Phase 2 A: DECam fetch, stacking, search and blank-control steps
+6fb670748b9e54f99fbe8b0e04d3b6d1f1e4c456	67dfa93cf967b937f0c678ffb90bd079cc5f4a73	2026-12-10T16:21:30+00:00	Claude	Phase 2 A: DECam verdict and summary step
+5c9600b5caa4d091137016bda4ce646066b58f5d	7238077c0cee8e307b0d55b77784476c83bdaf35	2026-12-10T17:26:56+00:00	Claude	Phase 2 A: only calibrate the CCDs a target needs
+c8140d9ba8259e0290aed7ec08a8ad2ab9700113	3e9329e7e4f63b281935f2be51ef04a2a4a5016f	2026-12-10T17:39:43+00:00	Claude	Phase 2 A: two-night check step (A5)
+e29e54545e3ad8f72623d0b4f224612507acb9bd	82b080bd2f04ac903b08dbccebae959d57a0574a	2026-12-10T18:33:46+00:00	Wenhan Peng	Recover Euclid candidate P1-574 in Subaru HSC archival images
+7bf3932ddc77ffb2750648998c8a9a47864c53c2	1afc290c1da9dc957db2937d36df16517ad29cd7	2026-12-10T18:39:17+00:00	Claude	Phase 2 A: DECam results, figures and D16 (method gate failed; diagnosis)
+a71e53f7cc4d849cea20a768099847ea9a094a3a	141a4e911ffdb5eebb2d4d165005fcbe721687c0	2026-12-10T18:48:44+00:00	Wenhan Peng	Freeze P1-574 orbit and independent validation protocol before image search
+17914a706229ddd58984438a6783221358f0bb4a	1250681ac66416cbcbf15146f10ff2d33d88bbd7	2026-12-10T19:16:48+00:00	Wenhan Peng	Validate P1-574 on a held-out Subaru night and search independent archival images
+4c7b5fad9de00faf63d8f4abbf58fb806f7e3f55	9ffd8ca7e8e54595cf99db05c51afa2968878b31	2026-12-10T19:29:10+00:00	Claude	Phase 2 B: NISP remeasure script (blanks, injections, purity)
+db917a1f62145983ae42747d5e0a8e38e6a84e60	73b00cad06e8e1a4284235e63ea0f68c768d1b72	2026-12-10T19:40:23+00:00	Wenhan Peng	Freeze P1-574 orbit and DES precovery search before inspecting pixels
+6672e041daea7bed6e3962397024233b385e4bcf	28e07d0b8495b8524e982bf99d0871865abd0a04	2026-12-10T20:09:44+00:00	Wenhan Peng	Recover P1-574 in DES and CFHT archival pixels
+9fb1850bfd556901817d3df1260da40b82d31d4d	66ad8e93341e92b6856400e09cb13717c5743e23	2026-12-10T20:11:40+00:00	Claude	Phase 2 C: grading script
+6186ccb43667d85bd1fe303e68a64e82f4f34947	c73e33024c1557b3f02d67dae2541e6eb61ed850	2026-12-10T20:40:11+00:00	Claude	Phase 2: NISP remeasure, grades, report and page section
+9de4611fe299c1c001e1d737c5302dd601852d99	9fd1c96b3af1aeca0f8b262dccea5d82467d30cf	2026-12-11T00:13:48+00:00	Claude	Merge branch 'claude/jolly-rubin-q9dtjn'
+d2942f21da2b9a5b4afa7af4fc68336f6e24f843	b0c5b1c8a81c751b0afead5ef24be41b754c6951	2026-12-11T00:41:30+00:00	Claude	review574: independent identity check (R1) and orbit layering tests (R2)
+583cebb9cca36cec78426244fc313bc485d5e4a4	aaf6eeeedb86d3b98d8948872a3cd0c826f476e0	2026-12-11T00:54:25+00:00	Claude	review574: freeze R3/R4 DES blind-scan protocol before reading pixels
+ca51283c2cfd2c173bfef16e555815b6bdc9d13e	82bb19bd8a82b5bc7f5240d924df58e448129f49	2026-12-11T00:56:06+00:00	Claude	review574: R3 DES scan code (measurement only; protocol frozen in 583cebb)
+1c4ea4dca87c7713a9fb369b0017f4c2f7a3f32d	8bc6f791f7a7582a8268b3ad104493124db927ad	2026-12-11T00:56:26+00:00	Claude	review574: Horizons cache update
+bc7fb898dae3d7aa3fa9aad73c1170e671edc51e	9a63d9d1c738ca3c5107370e56c9dadc3700fae8	2026-12-11T00:57:49+00:00	Claude	review574: stop tracking the Horizons query cache (regenerated on demand)
+bd87c589c3a55782206af8e953ee73c20eebf8b8	6f1f2f77e312a44e8d8d19a63fa01740763e0c95	2026-12-11T01:09:26+00:00	Claude	review574: R3 DES exposure list from our own archive query (metadata only)
+5654ac89ed9d8d4fa624bbde469fa4af61a690e0	d18803f3854c890cdb400abc4b483a1cda9abe3b	2026-12-11T01:10:24+00:00	Claude	review574: R4 wrong-orbit LOV families (2020 data shifted 3 arcsec E/W/N/S)
+aa1d3d781c0745d8881d164ea3d520cd14263322	8b47bcf7d30050c22a12ff69afdfe560634559bf	2026-12-11T01:28:51+00:00	Claude	review574: R3 protocol amendment A1 (LS DR10 static veto), with the smoke-test peek disclosed
+c4d873f2768eba1066e5be7460eca785d31c71a9	093436a577aa8fa4d59bf923a23fd904a45edfd5	2026-12-11T01:29:34+00:00	Claude	review574: implement A1 static veto; keep the frozen-rule smoke test as a named file
+3c4756fcc883e62b6b36cbdbe5b48e78392ff093	db17581ef008a502fa5685b7291715804eccc193	2026-12-11T01:48:23+00:00	Claude	review574: frozen-rule DES scan (inconclusive at the claimed s), LS brick veto, analysis script
+b8ab9eaeb8d835260fccc84ae1494a25794b618c	ce6910c7ec83b053534c5484aca863dbb3f930c1	2026-12-11T02:03:29+00:00	Claude	review574: A1 DES scan, partial results (2013 season)
+71ae6a2d30283cd67fb92569f6c706ce969cd3d2	645c9a1960b18bc24dec4a23a07d394df61bbf81	2026-12-11T02:04:28+00:00	Claude	review574: A1 DES scan, partial results
+cf5ecf3e1e2d52999f17dfea120d6571752805d2	36185e8d1e9d860613be642df0065c9dc598f8bf	2026-12-11T02:06:54+00:00	Claude	review574: A1 DES scan, partial results
+02f690359dfc18ec48b3e4b9208238edc845073b	d4e336905057f866f8720cc6e59790ee34fd6e97	2026-12-11T02:08:12+00:00	Claude	review574: A1 DES scan, partial results
+543979afcd5dc88c95ab95e554530140eb82ae79	ade3af5f4468d6b78e207aff51d344ef11be1876	2026-12-11T02:09:17+00:00	Claude	review574: A1 results (formal verdict: not supported); amendment A2 declares a post-hoc same-s statistic and its controls
+1d7ab74da66d9de447ea3c5316c9a1c788b741d7	e8ad56f3e8f1071c5ea33fb07d019f98b98348fb	2026-12-11T02:10:01+00:00	Claude	review574: A2 post-hoc analysis script
+6c27eba2d504dbaa51eb10b094ae34d807ea198b	88a454b80345a50231aeac6c5df1b755a0d5e5a7	2026-12-11T02:12:35+00:00	Claude	review574: A2 result - DES 2016/2017/2018 line up at s=2.165 (blank triples p=1.5e-4, wrong orbits M<=1.8); post hoc, capped at weak support
+6fc37717ac2eb2cbfb7812b87628958b13c67afe	370b67693b261ef7d3e58c16ca61fc727d6c1e9c	2026-12-11T02:33:03+00:00	Claude	review574: R3 CFHT - our cutouts at no-CFHT predictions: 2017 supported (stack p~0.007), 2004 weak (p~0.08), 2003 not supported
+4414ae01758b1b7b63f2bc87af06b80bdb1865e9	ad85d1c66635a011db427825558a140813c0efc0	2026-12-11T02:33:53+00:00	Claude	review574: draft ZERO_TRUST_REVIEW.md (Subaru pixel re-measure pending: HSCLA gateway errors)
+4c487ff64386dd0c6abf2b9053c533e9690d176c	4b2364a04a1fb3921e12f74e754026c5d3d78213	2026-12-11T02:56:27+00:00	Claude	review574: Subaru prediction without Subaru input; freeze R3-Subaru criteria before measuring the HSCLA cache pixels
+3e3324217a303fba91df28d8d85a9331b012e652	c1add0be1db0c23152538b924cf98362d071b827	2026-12-11T03:07:41+00:00	Claude	review574: R3-Subaru scan code
+a5babd3e5845f04e1c3f8f44390fcef2568585a1	2003c3e0f89b6f71117cf567b113aaae9919da49	2026-12-11T03:21:46+00:00	Claude	review574: R3-Subaru frozen result (weak support; H1 blank p=0.11, H2 pass); cache pixels verified against my own HSCLA download; declare post-hoc H-A2
+aafc8a4dc276805a850ef7f9c355daf4b4833404	90cfdf22f9b36cb5ba715dc5e9927ddc4d7596eb	2026-12-11T03:49:05+00:00	Claude	review574: H-A2 first run (blank set contaminated by along-LOV shifts); save per-blank records for the rerun
+529a87df060e65c61c9f8bfb333dd66d45333dcf	83405c6db8c048745cb59cc571f2084e4d8f6f13	2026-12-11T04:00:08+00:00	Claude	review574: Subaru H-A2 calibrated (clean blanks M<=1.8 vs 20.9); report updated - 2020 Subaru strong support in substance, formal weak/post-hoc support recorded

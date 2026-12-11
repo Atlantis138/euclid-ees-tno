@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+asteroid-discovery/pipeline/work
+hip65426-jwst/pipeline/work
+tno-discovery/pipeline/work
+euclid-ees/pipeline/work
