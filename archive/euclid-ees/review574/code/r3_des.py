@@ -34,6 +34,8 @@ SEASONS = {"2013": ("2013-08-01", "2014-02-28"), "2014": ("2014-08-01", "2015-02
            "2017": ("2017-08-01", "2018-02-28"), "2018": ("2018-08-01", "2019-02-28")}
 R_MAG = 24.36           # Codex's r estimate; used only for the a-priori depth number
 SEED = 20261214
+RULE = os.environ.get("R3RULE", "A1")       # FROZEN: other-night template required; A1: LS DR10 veto (amendment)
+NMGY = 10 ** (0.4 * (30 - 22.5))            # LS nanomaggy in our zp=30 units
 
 
 def jload(p):
@@ -381,7 +383,61 @@ def load_chips(season):
     return chips
 
 
-def season_curve(chips, ra, de, s, shift=(0.0, 0.0)):
+def ls_query(ralo, rahi, declo, dechi):
+    import csv, io, time, urllib.parse
+    p = os.path.join(WORK, f"ls_{ralo:.4f}_{rahi:.4f}_{declo:.4f}_{dechi:.4f}.csv")
+    if not os.path.exists(p):
+        q = (f"SELECT ra,dec,flux_r,flux_i FROM ls_dr10.tractor WHERE ra BETWEEN {ralo} AND {rahi} "
+             f"AND dec BETWEEN {declo} AND {dechi} AND (flux_r > 0.24 OR flux_i > 0.3)")
+        url = "https://datalab.noirlab.edu/tap/sync?" + urllib.parse.urlencode(
+            dict(REQUEST="doQuery", LANG="ADQL", FORMAT="csv", MAXREC=2000000, QUERY=q))
+        for k in range(12):
+            try:
+                raw = urllib.request.urlopen(url, timeout=300).read().decode()
+                if raw.startswith("ra,dec"):
+                    open(p, "w").write(raw)
+                    break
+                print("ls tap error", raw[:150].replace("\n", " "))
+            except Exception as ex:     # noqa: BLE001
+                print("ls retry", k, ex)
+            time.sleep(10 * (k + 1))
+        else:
+            raise RuntimeError("LS TAP failed")
+    rows = list(csv.DictReader(open(p)))
+    f = lambda v: float(v) if v not in ("", None) else 0.0
+    return np.array([[f(r["ra"]), f(r["dec"]), f(r["flux_r"]), f(r["flux_i"])] for r in rows]).reshape(-1, 4)
+
+
+class LSVeto:
+    def __init__(self, RA, DE, margin_as=170.0):
+        from scipy.spatial import cKDTree
+        ra = RA.ravel(); de = DE.ravel()
+        m = margin_as / 3600
+        cd = np.cos(np.radians(np.median(de)))
+        boxes = []
+        # tile the union of tracks with 0.1-deg boxes that contain track points
+        keys = set(zip(np.floor(ra / 0.1).astype(int), np.floor(de / 0.1).astype(int)))
+        for i, j in keys:
+            boxes.append((round(i * 0.1 - m / cd, 4), round((i + 1) * 0.1 + m / cd, 4), round(j * 0.1 - m, 4), round((j + 1) * 0.1 + m, 4)))
+        cats = [ls_query(*b) for b in sorted(boxes)]
+        C = np.unique(np.concatenate(cats), axis=0) if cats else np.zeros((0, 4))
+        self.cd = cd
+        rmag = 22.5 - 2.5 * np.log10(np.clip(C[:, 2], 1e-6, None))
+        imag = 22.5 - 2.5 * np.log10(np.clip(C[:, 3], 1e-6, None))
+        faint = (rmag < 25.5) | (imag < 25.2)
+        bright = rmag < 20.0
+        self.tf = cKDTree(np.c_[C[faint, 0] * cd, C[faint, 1]])
+        self.tb = cKDTree(np.c_[C[bright, 0] * cd, C[bright, 1]])
+        self.n = (int(faint.sum()), int(bright.sum()))
+
+    def bad(self, ra, dec):
+        X = np.c_[ra * self.cd, dec]
+        a = np.isfinite(self.tf.query(X, distance_upper_bound=1.5 / 3600)[0]) if self.tf.n else np.zeros(len(X), bool)
+        b = np.isfinite(self.tb.query(X, distance_upper_bound=5.0 / 3600)[0]) if self.tb.n else np.zeros(len(X), bool)
+        return a | b
+
+
+def season_curve(chips, ra, de, s, shift=(0.0, 0.0), veto=None):
     """ra/de: [n_s, n_exposure_index] fine-grid track for each chip's own exposure time.
     Returns S/N(s), flux(s), nights(s)."""
     n = len(chips)
@@ -401,16 +457,27 @@ def season_curve(chips, ra, de, s, shift=(0.0, 0.0)):
                 continue
             f, e = cj.phot(ra[:, i], de[:, i])
             tf.append(f); te.append(e)
-        if not tf:
+        if not tf and RULE == "FROZEN":
             continue
-        tf = np.array(tf); te = np.array(te)
-        nt = np.sum(np.isfinite(tf), 0)
-        with np.errstate(all="ignore"):
-            tm = np.nanmedian(tf, 0)
-            tv = np.nanmean(te ** 2, 0) * np.pi / 2 / np.maximum(nt, 1)
-        d = fs - tm
-        v = es ** 2 + tv
-        ok = np.isfinite(d) & np.isfinite(v) & (nt >= 1)
+        if tf:
+            tf = np.array(tf); te = np.array(te)
+            nt = np.sum(np.isfinite(tf), 0)
+            with np.errstate(all="ignore"):
+                tm = np.nanmedian(tf, 0)
+                tv = np.nanmean(te ** 2, 0) * np.pi / 2 / np.maximum(nt, 1)
+        else:
+            nt = np.zeros(len(s), int); tm = np.full(len(s), np.nan); tv = np.full(len(s), np.nan)
+        if RULE == "FROZEN":
+            d = fs - tm
+            v = es ** 2 + tv
+            ok = np.isfinite(d) & np.isfinite(v) & (nt >= 1)
+        else:
+            has = nt >= 1
+            d = np.where(has, fs - tm, fs)
+            v = np.where(has, es ** 2 + tv, es ** 2)
+            with np.errstate(all="ignore"):
+                brightres = has & (np.abs(tm) / np.sqrt(tv) > 20)
+            ok = np.isfinite(d) & np.isfinite(v) & ~brightres & ~veto.bad(ra[:, i], de[:, i])
         num[ok] += d[ok] / v[ok]; den[ok] += 1 / v[ok]
         for k in np.where(ok)[0]:
             nights[k].add(ei["caldat"])
@@ -452,7 +519,7 @@ def cmd_scan():
     rng = np.random.default_rng(SEED)
     ang = rng.uniform(0, 2 * np.pi, nblank); rad = rng.uniform(30, 150, nblank)
     shifts = [(0.0, 0.0)] + [(r * np.cos(a), r * np.sin(a)) for r, a in zip(rad, ang)]
-    out = dict(lov=lov, seasons={})
+    out = dict(lov=lov, rule=RULE, seasons={})
     curves = {}
     for se in seasons:
         chips = load_chips(se)
@@ -460,13 +527,19 @@ def cmd_scan():
             continue
         sf, RA, DE, scale = fine_track(lovfile, chips)
         fw = float(np.median([c.fwhm_px for _, c in chips])) * PIX
+        veto = None
+        if RULE != "FROZEN":
+            cd = np.cos(np.radians(DE))
+            pad = [RA + 155 / 3600 / cd * a for a in (-1, 0, 1)]
+            veto = LSVeto(np.concatenate(pad), np.concatenate([DE + 155 / 3600 * b for b in (-1, 0, 1)]))
+            print(se, "LS veto sources (faint, bright)", veto.n, flush=True)
         rec = dict(n_chips=len(chips), nights=sorted({e["caldat"] for e, _ in chips}), arcsec_per_sigma=scale, fwhm=fw,
                    chips=[dict(file=e["file"], band=e["band"], caldat=e["caldat"], zp=c.zp, ngaia=c.ngaia,
                                shift_mas=[round(c.dx * 3.6e6 * np.cos(np.radians(DE[0, 0])), 1), round(c.dy * 3.6e6, 1)],
                                depth5_r=float(30 - 2.5 * np.log10(5 * c.rms * np.sqrt(4 * np.pi * (c.fwhm_px / 2.355) ** 2))))
                           for e, c in chips], blanks=[])
         for b, sh in enumerate(shifts):
-            snr, flux, nn, den = season_curve(chips, RA, DE, sf, sh)
+            snr, flux, nn, den = season_curve(chips, RA, DE, sf, sh, veto)
             pk = peak(snr, sf, flux, fw, scale)
             if b == 0:
                 rec["peak"] = pk
@@ -479,9 +552,9 @@ def cmd_scan():
             if b and b % 50 == 0:
                 print(se, "blank", b, flush=True)
         out["seasons"][se] = rec
-        json.dump(out, open(os.path.join(RES, f"r3_scan_{lov}.json"), "w"), indent=1)
-    np.savez(os.path.join(WORK, f"curves_{lov}.npz"), **{f"{k}_{q}": v[q] for k, v in curves.items() for q in v})
-    json.dump(out, open(os.path.join(RES, f"r3_scan_{lov}.json"), "w"), indent=1)
+        json.dump(out, open(os.path.join(RES, f"r3_scan_{lov}_{RULE}.json"), "w"), indent=1)
+    np.savez(os.path.join(WORK, f"curves_{lov}_{RULE}.npz"), **{f"{k}_{q}": v[q] for k, v in curves.items() for q in v})
+    json.dump(out, open(os.path.join(RES, f"r3_scan_{lov}_{RULE}.json"), "w"), indent=1)
 
 
 if __name__ == "__main__":
