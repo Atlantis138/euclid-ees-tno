@@ -184,6 +184,9 @@ def fetch_warps(url, ra, dec, filt, rerun, dest, semi=20):
     import io, tarfile
     import requests
     from astropy.io import fits
+    cached = sorted(dest.glob("warp-*.fits")) if dest.exists() else []
+    if cached:
+        return 200, {int(f.stem.split("-")[-1]): fits.open(f) for f in cached}
     for attempt in range(4):
         try:
             r = requests.get(url, auth=AUTH, timeout=600, params=dict(
@@ -245,10 +248,15 @@ def measure(hdul, ra, dec, exclude=(), seed=0):
         xc, yc = rng.uniform(rpix + 1, img.shape[1] - rpix - 2), rng.uniform(rpix + 1, img.shape[0] - rpix - 2)
         if np.hypot(xc - x0, yc - y0) * scale <= 3:
             continue
-        r = np.hypot(xx - xc, yy - yc); ap = r <= rpix
-        if np.any(hard[ap]) or np.any(~np.isfinite(img[ap])):
+        # local box (same aperture as a full-image mask, computed faster)
+        i0, i1 = int(np.floor(yc - rpix)) - 1, int(np.ceil(yc + rpix)) + 2
+        j0, j1 = int(np.floor(xc - rpix)) - 1, int(np.ceil(xc + rpix)) + 2
+        i0, j0 = max(i0, 0), max(j0, 0)
+        ap = np.hypot(xx[i0:i1, j0:j1] - xc, yy[i0:i1, j0:j1] - yc) <= rpix
+        sub, hsub = img[i0:i1, j0:j1][ap], hard[i0:i1, j0:j1][ap]
+        if np.any(hsub) or np.any(~np.isfinite(sub)):
             continue
-        fluxes.append(float(np.sum(img[ap] - bkg)))
+        fluxes.append(float(np.sum(sub - bkg)))
     noise = float(np.std(fluxes, ddof=1)) if len(fluxes) >= 30 else np.nan
     # centroid
     xc, yc = x0, y0
@@ -353,9 +361,40 @@ def cmd_stationary(a):
     save("stationary.json", res)
 
 
+def cmd_montage(a):
+    """Descriptive figure: the six 2019-11-01 g visits, 16" x 16", same sky box (centred on the mean expected
+    position), with each visit's expected position circled. Reads the cached PDR3 warps."""
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    from astropy.io import fits
+    from astropy.wcs import WCS
+    pix = json.loads((OUT / "pixels.json").read_text())["visits"]
+    ra_c = np.mean([v["expected"]["ra"] for v in pix.values()]); dec_c = np.mean([v["expected"]["dec"] for v in pix.values()])
+    fig, axs = plt.subplots(1, 6, figsize=(10, 2.2), dpi=200)
+    for ax, (v, r) in zip(axs, sorted(pix.items())):
+        h = fits.open(a.work / "pdr3" / v / f"warp-{v}.fits")
+        img = h[1].data.astype(float); w = WCS(h[1].header)
+        xc, yc = map(float, w.world_to_pixel_values(ra_c, dec_c))
+        hw = int(round(8 / 0.168))
+        sub = img[int(yc) - hw:int(yc) + hw, int(xc) - hw:int(xc) + hw]
+        lo, hi = np.nanpercentile(sub, [5, 99.5])
+        ax.imshow(sub, origin="lower", cmap="gray_r", vmin=lo, vmax=hi)
+        for k, q in pix.items():
+            x, y = map(float, w.world_to_pixel_values(q["expected"]["ra"], q["expected"]["dec"]))
+            x -= int(xc) - hw; y -= int(yc) - hw
+            ax.add_patch(plt.Circle((x, y), 2.0 / 0.168, fill=False, lw=0.8 if k == v else 0.4,
+                                    color="tab:red" if k == v else "tab:blue", ls="-" if k == v else ":"))
+        ax.set_title(f"{v}  {r['expected']['utc'][11:16]} UTC\nS/N {r['snr']:.1f}" + ("" if r["reported_in_itf"] else "\nnot in ITF"),
+                     fontsize=6)
+        ax.set_xticks([]); ax.set_yticks([])
+    fig.suptitle("HSC-SSP PDR3 g warps, 2019-11-01, 16″ boxes (N up, E left); red: expected position in that visit", fontsize=7)
+    fig.tight_layout(); fig.savefig(OUT / "montage_2019-11-01.png"); plt.close(fig)
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("step", choices=["tracklet", "chance", "pixels", "stationary"])
+    p.add_argument("step", choices=["tracklet", "chance", "pixels", "stationary", "montage"])
     p.add_argument("--kernel", type=Path, default=Path("/tmp/euclid-ees-tno-work/kernels/de440s.bsp"))
     p.add_argument("--itf", type=Path, default=Path("/tmp/euclid-ees-tno-work/itf/itf.txt.gz"))
     p.add_argument("--work", type=Path, default=Path("/tmp/euclid-ees-tno-work/h2019"))
