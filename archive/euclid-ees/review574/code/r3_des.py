@@ -159,6 +159,11 @@ def cmd_find():
         jd = [float(T(r["dateobs_center"].replace("Z", ""), scale="utc").tdb.jd) for r in img]
         s, ra, de = lov_predict(jd)
         hit = 0
+        pre = [i for i, r in enumerate(img) if np.hypot((ra[:, i] - r["ra_center"]) * np.cos(np.radians(r["dec_center"])),
+                                                        de[:, i] - r["dec_center"]).min() <= 1.2]
+        print(season, "pre-cut", len(pre), "of", len(img), flush=True)
+        with cf.ThreadPoolExecutor(8) as ex:
+            list(ex.map(lambda i: headers(img[i]["md5sum"]), pre))
         for i, r in enumerate(img):
             # cheap pre-cut on the exposure centre (DECam radius ~1.1 deg)
             dd = np.hypot((ra[:, i] - r["ra_center"]) * np.cos(np.radians(r["dec_center"])), de[:, i] - r["dec_center"])
@@ -214,5 +219,270 @@ def cmd_fetch():
             print(*r, flush=True)
 
 
+
+# ----------------------------------------------------------------------------------------------- wrong orbits (R4)
+WRONG = {"E3": (3.0, 0.0), "W3": (-3.0, 0.0), "N3": (0.0, 3.0), "S3": (0.0, -3.0)}
+
+
+def cmd_lov_wrong():
+    """Shift the four 2020 Subaru nights by a fixed sky offset and rebuild the LOV (a self-consistent but wrong orbit)."""
+    global RES_LOV
+    import copy
+    obs0 = jload(os.path.join(RES, "r2_obs.json"))
+    for tag, (dE, dN) in WRONG.items():
+        obs = copy.deepcopy(obs0)
+        for o in obs:
+            if o["epoch"] in ("2020", "2020-10-14"):
+                o["ra"] += dE / 3600 / np.cos(np.radians(o["dec"]))
+                o["dec"] += dN / 3600
+        json.dump(obs, open(os.path.join(WORK, f"obs_{tag}.json"), "w"))
+        build_lov(obs, os.path.join(RES, f"r3_lov_{tag}.json"))
+
+
+def build_lov(obs, out):
+    from scipy.optimize import least_squares
+    t0 = jload(os.path.join(RES, "r2_orbit.json"))["t0_tdb"]
+    tests = jload(os.path.join(RES, "r2_orbit.json"))["tests"]
+    x0 = np.array([t for t in tests if sorted(t["train"]) == sorted(TRAIN)][0]["state"])
+    tr = [o for o in obs if o["epoch"] in TRAIN]
+    x0, cov, c2, dof = R.fit(tr, t0, x0)
+    x0, cov, c2, dof = R.fit(tr, t0, x0)
+    w, V = np.linalg.eigh(cov)
+    v1 = V[:, -1] * np.sqrt(w[-1])
+    rest = V[:, :-1] * np.sqrt(w[:-1])
+    nodes = np.arange(-S_MAX - 0.5, S_MAX + 0.51, 0.25)
+    states, chis = [], []
+    for sgn in (+1, -1):
+        y = np.zeros(5)
+        for s in (nodes[nodes >= 0] if sgn > 0 else nodes[nodes < 0][::-1]):
+            r = least_squares(lambda yy: R.resid(x0 + s * v1 + rest @ yy, t0, tr), y, method="lm", max_nfev=200)
+            y = r.x
+            states.append((s, (x0 + s * v1 + rest @ y).tolist()))
+            chis.append((s, float(np.sum(r.fun ** 2))))
+    states.sort(); chis.sort()
+    print(os.path.basename(out), "chi2", round(c2, 2), dof, "elements", R.elements(x0))
+    json.dump(dict(t0=t0, train=TRAIN, chi2_best=c2, dof=dof, nodes=[s for s, _ in states],
+                   states=[x for _, x in states], chi2=[c for _, c in chis]), open(out, "w"), indent=1)
+
+
+def lov_track(lovfile, jds, site="decam"):
+    L = jload(lovfile)
+    O = R.vectors("0", R.SITE[site], jds)
+    obs = [dict(tdb=j, obs_xyz=(-o[:3]).tolist()) for j, o in zip(jds, O)]
+    ra = np.zeros((len(L["nodes"]), len(jds)))
+    de = np.zeros_like(ra)
+    for k, x in enumerate(L["states"]):
+        ra[k], de[k], _ = R.predict(np.array(x), L["t0"], obs)
+    R.save_cache()
+    return np.array(L["nodes"]), ra, de
+
+
+# ----------------------------------------------------------------------------------------------- calibration
+def gaia(ra, dec, r_deg, epoch_yr):
+    p = os.path.join(WORK, f"gaia_{ra:.3f}_{dec:.3f}.json")
+    if not os.path.exists(p):
+        sys.path.insert(0, os.path.join(R.EE, "pipeline"))
+        from common import tap
+        q = (f"SELECT ra, dec, pmra, pmdec FROM gaiadr3.gaia_source WHERE "
+             f"1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',{ra},{dec},{r_deg})) AND phot_g_mean_mag < 20.5")
+        rows = tap(q, url="https://gea.esac.esa.int/tap-server/tap/sync")
+        f = lambda v: float(v) if v not in ("", None) else 0.0
+        json.dump([[f(r["ra"]), f(r["dec"]), f(r["pmra"]), f(r["pmdec"])] for r in rows], open(p, "w"))
+    G = np.array(jload(p))
+    dt = epoch_yr - 2016.0
+    return np.c_[G[:, 0] + G[:, 2] / 3.6e6 / np.cos(np.radians(G[:, 1])) * dt, G[:, 1] + G[:, 3] / 3.6e6 * dt]
+
+
+class Chip:
+    """One calibrated CCD: background-subtracted pixels in r-equivalent zp=30 flux units, mask, WCS+Gaia shift."""
+
+    def __init__(self, e, ext):
+        import sep
+        from astropy.io import fits
+        from astropy.wcs import WCS
+        from scipy.spatial import cKDTree
+        hl = fits.open(os.path.join(WORK, f"img_{e['md5']}.fits"))
+        h = hl[ext]
+        data = np.ascontiguousarray(h.data.astype(np.float32))
+        bad = ~np.isfinite(data)
+        if e["dq_md5"] and os.path.exists(os.path.join(WORK, f"dq_{e['dq_md5']}.fits")):
+            bad |= fits.open(os.path.join(WORK, f"dq_{e['dq_md5']}.fits"))[ext].data > 0
+        data[bad] = 0
+        bkg = sep.Background(data, mask=bad)
+        sub = data - bkg.back()
+        self.rms0 = float(bkg.globalrms)
+        w = WCS(h.header)
+        ny, nx = sub.shape
+        rc, dc = w.all_pix2world(nx / 2, ny / 2, 0)
+        yr = 2000 + (e["tdb"] - 2451545.0) / 365.25
+        G = gaia(round(float(rc), 3), round(float(dc), 3), 0.17, yr)
+        obj = sep.extract(sub, 10, err=self.rms0, mask=bad, minarea=8)
+        ora, ode = w.all_pix2world(obj["x"], obj["y"], 0)
+        self.dx = self.dy = 0.0
+        self.ngaia = 0
+        if len(G) > 3 and len(obj) > 3:
+            cd = np.cos(np.radians(float(dc)))
+            tr = cKDTree(np.c_[G[:, 0] * cd, G[:, 1]])
+            dd, ii = tr.query(np.c_[ora * cd, ode], distance_upper_bound=1.5 / 3600)
+            m = np.isfinite(dd)
+            self.ngaia = int(m.sum())
+            if self.ngaia >= 3:
+                self.dx = float(np.median(G[ii[m], 0] - ora[m]))
+                self.dy = float(np.median(G[ii[m], 1] - ode[m]))
+        zp = hl[0].header.get("MAGZERO") or h.header.get("MAGZERO") or hl[0].header.get("MAGZPT")
+        self.zp = float(zp) if zp else np.nan
+        col = {"r": 0.0, "i": -0.25, "g": 0.6}[e["band"]]     # m_r = m_band + (r - band)
+        scale = 10 ** (-0.4 * (self.zp - 30.0)) * 10 ** (-0.4 * col)
+        self.img = sub * scale
+        self.rms = self.rms0 * scale
+        self.bad = bad
+        self.w = w
+        fw = h.header.get("FWHM") or hl[0].header.get("FWHM")
+        self.fwhm_px = float(fw) if fw else 4.5
+        self.nx, self.ny = nx, ny
+
+    def phot(self, ra, dec):
+        """Gaussian-PSF forced flux and sigma at sky positions (arrays). NaN where off-chip or masked."""
+        x, y = self.w.all_world2pix(np.asarray(ra) - self.dx, np.asarray(dec) - self.dy, 0)
+        H = 6
+        sg = self.fwhm_px / 2.355
+        ok = (x > H + 1) & (x < self.nx - H - 2) & (y > H + 1) & (y < self.ny - H - 2) & np.isfinite(x)
+        f = np.full(len(x), np.nan)
+        e = np.full(len(x), np.nan)
+        if not ok.any():
+            return f, e
+        xi = np.round(x[ok]).astype(int); yi = np.round(y[ok]).astype(int)
+        oy, ox = np.mgrid[-H:H + 1, -H:H + 1]
+        X = xi[:, None, None] + ox; Y = yi[:, None, None] + oy
+        P = np.exp(-((X - x[ok][:, None, None]) ** 2 + (Y - y[ok][:, None, None]) ** 2) / (2 * sg * sg))
+        D = self.img[Y, X]
+        B = self.bad[Y, X]
+        rr = np.hypot(X - x[ok][:, None, None], Y - y[ok][:, None, None])
+        badnear = (B & (rr < self.fwhm_px)).any(axis=(1, 2))
+        P = np.where(B, 0, P)
+        s2 = (P * P).sum(axis=(1, 2))
+        ff = (P * D).sum(axis=(1, 2)) / s2
+        ee = self.rms / np.sqrt(s2)
+        ff[badnear] = np.nan
+        f[ok] = ff; e[ok] = ee
+        return f, e
+
+
+# ----------------------------------------------------------------------------------------------- scan
+def load_chips(season):
+    E = [e for e in jload(os.path.join(RES, "r3_des_exposures.json"))["exposures"] if e["season"] == season]
+    chips = []
+    for e in E:
+        for c in e["ccds"]:
+            try:
+                chips.append((e, Chip(e, c["ext"])))
+            except Exception as ex:     # noqa: BLE001
+                print("chip fail", e["file"], c["ext"], ex)
+    return chips
+
+
+def season_curve(chips, ra, de, s, shift=(0.0, 0.0)):
+    """ra/de: [n_s, n_exposure_index] fine-grid track for each chip's own exposure time.
+    Returns S/N(s), flux(s), nights(s)."""
+    n = len(chips)
+    cosd = np.cos(np.radians(de))
+    ra = ra + shift[0] / 3600 / cosd
+    de = de + shift[1] / 3600
+    # F[i][j] = flux of chip j at chip i's track
+    num = np.zeros(len(s)); den = np.zeros(len(s))
+    nights = [set() for _ in s]
+    for i, (ei, ci) in enumerate(chips):
+        fs, es = ci.phot(ra[:, i], de[:, i])
+        if np.all(np.isnan(fs)):
+            continue
+        tf, te = [], []
+        for j, (ej, cj) in enumerate(chips):
+            if ej["caldat"] == ei["caldat"] or ej["band"] != ei["band"]:
+                continue
+            f, e = cj.phot(ra[:, i], de[:, i])
+            tf.append(f); te.append(e)
+        if not tf:
+            continue
+        tf = np.array(tf); te = np.array(te)
+        nt = np.sum(np.isfinite(tf), 0)
+        with np.errstate(all="ignore"):
+            tm = np.nanmedian(tf, 0)
+            tv = np.nanmean(te ** 2, 0) * np.pi / 2 / np.maximum(nt, 1)
+        d = fs - tm
+        v = es ** 2 + tv
+        ok = np.isfinite(d) & np.isfinite(v) & (nt >= 1)
+        num[ok] += d[ok] / v[ok]; den[ok] += 1 / v[ok]
+        for k in np.where(ok)[0]:
+            nights[k].add(ei["caldat"])
+    nn = np.array([len(q) for q in nights])
+    with np.errstate(all="ignore"):
+        snr = np.where((den > 0) & (nn >= 2), num / np.sqrt(den), np.nan)
+        flux = np.where(den > 0, num / den, np.nan)
+    return snr, flux, nn, den
+
+
+def fine_track(lovfile, chips, ds_arcsec=0.12):
+    from scipy.interpolate import CubicSpline
+    jds = [e["tdb"] for e, _ in chips]
+    s, ra, de = lov_track(lovfile, jds)
+    ra = np.unwrap(np.radians(ra), axis=0)
+    scale = np.max(np.hypot(np.diff(np.degrees(ra), axis=0) * np.cos(np.radians(de[:-1])), np.diff(de, axis=0)) * 3600 /
+                   np.diff(s)[:, None])
+    sf = np.arange(-S_MAX, S_MAX + 1e-9, ds_arcsec / scale)
+    RA = np.degrees(CubicSpline(s, ra, axis=0)(sf)) % 360
+    DE = CubicSpline(s, de, axis=0)(sf)
+    return sf, RA, DE, float(scale)
+
+
+def peak(snr, s, flux, fwhm_as, scale):
+    if np.all(np.isnan(snr)):
+        return None
+    k = int(np.nanargmax(snr))
+    sn = float(snr[k])
+    return dict(s=float(s[k]), snr=sn, flux=float(flux[k]),
+                rmag=float(30 - 2.5 * np.log10(flux[k])) if flux[k] > 0 else None,
+                sig_s=float(fwhm_as / 2.355 / max(sn, 1) / scale))
+
+
+def cmd_scan():
+    lov = sys.argv[2] if len(sys.argv) > 2 else "true"
+    lovfile = os.path.join(RES, "r3_lov.json" if lov == "true" else f"r3_lov_{lov}.json")
+    nblank = int(os.environ.get("NBLANK", "200"))
+    seasons = sorted({e["season"] for e in jload(os.path.join(RES, "r3_des_exposures.json"))["exposures"]})
+    rng = np.random.default_rng(SEED)
+    ang = rng.uniform(0, 2 * np.pi, nblank); rad = rng.uniform(30, 150, nblank)
+    shifts = [(0.0, 0.0)] + [(r * np.cos(a), r * np.sin(a)) for r, a in zip(rad, ang)]
+    out = dict(lov=lov, seasons={})
+    curves = {}
+    for se in seasons:
+        chips = load_chips(se)
+        if not chips:
+            continue
+        sf, RA, DE, scale = fine_track(lovfile, chips)
+        fw = float(np.median([c.fwhm_px for _, c in chips])) * PIX
+        rec = dict(n_chips=len(chips), nights=sorted({e["caldat"] for e, _ in chips}), arcsec_per_sigma=scale, fwhm=fw,
+                   chips=[dict(file=e["file"], band=e["band"], caldat=e["caldat"], zp=c.zp, ngaia=c.ngaia,
+                               shift_mas=[round(c.dx * 3.6e6 * np.cos(np.radians(DE[0, 0])), 1), round(c.dy * 3.6e6, 1)],
+                               depth5_r=float(30 - 2.5 * np.log10(5 * c.rms * np.sqrt(4 * np.pi * (c.fwhm_px / 2.355) ** 2))))
+                          for e, c in chips], blanks=[])
+        for b, sh in enumerate(shifts):
+            snr, flux, nn, den = season_curve(chips, RA, DE, sf, sh)
+            pk = peak(snr, sf, flux, fw, scale)
+            if b == 0:
+                rec["peak"] = pk
+                rec["frac_s_usable"] = float(np.mean(np.isfinite(snr)))
+                curves[se] = dict(s=sf, snr=snr, den=den, num=np.nan_to_num(flux * den))
+                # Codex claimed positions -> s, for comparison only (read AFTER the blind peak is recorded)
+                print(se, "peak", pk, "usable", rec["frac_s_usable"], flush=True)
+            else:
+                rec["blanks"].append(pk)
+            if b and b % 50 == 0:
+                print(se, "blank", b, flush=True)
+        out["seasons"][se] = rec
+        json.dump(out, open(os.path.join(RES, f"r3_scan_{lov}.json"), "w"), indent=1)
+    np.savez(os.path.join(WORK, f"curves_{lov}.npz"), **{f"{k}_{q}": v[q] for k, v in curves.items() for q in v})
+    json.dump(out, open(os.path.join(RES, f"r3_scan_{lov}.json"), "w"), indent=1)
+
+
 if __name__ == "__main__":
-    {"lov": cmd_lov, "find": cmd_find, "fetch": cmd_fetch}[sys.argv[1]]()
+    {"lov": cmd_lov, "find": cmd_find, "fetch": cmd_fetch, "lov_wrong": cmd_lov_wrong, "scan": cmd_scan}[sys.argv[1]]()
