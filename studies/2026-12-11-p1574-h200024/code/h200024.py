@@ -352,11 +352,31 @@ def cmd_stationary(a):
             if 190336 in exp:
                 stamp(h, exp[190336]["ra"], exp[190336]["dec"], OUT / f"stationary_{filt}_{v}.png", f"{filt} {v} {d[:10]}")
             print(filt, v, d[:19], {k: round(x["snr"], 1) for k, x in ms.items()})
-    snrs = [x["snr"] for m in res["measurements"].values() for x in m["positions"].values()]
+    # NaN S/N = the aperture is not on valid pixels of that warp (no coverage): not a measurement.
+    # (Fix: the first run compared NaN < 4, which is False, and so reported "failed".)
+    snrs = [x["snr"] for m in res["measurements"].values() for x in m["positions"].values() if np.isfinite(x["snr"])]
     res["n_warps"] = len(res["measurements"])
-    res["max_snr"] = float(np.nanmax(snrs)) if snrs else None
+    res["valid_per_position"] = {k: sum(1 for m in res["measurements"].values()
+                                        if k in m["positions"] and np.isfinite(m["positions"][k]["snr"]))
+                                 for k in map(str, exp)}
+    res["max_snr"] = float(np.max(snrs)) if snrs else None
     res["passed"] = bool(snrs) and all(s < CFG["pixel_detection_snr"] for s in snrs)
     res["status"] = "not done" if not snrs else ("passed" if res["passed"] else "failed")
+    # descriptive: inverse-variance combination of the valid other-epoch measurements per position
+    comb = {}
+    for k in res["valid_per_position"]:
+        f, n = [], []
+        for m in res["measurements"].values():
+            x = m["positions"].get(k)
+            if x and np.isfinite(x["snr"]) and x["snr"] != 0:
+                f.append(x["flux"]); n.append(x["flux"] / x["snr"])
+        if f:
+            f, n = np.array(f), np.array(n); w = 1 / n ** 2
+            comb[k] = dict(n=int(len(f)), combined_snr=float(np.sum(f * w) / np.sqrt(np.sum(w))),
+                           single_visit_5sigma_mag=float(27 - 2.5 * np.log10(5 * np.median(n))),
+                           combined_5sigma_mag=float(27 - 2.5 * np.log10(5 / np.sqrt(np.sum(w)))),
+                           zero_point_note="FLUXMAG0 6.31e10 (27.0 AB) from the warp primary header")
+    res["combined_descriptive"] = comb
     print("stationary", res["status"], res["max_snr"])
     save("stationary.json", res)
 
