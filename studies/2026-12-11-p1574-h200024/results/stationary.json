@@ -1,0 +1,1646 @@
+{
+ "source": "HSCLA la2020 warps, all bands tried",
+ "filters": {
+  "HSC-G": {
+   "http": 404,
+   "visits": []
+  },
+  "HSC-R": {
+   "http": 200,
+   "visits": [
+    185194,
+    185204,
+    185234,
+    185236,
+    185244,
+    185272,
+    185282,
+    185310,
+    185312,
+    185320,
+    185514,
+    185516,
+    185518,
+    185520,
+    185522,
+    185524,
+    185526,
+    185528,
+    185530,
+    185532,
+    185534,
+    185536,
+    185538,
+    185540,
+    185542,
+    185544,
+    185546,
+    185602,
+    185604,
+    185606,
+    185608,
+    185610,
+    185612,
+    185614,
+    185616,
+    185618,
+    185666
+   ]
+  },
+  "HSC-R2": {
+   "http": 404,
+   "visits": []
+  },
+  "HSC-I": {
+   "http": 404,
+   "visits": []
+  },
+  "HSC-I2": {
+   "http": 404,
+   "visits": []
+  },
+  "HSC-Z": {
+   "http": 404,
+   "visits": []
+  },
+  "HSC-Y": {
+   "http": 404,
+   "visits": []
+  }
+ },
+ "measurements": {
+  "HSC-R:185194": {
+   "date_avg": "2019-10-02T05:32:46.639000000",
+   "positions": {
+    "190194": {
+     "snr": 0.7210263895517446,
+     "flux": 2.7550881148781627,
+     "centroid_offset_arcsec": 0.28752135275143936,
+     "aperture_has_nan": false
+    },
+    "190250": {
+     "snr": 0.2238495154831701,
+     "flux": 0.8596424339339137,
+     "centroid_offset_arcsec": 0.1304617641282961,
+     "aperture_has_nan": false
+    },
+    "190262": {
+     "snr": 0.25952760311574763,
+     "flux": 0.9379068184643984,
+     "centroid_offset_arcsec": 0.048430109576419154,
+     "aperture_has_nan": false
+    },
+    "190336": {
+     "snr": 0.8462274968049974,
+     "flux": 3.1749211734859273,
+     "centroid_offset_arcsec": 0.15577845438128685,
+     "aperture_has_nan": false
+    },
+    "190348": {
+     "snr": -0.11238386917698436,
+     "flux": -0.40658290788996965,
+     "centroid_offset_arcsec": 0.27101094092392847,
+     "aperture_has_nan": false
+    },
+    "190402": {
+     "snr": -0.10340038738155483,
+     "flux": -0.39599881594767794,
+     "centroid_offset_arcsec": 0.20659533612853556,
+     "aperture_has_nan": false
+    }
+   }
+  },
+  "HSC-R:185204": {
+   "date_avg": "2019-10-02T05:40:21.447500000",
+   "positions": {
+    "190194": {
+     "snr": -1.3156866833216554,
+     "flux": -3.95536300574895,
+     "centroid_offset_arcsec": 0.46929940800482495,
+     "aperture_has_nan": false
+    },
+    "190250": {
+     "snr": -0.035648732222658,
+     "flux": -0.09943950557499193,
+     "centroid_offset_arcsec": 1.721215783499424,
+     "aperture_has_nan": true
+    },
+    "190262": {
+     "snr": 0.02599361124427119,
+     "flux": 0.07987063294535801,
+     "centroid_offset_arcsec": 2.1412358437648487,
+     "aperture_has_nan": true
+    },
+    "190336": {
+     "snr": 0.0,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 1.2789769243681803e-11,
+     "aperture_has_nan": true
+    },
+    "190348": {
+     "snr": 0.0,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 2.2382096176443156e-11,
+     "aperture_has_nan": true
+    },
+    "190402": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 3.197442310920451e-12,
+     "aperture_has_nan": true
+    }
+   }
+  },
+  "HSC-R:185234": {
+   "date_avg": "2019-10-02T06:03:15.095000000",
+   "positions": {
+    "190194": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 3.197442310920451e-11,
+     "aperture_has_nan": true
+    },
+    "190250": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 9.592326932761353e-12,
+     "aperture_has_nan": true
+    },
+    "190262": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 9.592326932761353e-12,
+     "aperture_has_nan": true
+    },
+    "190336": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 1.2789769243681803e-11,
+     "aperture_has_nan": true
+    },
+    "190348": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 2.2382096176443156e-11,
+     "aperture_has_nan": true
+    },
+    "190402": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 3.197442310920451e-12,
+     "aperture_has_nan": true
+    }
+   }
+  },
+  "HSC-R:185236": {
+   "date_avg": "2019-10-02T06:04:46.018500000",
+   "positions": {
+    "190194": {
+     "snr": 0.24270540303778354,
+     "flux": 0.7308938759379089,
+     "centroid_offset_arcsec": 0.08812177920646189,
+     "aperture_has_nan": false
+    },
+    "190250": {
+     "snr": 0.5525187126101169,
+     "flux": 1.6442121030995622,
+     "centroid_offset_arcsec": 0.09273442948929894,
+     "aperture_has_nan": false
+    },
+    "190262": {
+     "snr": -0.16489897912013704,
+     "flux": -0.5134835303761065,
+     "centroid_offset_arcsec": 0.11009076664348344,
+     "aperture_has_nan": false
+    },
+    "190336": {
+     "snr": 0.13485720258683354,
+     "flux": 0.40563764213584363,
+     "centroid_offset_arcsec": 0.020584138099246942,
+     "aperture_has_nan": false
+    },
+    "190348": {
+     "snr": -0.8768953232575665,
+     "flux": -2.680011521675624,
+     "centroid_offset_arcsec": 0.17465359027690658,
+     "aperture_has_nan": false
+    },
+    "190402": {
+     "snr": 0.2841179349625801,
+     "flux": 0.8571917074150406,
+     "centroid_offset_arcsec": 0.1428063465766032,
+     "aperture_has_nan": false
+    }
+   }
+  },
+  "HSC-R:185244": {
+   "date_avg": "2019-10-02T06:10:52.308000000",
+   "positions": {
+    "190194": {
+     "snr": -0.4770521748823401,
+     "flux": -1.183522389466816,
+     "centroid_offset_arcsec": 0.04301096068417001,
+     "aperture_has_nan": false
+    },
+    "190250": {
+     "snr": 0.8048202545043056,
+     "flux": 2.2268266156315804,
+     "centroid_offset_arcsec": 0.37610603180136876,
+     "aperture_has_nan": false
+    },
+    "190262": {
+     "snr": 1.3864299072894177,
+     "flux": 3.905229144031182,
+     "centroid_offset_arcsec": 0.2208056151648307,
+     "aperture_has_nan": false
+    },
+    "190336": {
+     "snr": 0.025867381037915985,
+     "flux": 0.0684752855449915,
+     "centroid_offset_arcsec": 0.1674557929552172,
+     "aperture_has_nan": false
+    },
+    "190348": {
+     "snr": 0.033837760361281624,
+     "flux": 0.08216826734133065,
+     "centroid_offset_arcsec": 0.2603832782425919,
+     "aperture_has_nan": false
+    },
+    "190402": {
+     "snr": 1.9292920516040895,
+     "flux": 4.821498305522255,
+     "centroid_offset_arcsec": 0.23491878128444632,
+     "aperture_has_nan": false
+    }
+   }
+  },
+  "HSC-R:185272": {
+   "date_avg": "2019-10-02T06:40:21.318500000",
+   "positions": {
+    "190194": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 3.197442310920451e-11,
+     "aperture_has_nan": true
+    },
+    "190250": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 9.592326932761353e-12,
+     "aperture_has_nan": true
+    },
+    "190262": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 9.592326932761353e-12,
+     "aperture_has_nan": true
+    },
+    "190336": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 1.2789769243681803e-11,
+     "aperture_has_nan": true
+    },
+    "190348": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 2.2382096176443156e-11,
+     "aperture_has_nan": true
+    },
+    "190402": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 3.197442310920451e-12,
+     "aperture_has_nan": true
+    }
+   }
+  },
+  "HSC-R:185282": {
+   "date_avg": "2019-10-02T06:47:54.852500000",
+   "positions": {
+    "190194": {
+     "snr": -1.4561996616407105,
+     "flux": -3.3427763094659895,
+     "centroid_offset_arcsec": 0.47931830002152626,
+     "aperture_has_nan": false
+    },
+    "190250": {
+     "snr": 1.0833809949130284,
+     "flux": 2.2924156547524035,
+     "centroid_offset_arcsec": 0.1670074969183858,
+     "aperture_has_nan": false
+    },
+    "190262": {
+     "snr": 1.5833486606012281,
+     "flux": 3.3685977645218372,
+     "centroid_offset_arcsec": 0.11204516340336115,
+     "aperture_has_nan": false
+    },
+    "190336": {
+     "snr": 0.29974441383547845,
+     "flux": 0.7322781619732268,
+     "centroid_offset_arcsec": 0.36208658240596286,
+     "aperture_has_nan": false
+    },
+    "190348": {
+     "snr": 0.4102904655523542,
+     "flux": 0.8821744425804354,
+     "centroid_offset_arcsec": 0.35576010105265127,
+     "aperture_has_nan": false
+    },
+    "190402": {
+     "snr": 0.11845288642767149,
+     "flux": 0.2672835533739999,
+     "centroid_offset_arcsec": 0.1454264631174334,
+     "aperture_has_nan": false
+    }
+   }
+  },
+  "HSC-R:185310": {
+   "date_avg": "2019-10-02T07:09:09.341500000",
+   "positions": {
+    "190194": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 3.197442310920451e-11,
+     "aperture_has_nan": true
+    },
+    "190250": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 9.592326932761353e-12,
+     "aperture_has_nan": true
+    },
+    "190262": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 9.592326932761353e-12,
+     "aperture_has_nan": true
+    },
+    "190336": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 1.2789769243681803e-11,
+     "aperture_has_nan": true
+    },
+    "190348": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 2.2382096176443156e-11,
+     "aperture_has_nan": true
+    },
+    "190402": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 3.197442310920451e-12,
+     "aperture_has_nan": true
+    }
+   }
+  },
+  "HSC-R:185312": {
+   "date_avg": "2019-10-02T07:10:40.244500000",
+   "positions": {
+    "190194": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 3.197442310920451e-11,
+     "aperture_has_nan": true
+    },
+    "190250": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 9.592326932761353e-12,
+     "aperture_has_nan": true
+    },
+    "190262": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 9.592326932761353e-12,
+     "aperture_has_nan": true
+    },
+    "190336": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 1.2789769243681803e-11,
+     "aperture_has_nan": true
+    },
+    "190348": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 2.2382096176443156e-11,
+     "aperture_has_nan": true
+    },
+    "190402": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 3.197442310920451e-12,
+     "aperture_has_nan": true
+    }
+   }
+  },
+  "HSC-R:185320": {
+   "date_avg": "2019-10-02T07:16:45.358000000",
+   "positions": {
+    "190194": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 3.197442310920451e-11,
+     "aperture_has_nan": true
+    },
+    "190250": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 9.592326932761353e-12,
+     "aperture_has_nan": true
+    },
+    "190262": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 9.592326932761353e-12,
+     "aperture_has_nan": true
+    },
+    "190336": {
+     "snr": 0.0,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 1.2789769243681803e-11,
+     "aperture_has_nan": true
+    },
+    "190348": {
+     "snr": 0.0,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 2.2382096176443156e-11,
+     "aperture_has_nan": true
+    },
+    "190402": {
+     "snr": 0.22642047963752718,
+     "flux": 0.4116941778920591,
+     "centroid_offset_arcsec": 1.4237112381696018,
+     "aperture_has_nan": true
+    }
+   }
+  },
+  "HSC-R:185514": {
+   "date_avg": "2019-10-02T10:09:31.141000000",
+   "positions": {
+    "190194": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 3.197442310920451e-11,
+     "aperture_has_nan": true
+    },
+    "190250": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 9.592326932761353e-12,
+     "aperture_has_nan": true
+    },
+    "190262": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 9.592326932761353e-12,
+     "aperture_has_nan": true
+    },
+    "190336": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 1.2789769243681803e-11,
+     "aperture_has_nan": true
+    },
+    "190348": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 2.2382096176443156e-11,
+     "aperture_has_nan": true
+    },
+    "190402": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 3.197442310920451e-12,
+     "aperture_has_nan": true
+    }
+   }
+  },
+  "HSC-R:185516": {
+   "date_avg": "2019-10-02T10:11:02.043000000",
+   "positions": {
+    "190194": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 3.197442310920451e-11,
+     "aperture_has_nan": true
+    },
+    "190250": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 9.592326932761353e-12,
+     "aperture_has_nan": true
+    },
+    "190262": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 9.592326932761353e-12,
+     "aperture_has_nan": true
+    },
+    "190336": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 1.2789769243681803e-11,
+     "aperture_has_nan": true
+    },
+    "190348": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 2.2382096176443156e-11,
+     "aperture_has_nan": true
+    },
+    "190402": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 3.197442310920451e-12,
+     "aperture_has_nan": true
+    }
+   }
+  },
+  "HSC-R:185518": {
+   "date_avg": "2019-10-02T10:12:32.605000000",
+   "positions": {
+    "190194": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 3.197442310920451e-11,
+     "aperture_has_nan": true
+    },
+    "190250": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 9.592326932761353e-12,
+     "aperture_has_nan": true
+    },
+    "190262": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 9.592326932761353e-12,
+     "aperture_has_nan": true
+    },
+    "190336": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 1.2789769243681803e-11,
+     "aperture_has_nan": true
+    },
+    "190348": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 2.2382096176443156e-11,
+     "aperture_has_nan": true
+    },
+    "190402": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 3.197442310920451e-12,
+     "aperture_has_nan": true
+    }
+   }
+  },
+  "HSC-R:185520": {
+   "date_avg": "2019-10-02T10:14:03.578000000",
+   "positions": {
+    "190194": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 3.197442310920451e-11,
+     "aperture_has_nan": true
+    },
+    "190250": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 9.592326932761353e-12,
+     "aperture_has_nan": true
+    },
+    "190262": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 9.592326932761353e-12,
+     "aperture_has_nan": true
+    },
+    "190336": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 1.2789769243681803e-11,
+     "aperture_has_nan": true
+    },
+    "190348": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 2.2382096176443156e-11,
+     "aperture_has_nan": true
+    },
+    "190402": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 3.197442310920451e-12,
+     "aperture_has_nan": true
+    }
+   }
+  },
+  "HSC-R:185522": {
+   "date_avg": "2019-10-02T10:15:34.134000000",
+   "positions": {
+    "190194": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 3.197442310920451e-11,
+     "aperture_has_nan": true
+    },
+    "190250": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 9.592326932761353e-12,
+     "aperture_has_nan": true
+    },
+    "190262": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 9.592326932761353e-12,
+     "aperture_has_nan": true
+    },
+    "190336": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 1.2789769243681803e-11,
+     "aperture_has_nan": true
+    },
+    "190348": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 2.2382096176443156e-11,
+     "aperture_has_nan": true
+    },
+    "190402": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 3.197442310920451e-12,
+     "aperture_has_nan": true
+    }
+   }
+  },
+  "HSC-R:185524": {
+   "date_avg": "2019-10-02T10:17:04.923500000",
+   "positions": {
+    "190194": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 3.197442310920451e-11,
+     "aperture_has_nan": true
+    },
+    "190250": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 9.592326932761353e-12,
+     "aperture_has_nan": true
+    },
+    "190262": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 9.592326932761353e-12,
+     "aperture_has_nan": true
+    },
+    "190336": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 1.2789769243681803e-11,
+     "aperture_has_nan": true
+    },
+    "190348": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 2.2382096176443156e-11,
+     "aperture_has_nan": true
+    },
+    "190402": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 3.197442310920451e-12,
+     "aperture_has_nan": true
+    }
+   }
+  },
+  "HSC-R:185526": {
+   "date_avg": "2019-10-02T10:18:35.857500000",
+   "positions": {
+    "190194": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 3.197442310920451e-11,
+     "aperture_has_nan": true
+    },
+    "190250": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 9.592326932761353e-12,
+     "aperture_has_nan": true
+    },
+    "190262": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 9.592326932761353e-12,
+     "aperture_has_nan": true
+    },
+    "190336": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 1.2789769243681803e-11,
+     "aperture_has_nan": true
+    },
+    "190348": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 2.2382096176443156e-11,
+     "aperture_has_nan": true
+    },
+    "190402": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 3.197442310920451e-12,
+     "aperture_has_nan": true
+    }
+   }
+  },
+  "HSC-R:185528": {
+   "date_avg": "2019-10-02T10:20:06.858500000",
+   "positions": {
+    "190194": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 3.197442310920451e-11,
+     "aperture_has_nan": true
+    },
+    "190250": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 9.592326932761353e-12,
+     "aperture_has_nan": true
+    },
+    "190262": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 9.592326932761353e-12,
+     "aperture_has_nan": true
+    },
+    "190336": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 1.2789769243681803e-11,
+     "aperture_has_nan": true
+    },
+    "190348": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 2.2382096176443156e-11,
+     "aperture_has_nan": true
+    },
+    "190402": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 3.197442310920451e-12,
+     "aperture_has_nan": true
+    }
+   }
+  },
+  "HSC-R:185530": {
+   "date_avg": "2019-10-02T10:21:37.405500000",
+   "positions": {
+    "190194": {
+     "snr": 1.3605128047853234,
+     "flux": 3.1337833220604807,
+     "centroid_offset_arcsec": 0.29225435037877745,
+     "aperture_has_nan": false
+    },
+    "190250": {
+     "snr": 0.10708200234865269,
+     "flux": 0.24093180522322655,
+     "centroid_offset_arcsec": 0.14745642879616055,
+     "aperture_has_nan": false
+    },
+    "190262": {
+     "snr": 0.37220106007327597,
+     "flux": 0.8035865435376763,
+     "centroid_offset_arcsec": 0.18575763466933684,
+     "aperture_has_nan": false
+    },
+    "190336": {
+     "snr": 0.6075525845753001,
+     "flux": 1.4024157100357115,
+     "centroid_offset_arcsec": 0.28571420195402897,
+     "aperture_has_nan": false
+    },
+    "190348": {
+     "snr": 0.7549811198512317,
+     "flux": 1.7400219092378393,
+     "centroid_offset_arcsec": 0.217712167148998,
+     "aperture_has_nan": false
+    },
+    "190402": {
+     "snr": -0.3310842975338417,
+     "flux": -0.7435356423957273,
+     "centroid_offset_arcsec": 0.3032152477466295,
+     "aperture_has_nan": false
+    }
+   }
+  },
+  "HSC-R:185532": {
+   "date_avg": "2019-10-02T10:23:08.727000000",
+   "positions": {
+    "190194": {
+     "snr": -1.6424107319578194,
+     "flux": -3.524987112970848,
+     "centroid_offset_arcsec": 0.5015422490402117,
+     "aperture_has_nan": false
+    },
+    "190250": {
+     "snr": -1.2946411492049301,
+     "flux": -2.6086779855540954,
+     "centroid_offset_arcsec": 0.2879198447517135,
+     "aperture_has_nan": false
+    },
+    "190262": {
+     "snr": -0.6787270342475539,
+     "flux": -1.4128826211672276,
+     "centroid_offset_arcsec": 0.36561126032660457,
+     "aperture_has_nan": false
+    },
+    "190336": {
+     "snr": 0.43214906637985995,
+     "flux": 0.8587040600250475,
+     "centroid_offset_arcsec": 0.08861974328261694,
+     "aperture_has_nan": false
+    },
+    "190348": {
+     "snr": 0.472065749230037,
+     "flux": 1.0102839055471122,
+     "centroid_offset_arcsec": 0.30285616067521176,
+     "aperture_has_nan": false
+    },
+    "190402": {
+     "snr": 1.0322452368697113,
+     "flux": 2.2147122953210783,
+     "centroid_offset_arcsec": 0.004154586105398695,
+     "aperture_has_nan": false
+    }
+   }
+  },
+  "HSC-R:185534": {
+   "date_avg": "2019-10-02T10:24:39.481000000",
+   "positions": {
+    "190194": {
+     "snr": -0.7529997899253421,
+     "flux": -1.8179730356205255,
+     "centroid_offset_arcsec": 0.16387048380028255,
+     "aperture_has_nan": false
+    },
+    "190250": {
+     "snr": 1.2642661437179745,
+     "flux": 2.8697913244832307,
+     "centroid_offset_arcsec": 0.18669860607081729,
+     "aperture_has_nan": false
+    },
+    "190262": {
+     "snr": 0.15849969746022657,
+     "flux": 0.3672475160565227,
+     "centroid_offset_arcsec": 0.26831163807569364,
+     "aperture_has_nan": false
+    },
+    "190336": {
+     "snr": -1.3429277091436511,
+     "flux": -3.1724438861128874,
+     "centroid_offset_arcsec": 0.4418843107857428,
+     "aperture_has_nan": false
+    },
+    "190348": {
+     "snr": -2.164765486759205,
+     "flux": -5.008211664389819,
+     "centroid_offset_arcsec": 0.10560093277862728,
+     "aperture_has_nan": false
+    },
+    "190402": {
+     "snr": 2.163510161688296,
+     "flux": 4.9579753104480915,
+     "centroid_offset_arcsec": 0.17741106224650643,
+     "aperture_has_nan": false
+    }
+   }
+  },
+  "HSC-R:185536": {
+   "date_avg": "2019-10-02T10:26:10.826000000",
+   "positions": {
+    "190194": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 3.197442310920451e-11,
+     "aperture_has_nan": true
+    },
+    "190250": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 9.592326932761353e-12,
+     "aperture_has_nan": true
+    },
+    "190262": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 9.592326932761353e-12,
+     "aperture_has_nan": true
+    },
+    "190336": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 1.2789769243681803e-11,
+     "aperture_has_nan": true
+    },
+    "190348": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 2.2382096176443156e-11,
+     "aperture_has_nan": true
+    },
+    "190402": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 3.197442310920451e-12,
+     "aperture_has_nan": true
+    }
+   }
+  },
+  "HSC-R:185538": {
+   "date_avg": "2019-10-02T10:27:41.683500000",
+   "positions": {
+    "190194": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 3.197442310920451e-11,
+     "aperture_has_nan": true
+    },
+    "190250": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 9.592326932761353e-12,
+     "aperture_has_nan": true
+    },
+    "190262": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 9.592326932761353e-12,
+     "aperture_has_nan": true
+    },
+    "190336": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 1.2789769243681803e-11,
+     "aperture_has_nan": true
+    },
+    "190348": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 2.2382096176443156e-11,
+     "aperture_has_nan": true
+    },
+    "190402": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 3.197442310920451e-12,
+     "aperture_has_nan": true
+    }
+   }
+  },
+  "HSC-R:185540": {
+   "date_avg": "2019-10-02T10:29:12.546000000",
+   "positions": {
+    "190194": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 3.197442310920451e-11,
+     "aperture_has_nan": true
+    },
+    "190250": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 9.592326932761353e-12,
+     "aperture_has_nan": true
+    },
+    "190262": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 9.592326932761353e-12,
+     "aperture_has_nan": true
+    },
+    "190336": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 1.2789769243681803e-11,
+     "aperture_has_nan": true
+    },
+    "190348": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 2.2382096176443156e-11,
+     "aperture_has_nan": true
+    },
+    "190402": {
+     "snr": NaN,
+     "flux": 0.0,
+     "centroid_offset_arcsec": 3.197442310920451e-12,
+     "aperture_has_nan": true
+    }
+   }
+  },
+  "HSC-R:185542": {
+   "date_avg": "2019-10-02T10:30:43.147500000",
+   "positions": {
+    "190194": {
+     "snr": -0.360333604782948,
+     "flux": -0.7425439553335309,
+     "centroid_offset_arcsec": 0.010219479349806559,
+     "aperture_has_nan": false
+    },
+    "190250": {
+     "snr": -0.39156333808508065,
+     "flux": -0.7872032976883929,
+     "centroid_offset_arcsec": 0.42312154873912955,
+     "aperture_has_nan": false
+    },
+    "190262": {
+     "snr": 0.3581481745430811,
+     "flux": 0.7213798371085431,
+     "centroid_offset_arcsec": 0.10666648550444022,
+     "aperture_has_nan": false
+    },
+    "190336": {
+     "snr": -0.10410754368448455,
+     "flux": -0.20631282776594162,
+     "centroid_offset_arcsec": 0.3312653176969197,
+     "aperture_has_nan": false
+    },
+    "190348": {
+     "snr": 1.5324689577220074,
+     "flux": 3.2091348374378867,
+     "centroid_offset_arcsec": 0.3208826973551844,
+     "aperture_has_nan": false
+    },
+    "190402": {
+     "snr": -0.8225318163387629,
+     "flux": -1.6228780476376414,
+     "centroid_offset_arcsec": 0.04260545706974902,
+     "aperture_has_nan": false
+    }
+   }
+  },
+  "HSC-R:185544": {
+   "date_avg": "2019-10-02T10:32:13.932000000",
+   "positions": {
+    "190194": {
+     "snr": -0.13908231610439528,
+     "flux": -0.27947225142270327,
+     "centroid_offset_arcsec": 0.0022451102192981836,
+     "aperture_has_nan": false
+    },
+    "190250": {
+     "snr": 1.056215771423727,
+     "flux": 2.074097883887589,
+     "centroid_offset_arcsec": 0.19387147396903687,
+     "aperture_has_nan": false
+    },
+    "190262": {
+     "snr": 0.45215197973525134,
+     "flux": 0.8995991502888501,
+     "centroid_offset_arcsec": 0.20704189886965124,
+     "aperture_has_nan": false
+    },
+    "190336": {
+     "snr": 0.03319945210611002,
+     "flux": 0.06286514177190838,
+     "centroid_offset_arcsec": 0.38428753708998986,
+     "aperture_has_nan": false
+    },
+    "190348": {
+     "snr": -1.9452497848942278,
+     "flux": -3.891869594932359,
+     "centroid_offset_arcsec": 0.34621847876740347,
+     "aperture_has_nan": false
+    },
+    "190402": {
+     "snr": 0.7126683376374838,
+     "flux": 1.4492970004212111,
+     "centroid_offset_arcsec": 0.17966723306541538,
+     "aperture_has_nan": false
+    }
+   }
+  },
+  "HSC-R:185546": {
+   "date_avg": "2019-10-02T10:33:44.444500000",
+   "positions": {
+    "190194": {
+     "snr": 0.2184608266329934,
+     "flux": 0.4352566726738587,
+     "centroid_offset_arcsec": 0.2149714642251452,
+     "aperture_has_nan": false
+    },
+    "190250": {
+     "snr": 0.40728558517998664,
+     "flux": 0.8632052239554469,
+     "centroid_offset_arcsec": 0.1623042682781495,
+     "aperture_has_nan": false
+    },
+    "190262": {
+     "snr": 0.1787377767192899,
+     "flux": 0.3823212521674577,
+     "centroid_offset_arcsec": 0.14923840525001422,
+     "aperture_has_nan": false
+    },
+    "190336": {
+     "snr": -2.7992273865974053,
+     "flux": -5.59906452170253,
+     "centroid_offset_arcsec": 0.18866093865764522,
+     "aperture_has_nan": false
+    },
+    "190348": {
+     "snr": -2.207822300244322,
+     "flux": -4.642678526695818,
+     "centroid_offset_arcsec": 0.43586002287412046,
+     "aperture_has_nan": false
+    },
+    "190402": {
+     "snr": 1.5450770000508776,
+     "flux": 2.9964435822330415,
+     "centroid_offset_arcsec": 0.4009964062948631,
+     "aperture_has_nan": false
+    }
+   }
+  },
+  "HSC-R:185602": {
+   "date_avg": "2019-10-02T11:16:19.415500000",
+   "positions": {
+    "190194": {
+     "snr": 1.3508251128713606,
+     "flux": 2.831498010604946,
+     "centroid_offset_arcsec": 0.19211279181350766,
+     "aperture_has_nan": false
+    },
+    "190250": {
+     "snr": -2.0831971224633237,
+     "flux": -4.042766384751303,
+     "centroid_offset_arcsec": 0.2654344221394974,
+     "aperture_has_nan": false
+    },
+    "190262": {
+     "snr": -2.222226231007833,
+     "flux": -4.340486281376798,
+     "centroid_offset_arcsec": 0.20206120608189437,
+     "aperture_has_nan": false
+    },
+    "190336": {
+     "snr": 0.2155135300812118,
+     "flux": 0.427257986535551,
+     "centroid_offset_arcsec": 0.47418366821990715,
+     "aperture_has_nan": false
+    },
+    "190348": {
+     "snr": 0.20296938085533908,
+     "flux": 0.4211800420016516,
+     "centroid_offset_arcsec": 0.08423003688585179,
+     "aperture_has_nan": false
+    },
+    "190402": {
+     "snr": -0.0949667371589907,
+     "flux": -0.18593985249754041,
+     "centroid_offset_arcsec": 0.4573459114648211,
+     "aperture_has_nan": false
+    }
+   }
+  },
+  "HSC-R:185604": {
+   "date_avg": "2019-10-02T11:17:51.709000000",
+   "positions": {
+    "190194": {
+     "snr": 1.0460508567619937,
+     "flux": 2.1478484622202814,
+     "centroid_offset_arcsec": 0.2298900134226587,
+     "aperture_has_nan": false
+    },
+    "190250": {
+     "snr": 0.19443177692569588,
+     "flux": 0.39517598785459995,
+     "centroid_offset_arcsec": 0.24182165206145873,
+     "aperture_has_nan": false
+    },
+    "190262": {
+     "snr": 1.0365914667811384,
+     "flux": 2.1795393712818623,
+     "centroid_offset_arcsec": 0.054279459553810624,
+     "aperture_has_nan": false
+    },
+    "190336": {
+     "snr": 1.5577072511438905,
+     "flux": 3.3421223210461903,
+     "centroid_offset_arcsec": 0.38099413682557537,
+     "aperture_has_nan": false
+    },
+    "190348": {
+     "snr": 1.0934515123816986,
+     "flux": 2.442732509720372,
+     "centroid_offset_arcsec": 0.08553873675183214,
+     "aperture_has_nan": false
+    },
+    "190402": {
+     "snr": 0.013200382906130924,
+     "flux": 0.02766108186915517,
+     "centroid_offset_arcsec": 0.0385308797968046,
+     "aperture_has_nan": false
+    }
+   }
+  },
+  "HSC-R:185606": {
+   "date_avg": "2019-10-02T11:19:22.750500000",
+   "positions": {
+    "190194": {
+     "snr": 0.07435461083062629,
+     "flux": 0.15960800225730054,
+     "centroid_offset_arcsec": 0.026941942036934396,
+     "aperture_has_nan": false
+    },
+    "190250": {
+     "snr": -1.4480959850385897,
+     "flux": -2.6941098136012442,
+     "centroid_offset_arcsec": 0.3660163684906805,
+     "aperture_has_nan": false
+    },
+    "190262": {
+     "snr": 0.4844695822504986,
+     "flux": 0.9899148670956492,
+     "centroid_offset_arcsec": 0.21500986373416903,
+     "aperture_has_nan": false
+    },
+    "190336": {
+     "snr": -0.37676262204913713,
+     "flux": -0.7503101056208834,
+     "centroid_offset_arcsec": 0.44759476460684233,
+     "aperture_has_nan": false
+    },
+    "190348": {
+     "snr": 0.8111822938900554,
+     "flux": 1.6483769164187834,
+     "centroid_offset_arcsec": 0.40025726445024207,
+     "aperture_has_nan": false
+    },
+    "190402": {
+     "snr": 0.28240787656772864,
+     "flux": 0.5739896467421204,
+     "centroid_offset_arcsec": 0.359582106574905,
+     "aperture_has_nan": false
+    }
+   }
+  },
+  "HSC-R:185608": {
+   "date_avg": "2019-10-02T11:20:53.414000000",
+   "positions": {
+    "190194": {
+     "snr": -0.5192511785465301,
+     "flux": -1.1110096569173038,
+     "centroid_offset_arcsec": 0.5434879801534405,
+     "aperture_has_nan": false
+    },
+    "190250": {
+     "snr": -0.8666689656610701,
+     "flux": -1.7788763030257542,
+     "centroid_offset_arcsec": 0.0923657154956034,
+     "aperture_has_nan": false
+    },
+    "190262": {
+     "snr": -0.7782420684217198,
+     "flux": -1.7432292072335258,
+     "centroid_offset_arcsec": 0.09704020423053072,
+     "aperture_has_nan": false
+    },
+    "190336": {
+     "snr": 0.41540761844727947,
+     "flux": 0.8220650970179122,
+     "centroid_offset_arcsec": 0.056262015619760464,
+     "aperture_has_nan": false
+    },
+    "190348": {
+     "snr": -0.08301225234480436,
+     "flux": -0.17635393983800896,
+     "centroid_offset_arcsec": 0.1392480920954961,
+     "aperture_has_nan": false
+    },
+    "190402": {
+     "snr": 1.8366677585315385,
+     "flux": 3.9955583254049998,
+     "centroid_offset_arcsec": 0.2985552760777363,
+     "aperture_has_nan": false
+    }
+   }
+  },
+  "HSC-R:185610": {
+   "date_avg": "2019-10-02T11:22:24.442500000",
+   "positions": {
+    "190194": {
+     "snr": 0.36091741562755425,
+     "flux": 0.7640283141226973,
+     "centroid_offset_arcsec": 0.0708483768134673,
+     "aperture_has_nan": false
+    },
+    "190250": {
+     "snr": -0.21990212775360982,
+     "flux": -0.42411254477337934,
+     "centroid_offset_arcsec": 0.28832506144859577,
+     "aperture_has_nan": false
+    },
+    "190262": {
+     "snr": -0.9161986933172559,
+     "flux": -1.9057671350892633,
+     "centroid_offset_arcsec": 0.0663977191427432,
+     "aperture_has_nan": false
+    },
+    "190336": {
+     "snr": 0.0010251352188632205,
+     "flux": 0.0018997635343112051,
+     "centroid_offset_arcsec": 0.5252461373293144,
+     "aperture_has_nan": false
+    },
+    "190348": {
+     "snr": 1.2051128539673612,
+     "flux": 2.2983050597831607,
+     "centroid_offset_arcsec": 0.324831845438644,
+     "aperture_has_nan": false
+    },
+    "190402": {
+     "snr": 1.5369036451810463,
+     "flux": 3.1995590946171433,
+     "centroid_offset_arcsec": 0.074245520494642,
+     "aperture_has_nan": false
+    }
+   }
+  },
+  "HSC-R:185612": {
+   "date_avg": "2019-10-02T11:23:55.238000000",
+   "positions": {
+    "190194": {
+     "snr": 0.72807464409898,
+     "flux": 1.4140936483163387,
+     "centroid_offset_arcsec": 0.09431877970390809,
+     "aperture_has_nan": false
+    },
+    "190250": {
+     "snr": -0.15989350419795387,
+     "flux": -0.30308808997506276,
+     "centroid_offset_arcsec": 0.3565655062717406,
+     "aperture_has_nan": false
+    },
+    "190262": {
+     "snr": -1.200166336281528,
+     "flux": -2.405663332232507,
+     "centroid_offset_arcsec": 0.44381378223432527,
+     "aperture_has_nan": false
+    },
+    "190336": {
+     "snr": -0.8176310023928626,
+     "flux": -1.6861683055758476,
+     "centroid_offset_arcsec": 0.19006836441441077,
+     "aperture_has_nan": false
+    },
+    "190348": {
+     "snr": -0.24219246782136225,
+     "flux": -0.4809612446697429,
+     "centroid_offset_arcsec": 0.23979960777284018,
+     "aperture_has_nan": false
+    },
+    "190402": {
+     "snr": -0.2567360398673111,
+     "flux": -0.49910926236771047,
+     "centroid_offset_arcsec": 0.05602751107575423,
+     "aperture_has_nan": false
+    }
+   }
+  },
+  "HSC-R:185614": {
+   "date_avg": "2019-10-02T11:25:25.941500000",
+   "positions": {
+    "190194": {
+     "snr": 0.5791338463165321,
+     "flux": 1.0788709716580343,
+     "centroid_offset_arcsec": 0.12544277197350917,
+     "aperture_has_nan": false
+    },
+    "190250": {
+     "snr": -0.9093019975402469,
+     "flux": -1.7713241048622876,
+     "centroid_offset_arcsec": 0.3453776769338815,
+     "aperture_has_nan": false
+    },
+    "190262": {
+     "snr": -0.9194815021177873,
+     "flux": -1.7639827482635155,
+     "centroid_offset_arcsec": 0.3645177635903211,
+     "aperture_has_nan": false
+    },
+    "190336": {
+     "snr": -0.6779422507580831,
+     "flux": -1.3639431901392527,
+     "centroid_offset_arcsec": 0.39483693260295494,
+     "aperture_has_nan": false
+    },
+    "190348": {
+     "snr": 0.6225977221749917,
+     "flux": 1.205152497801464,
+     "centroid_offset_arcsec": 0.2167941523916057,
+     "aperture_has_nan": false
+    },
+    "190402": {
+     "snr": 0.5502833197802129,
+     "flux": 1.1443955162540078,
+     "centroid_offset_arcsec": 0.37817012993622495,
+     "aperture_has_nan": false
+    }
+   }
+  },
+  "HSC-R:185616": {
+   "date_avg": "2019-10-02T11:26:57.006000000",
+   "positions": {
+    "190194": {
+     "snr": -0.4746442893578455,
+     "flux": -0.8579062259359489,
+     "centroid_offset_arcsec": 0.15800252253218933,
+     "aperture_has_nan": false
+    },
+    "190250": {
+     "snr": 0.634563233214153,
+     "flux": 1.27448543261562,
+     "centroid_offset_arcsec": 0.29363801282946533,
+     "aperture_has_nan": false
+    },
+    "190262": {
+     "snr": 0.627087703105257,
+     "flux": 1.2297260479535908,
+     "centroid_offset_arcsec": 0.2219227673202941,
+     "aperture_has_nan": false
+    },
+    "190336": {
+     "snr": -1.862873583092825,
+     "flux": -3.839198024390498,
+     "centroid_offset_arcsec": 0.12577805670808206,
+     "aperture_has_nan": false
+    },
+    "190348": {
+     "snr": -1.5908145680883763,
+     "flux": -2.7905168641882483,
+     "centroid_offset_arcsec": 0.09360234910614433,
+     "aperture_has_nan": false
+    },
+    "190402": {
+     "snr": 0.24364722081631046,
+     "flux": 0.46667803260788787,
+     "centroid_offset_arcsec": 0.44284795933884447,
+     "aperture_has_nan": false
+    }
+   }
+  },
+  "HSC-R:185618": {
+   "date_avg": "2019-10-02T11:28:27.695000000",
+   "positions": {
+    "190194": {
+     "snr": -0.2602292529195034,
+     "flux": -0.507611197186634,
+     "centroid_offset_arcsec": 0.43886195371658243,
+     "aperture_has_nan": false
+    },
+    "190250": {
+     "snr": 0.06743737254505414,
+     "flux": 0.14269938168581575,
+     "centroid_offset_arcsec": 0.22272125010939983,
+     "aperture_has_nan": false
+    },
+    "190262": {
+     "snr": 0.3599174097729229,
+     "flux": 0.7670437656342983,
+     "centroid_offset_arcsec": 0.13092492668079883,
+     "aperture_has_nan": false
+    },
+    "190336": {
+     "snr": 1.0693100591469809,
+     "flux": 2.0587695981375873,
+     "centroid_offset_arcsec": 0.025029448322711832,
+     "aperture_has_nan": false
+    },
+    "190348": {
+     "snr": 1.4891904102620626,
+     "flux": 3.077629860956222,
+     "centroid_offset_arcsec": 0.20812243511906395,
+     "aperture_has_nan": false
+    },
+    "190402": {
+     "snr": 0.829086760477199,
+     "flux": 1.6020531746617053,
+     "centroid_offset_arcsec": 0.019212687555818026,
+     "aperture_has_nan": false
+    }
+   }
+  },
+  "HSC-R:185666": {
+   "date_avg": "2019-10-02T12:46:32.087000000",
+   "positions": {
+    "190194": {
+     "snr": 1.3993140773163917,
+     "flux": 3.015925783198327,
+     "centroid_offset_arcsec": 0.2753162506434048,
+     "aperture_has_nan": false
+    },
+    "190250": {
+     "snr": -0.2479277970951585,
+     "flux": -0.6426164009608328,
+     "centroid_offset_arcsec": 0.06581598813498363,
+     "aperture_has_nan": false
+    },
+    "190262": {
+     "snr": -0.2902861387182337,
+     "flux": -0.6894142276141793,
+     "centroid_offset_arcsec": 0.22260841237398818,
+     "aperture_has_nan": false
+    },
+    "190336": {
+     "snr": 0.4586902677526585,
+     "flux": 1.0972738314885646,
+     "centroid_offset_arcsec": 0.31908172338247415,
+     "aperture_has_nan": false
+    },
+    "190348": {
+     "snr": 0.7979495114848002,
+     "flux": 2.0164457072969526,
+     "centroid_offset_arcsec": 0.5011336841535453,
+     "aperture_has_nan": false
+    },
+    "190402": {
+     "snr": 1.7529033075469056,
+     "flux": 3.901432408951223,
+     "centroid_offset_arcsec": 0.3526702874123293,
+     "aperture_has_nan": false
+    }
+   }
+  }
+ },
+ "n_warps": 37,
+ "valid_per_position": {
+  "190194": 21,
+  "190250": 21,
+  "190262": 21,
+  "190336": 22,
+  "190348": 22,
+  "190402": 21
+ },
+ "max_snr": 2.163510161688296,
+ "passed": true,
+ "status": "passed",
+ "combined_descriptive": {
+  "190194": {
+   "n": 21,
+   "combined_snr": 0.2091311174947018,
+   "single_visit_5sigma_mag": 24.426724131847354,
+   "combined_5sigma_mag": 26.058697555837956,
+   "zero_point_note": "FLUXMAG0 6.31e10 (27.0 AB) from the warp primary header"
+  },
+  "190250": {
+   "n": 21,
+   "combined_snr": -0.4999625351185713,
+   "single_visit_5sigma_mag": 24.471843727948844,
+   "combined_5sigma_mag": 26.068502779119125,
+   "zero_point_note": "FLUXMAG0 6.31e10 (27.0 AB) from the warp primary header"
+  },
+  "190262": {
+   "n": 21,
+   "combined_snr": -0.11548976665949406,
+   "single_visit_5sigma_mag": 24.432893496448397,
+   "combined_5sigma_mag": 26.046702061207064,
+   "zero_point_note": "FLUXMAG0 6.31e10 (27.0 AB) from the warp primary header"
+  },
+  "190336": {
+   "n": 20,
+   "combined_snr": -0.554522922220282,
+   "single_visit_5sigma_mag": 24.48042047237051,
+   "combined_5sigma_mag": 26.047924511411775,
+   "zero_point_note": "FLUXMAG0 6.31e10 (27.0 AB) from the warp primary header"
+  },
+  "190348": {
+   "n": 20,
+   "combined_snr": 0.05671633267574066,
+   "single_visit_5sigma_mag": 24.440001481335944,
+   "combined_5sigma_mag": 26.041152831845412,
+   "zero_point_note": "FLUXMAG0 6.31e10 (27.0 AB) from the warp primary header"
+  },
+  "190402": {
+   "n": 21,
+   "combined_snr": 2.87566432636001,
+   "single_visit_5sigma_mag": 24.456466251193817,
+   "combined_5sigma_mag": 26.08317843710948,
+   "zero_point_note": "FLUXMAG0 6.31e10 (27.0 AB) from the warp primary header"
+  }
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "study_id": "2026-12-11-p1574-h200024",
+ "external_inputs": [
+  {
+   "name": "MPC Isolated Tracklet File",
+   "note": "same file as the identity pre-check (downloaded 2026-12-11 05:46 UTC); sha256 in its results/MANIFEST.json",
+   "kept_in_git": false
+  },
+  {
+   "name": "JPL DE440s",
+   "sha256": "c1c7feeab882263fc493a9d5a5b2ddd71b54826cdf65d8d17a76126b260a49f2",
+   "kept_in_git": false
+  },
+  {
+   "name": "HSCLA / HSC-SSP / SMOKA access attempts",
+   "responses": "results/pixel_access.json"
+  },
+  {
+   "name": "HSC-SSP PDR3 warps (pdr3_wide, HSC-G, tract 9960, visits 190194 190250 190262 190336 190348 190402)",
+   "url": "https://hsc-release.mtk.nao.ac.jp/das_cutout/pdr3/",
+   "retrieved_utc": "2026-12-11",
+   "credentials": "owner's account, proxy-injected, not stored",
+   "kept_in_git": false
+  },
+  {
+   "name": "HSCLA la2020 HSC-R warps, 2019-10-02 (37 visits)",
+   "url": "https://hscla.mtk.nao.ac.jp/das_cutout/la2020/",
+   "retrieved_utc": "2026-12-11",
+   "kept_in_git": false
+  }
+ ],
+ "results": {
+  "tracklet.json": "step A",
+  "chance.json": "step B",
+  "pixel_access.json": "step C access log",
+  "pixels.json": "step C detections",
+  "stationary.json": "step C stationary check",
+  "stamp_*.png": "per-visit stamps",
+  "stationary_HSC-R_*.png": "other-epoch stamps at the 190336 position",
+  "montage_2019-11-01.png": "six g visits, same sky box"
+ },
+ "code": "code/h200024.py (tracklet, chance, pixels, stationary, montage)"
+}

@@ -1,0 +1,20 @@
+{
+  "study_id": "2026-12-11-p1574-h200024",
+  "tracklet_id": "H200024",
+  "observatory": "T09",
+  "night_mjd_utc": [58788.0, 58789.0],
+  "orbit_snapshot": "archive/euclid-ees/subaru/validation/results/frozen_orbit.json",
+  "orbit_2016_2023": "archive/euclid-ees/subaru/des/results/joint/refit_state_source.json",
+  "kernel_sha256": "c1c7feeab882263fc493a9d5a5b2ddd71b54826cdf65d8d17a76126b260a49f2",
+  "precheck_code": "studies/2026-12-11-p1574-identity-precheck/code",
+  "itf_file": "$WORK/itf/itf.txt.gz (sha256 in the pre-check results/MANIFEST.json)",
+  "rate_tolerance_fraction": 0.2,
+  "pa_tolerance_deg": 20,
+  "density_radii_deg": [1.0, 2.0],
+  "coverage_cell_deg": 0.1,
+  "ellipse_widening_arcsec": 30,
+  "pixel_sources_in_order": ["HSCLA la2020 (hscla.mtk.nao.ac.jp)", "HSC-SSP PDR3 (hsc-release.mtk.nao.ac.jp)", "SMOKA (smoka.nao.ac.jp)"],
+  "pixel_detection_snr": 4.0,
+  "pixel_min_visits": 3,
+  "pixel_position_tolerance_arcsec": 1.0
+}
