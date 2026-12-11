@@ -1,0 +1,13 @@
+# Union of third-party packages imported by the archived code (archive/euclid-ees).
+# Minimum versions follow what the archived runs recorded; see docs/REPRODUCIBILITY.md.
+numpy>=2.0
+scipy>=1.13
+astropy>=7.0
+astroquery>=0.4.7
+photutils>=2.0
+sep>=1.4.1
+matplotlib>=3.9
+requests>=2.32
+jplephem>=2.22
+pillow>=10.0
+rebound>=4.0   # review574 orbit integration (IAS15)

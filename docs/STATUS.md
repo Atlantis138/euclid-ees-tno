@@ -1,0 +1,34 @@
+# Current scientific status
+
+As of migration on 2026-12-11. Update this file whenever a study changes what we believe, and
+link the study. This page is the single place where "what we currently think" is written.
+
+## Evidence labels (use them in every new document)
+
+| Label | Meaning | Example |
+|---|---|---|
+| **[OBS]** observational fact | What a detector or catalogue recorded, under stated processing | "S/N 26.1 at the predicted position in 22 HSC exposures" |
+| **[CALC]** computed result | Deterministic output of a model applied to observations | "orbit fit gives a = 43.08 AU" |
+| **[STAT]** statistical inference | A claim whose strength depends on a null, blank or injection model | "blank p = 1.5×10⁻⁴ (post hoc)" |
+| **[HYP]** hypothesis | An interpretation that goes beyond the above | "a cold-classical Kuiper-belt object" |
+
+## Headline status
+
+| Topic | Status | Details |
+|---|---|---|
+| Euclid EES TNO survey (Phase 1) | **Complete.** 565 unidentified candidates plus 21 known TNOs over 16.01 deg², VIS ≲ 26.5 | `RESULTS.md §3` |
+| Candidate reality, population level | **[STAT]** NISP purity is about 1 in the two valid bins (24.5–25, 25.5–26). Null-test chance tracks are about 0.25 for the whole survey | `RESULTS.md §4` |
+| Candidate reality, individual | **None confirmed.** Grades: A 0 / B 195 / C 370. The DECam gate failed, so the DECam results are only "doubtful" | `RESULTS.md §4` |
+| Surface density | **[STAT]** N(<25) = 7.0 ± 0.7 and N(<26) = 27.5 ± 1.4 deg⁻². The slope matches the literature. Not corrected for spike losses | `RESULTS.md §3` |
+| Distances | **[CALC]** 86 candidates with ≥ 3σ curvature, 24–59 AU (±25 %). Selection biases them low | `RESULTS.md §3` |
+| **P1-574** | **Unconfirmed candidate.** Strong evidence for a real moving object in 2020 (Subaru, including a frozen out-of-sample night, independently re-measured by the review) and 2023. Multi-year linkage: 2016–2023 supported by two analyses (the review's support is post hoc); 2004 disputed; 2003 not supported. Orbit a ≈ 43.08 AU, e ≈ 0.038, i ≈ 0.51° **[CALC, conditional on the linkage]** | `P1-574.md` |
+| Phase 0 candidates (#1–#22) | Superseded: Phase 1 found all 23 tracks again independently (≤ 0.12″) under P1 names, and 2 of the 18 candidates were then rejected by rule 2 (bright star). Phase 0 statuses stay in `EXT_REPORT.md` | `RESULTS.md §1–2` |
+| MPC submission | **None made.** Decision pending (owner) | `OPEN_ISSUES.md` Q-01 |
+
+## Claims that must not be made
+
+- That any candidate, including P1-574, is "confirmed", "discovered" or "a new TNO" as established fact.
+- That NISP detections confirm individual candidates or show motion (W-02, W-03, N-05).
+- That DECam "rediscovered" a candidate without the qualifier "doubtful, method gate failed" (E-07).
+- That P1-574 has a "reliable 19.3-year arc" or orbital elements at the 10⁻⁵ level, while R-02 is open.
+- That a peak S/N corresponds to a global false-alarm probability (blank distributions are heavy-tailed).
