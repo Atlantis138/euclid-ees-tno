@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Euclid EES TNO search — overview</title>
 <link rel="stylesheet" href="assets/site.css">
+<link rel="alternate" hreflang="zh-CN" href="zh/index.html">
 <script src="assets/charts.js"></script>
 </head>
 <body>
@@ -15,13 +16,14 @@
   <a class="nl" href="p1574.html">P1-574 follow-up</a>
   <a class="nl" href="candidates.html">Candidates</a>
   <a class="nl" href="process.html">Methods &amp; records</a>
+  <a class="nl lang" data-lang="zh" href="zh/index.html" lang="zh-CN">中文</a>
 </nav></header>
 <main>
 <h1>A search for trans-Neptunian objects in the Euclid DR1 Ecliptic Survey</h1>
 <p class="lede">An independent, pre-registered search of the public Euclid DR1 Ecliptic Euclid Survey (EES) for slow-moving
 outer Solar System objects, followed by archival tests with DECam, NISP, Subaru HSC, DES and CFHT. This site summarises
 the whole research process and its current state. It is generated from the archived results and the formal documents
-in the <a href="https://github.com/Atlantis138/euclid-ess-tno">repository</a>; it adds no new analysis.</p>
+in the <a href="https://github.com/Atlantis138/euclid-ees-tno">repository</a>; it adds no new analysis.</p>
 
 <div class="banner"><b>Status:</b> no object found in this project is confirmed. P1-574 is an <b>unconfirmed candidate</b>;
 nothing has been submitted to the Minor Planet Center. Every statement on this site carries one of four evidence labels:
@@ -34,7 +36,7 @@ nothing has been submitted to the Minor Planet Center. Every statement on this s
   <div class="tile"><div class="v">565</div><div class="k">unidentified candidates kept after frozen vetting</div></div>
   <div class="tile"><div class="v">0 / 195 / 370</div><div class="k">Phase 2 grades A / B / C. No grade A: the DECam method gate failed</div></div>
   <div class="tile"><div class="v">7.0 ± 0.7</div><div class="k">deg⁻² with VIS &lt; 25 (efficiency-corrected surface density) <span class="label">STAT</span></div></div>
-  <div class="tile"><div class="v">≈ 43.08 AU</div><div class="k">P1-574 semi-major axis, conditional on a disputed multi-year linkage <span class="label">CALC</span></div></div>
+  <div class="tile"><div class="v">43.077 AU</div><div class="k">P1-574 semi-major axis from the claimed 2016–2023 arc, conditional on the linkage <span class="label">CALC</span></div></div>
 </div>
 
 <h2>The research process at a glance</h2>
@@ -59,7 +61,8 @@ Grade B is evidence at the population level (NISP purity ≈ 1 in two magnitude 
   <li class="codex"><span class="when">12-10 18:33–19:16</span><span class="who">Codex</span><br><b>Subaru HSC 2020</b> recovery of P1-574; frozen orbit predicts the held-out 2020-10-14 night to 0.023″.</li>
   <li class="codex"><span class="when">12-10 19:40–20:09</span><span class="who">Codex</span><br><b>DES 2016/2018 and CFHT 2004/2017</b> recoveries; claimed 19.3-year arc, a = 43.081 AU.</li>
   <li class="review"><span class="when">12-11 00:41–04:00</span><span class="who">Claude review</span><br><b>Zero-trust review</b> with independent code and downloads: supports Subaru 2020, CFHT 2017 and (post hoc) DES 2016–2018; CFHT 2004 <span class="chip serious">insufficient</span>, 2003 <span class="chip crit">not supported</span>.</li>
-  <li><span class="when">12-11</span><span class="who">migration</span><br>Research assets migrated with full history into <code>euclid-ess-tno</code>; formal documents written.</li>
+  <li><span class="when">12-11</span><span class="who">migration</span><br>Research assets migrated with full history into <code>euclid-ees-tno</code>; formal documents written.</li>
+  <li><span class="when">12-11</span><span class="who">owner decision</span><br><b>R-02:</b> for P1-574 the project claims only the <b>2016–2023</b> arc (about 7 years). Codex's 2004–2023 fit stays on record as Codex's result.</li>
 </ul>
 
 <h2>What is established, and what is not</h2>
@@ -77,7 +80,7 @@ Grade B is evidence at the population level (NISP purity ≈ 1 in two magnitude 
 <li>That any candidate, including P1-574, is "confirmed", "discovered" or "a new TNO".</li>
 <li>That NISP detections confirm individual candidates or show motion.</li>
 <li>That DECam "rediscovered" a candidate without the qualifier "doubtful, method gate failed".</li>
-<li>That P1-574 has a reliable 19.3-year arc, or orbital elements at the 10⁻⁵ level (the 2004 epoch is disputed).</li>
+<li>That P1-574 has a reliable 19.3-year arc, or orbital elements at the 10⁻⁵ level. The project claims only the 2016–2023 arc.</li>
 <li>That a peak S/N converts into a global false-alarm probability.</li>
 </ul></div>
 </div>
@@ -90,7 +93,7 @@ Grade B is evidence at the population level (NISP purity ≈ 1 in two magnitude 
 <a class="card" href="process.html" style="text-decoration:none;color:inherit"><h3 style="margin-top:0">Methods &amp; records →</h3><p class="muted small">How the work was governed, the constraint register, open questions, data storage and the archived original pages.</p></a>
 </div>
 </main>
-<footer>Built from <a href="https://github.com/Atlantis138/euclid-ess-tno">Atlantis138/euclid-ess-tno</a> by <code>tools/build_site_data.py</code> and the Pages workflow.
+<footer>Built from <a href="https://github.com/Atlantis138/euclid-ees-tno">Atlantis138/euclid-ees-tno</a> by <code>tools/build_site_data.py</code> and the Pages workflow.
 Euclid data: ESA Euclid DR1 public release. Original Chinese pages are preserved under <a href="process.html#archived-pages">archived pages</a>.</footer>
 <script>chartFunnel("funnel");</script>
 </body>

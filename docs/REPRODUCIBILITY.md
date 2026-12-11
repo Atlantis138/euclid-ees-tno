@@ -17,7 +17,7 @@ Setup:
 python3 -m venv .venv && . .venv/bin/activate
 pip install -r env/requirements.txt          # for P1-574 work: -r env/requirements-p1574-pinned.txt
 export OPENBLAS_NUM_THREADS=1
-export WORK=/tmp/euclid-ess-tno-work          # large files live here, never in the repo
+export WORK=/tmp/euclid-ees-tno-work          # large files live here, never in the repo
 ```
 
 ## 2. Network hosts used by the code

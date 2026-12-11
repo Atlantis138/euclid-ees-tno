@@ -78,7 +78,7 @@ diffraction spikes. Tier 2 is unusable at this data volume.
 See `docs/P1-574.md`. In short: Codex claims a 19.3-year arc (2004–2023), a = 43.081 AU,
 e = 0.0377, i = 0.506°. The completed independent review supports Subaru 2020 (formally weak /
 post-hoc support, substantively strong), DES 2016–2018 (weak, post hoc) and CFHT 2017. It finds
-2004 insufficient and 2003 not supported. It recommends 2016–2023 as the reliable arc.
+2004 insufficient and 2003 not supported. It recommends 2016–2023 as the reliable arc. By owner decision (R-02, 2026-12-11) the project claims only the 2016–2023 arc: a = 43.077 ± 0.006 AU, e = 0.0377 ± 0.0001, i = 0.506°.
 
 ## 6. Negative results worth remembering
 

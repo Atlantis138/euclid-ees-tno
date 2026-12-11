@@ -4,6 +4,25 @@
 const C = { c1: "#338ced", c2: "#e76624", c3: "#00a888", ink: "#efefef", ink2: "#9c9c9c", grid: "#303030", axis: "#474747", surface: "#191919",
   good: "#0aac23", warn: "#fbb315", crit: "#dc3c3d", none: "#8a8a8a" };
 const NS = "http://www.w3.org/2000/svg";
+// Language: pages under site/zh/ set <html lang="zh-CN"> and window.SITE_ROOT = "../".
+const ZH = (document.documentElement.lang || "").startsWith("zh");
+const tr = (en, zh) => ZH ? zh : en;
+const ROOT = window.SITE_ROOT || "";
+// Remember the reader's language choice and follow it on later visits.
+(function () {
+  try {
+    const pref = localStorage.getItem("site-lang");
+    if (pref && pref !== (ZH ? "zh" : "en") && !sessionStorage.getItem("lang-redirected")) {
+      sessionStorage.setItem("lang-redirected", "1");
+      const alt = document.querySelector('link[rel="alternate"][hreflang]');
+      if (alt) location.replace(alt.href);
+    }
+  } catch (e) {}
+  document.addEventListener("click", e => {
+    const a = e.target.closest("a[data-lang]");
+    if (a) try { localStorage.setItem("site-lang", a.dataset.lang); sessionStorage.removeItem("lang-redirected"); } catch (err) {}
+  });
+})();
 
 function el(tag, attrs = {}, parent) {
   const e = document.createElementNS(NS, tag);
@@ -47,15 +66,15 @@ function vgrid(svg, x, ticks, y0, y1) { for (const t of ticks) el("line", { x1: 
 // ---- 1. Survey funnel (horizontal bars; magnitude job) ----
 function chartFunnel(id) {
   const rows = [
-    ["Linked tracks (Phase 1)", 633, "All tracks linked over 16.01 deg² of EES VIS stacks"],
-    ["Unidentified tracks", 612, "Not matched to any known object (21 known TNOs were recovered)"],
-    ["Kept after visual vetting", 565, "Passed frozen vetting rules 1–4; 47 rejected"],
-    ["Single-exposure distance fit", 177, "Kept candidates with a single-exposure fit; method validated on 21 known TNOs (p = 0.64)"],
-    ["Distance with ≥ 3σ curvature", 86, "24–59 AU (±25 %); biased low by selection"],
-    ["Grade B (NISP support in a valid bin)", 195, "Phase 2: population-level evidence, not individual confirmation"],
-    ["Grade A (DECam rediscovery, gate passed)", 0, "The DECam method gate failed (2/6), so no grade A is possible"],
+    [tr("Linked tracks (Phase 1)", "关联出的轨迹（阶段 1）"), 633, tr("All tracks linked over 16.01 deg² of EES VIS stacks", "在 16.01 平方度 EES VIS 叠加图上关联出的全部轨迹")],
+    [tr("Unidentified tracks", "未识别轨迹"), 612, tr("Not matched to any known object (21 known TNOs were recovered)", "与任何已知天体都不匹配（另找回 21 个已知 TNO）")],
+    [tr("Kept after visual vetting", "目视审核后保留"), 565, tr("Passed frozen vetting rules 1–4; 47 rejected", "通过冻结的审核规则 1–4；剔除 47 条")],
+    [tr("Single-exposure distance fit", "单次曝光距离拟合"), 177, tr("Kept candidates with a single-exposure fit; method validated on 21 known TNOs (p = 0.64)", "有单次曝光拟合的保留候选；方法用 21 个已知 TNO 验证（p = 0.64）")],
+    [tr("Distance with ≥ 3σ curvature", "弯曲 ≥ 3σ 的距离"), 86, tr("24–59 AU (±25 %); biased low by selection", "24–59 AU（±25%）；因选择效应偏低")],
+    [tr("Grade B (NISP support in a valid bin)", "B 级（有效档内有 NISP 支持）"), 195, tr("Phase 2: population-level evidence, not individual confirmation", "阶段 2：群体层面的证据，不是单个确认")],
+    [tr("Grade A (DECam rediscovery, gate passed)", "A 级（DECam 再发现且关卡通过）"), 0, tr("The DECam method gate failed (2/6), so no grade A is possible", "DECam 方法关卡未通过（2/6），因此不可能有 A 级")],
   ];
-  const W = 760, rowH = 34, L = 280, R = 60, H = rows.length * rowH + 30;
+  const W = 760, rowH = 34, L = ZH ? 230 : 280, R = 60, H = rows.length * rowH + 30;
   const svg = svgIn(id, W, H); if (!svg) return;
   const x = scale(0, 650, L, W - R);
   vgrid(svg, x, [0, 200, 400, 600], 4, H - 26);
@@ -83,27 +102,29 @@ function chartNisp(id, bins) {
   const y = scale(0, 1, H - B, T);
   const band = (W - L - R) / bins.length;
   for (const t of [0, .25, .5, .75, 1]) { el("line", { x1: L, x2: W - R, y1: y(t), y2: y(t), stroke: C.grid }, svg); txt(svg, L - 8, y(t) + 4, Math.round(t * 100) + "%", { "text-anchor": "end" }); }
-  txt(svg, 14, (T + H - B) / 2, "NISP detection rate", { transform: `rotate(-90 14 ${(T + H - B) / 2})`, "text-anchor": "middle" });
+  txt(svg, 14, (T + H - B) / 2, tr("NISP detection rate", "NISP 检出率"), { transform: `rotate(-90 14 ${(T + H - B) / 2})`, "text-anchor": "middle" });
   el("line", { x1: L, x2: W - R, y1: y(0.05), y2: y(0.05), stroke: C.ink2, "stroke-dasharray": "4 4" }, svg);
-  txt(svg, L + 4, y(0.05) - 5, "5 % blank limit");
-  const series = [["p_obs", "Candidates", C.c1, "n_real"], ["p_r", "Injections", C.c3, "n_inj"], ["p_b", "Blank positions", C.c2, "n_blank"]];
+  txt(svg, L + 4, y(0.05) - 5, tr("5 % blank limit", "空白率 5% 上限"));
+  const series = [["p_obs", tr("Candidates", "候选"), C.c1, "n_real"], ["p_r", tr("Injections", "注入假源"), C.c3, "n_inj"], ["p_b", tr("Blank positions", "空白位置"), C.c2, "n_blank"]];
   bins.forEach((b, i) => {
     const cx = L + band * (i + .5);
     txt(svg, cx, H - B + 18, b.bin, { "text-anchor": "middle", class: "lbl" });
-    txt(svg, cx, H - B + 34, b.valid ? "✓ valid bin" : "✕ not valid", { "text-anchor": "middle", fill: b.valid ? "#8fe39a" : "#bdbdbd" });
+    txt(svg, cx, H - B + 34, b.valid ? tr("✓ valid bin", "✓ 有效档") : tr("✕ not valid", "✕ 不计入"), { "text-anchor": "middle", fill: b.valid ? "#8fe39a" : "#bdbdbd" });
     series.forEach(([k, name, col], j) => {
       el("circle", { cx: cx + (j - 1) * 14, cy: y(b[k]), r: 5, fill: col, stroke: C.surface, "stroke-width": 2 }, svg);
     });
     const hit = el("rect", { x: cx - band / 2, y: T, width: band, height: H - B - T + 40, fill: "transparent" }, svg);
-    hover(hit, `<b>VIS ${b.bin}</b> — ${b.valid ? "valid (blank rate < 5 %)" : "not valid"}<br>` +
+    hover(hit, `<b>VIS ${b.bin}</b> — ${b.valid ? tr("valid (blank rate < 5 %)", "有效（空白率 < 5%）") : tr("not valid", "不计入")}<br>` +
       series.map(([k, n, , nk]) => `${n}: ${(b[k] * 100).toFixed(1)} % (n = ${b[nk]})`).join("<br>") +
-      (b.purity != null ? `<br>Purity estimate: ${b.purity}` : ""));
+      (b.purity != null ? `<br>${tr("Purity estimate", "纯度估计")}: ${b.purity}` : ""));
   });
 }
 
 // ---- 3. Phase 2 DECam outcomes (bars, sorted) ----
 function chartDecam(id, counts) {
-  const rows = Object.entries(counts).sort((a, b) => b[1] - a[1]);
+  const zh = { "too faint": "太暗", "artefact": "假象", "no coverage": "无覆盖", "should be visible, not seen": "应可见但未见",
+    "rediscovery (doubtful: gate failed)": "再发现（存疑：关卡未过）", "doubtful": "存疑" };
+  const rows = Object.entries(counts).sort((a, b) => b[1] - a[1]).map(([k, v]) => [ZH ? (zh[k] || k) : k, v]);
   const W = 760, rowH = 30, L = 270, R = 60, H = rows.length * rowH + 30;
   const svg = svgIn(id, W, H); if (!svg) return;
   const x = scale(0, 400, L, W - R);
@@ -114,7 +135,7 @@ function chartDecam(id, counts) {
     const w = Math.max(2, x(v) - L);
     el("path", { d: roundedBar(L, yy + 5, w, 16), fill: C.c1 }, svg);
     txt(svg, L + w + 6, yy + 17, v, { class: "lbl" });
-    hover(el("rect", { x: 0, y: yy, width: W, height: rowH, fill: "transparent" }, svg), `<b>${lab}</b>: ${v} of 402 targets`);
+    hover(el("rect", { x: 0, y: yy, width: W, height: rowH, fill: "transparent" }, svg), `<b>${lab}</b>: ${v} ${tr("of 402 candidates", "/ 402 条候选")}`);
   });
   xAxis(svg, x, [0, 100, 200, 300, 400], H - 26);
 }
@@ -128,14 +149,14 @@ function chartOrbit(id, o) {
   const P = (p) => [cx1 + p[0] * s1, cy1 - p[1] * s1];
   el("rect", { x: 10, y: 10, width: 480, height: 540, fill: "none", stroke: C.grid, rx: 8 }, svg);
   el("circle", { cx: cx1, cy: cy1, r: 30.07 * s1, fill: "none", stroke: C.axis, "stroke-dasharray": "3 4" }, svg);
-  txt(svg, cx1, cy1 - 30.07 * s1 - 6, "Neptune orbit, 30.1 AU", { "text-anchor": "middle" });
-  el("circle", { cx: cx1, cy: cy1, r: 4, fill: C.warn }, svg); txt(svg, cx1 + 8, cy1 + 4, "Sun");
+  txt(svg, cx1, cy1 - 30.07 * s1 - 6, tr("Neptune orbit, 30.1 AU", "海王星轨道，30.1 AU"), { "text-anchor": "middle" });
+  el("circle", { cx: cx1, cy: cy1, r: 4, fill: C.warn }, svg); txt(svg, cx1 + 8, cy1 + 4, tr("Sun", "太阳"));
   const d = o.orbit.map((p, i) => (i ? "L" : "M") + P(p).join(",")).join("");
   el("path", { d, fill: "none", stroke: C.c1, "stroke-width": 1.5, "stroke-dasharray": "5 4" }, svg);
   const arc = o.epochs.map((p, i) => (i ? "L" : "M") + P([p.x, p.y]).join(",")).join("");
   el("path", { d: arc, fill: "none", stroke: C.c2, "stroke-width": 4, "stroke-linecap": "round" }, svg);
-  txt(svg, 22, 32, "Full orbit (two-body), ecliptic plane, top-down", { class: "lbl" });
-  txt(svg, 22, 50, "x toward the vernal equinox; units AU");
+  txt(svg, 22, 32, tr("Full orbit (two-body), ecliptic plane, top-down", "完整轨道（二体），黄道面俯视"), { class: "lbl" });
+  txt(svg, 22, 50, tr("x toward the vernal equinox; units AU", "x 轴指向春分点；单位 AU"));
   // zoom box
   const xs = o.epochs.map(p => p.x), ys = o.epochs.map(p => p.y);
   const zx0 = Math.min(...xs) - 1, zx1 = Math.max(...xs) + 1, zy0 = Math.min(...ys) - 1.5, zy1 = Math.max(...ys) + 1.5;
@@ -144,17 +165,22 @@ function chartOrbit(id, o) {
   el("line", { x1: bx1, y1: by0, x2: 520, y2: 10, stroke: C.grid }, svg);
   el("line", { x1: bx1, y1: by1, x2: 520, y2: 550, stroke: C.grid }, svg);
   el("rect", { x: 520, y: 10, width: 230, height: 540, fill: "none", stroke: C.grid, rx: 8 }, svg);
-  txt(svg, 532, 32, "Observed arc, 2003–2025", { class: "lbl" });
+  txt(svg, 532, 32, tr("Seasons searched, 2003–2025", "搜索过的季节，2003–2025"), { class: "lbl" });
   const zs = Math.min(200 / (zx1 - zx0), 500 / (zy1 - zy0));
   const Z = (x, y) => [635 + (x - (zx0 + zx1) / 2) * zs, 290 - (y - (zy0 + zy1) / 2) * zs];
-  const zd = o.orbit.filter(p => p[0] > zx0 - 3 && p[1] > zy0 - 3 && p[1] < zy1 + 3 && p[0] < zx1 + 3);
   const seg = (f) => o.arc.filter(f).map((p, i) => (i ? "L" : "M") + Z(p[1], p[2]).join(",")).join("");
   el("path", { d: seg(p => p[0] <= 2016.5), fill: "none", stroke: C.c2, "stroke-width": 2, "stroke-dasharray": "5 5" }, svg);
   el("path", { d: seg(p => p[0] >= 2016.5), fill: "none", stroke: C.c2, "stroke-width": 2 }, svg);
   const mid = o.arc.find(p => p[0] === 2010.0); const [mx, my] = Z(mid[1], mid[2]);
-  txt(svg, mx + 12, my - 6, "2004 → 2016 link", { class: "lbl" });
-  txt(svg, mx + 12, my + 10, "disputed (R-02)");
-  const verdict = { "2003": "Held out by Codex; not supported by the review", "2004": "In Codex final orbit; review: insufficient evidence (p ≈ 0.08)",
+  txt(svg, mx + 12, my - 6, tr("before 2016:", "2016 年以前："), { class: "lbl" });
+  txt(svg, mx + 12, my + 10, tr("not claimed (R-02)", "不声称（R-02）"));
+  const top = o.arc.find(p => p[0] === 2021.0); const [tx, ty] = Z(top[1], top[2]);
+  txt(svg, tx - 12, ty + 4, tr("claimed arc", "声称的观测弧"), { "text-anchor": "end", class: "lbl" });
+  const verdict = ZH ? { "2003": "Codex 留作检验；复核不支持；不声称", "2004": "在 Codex 最终轨道中；复核：证据不足（p ≈ 0.08）；不声称",
+    "2016": "DES：Codex 用于定轨；复核支持为事后统计", "2017": "CFHT：两方分析均支持", "2018": "DES：Codex 用于定轨；复核支持为事后统计",
+    "2019": "Subaru：无约束", "2020": "Subaru HSC：强；留出的一夜预报误差 0.023″", "2023": "Euclid 发现历元（+ DECam 小试验）",
+    "2024": "DECam：留作检验，弱", "2025": "DECam：无约束（深度不足）" } :
+    { "2003": "Held out by Codex; not supported by the review; not claimed", "2004": "In Codex final orbit; review: insufficient evidence (p ≈ 0.08); not claimed",
     "2016": "DES: Codex in orbit; review support post hoc", "2017": "CFHT: supported by both analyses", "2018": "DES: Codex in orbit; review support post hoc",
     "2019": "Subaru: no constraint", "2020": "Subaru HSC: strong; held-out night predicted to 0.023″", "2023": "Euclid discovery epoch (+ DECam pilot)",
     "2024": "DECam: held out, weak", "2025": "DECam: no constraint (too shallow)" };
@@ -162,11 +188,11 @@ function chartOrbit(id, o) {
     const [x, y] = Z(p.x, p.y);
     el("circle", { cx: x, cy: y, r: 5, fill: C.c2, stroke: C.surface, "stroke-width": 2 }, svg);
     if (["2003", "2004", "2016", "2018", "2020", "2023", "2025"].includes(p.label)) txt(svg, x + 10, y + 4, p.label, { class: "lbl" });
-    hover(el("circle", { cx: x, cy: y, r: 12, fill: "transparent" }, svg), `<b>${p.label}</b> · r = ${p.r} AU (model)<br>${verdict[p.label] || ""}`);
+    hover(el("circle", { cx: x, cy: y, r: 12, fill: "transparent" }, svg), `<b>${p.label}</b> · r = ${p.r} AU (${tr("model", "模型")})<br>${verdict[p.label] || ""}`);
     const [fx, fy] = P([p.x, p.y]);
-    hover(el("circle", { cx: fx, cy: fy, r: 8, fill: "transparent" }, svg), `<b>${p.label}</b> · r = ${p.r} AU (model)<br>${verdict[p.label] || ""}`);
+    hover(el("circle", { cx: fx, cy: fy, r: 8, fill: "transparent" }, svg), `<b>${p.label}</b> · r = ${p.r} AU (${tr("model", "模型")})<br>${verdict[p.label] || ""}`);
   });
-  txt(svg, 532, 536, `Period ≈ ${Math.round(o.period_yr)} yr; arc ≈ 8 % of one orbit`);
+  txt(svg, 532, 536, tr(`Period ≈ ${Math.round(o.period_yr)} yr; 2016–2023 ≈ 2.6 % of it`, `周期约 ${Math.round(o.period_yr)} 年；2016–2023 约占 2.6%`));
 }
 
 // ---- 5. Review controls: small multiples, each on its own axis ----
@@ -175,7 +201,7 @@ function chartDesA2(id, d) {
   const svg = svgIn(id, W, H); if (!svg) return;
   const x = scale(0, 7, L, W - R);
   vgrid(svg, x, [0, 2, 4, 6], T, H - 40);
-  const rows = [["Blank triples", "blank"], ["Wrong orbits", "wrong"], ["Claimed orbit", "true"]];
+  const rows = [[tr("Blank triples", "空白三元组"), "blank"], [tr("Wrong orbits", "错误轨道"), "wrong"], [tr("Claimed orbit", "声称的轨道"), "true"]];
   rows.forEach(([lab, k], i) => {
     const y = T + 22 + i * 52;
     txt(svg, L - 8, y + 4, lab, { "text-anchor": "end", class: "lbl" });
@@ -185,20 +211,20 @@ function chartDesA2(id, d) {
       el("line", { x1: x(d.blank.q95), x2: x(d.blank.q95), y1: y - 6, y2: y + 6, stroke: C.ink2, "stroke-width": 2 }, svg);
       txt(svg, x(d.blank.q99) + 6, y + 4, "q99 " + d.blank.q99);
       hover(el("rect", { x: L, y: y - 14, width: W - L - R, height: 28, fill: "transparent" }, svg),
-        `<b>${d.n_blank.toLocaleString()} blank triples</b><br>median ${d.blank.median}, q95 ${d.blank.q95}, q99 ${d.blank.q99}<br>p(blank ≥ claimed) = ${d.p}`);
+        `<b>${d.n_blank.toLocaleString()} ${tr("blank triples", "个空白三元组")}</b><br>${tr("median", "中位数")} ${d.blank.median}, q95 ${d.blank.q95}, q99 ${d.blank.q99}<br>p(${tr("blank ≥ claimed", "空白 ≥ 声称值")}) = ${d.p}`);
     } else if (k === "wrong") {
       Object.entries(d.wrong).forEach(([n, v]) => {
         const c = el("circle", { cx: x(v), cy: y, r: 5, fill: C.c2, stroke: C.surface, "stroke-width": 2 }, svg);
-        hover(el("circle", { cx: x(v), cy: y, r: 9, fill: "transparent" }, svg), `<b>Wrong orbit ${n}</b>: M = ${v}`);
+        hover(el("circle", { cx: x(v), cy: y, r: 9, fill: "transparent" }, svg), `<b>${tr("Wrong orbit", "错误轨道")} ${n}</b>: M = ${v}`);
       });
-      txt(svg, x(Math.max(...Object.values(d.wrong))) + 10, y + 4, "4 shifted orbits");
+      txt(svg, x(Math.max(...Object.values(d.wrong))) + 10, y + 4, tr("4 shifted orbits", "4 条平移轨道"));
     } else {
       el("circle", { cx: x(d.true), cy: y, r: 6, fill: C.c1, stroke: C.surface, "stroke-width": 2 }, svg);
       txt(svg, x(d.true) - 10, y + 4, "M = " + d.true, { "text-anchor": "end", class: "lbl" });
-      hover(el("circle", { cx: x(d.true), cy: y, r: 10, fill: "transparent" }, svg), `<b>Claimed orbit</b>: M = ${d.true} at s = ${d.s}<br>Post hoc statistic`);
+      hover(el("circle", { cx: x(d.true), cy: y, r: 10, fill: "transparent" }, svg), `<b>${tr("Claimed orbit", "声称的轨道")}</b>: M = ${d.true}, s = ${d.s}<br>${tr("Post hoc statistic", "事后统计量")}`);
     }
   });
-  xAxis(svg, x, [0, 2, 4, 6], H - 40, v => v, "M = min per-season S/N (2016/17/18)");
+  xAxis(svg, x, [0, 2, 4, 6], H - 40, v => v, tr("M = min per-season S/N (2016/17/18)", "M = 各季（2016/17/18）S/N 的最小值"));
 }
 function chartSubaruHA2(id, d) {
   const W = 360, H = 230, L = 96, R = 20, T = 18;
@@ -207,29 +233,30 @@ function chartSubaruHA2(id, d) {
   vgrid(svg, x, [0, 5, 10, 15, 20], T, H - 40);
   // clean blanks as a jittered strip (deterministic jitter)
   const y1 = T + 22, y2 = T + 74, y3 = T + 126;
-  txt(svg, L - 8, y1 + 4, `${d.clean.length + d.clean_nonfinite} clean blanks`, { "text-anchor": "end", class: "lbl" });
+  txt(svg, L - 8, y1 + 4, tr(`${d.clean.length + d.clean_nonfinite} clean blanks`, `${d.clean.length + d.clean_nonfinite} 个干净空白`), { "text-anchor": "end", class: "lbl" });
   d.clean.forEach((v, i) => el("circle", { cx: x(v), cy: y1 + ((i * 37) % 17) - 8, r: 2.5, fill: C.ink2, "fill-opacity": .7 }, svg));
   hover(el("rect", { x: L, y: y1 - 14, width: W - L - R, height: 28, fill: "transparent" }, svg),
-    `<b>${d.clean.length + d.clean_nonfinite} clean blank windows</b><br>median M = ${d.clean_median}, max ${d.clean_max}<br>${d.clean_nonfinite} have M = −∞ in the archived file and are not drawn`);
-  txt(svg, L - 8, y2 + 4, `19 excluded blanks`, { "text-anchor": "end", class: "lbl" });
+    tr(`<b>${d.clean.length + d.clean_nonfinite} clean blank windows</b><br>median M = ${d.clean_median}, max ${d.clean_max}<br>${d.clean_nonfinite} have M = −∞ in the archived file and are not drawn`, `<b>${d.clean.length + d.clean_nonfinite} 个干净空白窗口</b><br>M 中位数 ${d.clean_median}，最大 ${d.clean_max}<br>其中 ${d.clean_nonfinite} 个在存档文件中为 M = −∞，未画出`));
+  txt(svg, L - 8, y2 + 4, tr(`19 excluded blanks`, `19 个被排除的空白`), { "text-anchor": "end", class: "lbl" });
   d.contaminated.forEach((c, i) => {
     el("circle", { cx: x(c.M), cy: y2 + ((i * 37) % 13) - 6, r: 3, fill: "none", stroke: C.c2, "stroke-width": 1.5 }, svg);
     hover(el("circle", { cx: x(c.M), cy: y2 + ((i * 37) % 13) - 6, r: 7, fill: "transparent" }, svg),
-      `<b>Excluded blank</b>: M = ${c.M}<br>shift runs ${c.perp}″ from the scan line, so the window re-crosses the target (post-hoc 3″ cut)`);
+      tr(`<b>Excluded blank</b>: M = ${c.M}<br>shift runs ${c.perp}″ from the scan line, so the window re-crosses the target (post-hoc 3″ cut)`, `<b>被排除的空白</b>: M = ${c.M}<br>平移方向离扫描线仅 ${c.perp}″，窗口会再次扫过目标（事后定的 3″ 阈值）`));
   });
-  txt(svg, L - 8, y3 + 4, "Claimed object", { "text-anchor": "end", class: "lbl" });
+  txt(svg, L - 8, y3 + 4, tr("Claimed object", "声称的天体"), { "text-anchor": "end", class: "lbl" });
   el("circle", { cx: x(d.true), cy: y3, r: 6, fill: C.c1, stroke: C.surface, "stroke-width": 2 }, svg);
   txt(svg, x(d.true) - 10, y3 + 4, "M = " + d.true, { "text-anchor": "end", class: "lbl" });
-  hover(el("circle", { cx: x(d.true), cy: y3, r: 10, fill: "transparent" }, svg), `<b>Subaru 2020, four nights</b>: M = ${d.true}<br>Post hoc H-A2; absolute S/N overstated (no variance plane)`);
-  xAxis(svg, x, [0, 5, 10, 15, 20], H - 40, v => v, "M = min per-night S/N at a common position");
-  txt(svg, L + 4, y1 + 26, `+ ${d.clean_nonfinite} with M = −∞, not drawn`);
+  hover(el("circle", { cx: x(d.true), cy: y3, r: 10, fill: "transparent" }, svg), tr(`<b>Subaru 2020, four nights</b>: M = ${d.true}<br>Post hoc H-A2; absolute S/N overstated (no variance plane)`, `<b>Subaru 2020 四夜</b>: M = ${d.true}<br>事后统计 H-A2；绝对 S/N 偏高（缓存无方差平面）`));
+  xAxis(svg, x, [0, 5, 10, 15, 20], H - 40, v => v, tr("M = min per-night S/N at a common position", "M = 同一位置上各夜 S/N 的最小值"));
+  txt(svg, L + 4, y1 + 26, tr(`+ ${d.clean_nonfinite} with M = −∞, not drawn`, `另 ${d.clean_nonfinite} 个 M = −∞，未画出`));
 }
 function chartCfht(id, rows) {
   const W = 360, H = 230, L = 96, R = 20, T = 18;
   const svg = svgIn(id, W, H); if (!svg) return;
   const x = scale(0, 35, L, W - R);
   vgrid(svg, x, [0, 10, 20, 30], T, H - 40);
-  const verdict = { "2003": "peak 3–4″ off the prediction, near a static source: not supported", "2004": "p ≈ 0.08: insufficient evidence", "2017": "p ≈ 0.007: support" };
+  const verdict = ZH ? { "2003": "峰值偏离预报 3–4″，靠近静止源：不支持", "2004": "p ≈ 0.08：证据不足", "2017": "p ≈ 0.007：支持" }
+    : { "2003": "peak 3–4″ off the prediction, near a static source: not supported", "2004": "p ≈ 0.08: insufficient evidence", "2017": "p ≈ 0.007: support" };
   rows.forEach((r, i) => {
     const y = T + 22 + i * 52;
     txt(svg, L - 8, y + 4, "CFHT " + r.year, { "text-anchor": "end", class: "lbl" });
@@ -238,9 +265,9 @@ function chartCfht(id, rows) {
     el("circle", { cx: x(r.snr), cy: y, r: 6, fill: C.c1, stroke: C.surface, "stroke-width": 2 }, svg);
     txt(svg, x(r.snr) + 9, y - 8, r.snr, { class: "lbl" });
     hover(el("rect", { x: L, y: y - 16, width: W - L - R, height: 32, fill: "transparent" }, svg),
-      `<b>CFHT ${r.year} stack</b>: S/N ${r.snr} (peak offset ${r.offset.join(", ")}″)<br>${r.n_blank} blanks: median ${r.blank_median}, q95 ${r.blank_q95}<br>p(blank ≥) = ${r.p} — ${verdict[r.year] || ""}`);
+      `<b>CFHT ${r.year} ${tr("stack", "叠加")}</b>: S/N ${r.snr} (${tr("peak offset", "峰值偏移")} ${r.offset.join(", ")}″)<br>${r.n_blank} ${tr("blanks", "个空白")}: ${tr("median", "中位数")} ${r.blank_median}, q95 ${r.blank_q95}<br>p(${tr("blank ≥", "空白 ≥")}) = ${r.p} — ${verdict[r.year] || ""}`);
   });
-  xAxis(svg, x, [0, 10, 20, 30], H - 40, v => v, "Stack peak S/N (bar: blanks to q95; tick: median)");
+  xAxis(svg, x, [0, 10, 20, 30], H - 40, v => v, tr("Stack peak S/N (bar: blanks to q95; tick: median)", "叠加峰值 S/N（灰条：空白至 q95；竖线：中位数）"));
 }
 
 // ---- image lightbox ----
@@ -250,4 +277,4 @@ document.addEventListener("DOMContentLoaded", () => {
   document.querySelectorAll("figure img").forEach(img => img.addEventListener("click", () => { li.src = img.src; li.alt = img.alt; lb.style.display = "flex"; }));
 });
 
-async function loadViz() { const r = await fetch("data/viz.json"); return r.json(); }
+async function loadViz() { const r = await fetch(ROOT + "data/viz.json"); return r.json(); }

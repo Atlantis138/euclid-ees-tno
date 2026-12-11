@@ -21,7 +21,7 @@ link the study. This page is the single place where "what we currently think" is
 | Candidate reality, individual | **None confirmed.** Grades: A 0 / B 195 / C 370. The DECam gate failed, so the DECam results are only "doubtful" | `RESULTS.md §4` |
 | Surface density | **[STAT]** N(<25) = 7.0 ± 0.7 and N(<26) = 27.5 ± 1.4 deg⁻². The slope matches the literature. Not corrected for spike losses | `RESULTS.md §3` |
 | Distances | **[CALC]** 86 candidates with ≥ 3σ curvature, 24–59 AU (±25 %). Selection biases them low | `RESULTS.md §3` |
-| **P1-574** | **Unconfirmed candidate.** Strong evidence for a real moving object in 2020 (Subaru, including a frozen out-of-sample night, independently re-measured by the review) and 2023. Multi-year linkage: 2016–2023 supported by two analyses (the review's support is post hoc); 2004 disputed; 2003 not supported. Orbit a ≈ 43.08 AU, e ≈ 0.038, i ≈ 0.51° **[CALC, conditional on the linkage]** | `P1-574.md` |
+| **P1-574** | **Unconfirmed candidate.** Strong evidence for a real moving object in 2020 (Subaru, including a frozen out-of-sample night, independently re-measured by the review) and 2023. **Claimed arc: 2016–2023** (owner decision, R-02): supported by two analyses, though the review's DES support is post hoc. 2004 is disputed and not claimed; 2003 is not supported. Orbit from the 2016–2023 fit: a = 43.077 ± 0.006 AU, e = 0.0377 ± 0.0001, i = 0.506° **[CALC, conditional on the linkage]** | `P1-574.md` |
 | Phase 0 candidates (#1–#22) | Superseded: Phase 1 found all 23 tracks again independently (≤ 0.12″) under P1 names, and 2 of the 18 candidates were then rejected by rule 2 (bright star). Phase 0 statuses stay in `EXT_REPORT.md` | `RESULTS.md §1–2` |
 | MPC submission | **None made.** Decision pending (owner) | `OPEN_ISSUES.md` Q-01 |
 
@@ -30,5 +30,5 @@ link the study. This page is the single place where "what we currently think" is
 - That any candidate, including P1-574, is "confirmed", "discovered" or "a new TNO" as established fact.
 - That NISP detections confirm individual candidates or show motion (W-02, W-03, N-05).
 - That DECam "rediscovered" a candidate without the qualifier "doubtful, method gate failed" (E-07).
-- That P1-574 has a "reliable 19.3-year arc" or orbital elements at the 10⁻⁵ level, while R-02 is open.
+- That P1-574 has a "reliable 19.3-year arc" or orbital elements at the 10⁻⁵ level. By owner decision (R-02, O-09) the project claims only the 2016–2023 arc.
 - That a peak S/N corresponds to a global false-alarm probability (blank distributions are heavy-tailed).

@@ -60,7 +60,7 @@ owner's decision (`OPEN_ISSUES.md`):
 ## 3. Rules for new data
 
 1. Every study writes `results/MANIFEST.json` listing each external input: source, query or URL, product ID, retrieval UTC time, size and SHA-256 (MD5 if the archive only gives that).
-2. Large files go to `$WORK` (default `/tmp/euclid-ess-tno-work/<study-id>`), never into the repository. `.gitignore` blocks `*.fits`, `*.fz` and `work/`.
+2. Large files go to `$WORK` (default `/tmp/euclid-ees-tno-work/<study-id>`), never into the repository. `.gitignore` blocks `*.fits`, `*.fz` and `work/`.
 3. If a study's raw inputs cannot be re-fetched reliably, publish them as a T2 cache **before** the study's report is final, and reference its commit or release tag.
 4. Public archives return different results over time. Keep the exact query log with the results, as Codex did in `query_log.json`.
 5. Acknowledge every data source as its provider requires (Euclid, HSCLA, NOIRLab/DES, CADC, Legacy Surveys). The original texts are in the archived reports.

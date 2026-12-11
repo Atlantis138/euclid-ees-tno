@@ -16,7 +16,8 @@ DECam (the method gate failed) and NISP (valid in two magnitude bins). One candi
 **P1-574**, was then followed up in archival Subaru, DES and CFHT images (Codex), giving a
 claimed 19.3-year arc. A **zero-trust review** (Claude, completed and merged 12-11 04:00)
 independently supports Subaru 2020, DES 2016–2018 (post hoc) and CFHT 2017. It does not
-support the 2004 epoch, so the 19.3-year arc is not independently confirmed.
+support the 2004 epoch, so the 19.3-year arc is not independently confirmed. The owner then
+decided (R-02) that the project claims only the 2016–2023 arc.
 
 ## 2. Timeline
 
@@ -49,7 +50,8 @@ support the 2004 epoch, so the 19.3-year arc is not independently confirmed.
 | 12-11 00:13 | — | Everything merged into `main` | `9de4611` |
 | 12-11 00:41–03:49 | Review574 (Claude) | Zero-trust review R1–R4: identity, orbit layering, DES and CFHT scans, Subaru re-measurement (H-A2 first run invalid: contaminated blanks) | `d2942f2` … `aafc8a4` |
 | 12-11 04:00 | Review574 | H-A2 recomputed on 181 clean blanks; review report finalised and merged into `main` | `529a87d` |
-| 12-11 | Migration | Migration to `euclid-ess-tno` | this repo |
+| 12-11 | Migration | Migration to this repository (created as `euclid-ess-tno`, renamed `euclid-ees-tno` the same day; GitHub redirects the old URL) | this repo |
+| 12-11 | Owner decision | R-02: the project claims only the 2016–2023 arc of P1-574 (O-09 active) | this repo |
 
 Phase 2 and the Codex P1-574 work ran **in parallel** on different branches. Codex picked
 P1-574 because of the D15 pilot. The Phase 2 report does not use the Codex results, and

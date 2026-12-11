@@ -16,6 +16,7 @@ header.top .brand { font-weight: 650; color: var(--ink); text-decoration: none; 
 header.top nav a.nl { color: var(--ink2); text-decoration: none; font-size: 14px; }
 header.top nav a.nl:hover, header.top nav a.nl[aria-current] { color: var(--ink); }
 header.top nav a.nl[aria-current] { border-bottom: 2px solid var(--c1); }
+header.top nav a.lang { margin-left: auto; border: 1px solid var(--axis); border-radius: 6px; padding: 1px 9px; color: var(--ink); }
 main { max-width: 1120px; margin: 0 auto; padding: 24px 20px 80px; }
 h1 { font-size: 30px; line-height: 1.25; margin: 18px 0 6px; }
 h2 { font-size: 21px; margin: 44px 0 10px; padding-top: 8px; border-top: 1px solid var(--grid); }

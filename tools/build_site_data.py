@@ -78,8 +78,12 @@ def candidates():
 
 
 def kepler_orbit():
-    """Two-body propagation of the final Codex state (illustration only)."""
-    st = load("subaru/des/results/cfht/fit-joint/refit_state_source.json")
+    """Two-body propagation of the 2016-2023 fit state (illustration only).
+
+    The project quotes only the 2016-2023 arc (owner decision R-02, rule O-09), so the
+    drawing uses that fit, not Codex's 2004-2023 fit.
+    """
+    st = load("subaru/des/results/joint/refit_state_source.json")
     t0 = st["t0_tdb"]
     x = st.get("state") or st.get("state_au_au_per_day") or st.get("x")
     if x is None:
@@ -135,10 +139,10 @@ def kepler_orbit():
         p, _ = step(jd(y) - t0, rv, vv, h=20.0)
         arc.append([round(y, 1), r(p[0], 3), r(p[1], 3)])
     return {"arc": arc, "osculating_a_au": r(a, 3), "period_yr": r(period / 365.25, 1), "t0_tdb": t0, "orbit": full, "epochs": pts,
-            "note": "Two-body propagation of the archived final Codex heliocentric state "
-                    "(subaru/des/results/cfht/fit-joint/refit_state_source.json), ecliptic projection. "
-                    "The osculating heliocentric a differs from the fitted a = 43.08 AU because of the frame; use the fit. "
-                    "Illustration only: it assumes the multi-year linkage, which is not established (see R-02)."}
+            "note": "Two-body propagation of the archived 2016-2023 fit state "
+                    "(subaru/des/results/joint/refit_state_source.json), ecliptic projection. "
+                    "The osculating heliocentric a differs from the fitted a = 43.077 AU because of the frame; use the fit. "
+                    "Illustration only. Positions before 2016 are extrapolations; the project does not claim them (R-02, O-09)."}
 
 
 def controls():

@@ -1,4 +1,4 @@
-# euclid-ess-tno
+# euclid-ees-tno
 
 A search for trans-Neptunian objects (TNOs) in the public **Euclid DR1 Ecliptic Euclid
 Survey (EES)**, with archival verification of the candidates. Private research repository.
@@ -27,7 +27,7 @@ disputed. **It remains an unconfirmed candidate.** Nothing has been submitted to
 7. [`docs/DATA.md`](docs/DATA.md), [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md): data provenance, storage, environment.
 
 A browsable summary with figures and interactive charts is published at
-<https://atlantis138.github.io/euclid-ess-tno/> (source in `site/`; see below).
+<https://atlantis138.github.io/euclid-ees-tno/> (source in `site/`; see below).
 
 You should not need to read the archived reports to continue the work. When you need the
 details, `docs/` cites the exact archived file.

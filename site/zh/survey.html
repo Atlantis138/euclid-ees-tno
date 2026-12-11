@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>巡天：阶段 0–2 — Euclid EES 海王星外天体搜寻</title>
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="alternate" hreflang="en" href="../survey.html">
+<script>window.SITE_ROOT = "../";</script>
+<script src="../assets/charts.js"></script>
+</head>
+<body>
+<header class="top"><nav>
+  <a class="brand" href="index.html">Euclid EES 海王星外天体搜寻</a>
+  <a class="nl" href="index.html">总览</a>
+  <a class="nl" href="survey.html" aria-current="page">巡天（阶段 0–2）</a>
+  <a class="nl" href="p1574.html">P1-574 后续</a>
+  <a class="nl" href="candidates.html">候选总表</a>
+  <a class="nl" href="process.html">方法与记录</a>
+  <a class="nl lang" data-lang="en" href="../survey.html" lang="en">English</a>
+</nav></header>
+<main>
+<h1>巡天：从预演到候选分级</h1>
+<p class="lede">四个步骤，每一步都在处理数据前预注册：在 10 次观测上的预演（阶段 0），对预演候选的外部检验，全巡天（阶段 1），
+以及用 DECam 和 Euclid NISP 对候选做的两项独立检验（阶段 2）。图均为存档原图；图注是对原始中文报告的摘要，报告链接在页尾。</p>
+<p class="small muted">跳转：<a href="#p0">阶段 0</a> · <a href="#ext">外部核实</a> · <a href="#p1">阶段 1</a> · <a href="#pilot">DECam 小试验</a> · <a href="#p2">阶段 2</a> · <a href="#limits">局限</a></p>
+
+<h2 id="p0">阶段 0：在 10 次观测上预演流水线</h2>
+<p>下载前选定 10 张 VIS 叠加图（观测 66306–66350，跨 54.8 小时）。预演确定了时间偏移（+9.3 s）、用于弯曲测距的观测者加速度项，
+以及阶段 1 随后冻结的检测与关联规则。结果：<b>23 条轨迹</b>（5 个已知 TNO、18 个候选），0.11–0.28″/h；相对 Gaia DR3 的天体测量每坐标 5.7–7.5 mas；
+VIS 26.51 处完备度 50% <span class="label">OBS</span>。四次空平移检验中没有假轨迹 <span class="label">STAT</span>。</p>
+<div class="grid2">
+<figure><img src="../archive/euclid-ees/figures/fig1_depth_astrometry.png" alt="阶段 0 深度与天体测量" loading="lazy"><figcaption>注入源得到的深度，以及相对 Gaia DR3 的天体测量残差。<span class="src">来源：<code>PHASE0_REPORT.md</code> §3</span></figcaption></figure>
+<figure><img src="../archive/euclid-ees/figures/fig2_linking.png" alt="阶段 0 关联效率与距离" loading="lazy"><figcaption>假天体关联效率（94.6%）与弯曲距离。<span class="src">来源：<code>PHASE0_REPORT.md</code> §5</span></figcaption></figure>
+<figure><img src="../archive/euclid-ees/figures/fig3_candidates.png" alt="阶段 0 轨迹" loading="lazy"><figcaption>阶段 0 的 23 条轨迹。<span class="src">来源：<code>PHASE0_REPORT.md</code> §6</span></figcaption></figure>
+<figure><img src="../archive/euclid-ees/figures/fig4_candidate_strips.png" alt="阶段 0 候选截图" loading="lazy"><figcaption>候选截图：每个候选 3–4 个历元，6″ 见方；十字为轨迹预测位置。<span class="src">来源：<code>PHASE0_REPORT.md</code> §6</span></figcaption></figure>
+</div>
+<figure class="dark"><img src="../archive/euclid-ees/img/field_66338.png" alt="一张 EES VIS 叠加图" loading="lazy"><figcaption>一张 EES VIS 叠加图（观测 66338）的局部，原页面所用。</figcaption></figure>
+
+<h2 id="ext">对阶段 0 候选的外部核实</h2>
+<p>三项独立检验，同样在看数据前定好判据：18 个候选中 17 个与 MPC/SBDB 无匹配 <span class="label">CALC</span>。
+<b>DECam 方法关卡未通过</b> <span class="chip crit">已知 TNO 2/4</span>，因此 DECam 不能确认候选；28% 的空白视差线会出现 S/N ≥ 4 的峰。
+<b>NISP 空白对照未达</b>预设标准 <span class="chip crit">空白轨迹通过 31%</span>，这后来导致 NISP 不再被当作确认手段（D14）。</p>
+<div class="grid2">
+<figure class="dark"><img src="../archive/euclid-ees/img/ext_fig1_parallax_lines.png" alt="沿 DECam 视差线的 S/N" loading="lazy"><figcaption>4 个已知 TNO 和 4 个优先候选沿 DECam 视差线的 S/N。<span class="src">来源：<code>EXT_REPORT.md</code></span></figcaption></figure>
+<figure class="dark"><img src="../archive/euclid-ees/img/ext_fig2_distance.png" alt="视差距离减 Horizons 距离" loading="lazy"><figcaption>两个找回的已知 TNO：DECam 视差距离与 Horizons 在 1.1σ 内一致（0.1–0.4%）。<span class="src">来源：<code>EXT_REPORT.md</code></span></figcaption></figure>
+</div>
+<figure class="dark"><img src="../archive/euclid-ees/img/ext_fig3_stamps.png" alt="Euclid VIS 与 DECam 截图" loading="lazy"><figcaption>Euclid VIS（6″）与 DECam r+i 叠加（12″，以线上选中的峰为中心）的对照。<span class="src">来源：<code>EXT_REPORT.md</code></span></figcaption></figure>
+
+<h2 id="p1">阶段 1：全巡天</h2>
+<p>冻结的流水线处理了 149 次观测中的 144 次（5 次缺 DR1 叠加图），面积 <b>16.01 平方度</b>，深度 m50 = 26.49 ± 0.03。
+共关联出 <b>633 条轨迹</b>：21 个已知 TNO，612 条未识别。按冻结规则目视审核后保留 <b>565</b> 条，剔除 47 条（规则 1：18；规则 2：29）。
+空平移检验预期全巡天约有 0.25 条偶然轨迹 <span class="label">STAT</span>。
+单次曝光天体测量用 21 个已知 TNO 验证（χ² 18.1/21，p = 0.64），为 177 条候选给出距离，其中 86 条弯曲达 ≥ 3σ：24–59 AU，中位 40 AU，±25% <span class="label">CALC</span>。
+经效率改正的面密度：N(&lt;25) = 7.0 ± 0.7，N(&lt;26) = 27.5 ± 1.4 每平方度 <span class="label">STAT</span>。</p>
+<div class="grid2">
+<figure><img src="../archive/euclid-ees/figures/p1_fig1_sky.png" alt="阶段 1 轨迹的天区分布" loading="lazy"><figcaption>轨迹在 EES 覆盖区上的天区分布。<span class="src">来源：<code>PHASE1_REPORT.md</code></span></figcaption></figure>
+<figure><img src="../archive/euclid-ees/figures/p1_fig2_efficiency.png" alt="检测效率" loading="lazy"><figcaption>假天体效率：总体 94%，23–25 等 97%，26–26.5 等 81%。<span class="src">来源：<code>PHASE1_REPORT.md</code></span></figcaption></figure>
+<figure><img src="../archive/euclid-ees/figures/p1_fig3_tracks.png" alt="轨迹的速度与亮度" loading="lazy"><figcaption>已知天体与候选的运动速度对亮度。<span class="src">来源：<code>PHASE1_REPORT.md</code></span></figcaption></figure>
+<figure><img src="../archive/euclid-ees/figures/p1_fig4_density.png" alt="面密度" loading="lazy"><figcaption>累积面密度与文献比较（VIS→R 换算是估计）。未改正衍射芒造成的损失。<span class="src">来源：<code>PHASE1_REPORT.md</code></span></figcaption></figure>
+<figure><img src="../archive/euclid-ees/figures/p1_fig5_distance.png" alt="弯曲距离" loading="lazy"><figcaption>单次曝光弯曲距离。≥ 3σ 子样本因选择效应偏低。<span class="src">来源：<code>PHASE1_REPORT.md</code></span></figcaption></figure>
+<figure><img src="../archive/euclid-ees/figures/p1_vs207.png" alt="2015 VS207 穿过衍射芒" loading="lazy"><figcaption>对阶段 0 的更正：2015 VS207 一直都在，离预报位置 1.8″；它穿过一条长衍射芒，星表漏检了 3 个历元。真实天体会这样丢失，而假天体测试没有包括这一项。<span class="src">来源：<code>PHASE1_REPORT.md</code></span></figcaption></figure>
+</div>
+<details><summary>阶段 1 候选截图（最亮、讨论最多的几条）</summary>
+<div class="gallery" style="margin-top:10px">
+<figure class="dark"><img src="../archive/euclid-ees/img/p1/P1-404_0.png" alt="P1-404" loading="lazy"><figcaption>P1-404，第一个历元</figcaption></figure>
+<figure class="dark"><img src="../archive/euclid-ees/img/p1/P1-346_0.png" alt="P1-346" loading="lazy"><figcaption>P1-346，第一个历元</figcaption></figure>
+<figure class="dark"><img src="../archive/euclid-ees/img/p1/P1-284_0.png" alt="P1-284" loading="lazy"><figcaption>P1-284，第一个历元</figcaption></figure>
+<figure class="dark"><img src="../archive/euclid-ees/img/p1/P1-508_0.png" alt="P1-508" loading="lazy"><figcaption>P1-508，第一个历元</figcaption></figure>
+<figure class="dark"><img src="../archive/euclid-ees/img/p1/P1-426_0.png" alt="P1-426" loading="lazy"><figcaption>P1-426，第一个历元</figcaption></figure>
+<figure class="dark"><img src="../archive/euclid-ees/img/p1/P1-194_0.png" alt="P1-194" loading="lazy"><figcaption>P1-194，第一个历元</figcaption></figure>
+</div>
+<p class="small muted">原页面完整的交互截图浏览器保留在<a href="../archive/euclid-ees/index.html#qd">存档原页面 D 节</a>。</p>
+</details>
+
+<h2 id="pilot">DECam 小试验（探索性，D15）</h2>
+<p>阶段 2 之前，先在最深的 DECam 视场（P5）用 2 个已知 TNO 和 2 条候选试了视差测距。两个已知天体都找回了
+（2013 SE106：42.43 ± 0.04 AU，Horizons 42.51；2015 RN280：46.43 ± 0.09 AU，Horizons 46.46）。
+<b>P1-574</b> 在其视差线上 43.09 ± 0.06 AU 处有一个 S/N 7.0 的源，落在 Euclid 单独给出的 31.5–45.8 AU 区间内；200 个空白窗口里没有类似的峰。
+P1-540 没有找到。<span class="chip warn">探索性</span> 判据是边看这些目标边调整的，所以这不是确认。P1-574 正是因此被拿去做后续追溯。</p>
+<div class="grid2">
+<figure><img src="../archive/euclid-ees/figures/p1_decam_pilot_dist.png" alt="DECam 小试验距离" loading="lazy"><figcaption>蓝条：只用 Euclid 轨迹弯曲测得的距离（深色 1σ，浅色 2σ）；橙点：Euclid 加 DECam 视差；红叉：Horizons。<span class="src">来源：<code>PHASE1_REPORT.md</code>（D15）</span></figcaption></figure>
+<figure><img src="../archive/euclid-ees/figures/p1_decam_pilot.png" alt="DECam 小试验截图" loading="lazy"><figcaption>每行一个目标：Euclid VIS（12″）、DECam r+i 叠加、Legacy Survey DR10（静止的天空）、沿视差线的 S/N。<span class="src">来源：<code>PHASE1_REPORT.md</code>（D15）</span></figcaption></figure>
+</div>
+
+<h2 id="p2">阶段 2：DECam 全量核对与 NISP 重测</h2>
+<h3>DECam：方法关卡没过</h3>
+<p>419 个目标（402 条候选、17 个已知天体）落在 DECam 图上。预注册的关卡要求找回足够亮的已知天体；实际只找回 <span class="chip crit">2/6</span>。
+每次漏检都查明了偏保守的原因（2 个压在背景星系上，1 个被 Legacy Survey 静止规则误剔，1 个偏红、正好在 r 波段极限），
+但规则就是规则：<b>候选的 DECam 结果一律只算"存疑"</b>（D16，E-07）。402 条候选中预期的假"再发现"合计约 0.1 个 <span class="label">STAT</span>。</p>
+<div class="card"><div class="legend"><span><i style="background:var(--c1)"></i>各 DECam 结果的候选数（共 402）</span></div><div id="decam" class="chart"></div>
+<p class="small muted">"再发现"指 A4 规则触发：P1-574（42.98 ± 0.06 AU；非盲，它是小试验目标）和 P1-583（34.43 ± 0.05 AU）。
+存疑：P1-599（41.1 AU，200 个空白中有 4 个同样高）。假象：P1-195（CCD 边缘坏列，事后目视判定）。来源：<code>data/phase2.json</code>。</p></div>
+<div class="grid2">
+<figure><img src="../archive/euclid-ees/figures/p2_decam_overview.png" alt="DECam 深度对 Euclid 亮度" loading="lazy"><figcaption>每个点是一个目标：横轴 Euclid 亮度，纵轴该处 DECam 3σ 深度。三角为已知天体。<span class="src">来源：<code>PHASE2_REPORT.md</code></span></figcaption></figure>
+<figure><img src="../archive/euclid-ees/figures/p2_decam_dist.png" alt="DECam 距离" loading="lazy"><figcaption>DECam"再发现"目标的 Euclid 单独距离（1σ）与 Euclid 加 DECam 视差距离。<span class="src">来源：<code>PHASE2_REPORT.md</code></span></figcaption></figure>
+</div>
+<details><summary>关卡天体与标记候选的 DECam 截图（大图）</summary>
+<figure><img src="../archive/euclid-ees/figures/p2_decam_stamps.png" alt="DECam 截图" loading="lazy"><figcaption>20″ 截图：上为 DECam 叠加，下为 Legacy Survey 静止天空。<span class="src">来源：<code>PHASE2_REPORT.md</code></span></figcaption></figure></details>
+
+<h3>NISP：两个亮度档有效</h3>
+<p>按预注册规则用 NISP Y/J/H 重测全部候选，同时测 1 186 条空白轨迹和 200 个注入假源。空白在任何 S/N 下都有约 5% 通过，
+原因是空白位置落在背景星系上。只有空白率低于 5% 的档才算数；两档合格，其中候选的表现与注入的真实天体一致（纯度约 1）<span class="label">STAT</span>。
+这是群体层面的证据，不能确认任何单条候选。</p>
+<div class="card">
+<div class="legend"><span><i class="dot" style="background:var(--c1)"></i>候选</span><span><i class="dot" style="background:var(--c3)"></i>注入假源</span><span><i class="dot" style="background:var(--c2)"></i>空白位置</span></div>
+<div id="nisp" class="chart"></div>
+<p class="small muted">各 VIS 档内有 NISP 支持的比例。来源：<code>data/phase2.json</code>（<code>nisp_bins</code>）。鼠标移到某一档可看计数。</p></div>
+<figure><img src="../archive/euclid-ees/figures/p2_nisp.png" alt="NISP 支持率与纯度" loading="lazy"><figcaption>原图：各档支持率（左）与纯度估计 (候选 − 空白) / (注入 − 空白)（右）；空心点所在档不计入。<span class="src">来源：<code>PHASE2_REPORT.md</code></span></figcaption></figure>
+
+<h3>分级</h3>
+<p><b>A：0</b>（DECam 关卡没过）· <b>B：195</b>（有效档内有 NISP 支持）· <b>C：370</b>。C 级的意思是"这一轮没有给出有效证据"，不是"更可疑"：
+其中包括几乎都有 NISP 信号、只因所在档空白率超过 5% 而不计的亮候选。P1-574 正是因此为 C 级。分级可在<a href="candidates.html">候选总表</a>中筛选。</p>
+
+<h2 id="limits">决定下一步方向的局限</h2>
+<ul>
+<li><b>仅凭 EES 无法定轨。</b>每块天区只在约 18 小时内拍 3–5 次；距离只到 ±25%，预报不了一年后的位置。</li>
+<li><b>DECam 深度。</b>单夜 r+i 3σ 约 25.0，检验不了比 VIS 24.9 更暗的候选。</li>
+<li><b>NISP 底噪。</b>与星等无关的约 5% 空白通过率；要降低它需要扣除静止源。</li>
+<li><b>效率系统误差。</b>已知天体的关联率提示亮端效率比测得的低几个百分点；衍射芒未建模。</li>
+</ul>
+<p class="small muted">完整记录：<a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/docs/RESULTS.md">docs/RESULTS.md</a>（英文）。
+原始报告（中文）：<a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/archive/euclid-ees/PHASE0_REPORT.md">阶段 0</a>、
+<a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/archive/euclid-ees/EXT_REPORT.md">外部核实</a>、
+<a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/archive/euclid-ees/PHASE1_REPORT.md">阶段 1</a>、
+<a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/archive/euclid-ees/PHASE2_REPORT.md">阶段 2</a>。</p>
+</main>
+<footer>由 <a href="https://github.com/Atlantis138/euclid-ees-tno">Atlantis138/euclid-ees-tno</a> 生成。所有候选均未确认。</footer>
+<script>loadViz().then(v => { chartDecam("decam", v.survey.decam); chartNisp("nisp", v.survey.nisp_bins); });</script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>候选总表 — Euclid EES 海王星外天体搜寻</title>
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="alternate" hreflang="en" href="../candidates.html">
+<script>window.SITE_ROOT = "../";</script>
+<script src="../assets/charts.js"></script>
+</head>
+<body>
+<header class="top"><nav>
+  <a class="brand" href="index.html">Euclid EES 海王星外天体搜寻</a>
+  <a class="nl" href="index.html">总览</a>
+  <a class="nl" href="survey.html">巡天（阶段 0–2）</a>
+  <a class="nl" href="p1574.html">P1-574 后续</a>
+  <a class="nl" href="candidates.html" aria-current="page">候选总表</a>
+  <a class="nl" href="process.html">方法与记录</a>
+  <a class="nl lang" data-lang="en" href="../candidates.html" lang="en">English</a>
+</nav></header>
+<main>
+<h1>阶段 1 全部轨迹</h1>
+<p class="lede">633 条轨迹：21 个已知 TNO，565 条保留候选，47 条在审核中被剔除。<b>没有任何候选已确认。</b>
+B 级表示在 NISP 有分辨力的亮度档内有 NISP 支持（群体层面的证据）。C 级表示这一轮没有给出有效证据，不表示更可疑。
+由于方法关卡未通过，DECam 结果一律只算"存疑"。</p>
+<div class="controls">
+  <input id="q" type="search" placeholder="搜索名称或已知天体编号…" aria-label="搜索">
+  <select id="fs" aria-label="状态"><option value="">全部状态</option><option value="kept">保留的候选</option><option value="known">已知 TNO</option><option value="rejected">剔除</option></select>
+  <select id="fg" aria-label="分级"><option value="">全部分级</option><option value="B">B 级</option><option value="C">C 级</option></select>
+  <select id="fd" aria-label="DECam"><option value="">任意 DECam 结果</option></select>
+  <label class="small"><input id="fdist" type="checkbox"> 只看距离 ≥ 3σ</label>
+  <span id="count" class="small muted"></span>
+  <a id="dl" class="small" href="../data/candidates.json" download>下载 JSON</a>
+</div>
+<div class="card tablewrap" style="padding:0"><table id="ctable"><thead><tr>
+<th data-k="name">名称</th><th data-k="status">状态</th><th data-k="vis">VIS</th><th data-k="rate">速度 ″/h</th><th data-k="pa">方向角 °</th>
+<th data-k="d_single">距离 AU</th><th data-k="k_sig">弯曲 σ</th><th data-k="grade">分级</th><th data-k="nisp">NISP</th><th data-k="decam">DECam</th>
+<th data-k="ra">赤经 °</th><th data-k="dec">赤纬 °</th><th data-k="tile">分块</th>
+</tr></thead><tbody></tbody></table></div>
+<p class="small muted">说明：VIS 为各历元星等的中位数；距离为单次曝光弯曲距离（括号内为 1σ 范围），仅在弯曲 ≥ 3σ 时给出，否则留空——这些距离精度 ±25%，且因选择效应偏低。
+"NISP"只对已分级的候选显示；"（该档不计入）"表示该结果不算数。位置为第一个历元（JD ≈ 2460302–2460310）。点击表头可排序。
+来源：<code>data/phase1_tracks.json</code>、<code>phase1_vet.json</code>、<code>single_phase1.json</code>、<code>phase2.json</code>，由 <code>tools/build_site_data.py</code> 合并。</p>
+</main>
+<footer>由 <a href="https://github.com/Atlantis138/euclid-ees-tno">Atlantis138/euclid-ees-tno</a> 生成。所有候选均未确认，也没有报告给 MPC。</footer>
+<script src="../assets/candidates.js"></script>
+</body>
+</html>

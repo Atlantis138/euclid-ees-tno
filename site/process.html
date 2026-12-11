@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Methods &amp; records — Euclid EES TNO search</title>
 <link rel="stylesheet" href="assets/site.css">
+<link rel="alternate" hreflang="zh-CN" href="zh/process.html">
 <script src="assets/charts.js"></script>
 </head>
 <body>
@@ -15,6 +16,7 @@
   <a class="nl" href="p1574.html">P1-574 follow-up</a>
   <a class="nl" href="candidates.html">Candidates</a>
   <a class="nl" href="process.html" aria-current="page">Methods &amp; records</a>
+  <a class="nl lang" data-lang="zh" href="zh/process.html" lang="zh-CN">中文</a>
 </nav></header>
 <main>
 <h1>How the research is done and recorded</h1>
@@ -39,7 +41,7 @@ original record lives. The binding versions are the documents in the repository;
 <li><b>Zero-trust review:</b> independent downloads and code; Codex results treated as claims.</li>
 </ul></div>
 </div>
-<p class="small muted">Full description: <a href="https://github.com/Atlantis138/euclid-ess-tno/blob/main/docs/METHODS.md">docs/METHODS.md</a>.</p>
+<p class="small muted">Full description: <a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/docs/METHODS.md">docs/METHODS.md</a>.</p>
 
 <h2>Governance rules (all active)</h2>
 <div class="card tablewrap"><table>
@@ -56,7 +58,7 @@ original record lives. The binding versions are the documents in the repository;
 <tr><td>G-13</td><td><b>The archive is read-only.</b> New analyses go in <code>studies/</code> with their own frozen protocol.</td></tr>
 </tbody></table>
 <p class="small muted">The full register classifies every historical decision (D1–D17, X-D7–X-D12, protocol rules and amendments) as active, closed,
-superseded or withdrawn: <a href="https://github.com/Atlantis138/euclid-ess-tno/blob/main/docs/CONSTRAINTS.md">docs/CONSTRAINTS.md</a>.</p></div>
+superseded or withdrawn: <a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/docs/CONSTRAINTS.md">docs/CONSTRAINTS.md</a>.</p></div>
 
 <h2>Failures and corrections, kept visible</h2>
 <ul>
@@ -69,11 +71,11 @@ superseded or withdrawn: <a href="https://github.com/Atlantis138/euclid-ess-tno/
 <li><span class="chip serious">caveat</span> The Codex Subaru 2020 protocol shares a commit with its results (R-04).</li>
 <li><span class="chip serious">caveat</span> The review's first Subaru H-A2 run used contaminated blank windows; it was recomputed on 181 clean blanks.</li>
 </ul>
-<p class="small muted">Full list: <a href="https://github.com/Atlantis138/euclid-ess-tno/blob/main/docs/RESULTS.md">docs/RESULTS.md</a> (failures per phase) and section W of the constraint register.</p>
+<p class="small muted">Full list: <a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/docs/RESULTS.md">docs/RESULTS.md</a> (failures per phase) and section W of the constraint register.</p>
 
 <h2>Open questions</h2>
 <div class="card tablewrap"><table><thead><tr><th>ID</th><th>Question</th></tr></thead><tbody>
-<tr><td>R-02</td><td>Which arc does the project quote for P1-574: 2004–2023 (Codex) or 2016–2023 (review)? <i>Owner decision.</i></td></tr>
+<tr><td>R-02</td><td><span class="chip good">decided</span> The project claims only the 2016–2023 arc of P1-574 (owner, 2026-12-11; rule O-09).</td></tr>
 <tr><td>R-03</td><td>P1-574 photometric tension between DES (r ≈ 23.4–23.8) and other epochs (24.2–24.4) and the review's estimate (24.7–25.0).</td></tr>
 <tr><td>R-06</td><td>How the review verdicts enter the project status. <i>Owner decision.</i></td></tr>
 <tr><td>Q-01</td><td>MPC submission policy: contact the Euclid SSO working group first, then possibly submit a well-measured subset.</td></tr>
@@ -81,14 +83,14 @@ superseded or withdrawn: <a href="https://github.com/Atlantis138/euclid-ess-tno/
 <tr><td>Q-05</td><td>Deeper DECam or Rubin data for grade-B candidates and P1-583.</td></tr>
 <tr><td>Q-07/Q-08</td><td>Pipeline rerun improvements; spike-loss correction for the surface density.</td></tr>
 </tbody></table>
-<p class="small muted">All items: <a href="https://github.com/Atlantis138/euclid-ess-tno/blob/main/docs/OPEN_ISSUES.md">docs/OPEN_ISSUES.md</a>.</p></div>
+<p class="small muted">All items: <a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/docs/OPEN_ISSUES.md">docs/OPEN_ISSUES.md</a>.</p></div>
 
 <h2>Data and reproducibility</h2>
 <p>Pixels are not stored in git. The project keeps manifests and checksums of what was downloaded, small derived results in the
 repository, and one private cache of Subaru HSC cut-outs (17 archives, about 3 GiB) with SHA-256 sums. Phase 1 source catalogues
 (about 11 GB) were never kept; re-analysis would need the extraction re-run. See
-<a href="https://github.com/Atlantis138/euclid-ess-tno/blob/main/docs/DATA.md">docs/DATA.md</a> and
-<a href="https://github.com/Atlantis138/euclid-ess-tno/blob/main/docs/REPRODUCIBILITY.md">docs/REPRODUCIBILITY.md</a>.</p>
+<a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/docs/DATA.md">docs/DATA.md</a> and
+<a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/docs/REPRODUCIBILITY.md">docs/REPRODUCIBILITY.md</a>.</p>
 
 <h2>Repository layout</h2>
 <div class="card"><pre class="small" style="margin:0;white-space:pre-wrap">docs/       formal documents: STATUS, HISTORY, METHODS, RESULTS, P1-574, CONSTRAINTS, OPEN_ISSUES, DATA, REPRODUCIBILITY
@@ -110,6 +112,6 @@ env/        Python requirements</pre></div>
 </div>
 <p class="small muted">The archived pages are served exactly as committed; a few of their internal links (for example "← My Pages") point to the old site's layout.</p>
 </main>
-<footer>Built from <a href="https://github.com/Atlantis138/euclid-ess-tno">Atlantis138/euclid-ess-tno</a>.</footer>
+<footer>Built from <a href="https://github.com/Atlantis138/euclid-ees-tno">Atlantis138/euclid-ees-tno</a>.</footer>
 </body>
 </html>
