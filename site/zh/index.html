@@ -13,87 +13,94 @@
 <header class="top"><nav>
   <a class="brand" href="index.html">Euclid EES 海王星外天体搜寻</a>
   <a class="nl" href="index.html" aria-current="page">总览</a>
-  <a class="nl" href="survey.html">巡天（阶段 0–2）</a>
-  <a class="nl" href="p1574.html">P1-574 后续</a>
+  <a class="nl" href="survey.html">巡天成果</a>
+  <a class="nl" href="p1574.html">P1-574</a>
   <a class="nl" href="candidates.html">候选总表</a>
   <a class="nl" href="process.html">方法与记录</a>
   <a class="nl lang" data-lang="en" href="../index.html" lang="en">English</a>
 </nav></header>
 <main>
-<h1>在 Euclid DR1 黄道巡天中搜寻海王星外天体</h1>
-<p class="lede">对公开的 Euclid DR1 黄道巡天（EES）做的一次独立、预注册的慢速移动天体搜寻，随后用 DECam、NISP、Subaru HSC、DES 和 CFHT
-的存档数据做检验。本站汇总整个研究过程和当前状态。内容由存档结果和<a href="https://github.com/Atlantis138/euclid-ees-tno">仓库</a>中的正式文档生成，不含新的分析。
-英文正式文档是权威版本；本页是为方便阅读的中文版。</p>
+<h1>Euclid 黄道巡天中的海王星外天体</h1>
+<p class="lede">本项目在公开的 Euclid DR1 黄道巡天（EES）中搜寻慢速移动的外太阳系天体，并对其中最有价值的候选体 P1-574
+开展了跨年度的存档后续研究。每一步分析都在处理数据之前写定并提交。</p>
+<p class="note">本站报告的天体均为候选体，尚未提交小行星中心（MPC）。各项陈述带有证据标签：<span class="label">OBS</span> 观测、
+<span class="label">CALC</span> 计算、<span class="label">STAT</span> 统计推断、<span class="label">HYP</span> 解释性假设，说明见<a href="process.html">方法与记录</a>。</p>
 
-<div class="banner"><b>状态：</b>本项目发现的任何天体都未经确认。P1-574 是<b>未确认的候选体</b>，没有向小行星中心（MPC）提交任何内容。
-本站每条陈述都带四种证据标签之一：
-<span class="label">OBS</span> 观测事实，<span class="label">CALC</span> 计算结果，
-<span class="label">STAT</span> 统计推断，<span class="label">HYP</span> 科学假设。</div>
-
+<h2>主要成果</h2>
 <div class="tiles">
-  <div class="tile"><div class="v">16.01 平方度</div><div class="k">搜寻面积：149 次 EES 观测中的 144 次，深度 m50 = 26.49 VIS</div></div>
-  <div class="tile"><div class="v">633</div><div class="k">关联出的轨迹：找回 21 个已知 TNO，612 条未识别</div></div>
-  <div class="tile"><div class="v">565</div><div class="k">经冻结审核后保留的未识别候选</div></div>
-  <div class="tile"><div class="v">0 / 195 / 370</div><div class="k">阶段 2 分级 A / B / C。没有 A 级：DECam 方法关卡未通过</div></div>
-  <div class="tile"><div class="v">7.0 ± 0.7</div><div class="k">VIS &lt; 25 的面密度（每平方度，经效率改正）<span class="label">STAT</span></div></div>
-  <div class="tile"><div class="v">43.077 AU</div><div class="k">P1-574 半长轴，来自声称的 2016–2023 观测弧，以关联成立为前提 <span class="label">CALC</span></div></div>
+  <div class="tile"><div class="v">16.01 deg²</div><div class="k">搜寻面积，VIS 26.49 处完备度 50 %，天体测量精度 6–7 mas</div></div>
+  <div class="tile"><div class="v">565</div><div class="k">未证认的移动天体候选，另找回 21 颗已知 TNO</div></div>
+  <div class="tile"><div class="v">27.5 ± 1.4</div><div class="k">VIS 26 以亮每平方度天体数，与已发表计数一致 <span class="label">STAT</span></div></div>
+  <div class="tile"><div class="v">≈ 1</div><div class="k">NISP 在检验有效的两个星等区间给出的候选纯度 <span class="label">STAT</span></div></div>
+  <div class="tile"><div class="v">0.023″</div><div class="k">P1-574：对留出的一晚 Subaru 数据的样本外预测误差 <span class="label">CALC+OBS</span></div></div>
+  <div class="tile"><div class="v">43.077 AU</div><div class="k">P1-574 半长轴，采用的 2016–2023 轨道 <span class="label">CALC</span></div></div>
 </div>
 
-<h2>研究过程一览</h2>
-<p>各类证据分别覆盖多少条轨迹。这不是一条逐级筛选的漏斗：距离和 NISP 分级是两项独立检验，各自作用于 565 条保留候选。鼠标移到条上可看说明。</p>
-<div class="card"><div class="legend"><span><i style="background:var(--c1)"></i>巡天筛选</span><span><i style="background:var(--c2)"></i>距离检验</span><span><i style="background:var(--c3)"></i>阶段 2 分级</span></div><div id="funnel" class="chart"></div>
-<p class="small muted">来源：<code>docs/RESULTS.md</code> §3–4；<code>archive/euclid-ees/data/phase1_vet.json</code>、<code>phase2.json</code>、<code>single_phase1.json</code>。
-B 级是群体层面的证据（NISP 在两个亮度档内纯度约为 1），不是对单个天体的确认。</p></div>
+<h2>P1-574</h2>
+<div class="feature">
+  <div><div id="blink"></div></div>
+  <div>
+  <p>P1-574 出现在 2023 年 12 月 30–31 日跨越 12.5 小时的六个 Euclid VIS 叠加历元中：一个 VIS 24.2 的点源，每小时移动
+  0.198″。仅凭其运动曲率即可估计距离约 37 AU（31.5–45.8 AU）<span class="label">CALC</span>。</p>
+  <ul>
+  <li><b>Subaru HSC，2020 年 10 月：</b>在三个夜晚被找回，联合 S/N 27.8 <span class="label">OBS</span>。</li>
+  <li><b>样本外预测：</b>在打开第四晚 Subaru 数据之前冻结的轨道，预测其位置误差仅 0.023″ <span class="label">CALC+OBS</span>。</li>
+  <li><b>DES 2016、2018 与 CFHT 2017：</b>在预测位置上测得；2018 年位置由 2016 年数据预测，误差 0.067″。</li>
+  <li><b>采用的轨道（2016–2023）：</b>a = 43.077 ± 0.006 AU，e = 0.0377，i = 0.506° <span class="label">CALC</span>——低倾角、低偏心率，符合冷经典柯伊伯带天体的典型特征 <span class="label">HYP</span>。</li>
+  <li>一项使用独立代码和独立下载的复核，重新测量了 Subaru、DES 和 CFHT 数据。</li>
+  </ul>
+  <p><a href="p1574.html">P1-574 完整记录 →</a></p>
+  </div>
+</div>
 
-<h2>时间线</h2>
-<p class="muted small">时间均为 UTC。在项目负责人指导下，两个 AI 智能体完成了工作：
-<span class="legend" style="display:inline-flex"><span><i class="dot" style="background:var(--c1)"></i>Claude（流水线，阶段 0–2）</span>
-<span><i class="dot" style="background:var(--c2)"></i>Codex（P1-574 存档追溯）</span>
-<span><i class="dot" style="background:var(--c3)"></i>Claude（独立的零信任复核）</span></span></p>
+<h2>两条研究线</h2>
+<div class="grid2">
+<div class="card"><h3 style="margin-top:0">1 · 巡天（阶段 0–2）</h3>
+<p class="small">先在 10 个观测上演练，再处理整个 EES：633 条轨迹、565 个候选、86 个距离测量、面密度，以及两项覆盖全体候选的后续检验。
+NISP 近红外测光表明候选作为一个群体的表现与真实天体一致。DECam 视差测距对所有可观测候选进行了检验；其在已知天体上的方法门槛未达到（2/6），
+因此这部分结果记为"存疑"，阶段 2 评级最高为 B。</p>
+<p class="small"><a href="survey.html">巡天成果 →</a></p></div>
+<div class="card"><h3 style="margin-top:0">2 · P1-574 专项后续研究</h3>
+<p class="small">一项有独立冻结协议的存档研究：Subaru HSC、DES、CFHT 与 DECam，覆盖 2003–2025 年，随后进行了独立复核。
+证据按历元逐一评判，依据的是事先预测的位置。</p>
+<p class="small"><a href="p1574.html">P1-574 →</a></p></div>
+</div>
+<p class="note">巡天评级（A/B/C）只评价阶段 2 的巡天检验，不衡量 P1-574 专项研究，后者有自己的证据标准。P1-574 的巡天评级为 C，
+原因是其亮度区间（VIS 23–24.5）中 NISP 检验没有区分力。</p>
+
+<h2>巡天概览</h2>
+<div class="card"><div class="legend"><span><i style="background:var(--c1)"></i>巡天筛选</span><span><i style="background:var(--c2)"></i>距离测量</span><span><i style="background:var(--c3)"></i>阶段 2 评级</span></div>
+<div id="funnel" class="chart"></div>
+<p class="small muted">距离与评级是两项独立检验，各自作用于 565 个保留候选。悬停查看详情。
+来源：<code>docs/RESULTS.md</code> §3–4；<code>archive/euclid-ees/data/</code>。</p></div>
+
+<h2>里程碑</h2>
+<p class="muted small">时间均为 UTC。
+<span class="legend" style="display:inline-flex"><span><i class="dot" style="background:var(--c1)"></i>巡天（Claude）</span>
+<span><i class="dot" style="background:var(--c2)"></i>P1-574 后续（Codex）</span>
+<span><i class="dot" style="background:var(--c3)"></i>独立复核（Claude）</span></span></p>
 <ul class="timeline">
-  <li><span class="when">2026-12-09 15:32</span><span class="who">Claude</span><br><b>阶段 0 方案</b>在任何处理之前提交；下载前选定子区域。确定时间偏移 +9.3 s 和观测者加速度模型。</li>
-  <li><span class="when">12-09 23:29</span><span class="who">Claude</span><br><b>阶段 0 报告</b>：10 次观测，23 条轨迹（5 个已知、18 个候选），天体测量 6–7 mas，VIS 26.5 处完备度 50%。</li>
-  <li><span class="when">12-10 01:52</span><span class="who">Claude</span><br><b>阶段 1 预注册</b>，在处理新数据之前提交。</li>
-  <li><span class="when">12-10 03:35–05:25</span><span class="who">Claude</span><br>对阶段 0 候选的<b>外部核实</b>：没有 MPC 匹配；DECam 方法关卡 <span class="chip crit">未通过 2/4</span>；NISP 空白对照 <span class="chip crit">未达预设标准</span>。</li>
-  <li><span class="when">12-10 13:23–15:17</span><span class="who">Claude</span><br><b>阶段 1 全巡天</b>：冻结 633 条轨迹，保留 565 条候选，86 条单次曝光距离达 ≥ 3σ，测得面密度。</li>
-  <li><span class="when">12-10 16:03</span><span class="who">Claude</span><br><b>DECam 小试验</b>（探索性）：在视差线上 43.09 AU 处看到 P1-574。P1-574 因此被单独挑出。</li>
-  <li><span class="when">12-10 16:12–20:40</span><span class="who">Claude</span><br><b>阶段 2</b>：DECam 方法关卡 <span class="chip crit">未通过 2/6</span>，DECam 结果一律只算"存疑"；NISP 在两个亮度档有效；分级 B 195 / C 370。</li>
-  <li class="codex"><span class="when">12-10 18:33–19:16</span><span class="who">Codex</span><br>在 <b>Subaru HSC 2020</b> 中找回 P1-574；冻结的轨道对留出的 2020-10-14 那一夜预报误差 0.023″。</li>
-  <li class="codex"><span class="when">12-10 19:40–20:09</span><span class="who">Codex</span><br>找回 <b>DES 2016/2018 和 CFHT 2004/2017</b>；声称 19.3 年观测弧，a = 43.081 AU。</li>
-  <li class="review"><span class="when">12-11 00:41–04:00</span><span class="who">Claude 复核</span><br>使用独立代码和独立下载的<b>零信任复核</b>：支持 Subaru 2020、CFHT 2017 和（事后统计）DES 2016–2018；CFHT 2004 <span class="chip serious">证据不足</span>，2003 <span class="chip crit">不支持</span>。</li>
-  <li><span class="when">12-11</span><span class="who">迁移</span><br>研究资产连同完整历史迁入 <code>euclid-ees-tno</code>；编写正式文档。</li>
-  <li><span class="when">12-11</span><span class="who">负责人决定</span><br><b>R-02：</b>P1-574 项目只声称 <b>2016–2023</b> 观测弧（约 7 年）。Codex 的 2004–2023 拟合作为 Codex 的结果保留在记录中。</li>
+  <li><span class="when">2026-12-09</span><br><b>阶段 0：</b>计划提交；在 10 个观测上演练，得到 23 条轨迹，天体测量 6–7 mas，VIS 26.5 处完备度 50 %。</li>
+  <li><span class="when">12-10 凌晨</span><br><b>阶段 1 预注册；</b>阶段 0 候选与 MPC 和 DECam 核对（外部验证）。</li>
+  <li><span class="when">12-10 13:23–15:17</span><br><b>阶段 1 巡天：</b>冻结 633 条轨迹，保留 565 个候选，测得距离与面密度。</li>
+  <li><span class="when">12-10 16:03</span><br><b>DECam 试点</b>在视差线上把 P1-574 定在 43.09 AU（探索性）；P1-574 被选为后续目标。</li>
+  <li><span class="when">12-10 16:12–20:40</span><br><b>阶段 2：</b>对 419 个目标做 DECam，并重测 NISP；评级 B 195 / C 370。</li>
+  <li class="codex"><span class="when">12-10 18:33–19:16</span><br><b>Subaru HSC 2020</b> 找回 P1-574；冻结轨道对留出夜的预测误差 0.023″。</li>
+  <li class="codex"><span class="when">12-10 19:40–20:09</span><br><b>DES 2016/2018 与 CFHT 2004/2017</b> 测量；扩展轨道拟合。</li>
+  <li class="review"><span class="when">12-11 00:41–04:00</span><br>用独立代码与下载对 P1-574 各历元进行<b>独立复核</b>。</li>
+  <li><span class="when">12-11</span><br>项目连同完整历史迁移到 <code>euclid-ees-tno</code>；采用 2016–2023 轨道（R-02）。</li>
 </ul>
 
-<h2>证据支持什么，不支持什么</h2>
-<div class="grid2">
-<div class="card"><h3 style="margin-top:0">证据支持的结论（附标签）</h3>
-<ul>
-<li><span class="label">OBS</span> 一次深度、充分标定的 VIS 移动天体搜寻：天体测量 6–7 mas，VIS 26.49 处完备度 50%。</li>
-<li><span class="label">OBS</span> 找回 21 个已知 TNO（天体 × 叠加图找回率 93.9%）。</li>
-<li><span class="label">STAT</span> 565 条候选；全巡天预期偶然轨迹约 0.25 条；面密度与文献一致。</li>
-<li><span class="label">STAT</span> NISP 在 VIS 24.5–25 和 25.5–26 两档的纯度约为 1。</li>
-<li><span class="label">OBS+CALC</span> 有强证据（但不是确认）表明，2023 年（Euclid）和 2020 年（Subaru）看到的 P1-574 是同一个真实的移动天体：样本外预报误差 0.023″。</li>
-</ul></div>
-<div class="card"><h3 style="margin-top:0">未确立：我们不作的声称</h3>
-<ul>
-<li>任何候选（包括 P1-574）已被"确认"、"发现"或"是新的 TNO"。</li>
-<li>NISP 检出确认了单个候选或显示了运动。</li>
-<li>DECam"再发现"了某个候选，却不加"存疑，方法关卡未通过"的限定。</li>
-<li>P1-574 有可靠的 19.3 年观测弧或 10⁻⁵ 量级的轨道根数。项目只声称 2016–2023 观测弧。</li>
-<li>把峰值 S/N 换算成全局虚警概率。</li>
-</ul></div>
-</div>
-
-<h2>继续阅读</h2>
+<h2>继续浏览</h2>
 <div class="grid3">
-<a class="card" href="survey.html" style="text-decoration:none;color:inherit"><h3 style="margin-top:0">巡天：阶段 0–2 →</h3><p class="muted small">流水线预演、外部核实、全巡天、DECam 与 NISP 检验，附原始图表。</p></a>
-<a class="card" href="p1574.html" style="text-decoration:none;color:inherit"><h3 style="margin-top:0">P1-574 后续 →</h3><p class="muted small">Codex 的存档追溯链（Subaru → 验证 → DES → CFHT）、独立复核、逐历元证据。</p></a>
-<a class="card" href="candidates.html" style="text-decoration:none;color:inherit"><h3 style="margin-top:0">候选总表 →</h3><p class="muted small">全部 633 条轨迹，可搜索、排序：分级、DECam 结果、NISP、距离。</p></a>
-<a class="card" href="process.html" style="text-decoration:none;color:inherit"><h3 style="margin-top:0">方法与记录 →</h3><p class="muted small">研究如何治理、约束登记、待决问题、数据存储，以及存档的原始页面。</p></a>
+<a class="card" href="survey.html" style="text-decoration:none;color:inherit"><h3 style="margin-top:0">巡天成果 →</h3><p class="muted small">搜寻性能、候选目录、距离、面密度以及 NISP 与 DECam 检验。</p></a>
+<a class="card" href="p1574.html" style="text-decoration:none;color:inherit"><h3 style="margin-top:0">P1-574 →</h3><p class="muted small">Euclid 发现影像、2016–2023 年的找回、冻结预测、轨道与独立复核。</p></a>
+<a class="card" href="candidates.html" style="text-decoration:none;color:inherit"><h3 style="margin-top:0">候选目录 →</h3><p class="muted small">全部 633 条轨迹，可搜索、可排序。</p></a>
+<a class="card" href="process.html" style="text-decoration:none;color:inherit"><h3 style="margin-top:0">方法与记录 →</h3><p class="muted small">方法、研究规则、阴性结果、未决问题、数据与存档的原始页面。</p></a>
 </div>
 </main>
-<footer>由 <a href="https://github.com/Atlantis138/euclid-ees-tno">Atlantis138/euclid-ees-tno</a> 生成。Euclid 数据：ESA Euclid DR1 公开数据。原始中文页面见<a href="process.html#archived-pages">存档页面</a>。</footer>
-<script>chartFunnel("funnel");</script>
+<footer>由 <a href="https://github.com/Atlantis138/euclid-ees-tno">Atlantis138/euclid-ees-tno</a> 构建。Euclid 数据：ESA Euclid DR1 公开发布，经 NASA IRSA 获取。
+原始页面保存在<a href="process.html#archived-pages">存档页面</a>。</footer>
+<script>chartFunnel("funnel"); loadStamps().then(m => euclidBlink("blink", m));</script>
 </body>
 </html>

@@ -71,8 +71,8 @@ function chartFunnel(id) {
     [tr("Kept after visual vetting", "目视审核后保留"), 565, tr("Passed frozen vetting rules 1–4; 47 rejected", "通过冻结的审核规则 1–4；剔除 47 条")],
     [tr("Single-exposure distance fit", "单次曝光距离拟合"), 177, tr("Kept candidates with a single-exposure fit; method validated on 21 known TNOs (p = 0.64)", "有单次曝光拟合的保留候选；方法用 21 个已知 TNO 验证（p = 0.64）")],
     [tr("Distance with ≥ 3σ curvature", "弯曲 ≥ 3σ 的距离"), 86, tr("24–59 AU (±25 %); biased low by selection", "24–59 AU（±25%）；因选择效应偏低")],
-    [tr("Grade B (NISP support in a valid bin)", "B 级（有效档内有 NISP 支持）"), 195, tr("Phase 2: population-level evidence, not individual confirmation", "阶段 2：群体层面的证据，不是单个确认")],
-    [tr("Grade A (DECam rediscovery, gate passed)", "A 级（DECam 再发现且关卡通过）"), 0, tr("The DECam method gate failed (2/6), so no grade A is possible", "DECam 方法关卡未通过（2/6），因此不可能有 A 级")],
+    [tr("Grade B (NISP support in a valid bin)", "B 级（有效档内有 NISP 支持）"), 195, tr("Phase 2: NISP support in a bin where the test is valid (population-level evidence)", "阶段 2：在检验有效的亮度档内有 NISP 支持（群体层面的证据）")],
+    [tr("Grade A (requires a passed DECam gate)", "A 级（需 DECam 关卡通过）"), 0, tr("The DECam method gate was not met (2/6), so grade A was not available in Phase 2", "DECam 方法关卡未达到（2/6），阶段 2 未设 A 级")],
   ];
   const W = 760, rowH = 34, L = ZH ? 230 : 280, R = 60, H = rows.length * rowH + 30;
   const svg = svgIn(id, W, H); if (!svg) return;
@@ -165,7 +165,7 @@ function chartOrbit(id, o) {
   el("line", { x1: bx1, y1: by0, x2: 520, y2: 10, stroke: C.grid }, svg);
   el("line", { x1: bx1, y1: by1, x2: 520, y2: 550, stroke: C.grid }, svg);
   el("rect", { x: 520, y: 10, width: 230, height: 540, fill: "none", stroke: C.grid, rx: 8 }, svg);
-  txt(svg, 532, 32, tr("Seasons searched, 2003–2025", "搜索过的季节，2003–2025"), { class: "lbl" });
+  txt(svg, 532, 32, tr("Archival seasons, 2003–2025", "存档观测季，2003–2025"), { class: "lbl" });
   const zs = Math.min(200 / (zx1 - zx0), 500 / (zy1 - zy0));
   const Z = (x, y) => [635 + (x - (zx0 + zx1) / 2) * zs, 290 - (y - (zy0 + zy1) / 2) * zs];
   const seg = (f) => o.arc.filter(f).map((p, i) => (i ? "L" : "M") + Z(p[1], p[2]).join(",")).join("");
@@ -173,17 +173,17 @@ function chartOrbit(id, o) {
   el("path", { d: seg(p => p[0] >= 2016.5), fill: "none", stroke: C.c2, "stroke-width": 2 }, svg);
   const mid = o.arc.find(p => p[0] === 2010.0); const [mx, my] = Z(mid[1], mid[2]);
   txt(svg, mx + 12, my - 6, tr("before 2016:", "2016 年以前："), { class: "lbl" });
-  txt(svg, mx + 12, my + 10, tr("not claimed (R-02)", "不声称（R-02）"));
+  txt(svg, mx + 12, my + 10, tr("outside the adopted arc", "在采用的观测弧之外"));
   const top = o.arc.find(p => p[0] === 2021.0); const [tx, ty] = Z(top[1], top[2]);
-  txt(svg, tx - 12, ty + 4, tr("claimed arc", "声称的观测弧"), { "text-anchor": "end", class: "lbl" });
-  const verdict = ZH ? { "2003": "Codex 留作检验；复核不支持；不声称", "2004": "在 Codex 最终轨道中；复核：证据不足（p ≈ 0.08）；不声称",
-    "2016": "DES：Codex 用于定轨；复核支持为事后统计", "2017": "CFHT：两方分析均支持", "2018": "DES：Codex 用于定轨；复核支持为事后统计",
-    "2019": "Subaru：无约束", "2020": "Subaru HSC：证据强；留出的一夜预报误差 0.023″。复核：冻结规则下弱支持，事后统计支持", "2023": "Euclid 发现历元（+ DECam 小试验）",
-    "2024": "DECam：留作检验，弱", "2025": "DECam：无约束（深度不足）" } :
-    { "2003": "Held out by Codex; not supported by the review; not claimed", "2004": "In Codex final orbit; review: insufficient evidence (p ≈ 0.08); not claimed",
-    "2016": "DES: Codex in orbit; review support post hoc", "2017": "CFHT: supported by both analyses", "2018": "DES: Codex in orbit; review support post hoc",
-    "2019": "Subaru: no constraint", "2020": "Subaru HSC: strong evidence; held-out night predicted to 0.023″. Review: weak (frozen), support (post hoc)", "2023": "Euclid discovery epoch (+ DECam pilot)",
-    "2024": "DECam: held out, weak", "2025": "DECam: no constraint (too shallow)" };
+  txt(svg, tx - 12, ty + 4, tr("adopted arc 2016–2023", "采用的观测弧 2016–2023"), { "text-anchor": "end", class: "lbl" });
+  const verdict = ZH ? { "2003": "Codex 留作检验；复核不支持", "2004": "在 Codex 的扩展拟合中；复核：证据不足（p ≈ 0.08）；未纳入采用的轨道",
+    "2016": "DES：用于采用的轨道；复核：事后统计支持", "2017": "CFHT：两项独立分析均检出", "2018": "DES：用于采用的轨道；复核：事后统计支持",
+    "2019": "Subaru：无约束", "2020": "Subaru HSC：三夜联合 S/N 27.8；冻结轨道对留出一夜的预报误差 0.023″", "2023": "Euclid 发现历元",
+    "2024": "DECam：留作检验，信号弱", "2025": "DECam：无约束（深度不足）" } :
+    { "2003": "Held out by Codex; not supported by the review", "2004": "In Codex's extended fit; review: insufficient evidence (p ≈ 0.08); not in the adopted orbit",
+    "2016": "DES: in the adopted orbit; review: support (post hoc)", "2017": "CFHT: detected in both analyses", "2018": "DES: in the adopted orbit; review: support (post hoc)",
+    "2019": "Subaru: no constraint", "2020": "Subaru HSC: joint S/N 27.8 over three nights; frozen orbit predicted the held-out night to 0.023″", "2023": "Euclid discovery epoch",
+    "2024": "DECam: held out, weak signal", "2025": "DECam: no constraint (too shallow)" };
   o.epochs.forEach((p, i) => {
     const [x, y] = Z(p.x, p.y);
     el("circle", { cx: x, cy: y, r: 5, fill: C.c2, stroke: C.surface, "stroke-width": 2 }, svg);
@@ -201,7 +201,7 @@ function chartDesA2(id, d) {
   const svg = svgIn(id, W, H); if (!svg) return;
   const x = scale(0, 7, L, W - R);
   vgrid(svg, x, [0, 2, 4, 6], T, H - 40);
-  const rows = [[tr("Blank triples", "空白三元组"), "blank"], [tr("Wrong orbits", "错误轨道"), "wrong"], [tr("Claimed orbit", "声称的轨道"), "true"]];
+  const rows = [[tr("Blank triples", "空白三元组"), "blank"], [tr("Wrong orbits", "错误轨道"), "wrong"], [tr("P1-574 orbit", "P1-574 轨道"), "true"]];
   rows.forEach(([lab, k], i) => {
     const y = T + 22 + i * 52;
     txt(svg, L - 8, y + 4, lab, { "text-anchor": "end", class: "lbl" });
@@ -211,7 +211,7 @@ function chartDesA2(id, d) {
       el("line", { x1: x(d.blank.q95), x2: x(d.blank.q95), y1: y - 6, y2: y + 6, stroke: C.ink2, "stroke-width": 2 }, svg);
       txt(svg, x(d.blank.q99) + 6, y + 4, "q99 " + d.blank.q99);
       hover(el("rect", { x: L, y: y - 14, width: W - L - R, height: 28, fill: "transparent" }, svg),
-        `<b>${d.n_blank.toLocaleString()} ${tr("blank triples", "个空白三元组")}</b><br>${tr("median", "中位数")} ${d.blank.median}, q95 ${d.blank.q95}, q99 ${d.blank.q99}<br>p(${tr("blank ≥ claimed", "空白 ≥ 声称值")}) = ${d.p}`);
+        `<b>${d.n_blank.toLocaleString()} ${tr("blank triples", "个空白三元组")}</b><br>${tr("median", "中位数")} ${d.blank.median}, q95 ${d.blank.q95}, q99 ${d.blank.q99}<br>p(${tr("blank ≥ P1-574", "空白 ≥ P1-574")}) = ${d.p}`);
     } else if (k === "wrong") {
       Object.entries(d.wrong).forEach(([n, v]) => {
         const c = el("circle", { cx: x(v), cy: y, r: 5, fill: C.c2, stroke: C.surface, "stroke-width": 2 }, svg);
@@ -221,7 +221,7 @@ function chartDesA2(id, d) {
     } else {
       el("circle", { cx: x(d.true), cy: y, r: 6, fill: C.c1, stroke: C.surface, "stroke-width": 2 }, svg);
       txt(svg, x(d.true) - 10, y + 4, "M = " + d.true, { "text-anchor": "end", class: "lbl" });
-      hover(el("circle", { cx: x(d.true), cy: y, r: 10, fill: "transparent" }, svg), `<b>${tr("Claimed orbit", "声称的轨道")}</b>: M = ${d.true}, s = ${d.s}<br>${tr("Post hoc statistic", "事后统计量")}`);
+      hover(el("circle", { cx: x(d.true), cy: y, r: 10, fill: "transparent" }, svg), `<b>${tr("P1-574 orbit", "P1-574 轨道")}</b>: M = ${d.true}, s = ${d.s}<br>${tr("Post hoc statistic", "事后统计量")}`);
     }
   });
   xAxis(svg, x, [0, 2, 4, 6], H - 40, v => v, tr("M = min per-season S/N (2016/17/18)", "M = 各季（2016/17/18）S/N 的最小值"));
@@ -243,7 +243,7 @@ function chartSubaruHA2(id, d) {
     hover(el("circle", { cx: x(c.M), cy: y2 + ((i * 37) % 13) - 6, r: 7, fill: "transparent" }, svg),
       tr(`<b>Excluded blank</b>: M = ${c.M}<br>shift runs ${c.perp}″ from the scan line, so the window re-crosses the target (post-hoc 3″ cut)`, `<b>被排除的空白</b>: M = ${c.M}<br>平移方向离扫描线仅 ${c.perp}″，窗口会再次扫过目标（事后定的 3″ 阈值）`));
   });
-  txt(svg, L - 8, y3 + 4, tr("Claimed object", "声称的天体"), { "text-anchor": "end", class: "lbl" });
+  txt(svg, L - 8, y3 + 4, tr("P1-574", "P1-574"), { "text-anchor": "end", class: "lbl" });
   el("circle", { cx: x(d.true), cy: y3, r: 6, fill: C.c1, stroke: C.surface, "stroke-width": 2 }, svg);
   txt(svg, x(d.true) - 10, y3 + 4, "M = " + d.true, { "text-anchor": "end", class: "lbl" });
   hover(el("circle", { cx: x(d.true), cy: y3, r: 10, fill: "transparent" }, svg), tr(`<b>Subaru 2020, four nights</b>: M = ${d.true}<br>Post hoc H-A2; absolute S/N overstated (no variance plane)`, `<b>Subaru 2020 四夜</b>: M = ${d.true}<br>事后统计 H-A2；绝对 S/N 偏高（缓存无方差平面）`));
@@ -270,6 +270,45 @@ function chartCfht(id, rows) {
   xAxis(svg, x, [0, 10, 20, 30], H - 40, v => v, tr("Stack peak S/N (bar: blanks to q95; tick: median)", "叠加峰值 S/N（灰条：空白至 q95；竖线：中位数）"));
 }
 
+// ---- Euclid blink viewer (P1-574 discovery stamps) ----
+function euclidBlink(id, m) {
+  const host = document.getElementById(id); if (!host) return;
+  host.innerHTML = "";
+  const box = document.createElement("div"); box.className = "blink";
+  const imgs = m.epochs.map(e => { const im = document.createElement("img"); im.src = ROOT + e.img; im.alt = `P1-574, Euclid VIS obs ${e.obs}`; box.appendChild(im); return im; });
+  const S = m.stamp_px;
+  const sv = el("svg", { viewBox: `0 0 ${S} ${S}` }, null);
+  m.epochs.forEach(e => el("circle", { cx: e.px + .5, cy: S - 1 - e.py + .5, r: .9, fill: C.c2, opacity: .9 }, sv));
+  const ring = el("circle", { r: 6, fill: "none", stroke: C.c2, "stroke-width": 1 }, sv);
+  const cg = el("g", { transform: `translate(${S - 12},12)` }, sv);
+  for (const [k, v] of Object.entries(m.compass)) {
+    el("line", { x1: 0, y1: 0, x2: v[0] * 8, y2: v[1] * 8, stroke: "#333", "stroke-width": .7 }, cg);
+    const t = el("text", { x: v[0] * 11, y: v[1] * 11 + 2, "text-anchor": "middle", style: "font-size:4.5px;fill:#333" }, cg); t.textContent = k;
+  }
+  el("line", { x1: 6, x2: 26, y1: S - 6, y2: S - 6, stroke: "#333", "stroke-width": .8 }, sv);
+  const sb = el("text", { x: 16, y: S - 9, "text-anchor": "middle", style: "font-size:4.5px;fill:#333" }, sv); sb.textContent = '2″';
+  box.appendChild(sv);
+  const lab = document.createElement("div"); lab.className = "blinklab";
+  const ctl = document.createElement("button"); ctl.className = "blinkbtn";
+  host.appendChild(box); host.appendChild(lab); host.appendChild(ctl);
+  const strip = document.createElement("div"); strip.className = "blinkstrip"; host.appendChild(strip);
+  const t0 = m.epochs[0].jd;
+  let k = 0, playing = true;
+  const thumbs = m.epochs.map((e, i) => { const im = document.createElement("img"); im.src = ROOT + e.img; im.alt = ""; im.title = `obs ${e.obs}`; im.addEventListener("click", () => { k = i; playing = false; sync(); show(); }); strip.appendChild(im); return im; });
+  function show() {
+    imgs.forEach((im, i) => im.style.opacity = i === k ? 1 : 0);
+    thumbs.forEach((im, i) => im.classList.toggle("on", i === k));
+    const e = m.epochs[k];
+    ring.setAttribute("cx", e.px + .5); ring.setAttribute("cy", S - 1 - e.py + .5);
+    lab.textContent = tr(`Epoch ${k + 1}/${m.epochs.length} · obs ${e.obs} · +${((e.jd - t0) * 24).toFixed(1)} h · VIS ${e.mag.toFixed(2)}`,
+      `历元 ${k + 1}/${m.epochs.length} · 观测 ${e.obs} · +${((e.jd - t0) * 24).toFixed(1)} 小时 · VIS ${e.mag.toFixed(2)}`);
+  }
+  function sync() { ctl.textContent = playing ? tr("Pause", "暂停") : tr("Play", "播放"); }
+  ctl.addEventListener("click", () => { playing = !playing; sync(); });
+  sync(); show();
+  setInterval(() => { if (playing) { k = (k + 1) % imgs.length; show(); } }, 700);
+}
+
 // ---- image lightbox ----
 document.addEventListener("DOMContentLoaded", () => {
   const lb = document.createElement("div"); lb.className = "lightbox"; const li = document.createElement("img"); lb.appendChild(li); document.body.appendChild(lb);
@@ -278,3 +317,4 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 async function loadViz() { const r = await fetch(ROOT + "data/viz.json"); return r.json(); }
+async function loadStamps() { const r = await fetch(ROOT + "data/p1574_euclid.json"); return r.json(); }

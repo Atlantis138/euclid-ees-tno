@@ -13,15 +13,15 @@
 <header class="top"><nav>
   <a class="brand" href="index.html">Euclid EES 海王星外天体搜寻</a>
   <a class="nl" href="index.html">总览</a>
-  <a class="nl" href="survey.html">巡天（阶段 0–2）</a>
-  <a class="nl" href="p1574.html">P1-574 后续</a>
+  <a class="nl" href="survey.html">巡天成果</a>
+  <a class="nl" href="p1574.html">P1-574</a>
   <a class="nl" href="candidates.html">候选总表</a>
   <a class="nl" href="process.html" aria-current="page">方法与记录</a>
   <a class="nl lang" data-lang="en" href="../process.html" lang="en">English</a>
 </nav></header>
 <main>
 <h1>研究如何进行、如何记录</h1>
-<p class="lede">方法概要、治理研究的规则、过程中出过的错、尚未解决的问题，以及每份原始记录的位置。具有约束力的是仓库中的英文正式文档；本页只是摘要。</p>
+<p class="lede">方法概要、治理研究的规则、成果的适用范围、过程中的阴性结果与更正、尚未解决的问题，以及每份原始记录的位置。具有约束力的是仓库中的英文正式文档；本页只是摘要。</p>
 
 <h2>方法概要</h2>
 <div class="grid2">
@@ -38,7 +38,7 @@
 <li><b>DECam 视差线：</b>预测视差线上某试探距离 Δ 处出现源即给出 Δ；只有已知天体的方法关卡通过时才有效。</li>
 <li><b>NISP：</b>在轨迹位置做 Y/J/H 强制测光，按亮度档与空白轨迹和注入轨迹比较。</li>
 <li><b>存档追溯（P1-574）：</b>在 Subaru HSC、DES 和 CFHT 中沿轨道叠加，配合冻结预报和空白窗口。</li>
-<li><b>零信任复核：</b>独立下载、独立代码；把 Codex 的结果当作待检验的声称。</li>
+<li><b>独立复核：</b>另一个智能体用自己的下载和代码重新检验了 P1-574 的后续研究。</li>
 </ul></div>
 </div>
 <p class="small muted">完整说明：<a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/docs/METHODS.md">docs/METHODS.md</a>（英文）。</p>
@@ -60,10 +60,20 @@
 <p class="small muted">完整登记表把每条历史决定（D1–D17、X-D7–X-D12、协议规则与修订）归类为有效、已结束、已替代或已撤回：
 <a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/docs/CONSTRAINTS.md">docs/CONSTRAINTS.md</a>。</p></div>
 
-<h2>失败与更正（保持可见）</h2>
+<h2 id="scope">成果的适用范围</h2>
+<p>各项成果按证据所能支持的强度表述。特别地，本项目不作以下表述：</p>
 <ul>
-<li><span class="chip crit">未通过</span> DECam 方法关卡两次未通过（外部核实 2/4，阶段 2 2/6）。因此没有候选能评为 A 级。</li>
-<li><span class="chip crit">未通过</span> 外部核实中的 NISP 空白对照（空白通过率 31%）；NISP 不再作为单个候选的确认手段（D14）。</li>
+<li>任何候选（包括 P1-574）已确认或已获正式编号的新天体；尚未向 MPC 提交任何内容（G-09、Q-01）；</li>
+<li>NISP 检出确认了单个候选或显示了运动（NISP 是群体检验，D14）；</li>
+<li>不带"存疑"限定的 DECam"再发现"，因为方法门槛未达到（E-07）；</li>
+<li>P1-574 有 19.3 年观测弧或 10⁻⁵ 量级的轨道根数；采用的观测弧为 2016–2023（R-02、O-09）；</li>
+<li>由峰值 S/N 换算出的全局虚警概率。</li>
+</ul>
+
+<h2 id="corrections">阴性结果与更正</h2>
+<ul>
+<li><span class="chip crit">未达到</span> DECam 方法门槛两次未达到（外部核实 2/4，阶段 2 2/6）。因此没有候选能评为 A 级。</li>
+<li><span class="chip crit">未达到</span> 外部核实中的 NISP 空白对照（空白通过率 31%）；NISP 不再作为单个候选的确认手段（D14）。</li>
 <li><span class="chip warn">已更正</span> D11：分块行号错误删掉了真实天体；第一次揭晓在未查看的情况下作废，名单重新冻结。</li>
 <li><span class="chip warn">已更正</span> D12：审核规则 3 随机删除真实天体，已弃用。</li>
 <li><span class="chip warn">已更正</span> 阶段 0 说 2015 VS207 不见了；它其实在，被衍射芒遮住。</li>
@@ -71,11 +81,11 @@
 <li><span class="chip serious">保留意见</span> Codex 的 Subaru 2020 协议与其结果在同一次提交中（R-04）。</li>
 <li><span class="chip serious">保留意见</span> 复核第一次 Subaru H-A2 运行用了受污染的空白窗口；已用 181 个干净空白重算。</li>
 </ul>
-<p class="small muted">完整列表：<a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/docs/RESULTS.md">docs/RESULTS.md</a>（各阶段的失败）以及约束登记表 W 节。</p>
+<p class="small muted">完整列表：<a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/docs/RESULTS.md">docs/RESULTS.md</a>（各阶段的阴性结果）以及约束登记表 W 节。</p>
 
 <h2>未决问题</h2>
 <div class="card tablewrap"><table><thead><tr><th>编号</th><th>问题</th></tr></thead><tbody>
-<tr><td>R-02</td><td><span class="chip good">已决定</span> P1-574 项目只声称 2016–2023 观测弧（负责人，2026-12-11；规则 O-09）。</td></tr>
+<tr><td>R-02</td><td><span class="chip good">已决定</span> 项目采用 P1-574 的 2016–2023 观测弧（负责人，2026-12-11；规则 O-09）。</td></tr>
 <tr><td>R-10/R-11</td><td>复核存储的轨道根数约定未说明；引用的 2016–2023 拟合是否应包含 CFHT 2017。</td></tr>
 <tr><td>R-03</td><td>P1-574 测光矛盾：DES（r ≈ 23.4–23.8）、其他历元（24.2–24.4）与复核估计（24.7–25.0）不一致。</td></tr>
 <tr><td>R-06</td><td>复核的结论如何计入项目状态。<i>待负责人决定。</i></td></tr>
@@ -106,9 +116,9 @@ env/        Python 依赖</pre></div>
 <h2 id="archived-pages">存档的原始页面（中文，原样保留）</h2>
 <div class="grid2">
 <a class="card" href="../archive/euclid-ees/index.html" style="text-decoration:none;color:inherit"><h3 style="margin-top:0">Claude：巡天页面（阶段 0–2）→</h3><p class="muted small">原来的单页长文，含 A–J 和 1–10 各节、交互截图和完整候选表。截图从公开的 Euclid 存储桶实时读取。</p></a>
-<a class="card" href="../archive/euclid-ees/subaru/index.html" style="text-decoration:none;color:inherit"><h3 style="margin-top:0">Codex：Subaru 历史找回 →</h3><p class="muted small">P1-574 的 Subaru 历史找回</p></a>
-<a class="card" href="../archive/euclid-ees/subaru/validation/index.html" style="text-decoration:none;color:inherit"><h3 style="margin-top:0">Codex：跨历元独立验证 →</h3><p class="muted small">P1-574 跨历元独立验证（旧站从未链接）</p></a>
-<a class="card" href="../archive/euclid-ees/subaru/des/index.html" style="text-decoration:none;color:inherit"><h3 style="margin-top:0">Codex：DES 与 CFHT 历史找回 →</h3><p class="muted small">P1-574 的 DES 与 CFHT 历史找回</p></a>
+<a class="card" href="../archive/euclid-ees/subaru/index.html" style="text-decoration:none;color:inherit"><h3 style="margin-top:0">Subaru 历史找回 →</h3><p class="muted small">P1-574 的 Subaru 历史找回</p></a>
+<a class="card" href="../archive/euclid-ees/subaru/validation/index.html" style="text-decoration:none;color:inherit"><h3 style="margin-top:0">跨历元独立验证 →</h3><p class="muted small">P1-574 跨历元独立验证（旧站从未链接）</p></a>
+<a class="card" href="../archive/euclid-ees/subaru/des/index.html" style="text-decoration:none;color:inherit"><h3 style="margin-top:0">DES 与 CFHT 历史找回 →</h3><p class="muted small">P1-574 的 DES 与 CFHT 历史找回</p></a>
 </div>
 <p class="small muted">存档页面按提交时的原样提供；其中少数内部链接（例如"← My Pages"）指向旧站结构。</p>
 </main>

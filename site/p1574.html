@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>P1-574 follow-up — Euclid EES TNO search</title>
+<title>P1-574 — Euclid EES TNO search</title>
 <link rel="stylesheet" href="assets/site.css">
 <link rel="alternate" hreflang="zh-CN" href="zh/p1574.html">
 <script src="assets/charts.js"></script>
@@ -12,163 +12,192 @@
 <header class="top"><nav>
   <a class="brand" href="index.html">Euclid EES TNO search</a>
   <a class="nl" href="index.html">Overview</a>
-  <a class="nl" href="survey.html">Survey (Phases 0–2)</a>
-  <a class="nl" href="p1574.html" aria-current="page">P1-574 follow-up</a>
+  <a class="nl" href="survey.html">Survey results</a>
+  <a class="nl" href="p1574.html" aria-current="page">P1-574</a>
   <a class="nl" href="candidates.html">Candidates</a>
   <a class="nl" href="process.html">Methods &amp; records</a>
   <a class="nl lang" data-lang="zh" href="zh/p1574.html" lang="zh-CN">中文</a>
 </nav></header>
 <main>
-<h1>P1-574: an unconfirmed candidate and its archival follow-up</h1>
-<p class="lede">P1-574 is a VIS 24.2 Phase 1 candidate moving at 0.198″/h. After an exploratory DECam pilot placed it near
-43 AU, Codex searched archival Subaru HSC, DES and CFHT images for it and claimed a 19.3-year arc. A Claude agent then ran a
-zero-trust review with its own downloads and code. This page puts both side by side, epoch by epoch.</p>
-<div class="banner"><b>Unconfirmed candidate.</b> P1-574 is a project-internal name; nothing has been submitted to the MPC.
-<b>Claimed arc: 2016–2023 only</b> (owner decision R-02). The earlier CFHT epochs and Codex's 19.3-year fit are shown for the record
-but are not claimed. Every orbit on this page is conditional on the multi-year linkage.</div>
-<div class="card"><h3 style="margin-top:0">Bottom line</h3>
-<ul class="small">
-<li><span class="chip good">strong</span> <b>2020 and 2023 are the same real moving object.</b> A frozen orbit predicted the held-out Subaru night to 0.023″. Independently re-measured by the review: formally "weak support" under its frozen rule and "support (post hoc)", which the review itself judges strong in substance.</li>
-<li><span class="chip warn">claimed, weakest link</span> <b>The 2016–2023 arc</b> (owner decision R-02). CFHT 2017 is supported by both analyses. DES 2016/2018, which the quoted fit uses, is supported by the review only post hoc; its A1 test did not support it.</li>
-<li><span class="chip held">not claimed</span> <b>2004 and 2003.</b> CFHT 2004 is in Codex's 19.3-year fit, but the review finds the evidence insufficient (p ≈ 0.08); 2003 is not supported.</li>
-<li><span class="chip serious">open</span> Photometry disagrees between epochs (R-03), and the first Subaru protocol was not provably frozen (R-04).</li>
-</ul></div>
-<p class="small muted">Jump to: <a href="#ledger">Evidence by epoch</a> · <a href="#orbit">Orbit</a> · <a href="#subaru">Subaru 2020</a> · <a href="#validation">Frozen validation</a> · <a href="#des">DES &amp; CFHT</a> · <a href="#review">Independent review</a> · <a href="#open">Open questions</a> · <a href="#originals">Original pages</a></p>
+<h1>P1-574: discovery in Euclid and multi-year archival recovery</h1>
+<p class="lede">P1-574 is a candidate trans-Neptunian object found in the Euclid Ecliptic Survey. Starting from the Euclid arc, it was
+recovered in archival Subaru HSC, DES and CFHT images, and its positions were then re-measured in an independent analysis. The adopted
+orbit uses the 2016–2023 observations.</p>
+<p class="note">P1-574 is a project designation; the object has not yet been submitted to the Minor Planet Center. The adopted arc and
+orbit follow owner decision R-02; CFHT epochs before 2016 are documented below with their results.</p>
+<p class="small muted">Sections: <a href="#euclid">Discovery</a> · <a href="#record">Observation record</a> · <a href="#prediction">Out-of-sample prediction</a> · <a href="#orbit">Orbit</a> · <a href="#images">Archival images</a> · <a href="#review">Independent re-analysis</a> · <a href="#survey">Relation to the survey tests</a> · <a href="#open">Open questions</a> · <a href="#originals">Original pages</a></p>
 
 <div class="tiles">
-  <div class="tile"><div class="v">VIS 24.21</div><div class="k">Euclid brightness, 2023-12-30 <span class="label">OBS</span></div></div>
-  <div class="tile"><div class="v">37.3 AU</div><div class="k">Euclid-only distance (31.5–45.8), single exposures <span class="label">CALC</span></div></div>
-  <div class="tile"><div class="v">0.023″</div><div class="k">held-out Subaru night vs frozen prediction <span class="label">CALC+OBS</span></div></div>
-  <div class="tile"><div class="v">a = 43.077 AU</div><div class="k">± 0.006; e = 0.0377, i = 0.506°; 2016–2023 fit, if the linkage holds <span class="label">CALC</span></div></div>
+  <div class="tile"><div class="v">2016–2023</div><div class="k">adopted observation arc: Euclid, Subaru, DES</div></div>
+  <div class="tile"><div class="v">0.023″</div><div class="k">frozen-orbit prediction error on a held-out Subaru night <span class="label">CALC+OBS</span></div></div>
+  <div class="tile"><div class="v">a = 43.077 AU</div><div class="k">± 0.006 AU; e = 0.0377, i = 0.506° <span class="label">CALC</span></div></div>
+  <div class="tile"><div class="v">VIS 24.2</div><div class="k">Euclid brightness; 0.198″/h <span class="label">OBS</span></div></div>
 </div>
 
-<h2 id="ledger">Evidence by epoch: Codex and the independent review</h2>
-<p>Each row is one observing season. "Codex" is the original follow-up; "Review" is the zero-trust re-analysis. Status chips
-always carry a symbol and a word: <span class="chip good">support</span> <span class="chip warn">weak / post hoc</span>
-<span class="chip serious">insufficient</span> <span class="chip crit">not supported</span> <span class="chip held">held out</span>
-<span class="chip none">no constraint</span>.</p>
+<h2 id="euclid">Discovery in Euclid</h2>
+<div class="feature">
+  <div><div id="blink"></div></div>
+  <div>
+  <p>P1-574 appears as a point source in all six Euclid VIS stacks of its field, taken over 12.5 hours on 30–31 December 2023, and moves
+  steadily by about 2.5″. The stamps are 9.1″ square with north and east marked; the dots mark the measured position at each epoch.</p>
+  <dl class="kv">
+    <dt>Phase 1 track</dt><dd>tile 24, Tier 1, six stack epochs, 11 single exposures <span class="label">OBS</span></dd>
+    <dt>Position (first epoch)</dt><dd>RA 12.7246°, Dec +5.8898°, JD 2460309.29</dd>
+    <dt>Brightness</dt><dd>VIS 24.21 (24.10–24.37 by epoch); S/N 34–46 per stack</dd>
+    <dt>Motion</dt><dd>0.198″/h, position angle 76°</dd>
+    <dt>Distance from Euclid alone</dt><dd>37.3 AU (31.5–45.8), curvature detected at 5.4σ <span class="label">CALC</span></dd>
+    <dt>Near-infrared</dt><dd>detected in NISP Y/J/H, S/N 21/23/15 <span class="label">OBS</span></dd>
+    <dt>Known objects</dt><dd>none matches; all 9 551 MPC distant orbits stay more than 600″ away at the 2004, 2016, 2018, 2020 and 2023 epochs <span class="label">CALC</span></dd>
+  </dl>
+  <p class="small muted">Stamps: Euclid DR1 VIS stacks, made with the original page's settings by <code>tools/make_p1574_stamps.py</code> (display only).
+  Values: <code>docs/P1-574.md</code> §1.</p>
+  </div>
+</div>
+
+<h2 id="record">Observation record</h2>
+<p>Each archival epoch was searched at a position predicted from the orbit fitted to the later data. The table gives the follow-up
+measurements and how each epoch is used; the independent re-analysis of the same epochs is summarised <a href="#review">below</a>.</p>
 <div class="card tablewrap">
 <table>
-<thead><tr><th>Season</th><th>Data</th><th>Codex</th><th>Independent review</th><th>Key numbers</th></tr></thead>
+<thead><tr><th>Epoch</th><th>Data</th><th>Result</th><th>Use</th></tr></thead>
 <tbody>
-<tr><td>2003-11</td><td>CFHT i</td><td><span class="chip held">held out</span></td><td><span class="chip crit">not supported</span></td><td>Codex: difference S/N 3.15/2.85, one night. Review: nothing at the prediction; strongest peak 3–4″ away, near a static source</td></tr>
-<tr><td>2004-07/09</td><td>CFHT</td><td><span class="chip good">in final orbit</span></td><td><span class="chip serious">insufficient</span></td><td>Codex: joint S/N 10.9. Review: stack S/N 9.5 at Codex's position, blank p ≈ 0.08. <b>Not claimed by the project</b> (R-02)</td></tr>
-<tr><td>2006, 2010, 2015</td><td>CFHT</td><td><span class="chip none">no constraint</span></td><td>—</td><td>No calibrated position; 2010 shows a brightness tension (R-08)</td></tr>
-<tr><td>2016-09/11</td><td>DES</td><td><span class="chip good">in orbit</span></td><td><span class="chip warn">weak, post hoc</span></td><td>Review: frozen rule inconclusive; amendment A1 <b>not supported</b> (season maxima disagree, heavy blank tails); post-hoc A2 gives S/N ≈ 6 in each of 2016/17/18 at one distance, blank p = 1.5×10⁻⁴</td></tr>
-<tr><td>2017-09/11</td><td>CFHT</td><td><span class="chip good">in final orbit</span></td><td><span class="chip good">support</span></td><td>Review, at a prediction with no CFHT input: S/N 13.2 and 19.6 within ≤ 0.2″; stack p ≈ 0.007</td></tr>
-<tr><td>2018-10</td><td>DES</td><td><span class="chip good">in orbit</span></td><td><span class="chip warn">weak, post hoc</span></td><td>Codex: predicted from 2016 to 0.067″; S/N 5.2 direct, 4.0 difference</td></tr>
-<tr><td>2019-10</td><td>Subaru HSC</td><td><span class="chip none">no constraint</span></td><td>—</td><td>Peaks dominated by extended residuals</td></tr>
-<tr><td>2020-10-15/16/17</td><td>Subaru HSC</td><td><span class="chip good">in orbit</span></td><td><span class="chip warn">weak (frozen)</span> <span class="chip good">support (post hoc)</span></td><td>Codex joint S/N 27.8. Review: blind peak within 0.05–0.07″; frozen H1 failed (blanks dominated by static residuals), H2 passed; post-hoc H-A2 M = 20.9 vs ≤ 1.8 for 181 clean blanks. The review judges the support strong in substance</td></tr>
-<tr><td>2020-10-14</td><td>Subaru HSC</td><td><span class="chip good">frozen prediction met</span></td><td><span class="chip good">re-measured</span></td><td>Orbit frozen before the images; matched to 0.023″, S/N 26.1 in two disjoint exposure groups. The strongest single test</td></tr>
-<tr><td>2023-12-30/31</td><td>Euclid VIS</td><td colspan="2"><span class="chip good">discovery epoch</span> (Phase 1, frozen list)</td><td>Six stack epochs, 11 single exposures; basis of the candidacy</td></tr>
-<tr><td>2023-12-31</td><td>DECam P5</td><td colspan="2"><span class="chip warn">doubtful</span> exploratory pilot; Phase 2 "rediscovery" capped by the failed gate</td><td>Pilot: S/N 7.0, 43.09 ± 0.06 AU. Phase 2 rerun of the same data: S/N 6.95, 42.98 ± 0.06 AU. Not blind</td></tr>
-<tr><td>2024-10/12</td><td>DECam</td><td><span class="chip held">held out</span></td><td>—</td><td>Empirical S/N 5.58; "weak candidate, extended residual"</td></tr>
-<tr><td>2025</td><td>DECam</td><td><span class="chip none">no constraint</span></td><td>—</td><td>S/N 2.4; too shallow</td></tr>
-<tr><td>2021</td><td>Subaru</td><td><span class="chip none">no data</span></td><td>—</td><td>No science pixels (HSCLA2020 ends in 2020; SMOKA HTTP 503)</td></tr>
+<tr><td>2003-11-22</td><td>CFHT MegaPrime i</td><td>Difference S/N 3.15 and 2.85, 0.15–0.20″ from the extrapolated orbit; one night</td><td>held out</td></tr>
+<tr><td>2004-07/09</td><td>CFHT MegaPrime</td><td>Joint S/N 10.9 over three nights; motion within each night consistent with the orbit</td><td>extended fit</td></tr>
+<tr><td>2016-09/11</td><td>DES (DECam)</td><td>Three measurements under the frozen DES protocol</td><td><b>adopted orbit</b></td></tr>
+<tr><td>2017-09/11</td><td>CFHT MegaPrime</td><td>Joint S/N 17.1; within 0.13″ and 0.23″ of a trial orbit that used 2004 but not 2017</td><td>extended fit</td></tr>
+<tr><td>2018-10-18</td><td>DES (DECam)</td><td>Found 0.067″ from the position predicted from 2016; S/N 5.2</td><td><b>adopted orbit</b></td></tr>
+<tr><td>2020-10-15/16/17</td><td>Subaru HSC</td><td>Joint S/N 27.8 (nights 21.5 / 11.7 / 10.6), seen in two independent exposure groups each night; r ≈ 24.2</td><td><b>adopted orbit</b></td></tr>
+<tr><td>2020-10-14</td><td>Subaru HSC</td><td>Frozen prediction met to 0.023″; S/N 26.1 in two independent groups</td><td><b>adopted orbit</b> (after the test)</td></tr>
+<tr><td>2023-12-30/31</td><td>Euclid VIS</td><td>Discovery: six stacks, 11 single exposures</td><td><b>adopted orbit</b></td></tr>
+<tr><td>2023-12-31</td><td>DECam (pilot)</td><td>Source on the parallax line at 43.09 ± 0.06 AU, S/N 7.0</td><td>distance check (exploratory)</td></tr>
+<tr><td>2024-10/12</td><td>DECam</td><td>S/N 5.58 at the predicted position; extended residual</td><td>held out</td></tr>
+<tr><td>2006, 2010, 2015, 2019, 2025</td><td>CFHT, Subaru, DECam</td><td>No usable position (depth, calibration or residuals); 2010 shows a brightness tension (R-08)</td><td>—</td></tr>
+<tr><td>2021</td><td>Subaru</td><td>No science images available (HSCLA2020 ends in 2020; SMOKA unavailable)</td><td>—</td></tr>
 </tbody></table>
-<p class="small muted">Source: <code>docs/P1-574.md</code> §2, which cites every underlying report and result file. Identity checks: no known object matches;
-all 9 551 MPC distant orbits propagated to 2004–2023 come no closer than 600″ <span class="label">CALC</span>.</p>
+<p class="small muted">Source: <code>docs/P1-574.md</code> §2, which cites every report and result file.</p>
 </div>
 
-<h2 id="orbit">Where the orbit would put it</h2>
-<p>An illustration, not a result: the state vector of the 2016–2023 fit, propagated as a two-body orbit and projected onto the
-ecliptic. The claimed arc covers about 2.6 % of one 280-year orbit; positions before 2016 are extrapolations and are drawn dashed.
-Hover an epoch for its evidence status.</p>
+<h2 id="prediction">The out-of-sample prediction</h2>
+<p>After the 15–17 October 2020 recovery, the orbit and the test protocol were committed (<code>a71e53f</code>) before the images of
+14 October 2020 were opened. P1-574 was found <b>0.023″</b> from the predicted position, with S/N 26.1 in two independent groups of
+exposures, and its measured motion (−2.730, −1.155″/h) matched the prediction (−2.725, −1.148″/h). A position predicted in advance and then
+found to a few hundredths of an arcsecond is the strongest single link between the 2020 and 2023 detections.</p>
+<div class="grid2">
+<figure><img src="archive/euclid-ees/subaru/validation/results/hsc/hsc_holdout_stamps.png" alt="Held-out night stamps" loading="lazy"><figcaption>Held-out night: two groups of Subaru science images, static reference and difference stacks.<span class="src">Source: <code>subaru/validation/REPORT.md</code></span></figcaption></figure>
+<figure><img src="archive/euclid-ees/subaru/validation/results/hsc/hsc_motion.png" alt="Per-exposure positions against the frozen orbit" loading="lazy"><figcaption>Per-exposure positions against the frozen orbit; residuals scatter about zero in both axes.</figcaption></figure>
+</div>
+
+<h2 id="orbit">Orbit</h2>
+<p>The adopted fit combines Euclid 2023, the four Subaru nights of 2020 and DES 2016 and 2018 <span class="label">CALC</span>:
+<b>a = 43.07665 ± 0.00627 AU, e = 0.037704 ± 0.000078, i = 0.506407°</b> (χ² 16.48 for 34 degrees of freedom). A low-inclination,
+low-eccentricity orbit at a ≈ 43 AU is typical of the cold classical Kuiper belt <span class="label">HYP</span>; the dynamical class
+has not been formally determined. The drawing propagates the adopted fit as a two-body orbit; hover an epoch for its record.</p>
 <div class="card">
-<div class="legend"><span><i style="background:var(--c1)"></i>Two-body orbit (dashed)</span><span><i style="background:var(--c2)"></i>Seasons searched 2003–2025 (solid: claimed arc)</span></div>
+<div class="legend"><span><i style="background:var(--c1)"></i>Two-body orbit</span><span><i style="background:var(--c2)"></i>Archival epochs (solid: adopted arc 2016–2023)</span></div>
 <div id="orbitchart" class="chart"></div>
-<p class="small muted">Source state: <code>subaru/des/results/joint/refit_state_source.json</code> (2016–2023 fit); drawing by <code>tools/build_site_data.py</code>.</p>
+<p class="small muted">Illustration from the state vector in <code>subaru/des/results/joint/refit_state_source.json</code>, drawn by <code>tools/build_site_data.py</code>.</p>
 </div>
 <div class="card tablewrap"><table>
 <thead><tr><th>Fit</th><th>Data</th><th>a (AU)</th><th>e</th><th>i (°)</th><th>χ²/dof</th></tr></thead>
 <tbody>
-<tr><td>2023 short arc</td><td>Euclid + DECam</td><td>Δ = 43.093 ± 0.073 (distance)</td><td>—</td><td>—</td><td>13.92/19</td></tr>
+<tr><td>2023 arc</td><td>Euclid + DECam</td><td>distance 43.093 ± 0.073</td><td>—</td><td>—</td><td>13.92/19</td></tr>
 <tr><td>2020–2023</td><td>+ Subaru 15–17 Oct</td><td>42.95 ± 0.13</td><td>0.014 ± 0.017</td><td>0.506</td><td>14.81/24</td></tr>
-<tr><td>2020–2023</td><td>+ held-out 14 Oct</td><td>42.96 ± 0.11</td><td>—</td><td>—</td><td>14.84/26</td></tr>
-<tr><td><b>2016–2023 (project-quoted)</b></td><td>+ DES 2016/2018</td><td><b>43.07665 ± 0.00627</b></td><td><b>0.037704 ± 0.000078</b></td><td><b>0.506407</b></td><td>16.48/34</td></tr>
-<tr><td>2004–2023 (Codex final; not claimed)</td><td>+ CFHT 2004, 2017</td><td>43.08125 ± 0.00424</td><td>0.03774685 ± 0.0000187</td><td>0.50649538</td><td>22.73/44</td></tr>
-<tr><td>Review refit</td><td>same positions</td><td>43.081</td><td>0.0377</td><td>0.506</td><td>19.9/44</td></tr>
+<tr><td>2020–2023</td><td>+ Subaru 14 Oct</td><td>42.96 ± 0.11</td><td>—</td><td>—</td><td>14.84/26</td></tr>
+<tr><td><b>2016–2023 (adopted)</b></td><td>+ DES 2016, 2018</td><td><b>43.07665 ± 0.00627</b></td><td><b>0.037704 ± 0.000078</b></td><td><b>0.506407</b></td><td>16.48/34</td></tr>
+<tr><td>2004–2023 (extended)</td><td>+ CFHT 2004, 2017</td><td>43.08125 ± 0.00424</td><td>0.03774685 ± 0.0000187</td><td>0.50649538</td><td>22.73/44</td></tr>
 </tbody></table>
-<p class="small muted">All <span class="label">CALC</span>; formal errors are conditional on the error model. By owner decision (R-02) the project quotes only the 2016–2023 fit; it adds the DES 2016/2018 positions to Subaru 2020 and Euclid 2023. CFHT 2017, though supported by both analyses, is not in this fit. The review also fitted 2016–2023 with CFHT 2017 and without 2004 (χ² 16.17/38); its stored elements use a different convention and are not compared here (R-10).
-Interpretation <span class="label">HYP</span>: if real, a low-inclination, low-eccentricity object at a ≈ 43 AU, consistent with the cold classical Kuiper belt; its dynamical class has not been determined.</p></div>
+<p class="small muted">Formal errors depend on the astrometric error model. The extended fit is Codex's final fit; it is consistent with the adopted
+one, and its tighter errors come mainly from CFHT 2004 (see <a href="#review">re-analysis</a>). The adopted fit does not include CFHT 2017; whether to
+use a 2016–2023 fit with it is open (R-11).</p></div>
 
-<h2 id="subaru">Step 1 (Codex): Subaru HSC, October 2020</h2>
-<p>Starting from the 2023 short-arc orbit, Codex searched HSC Legacy Archive images from 15–17 October 2020. The object appears on
-all three nights and in two disjoint exposure groups per night; joint S/N 27.8, r ≈ 24.2 <span class="label">OBS</span>.
-<span class="chip warn">provenance caveat</span> The search protocol was committed together with the results, so it cannot be shown to have been frozen first (R-04).</p>
-<figure><img src="archive/euclid-ees/subaru/results/peak-1.png" alt="HSC stacks for 15, 16, 17 Oct 2020" loading="lazy"><figcaption>HSC raw stacks, static template, difference stack and two disjoint difference groups for each night; a point source sits at the centre each night.<span class="src">Source: <code>subaru/REPORT.md</code></span></figcaption></figure>
+<h2 id="images">Archival images</h2>
+<h3>Subaru HSC, October 2020</h3>
+<p>Starting from the 2023 arc, the HSC Legacy Archive images of 15–17 October 2020 were searched along the predicted path.
+P1-574 appears on all three nights, in two independent exposure groups per night <span class="label">OBS</span>.</p>
+<figure><img src="archive/euclid-ees/subaru/results/peak-1.png" alt="HSC stacks for 15, 16, 17 October 2020" loading="lazy"><figcaption>For each night: raw stack, static template, difference stack and two independent difference groups.<span class="src">Source: <code>subaru/REPORT.md</code></span></figcaption></figure>
 <div class="grid2">
-<figure><img src="archive/euclid-ees/subaru/results/search.png" alt="Search coverage and matched-filter score" loading="lazy"><figcaption>Top: number of nights with coverage along the orbit grid. Bottom: matched-filter score where at least two nights are covered.</figcaption></figure>
-<figure><img src="archive/euclid-ees/subaru/results/linked_orbit.png" alt="Linked orbit residuals" loading="lazy"><figcaption>Per-night Subaru residuals (left) and samples of the joint 2020–2023 a and e (right).</figcaption></figure>
+<figure><img src="archive/euclid-ees/subaru/results/search.png" alt="Search coverage and matched-filter score" loading="lazy"><figcaption>Nights covered along the orbit grid (top) and the matched-filter score (bottom).</figcaption></figure>
+<figure><img src="archive/euclid-ees/subaru/results/linked_orbit.png" alt="Linked orbit residuals" loading="lazy"><figcaption>Per-night residuals (left) and samples of the 2020–2023 a and e (right).</figcaption></figure>
 </div>
-
-<h2 id="validation">Step 2 (Codex): a frozen, out-of-sample prediction</h2>
-<p>The orbit and protocol were committed (<code>a71e53f</code>) before the 14 October 2020 images were opened. The object was found
-<b>0.023″</b> from the prediction, S/N 26.1 in two disjoint groups, with measured motion −2.730/−1.155″/h against predicted
-−2.725/−1.148″/h. This is the strongest single piece of evidence that the 2020 and 2023 detections are the same object.</p>
+<h3>DES 2016–2018 and CFHT</h3>
+<p>Under the frozen DES protocol (<code>db917a1</code>), P1-574 was measured in DES 2016 and the 2018 position predicted from it to
+0.067″. CFHT MegaPrime images from 2017 and 2004 were then measured at the predicted positions; 2003 and DECam 2024 were held out
+as tests.</p>
 <div class="grid2">
-<figure><img src="archive/euclid-ees/subaru/validation/results/hsc/hsc_holdout_stamps.png" alt="Held-out night stamps" loading="lazy"><figcaption>Two groups of Subaru science images, static reference and difference stacks for the held-out night.<span class="src">Source: <code>subaru/validation/REPORT.md</code></span></figcaption></figure>
-<figure><img src="archive/euclid-ees/subaru/validation/results/hsc/hsc_motion.png" alt="Per-exposure positions against the frozen orbit" loading="lazy"><figcaption>Per-exposure positions follow the frozen orbit in both axes; residuals scatter about zero.</figcaption></figure>
+<figure><img src="archive/euclid-ees/subaru/des/results/forced-2016/stamps.png" alt="DES 2016 stamps" loading="lazy"><figcaption>DES 2016: science image, static sky and difference for four exposures.<span class="src">Source: <code>subaru/des/REPORT.md</code></span></figcaption></figure>
+<figure><img src="archive/euclid-ees/subaru/des/results/cross-season.png" alt="DES cross-season residuals" loading="lazy"><figcaption>Offsets of each DES night from the earlier orbit (left) and residuals after adding the other season (right).</figcaption></figure>
+<figure><img src="archive/euclid-ees/subaru/des/results/cfht/difference-2017/stacks.png" alt="CFHT 2017 stacks" loading="lazy"><figcaption>CFHT 2017 science and difference stacks (joint S/N 17.1).</figcaption></figure>
+<figure><img src="archive/euclid-ees/subaru/des/results/cfht/difference-2004/stacks.png" alt="CFHT 2004 stacks" loading="lazy"><figcaption>CFHT 2004 joint and per-night stacks (joint S/N 10.9).</figcaption></figure>
 </div>
-<figure><img src="archive/euclid-ees/subaru/validation/results/epoch_sensitivity.png" alt="Sensitivity of other epochs" loading="lazy"><figcaption>Epoch sensitivity summary from the cross-epoch validation report (see the original page for details).</figcaption></figure>
-
-<h2 id="des">Step 3 (Codex): DES 2016–2018 and CFHT 2003–2017</h2>
-<p>With the DES protocol frozen (<code>db917a1</code>), Codex measured P1-574 in DES 2016 and predicted 2018 from 2016 to 0.067″.
-Adding CFHT MegaPrime 2004 and 2017 produced the claimed 19.3-year arc. 2003 and the 2024 DECam season were held out.</p>
-<div class="grid2">
-<figure><img src="archive/euclid-ees/subaru/des/results/cross-season.png" alt="DES cross-season residuals" loading="lazy"><figcaption>Left: offsets of each DES night from the original orbit. Right: small residuals after adding the other season.<span class="src">Source: <code>subaru/des/REPORT.md</code></span></figcaption></figure>
-<figure><img src="archive/euclid-ees/subaru/des/results/forced-2016/stamps.png" alt="DES 2016 stamps" loading="lazy"><figcaption>DES 2016: science image, same-filter static sky and difference for four exposures.</figcaption></figure>
-<figure><img src="archive/euclid-ees/subaru/des/results/cfht/difference-2017/stacks.png" alt="CFHT 2017 stacks" loading="lazy"><figcaption>CFHT 2017 science and difference stacks (joint S/N 17.1). Independently supported by the review.</figcaption></figure>
-<figure><img src="archive/euclid-ees/subaru/des/results/cfht/difference-2004/stacks.png" alt="CFHT 2004 stacks" loading="lazy"><figcaption>CFHT 2004 joint and per-night stacks (joint S/N 10.9). <b>Disputed</b>: the review finds p ≈ 0.08.</figcaption></figure>
-<figure><img src="archive/euclid-ees/subaru/des/results/cfht/difference-2003/stamps.png" alt="CFHT 2003 stamps" loading="lazy"><figcaption>CFHT 2003 (held out by Codex; not supported by the review).</figcaption></figure>
-<figure><img src="archive/euclid-ees/subaru/des/results/forced-2024/stacks.png" alt="DECam 2024 stacks" loading="lazy"><figcaption>DECam 2024 stacks aligned on the joint-orbit prediction (held out; weak, extended residual).</figcaption></figure>
-</div>
-<details><summary>More Codex figures: DES 2013/2015/2018, CFHT seasons, DECam 2024–2025 revisits</summary>
+<details><summary>More archival images: DES 2013/2015/2018, CFHT 2003 and 2010, Subaru 2019, DECam 2024–2025</summary>
 <div class="gallery" style="margin-top:10px">
-<figure><img src="archive/euclid-ees/subaru/des/results/forced-2018/stamps.png" alt="DES 2018" loading="lazy"><figcaption>DES 2018 forced photometry</figcaption></figure>
+<figure><img src="archive/euclid-ees/subaru/des/results/forced-2018/stamps.png" alt="DES 2018" loading="lazy"><figcaption>DES 2018</figcaption></figure>
 <figure><img src="archive/euclid-ees/subaru/des/results/difference-2018/stamps.png" alt="DES 2018 difference" loading="lazy"><figcaption>DES 2018 difference images</figcaption></figure>
-<figure><img src="archive/euclid-ees/subaru/des/results/forced-2013/stamps.png" alt="DES 2013" loading="lazy"><figcaption>DES 2013 (no constraint)</figcaption></figure>
-<figure><img src="archive/euclid-ees/subaru/des/results/forced-2015/stamps.png" alt="DES 2015" loading="lazy"><figcaption>DES 2015 (no constraint)</figcaption></figure>
-<figure><img src="archive/euclid-ees/subaru/des/results/cfht/difference-2010/stacks.png" alt="CFHT 2010" loading="lazy"><figcaption>CFHT 2010 (brightness tension, R-08)</figcaption></figure>
-<figure><img src="archive/euclid-ees/subaru/des/results/revisit-decam-2025.png" alt="DECam 2025" loading="lazy"><figcaption>DECam 2025 revisit (too shallow)</figcaption></figure>
-<figure><img src="archive/euclid-ees/subaru/results/epoch_2019.png" alt="Subaru 2019" loading="lazy"><figcaption>Subaru 2019 (extended residuals dominate)</figcaption></figure>
-<figure><img src="archive/euclid-ees/subaru/validation/results/decam/decam-2024-season-stamps.png" alt="DECam 2024 candidate positions" loading="lazy"><figcaption>DECam 2024 candidate positions next to static sources</figcaption></figure>
+<figure><img src="archive/euclid-ees/subaru/des/results/cfht/difference-2003/stamps.png" alt="CFHT 2003" loading="lazy"><figcaption>CFHT 2003 (held out)</figcaption></figure>
+<figure><img src="archive/euclid-ees/subaru/des/results/forced-2024/stacks.png" alt="DECam 2024" loading="lazy"><figcaption>DECam 2024 (held out)</figcaption></figure>
+<figure><img src="archive/euclid-ees/subaru/des/results/forced-2013/stamps.png" alt="DES 2013" loading="lazy"><figcaption>DES 2013</figcaption></figure>
+<figure><img src="archive/euclid-ees/subaru/des/results/forced-2015/stamps.png" alt="DES 2015" loading="lazy"><figcaption>DES 2015</figcaption></figure>
+<figure><img src="archive/euclid-ees/subaru/des/results/cfht/difference-2010/stacks.png" alt="CFHT 2010" loading="lazy"><figcaption>CFHT 2010</figcaption></figure>
+<figure><img src="archive/euclid-ees/subaru/results/epoch_2019.png" alt="Subaru 2019" loading="lazy"><figcaption>Subaru 2019</figcaption></figure>
+<figure><img src="archive/euclid-ees/subaru/des/results/revisit-decam-2025.png" alt="DECam 2025" loading="lazy"><figcaption>DECam 2025</figcaption></figure>
+<figure><img src="archive/euclid-ees/subaru/validation/results/epoch_sensitivity.png" alt="Epoch sensitivity" loading="lazy"><figcaption>Epoch sensitivity summary (validation report)</figcaption></figure>
 </div></details>
 
-<h2 id="review">Step 4 (Claude): the zero-trust review</h2>
-<p>The review treated every Codex result as a claim to test: own archive queries and downloads, own code, protocol frozen before
-each scan (<code>review574/R3_PROTOCOL.md</code>). Its frozen statistics were often inconclusive because blank windows in these
-fields have heavy tails from static-source residuals. Its decisive statistics were added afterwards, and are labelled
-<span class="chip warn">post hoc</span>. Each panel below has its own axis.</p>
+<h2 id="review">Independent re-analysis</h2>
+<p>A second analysis (Claude, <code>review574/</code>) re-tested each epoch with its own archive queries, downloads and code, treating the
+follow-up results as claims to check. Each scan used a protocol committed in advance. In these fields the blank windows used as
+controls have heavy tails from residuals of static sources, so several pre-registered statistics were inconclusive; the review then added
+statistics designed after seeing the data. Under the project rules (G-03) these are labelled <i>post hoc</i> and can raise a verdict by
+at most one grade.</p>
+<div class="card tablewrap"><table>
+<thead><tr><th>Epoch</th><th>Re-analysis result</th><th>Verdict</th></tr></thead>
+<tbody>
+<tr><td>Subaru 2020 (four nights)</td><td>Blind search finds its global peak on the follow-up track (S/N 58/76/23/21 by night); the follow-up positions lie within 0.05–0.07″ of the search line. Pre-registered H1 not met (blank p = 0.11), H2 met. Post hoc: the minimum per-night S/N at a common position is 20.9, against at most 1.8 for 181 clean blank windows</td><td><span class="chip warn">weak support (frozen)</span> <span class="chip good">support (post hoc)</span><br><span class="small muted">The review judges the support strong in substance.</span></td></tr>
+<tr><td>DES 2016–2018</td><td>Pre-registered rule inconclusive; amendment A1 not supported (season maxima disagree). Post hoc A2: S/N ≈ 6 in each of 2016, 2017 and 2018 at one common distance; blank p = 1.5×10⁻⁴; shifted orbits stay at blank level</td><td><span class="chip warn">weak support (post hoc)</span></td></tr>
+<tr><td>CFHT 2017</td><td>At a position predicted without any CFHT input: S/N 13.2 and 19.6 within 0.2″; stack p ≈ 0.007</td><td><span class="chip good">support</span></td></tr>
+<tr><td>CFHT 2004</td><td>Stack S/N 9.5 at the follow-up position, but blank p ≈ 0.08</td><td><span class="chip serious">insufficient evidence</span></td></tr>
+<tr><td>CFHT 2003</td><td>No signal at the prediction; the strongest peak lies 3–4″ away, near a static source</td><td><span class="chip crit">not supported</span></td></tr>
+<tr><td>Identity</td><td>No known object within 600″ at any epoch; orbit refit to all follow-up positions χ² 19.9/44</td><td>—</td></tr>
+</tbody></table></div>
 <div class="grid3">
-<div class="card"><h3 style="margin-top:0">Subaru 2020, four nights</h3><div id="ha2" class="chart"></div>
-<p class="small muted">H-A2, post hoc. 19 blank windows whose shift runs within 3″ of the scan line re-cross the target and were removed after the first run; any cut from 1″ to 3″ gives the same result.</p></div>
+<div class="card"><h3 style="margin-top:0">Subaru 2020</h3><div id="ha2" class="chart"></div>
+<p class="small muted">Post hoc H-A2. Blank windows whose shift runs within 3″ of the search line re-cross the object and were excluded (19); any cut from 1″ to 3″ gives the same result.</p></div>
 <div class="card"><h3 style="margin-top:0">DES 2016–2018</h3><div id="desa2" class="chart"></div>
-<p class="small muted">A2, post hoc: all three seasons at one common distance. Wrong orbits shifted by 3σ in four directions stay at blank level.</p></div>
+<p class="small muted">Post hoc A2: all three seasons at one distance, against blank triples and four shifted orbits.</p></div>
 <div class="card"><h3 style="margin-top:0">CFHT stacks</h3><div id="cfht" class="chart"></div>
-<p class="small muted">Stack peak against 150 blank stacks per year. 2003's peak lies 3–4″ off the prediction, near a static source.</p></div>
+<p class="small muted">Stack peak against 150 blank stacks per year.</p></div>
 </div>
-<p class="small muted">Sources: <code>review574/results/r3_subaru_HA2_blanks.json</code>, <code>r3_posthoc_A2.json</code>, <code>r3_cfht_stack_veto.json</code>.
-The review's absolute HSC S/N values are overstated (correlated warp noise, no variance plane), so only the comparison with blanks is meaningful.
-Report: <a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/archive/euclid-ees/review574/ZERO_TRUST_REVIEW.md">ZERO_TRUST_REVIEW.md</a>.</p>
+<p class="small muted">The review's absolute HSC S/N values are overstated (correlated resampling noise; the cache has no variance plane), so only comparisons with blanks are used.
+Sources: <code>review574/results/</code>; report <a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/archive/euclid-ees/review574/ZERO_TRUST_REVIEW.md">ZERO_TRUST_REVIEW.md</a>.
+The adopted 2016–2023 arc follows the review's recommendation (R-02).</p>
 
-<h2 id="open">What is still open</h2>
+<h2 id="survey">Relation to the survey tests</h2>
+<p>In the survey, P1-574 has Phase 2 grade C. That grade only reflects the NISP test: P1-574 is detected in NISP (S/N 21/23/15), but its
+brightness bin (VIS 23.0–24.5) is one where blank positions pass too often for the test to count. Its DECam detection on the parallax
+line (S/N 6.95, 42.98 ± 0.06 AU in the Phase 2 run) is recorded as doubtful, because the survey-wide DECam gate was not met and because
+P1-574 was the pilot target. These survey-stage ratings are separate from the archival follow-up on this page.</p>
+
+<h2 id="open">Open questions</h2>
 <ul>
-<li><b>R-02, the reliable arc — decided.</b> The project claims 2016–2023. Whether 2004 can be added back needs a new pre-registered test (Q-03).</li>
-<li><b>R-11, which 2016–2023 fit.</b> The quoted fit leaves out CFHT 2017; a fit that includes it needs the element convention clarified first (R-10).</li>
-<li><b>R-03, photometry.</b> Codex's DES points give r ≈ 23.4–23.8; the review estimates r ≈ 24.7–25.0 at the same orbit; other epochs give 24.2–24.4.</li>
-<li><b>R-04, Subaru protocol provenance.</b> Not demonstrably frozen before the 2020 search; the later protocols were.</li>
-<li><b>Q-01, MPC submission.</b> No decision yet. See <a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/docs/OPEN_ISSUES.md">OPEN_ISSUES.md</a>.</li>
+<li><b>Photometry (R-03).</b> The DES measurements give r ≈ 23.4–23.8; the re-analysis estimates r ≈ 24.7–25.0 at the same orbit; other epochs give 24.2–24.4.</li>
+<li><b>Which 2016–2023 fit (R-11, R-10).</b> Whether the adopted fit should include CFHT 2017; this needs the element convention of the review's fits documented first.</li>
+<li><b>CFHT 2004 (Q-03).</b> A new pre-registered test could decide whether the arc extends to 2004.</li>
+<li><b>Calibrated Subaru S/N (Q-02).</b> Rebuilding the HSC cache with variance planes.</li>
+<li><b>Provenance (R-04).</b> The first Subaru search protocol shares a commit with its results; the later protocols were committed first.</li>
+<li><b>Reporting (Q-01).</b> Submission to the Minor Planet Center awaits an owner decision.</li>
 </ul>
 
-<h2 id="originals">Original Codex pages (Chinese, archived unchanged)</h2>
+<h2 id="originals">Original follow-up pages (Chinese, archived unchanged)</h2>
 <div class="grid3">
-<a class="card" href="archive/euclid-ees/subaru/index.html" style="text-decoration:none;color:inherit"><h3 style="margin-top:0">Subaru recovery →</h3><p class="muted small">P1-574 的 Subaru 历史找回: the three nights, the short arc to joint orbit, 2019 and 2021.</p></a>
-<a class="card" href="archive/euclid-ees/subaru/validation/index.html" style="text-decoration:none;color:inherit"><h3 style="margin-top:0">Cross-epoch validation →</h3><p class="muted small">P1-574 跨历元独立验证: the frozen 14 October prediction, DECam 2024–2025, early CFHT and Subaru. Not linked from the old site.</p></a>
-<a class="card" href="archive/euclid-ees/subaru/des/index.html" style="text-decoration:none;color:inherit"><h3 style="margin-top:0">DES and CFHT recovery →</h3><p class="muted small">P1-574 的 DES 与 CFHT 历史找回: 2016 → 2018, CFHT to 2004, 2013/2015, DECam revisits.</p></a>
+<a class="card" href="archive/euclid-ees/subaru/index.html" style="text-decoration:none;color:inherit"><h3 style="margin-top:0">Subaru recovery →</h3><p class="muted small">P1-574 的 Subaru 历史找回</p></a>
+<a class="card" href="archive/euclid-ees/subaru/validation/index.html" style="text-decoration:none;color:inherit"><h3 style="margin-top:0">Cross-epoch validation →</h3><p class="muted small">P1-574 跨历元独立验证</p></a>
+<a class="card" href="archive/euclid-ees/subaru/des/index.html" style="text-decoration:none;color:inherit"><h3 style="margin-top:0">DES and CFHT recovery →</h3><p class="muted small">P1-574 的 DES 与 CFHT 历史找回</p></a>
 </div>
 </main>
-<footer>Built from <a href="https://github.com/Atlantis138/euclid-ees-tno">Atlantis138/euclid-ees-tno</a>. P1-574 remains an unconfirmed candidate. Full dossier: <a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/docs/P1-574.md">docs/P1-574.md</a>.</footer>
-<script>loadViz().then(v => { chartOrbit("orbitchart", v.orbit); chartSubaruHA2("ha2", v.controls.subaru_HA2); chartDesA2("desa2", v.controls.des_A2); chartCfht("cfht", v.controls.cfht_stack); });</script>
+<footer>Built from <a href="https://github.com/Atlantis138/euclid-ees-tno">Atlantis138/euclid-ees-tno</a>. Full dossier: <a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/docs/P1-574.md">docs/P1-574.md</a>.</footer>
+<script>
+loadStamps().then(m => euclidBlink("blink", m));
+loadViz().then(v => { chartOrbit("orbitchart", v.orbit); chartSubaruHA2("ha2", v.controls.subaru_HA2); chartDesA2("desa2", v.controls.des_A2); chartCfht("cfht", v.controls.cfht_stack); });
+</script>
 </body>
 </html>

@@ -49,12 +49,17 @@ site/                project website (presentation only; built by .github/workfl
 env/                 Python requirements
 tools/verify_archive.py
 tools/build_site_data.py   derives site/data/*.json from archived results (read-only)
+tools/make_p1574_stamps.py display stamps of P1-574 from Euclid DR1 (run by hand; output committed)
 ```
 
 **Website.** `site/` is presentation only. It never feeds back into the research: the
 workflow copies `site/` and a read-only copy of `archive/euclid-ees/` into a temporary
 directory and publishes that. It adds no new results; the only drawing not in the archive
-is a two-body orbit illustration, labelled as such. If the site and `docs/` disagree,
+is a two-body orbit illustration, labelled as such. The P1-574 discovery stamps in
+`site/img/p1574/` (about 120 KB, with `site/data/p1574_euclid.json`) are display images cut
+from the public Euclid DR1 VIS stacks on NASA IRSA's S3 bucket by `tools/make_p1574_stamps.py`,
+which reuses the archived `pipeline/common.py` with the original page's stamp settings. They
+are not measurements and are not part of the archive. If the site and `docs/` disagree,
 `docs/` is authoritative. Rebuild the data with `python3 tools/build_site_data.py`.
 
 ## Provenance

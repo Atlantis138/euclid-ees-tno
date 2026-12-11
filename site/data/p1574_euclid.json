@@ -1,0 +1,83 @@
+{
+ "name": "P1-574",
+ "stamp_px": 91,
+ "pixel_arcsec": 0.1,
+ "epochs": [
+  {
+   "obs": "66335",
+   "jd": 2460309.289703958,
+   "mag": 24.196,
+   "snr": 38.44,
+   "px": 55.47,
+   "py": 47.94,
+   "img": "img/p1574/euclid_0.png"
+  },
+  {
+   "obs": "66336",
+   "jd": 2460309.3415790517,
+   "mag": 24.24,
+   "snr": 37.64,
+   "px": 53.39,
+   "py": 47.49,
+   "img": "img/p1574/euclid_1.png"
+  },
+  {
+   "obs": "66338",
+   "jd": 2460309.4455375676,
+   "mag": 24.102,
+   "snr": 34.98,
+   "px": 48.2,
+   "py": 45.82,
+   "img": "img/p1574/euclid_2.png"
+  },
+  {
+   "obs": "66339",
+   "jd": 2460309.497412684,
+   "mag": 24.111,
+   "snr": 45.99,
+   "px": 45.73,
+   "py": 45.59,
+   "img": "img/p1574/euclid_3.png"
+  },
+  {
+   "obs": "66342",
+   "jd": 2460309.6532462784,
+   "mag": 24.223,
+   "snr": 34.76,
+   "px": 37.85,
+   "py": 42.61,
+   "img": "img/p1574/euclid_4.png"
+  },
+  {
+   "obs": "66345",
+   "jd": 2460309.8090798855,
+   "mag": 24.37,
+   "snr": 34.26,
+   "px": 30.15,
+   "py": 41.14,
+   "img": "img/p1574/euclid_5.png"
+  }
+ ],
+ "context": {
+  "obs": "66335",
+  "img": "img/p1574/euclid_context.png",
+  "stamp_px": 201,
+  "px": 110.47,
+  "py": 102.94
+ },
+ "compass": {
+  "N": [
+   -0.514,
+   -0.858
+  ],
+  "E": [
+   -0.859,
+   0.511
+  ]
+ },
+ "mean_position_deg": [
+  12.72488232001693,
+  5.889906214786443
+ ],
+ "source": "Euclid DR1 VIS stacks (STK), nasa-irsa-euclid-dr1.s3.amazonaws.com; track from archive/euclid-ees/data/phase1_tracks.json; code: archived 23_page1.py stamps() settings, run by tools/make_p1574_stamps.py. Display only; no measurement."
+}

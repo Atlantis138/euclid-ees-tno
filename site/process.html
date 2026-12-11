@@ -12,16 +12,16 @@
 <header class="top"><nav>
   <a class="brand" href="index.html">Euclid EES TNO search</a>
   <a class="nl" href="index.html">Overview</a>
-  <a class="nl" href="survey.html">Survey (Phases 0–2)</a>
-  <a class="nl" href="p1574.html">P1-574 follow-up</a>
+  <a class="nl" href="survey.html">Survey results</a>
+  <a class="nl" href="p1574.html">P1-574</a>
   <a class="nl" href="candidates.html">Candidates</a>
   <a class="nl" href="process.html" aria-current="page">Methods &amp; records</a>
   <a class="nl lang" data-lang="zh" href="zh/process.html" lang="zh-CN">中文</a>
 </nav></header>
 <main>
 <h1>How the research is done and recorded</h1>
-<p class="lede">The method in brief, the rules that govern the work, what went wrong along the way, what is open, and where every
-original record lives. The binding versions are the documents in the repository; this page summarises them.</p>
+<p class="lede">The method in brief, the rules that govern the work, the scope of the results, the negative results and corrections
+along the way, the open questions, and where every original record lives. The binding versions are the documents in the repository; this page summarises them.</p>
 
 <h2>Method in brief</h2>
 <div class="grid2">
@@ -38,7 +38,7 @@ original record lives. The binding versions are the documents in the repository;
 <li><b>DECam parallax line:</b> a source on the predicted line at trial distance Δ gives Δ; valid only if a method gate on known objects passes.</li>
 <li><b>NISP:</b> forced Y/J/H photometry at the track positions, judged against blank and injected tracks per brightness bin.</li>
 <li><b>Archival precovery (P1-574):</b> orbit-guided stacking in Subaru HSC, DES and CFHT, with frozen predictions and blank windows.</li>
-<li><b>Zero-trust review:</b> independent downloads and code; Codex results treated as claims.</li>
+<li><b>Independent re-analysis:</b> a second agent re-tested the P1-574 follow-up with its own downloads and code.</li>
 </ul></div>
 </div>
 <p class="small muted">Full description: <a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/docs/METHODS.md">docs/METHODS.md</a>.</p>
@@ -60,10 +60,20 @@ original record lives. The binding versions are the documents in the repository;
 <p class="small muted">The full register classifies every historical decision (D1–D17, X-D7–X-D12, protocol rules and amendments) as active, closed,
 superseded or withdrawn: <a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/docs/CONSTRAINTS.md">docs/CONSTRAINTS.md</a>.</p></div>
 
-<h2>Failures and corrections, kept visible</h2>
+<h2 id="scope">Scope of the results</h2>
+<p>The results are stated at the strength the evidence supports. In particular, the project does not state:</p>
 <ul>
-<li><span class="chip crit">failed</span> DECam method gate, twice (2/4 in the external verification, 2/6 in Phase 2). No candidate can be graded A.</li>
-<li><span class="chip crit">failed</span> NISP blank control in the external verification (31 % blank pass rate); NISP was withdrawn as individual confirmation (D14).</li>
+<li>that any candidate, P1-574 included, is confirmed or a designated new object; nothing has been submitted to the MPC (G-09, Q-01);</li>
+<li>that NISP detections confirm individual candidates or show motion (NISP is a population test, D14);</li>
+<li>a DECam "rediscovery" without the qualifier "doubtful", because the method gate was not met (E-07);</li>
+<li>a 19.3-year arc for P1-574 or orbital elements at the 10⁻⁵ level; the adopted arc is 2016–2023 (R-02, O-09);</li>
+<li>a global false-alarm probability converted from a peak S/N.</li>
+</ul>
+
+<h2 id="corrections">Negative results and corrections</h2>
+<ul>
+<li><span class="chip crit">not met</span> DECam method gate, twice (2/4 in the external verification, 2/6 in Phase 2). No candidate can be graded A.</li>
+<li><span class="chip crit">not met</span> NISP blank control in the external verification (31 % blank pass rate); NISP was withdrawn as individual confirmation (D14).</li>
 <li><span class="chip warn">corrected</span> D11: a tile-row index bug removed real objects; the first reveal was discarded unseen and the list re-frozen.</li>
 <li><span class="chip warn">corrected</span> D12: vetting rule 3 removed real objects at random and was dropped.</li>
 <li><span class="chip warn">corrected</span> Phase 0 said 2015 VS207 was missing; it was there, hidden by a diffraction spike.</li>
@@ -71,11 +81,11 @@ superseded or withdrawn: <a href="https://github.com/Atlantis138/euclid-ees-tno/
 <li><span class="chip serious">caveat</span> The Codex Subaru 2020 protocol shares a commit with its results (R-04).</li>
 <li><span class="chip serious">caveat</span> The review's first Subaru H-A2 run used contaminated blank windows; it was recomputed on 181 clean blanks.</li>
 </ul>
-<p class="small muted">Full list: <a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/docs/RESULTS.md">docs/RESULTS.md</a> (failures per phase) and section W of the constraint register.</p>
+<p class="small muted">Full list: <a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/docs/RESULTS.md">docs/RESULTS.md</a> (negative results per phase) and section W of the constraint register.</p>
 
 <h2>Open questions</h2>
 <div class="card tablewrap"><table><thead><tr><th>ID</th><th>Question</th></tr></thead><tbody>
-<tr><td>R-02</td><td><span class="chip good">decided</span> The project claims only the 2016–2023 arc of P1-574 (owner, 2026-12-11; rule O-09).</td></tr>
+<tr><td>R-02</td><td><span class="chip good">decided</span> The project adopts the 2016–2023 arc of P1-574 (owner, 2026-12-11; rule O-09).</td></tr>
 <tr><td>R-10/R-11</td><td>The review's stored orbital elements use an undocumented convention; and whether the quoted 2016–2023 fit should include CFHT 2017.</td></tr>
 <tr><td>R-03</td><td>P1-574 photometric tension between DES (r ≈ 23.4–23.8) and other epochs (24.2–24.4) and the review's estimate (24.7–25.0).</td></tr>
 <tr><td>R-06</td><td>How the review verdicts enter the project status. <i>Owner decision.</i></td></tr>
@@ -107,9 +117,9 @@ env/        Python requirements</pre></div>
 <h2 id="archived-pages">Archived original pages (Chinese, unchanged)</h2>
 <div class="grid2">
 <a class="card" href="archive/euclid-ees/index.html" style="text-decoration:none;color:inherit"><h3 style="margin-top:0">Claude: survey page (Phases 0–2) →</h3><p class="muted small">The original single long page with sections A–J and 1–10, the interactive stamps and the full candidate table. Its stamps load live from the public Euclid bucket.</p></a>
-<a class="card" href="archive/euclid-ees/subaru/index.html" style="text-decoration:none;color:inherit"><h3 style="margin-top:0">Codex: Subaru recovery →</h3><p class="muted small">P1-574 的 Subaru 历史找回</p></a>
-<a class="card" href="archive/euclid-ees/subaru/validation/index.html" style="text-decoration:none;color:inherit"><h3 style="margin-top:0">Codex: cross-epoch validation →</h3><p class="muted small">P1-574 跨历元独立验证 (was not linked from the old site)</p></a>
-<a class="card" href="archive/euclid-ees/subaru/des/index.html" style="text-decoration:none;color:inherit"><h3 style="margin-top:0">Codex: DES and CFHT recovery →</h3><p class="muted small">P1-574 的 DES 与 CFHT 历史找回</p></a>
+<a class="card" href="archive/euclid-ees/subaru/index.html" style="text-decoration:none;color:inherit"><h3 style="margin-top:0">Subaru recovery →</h3><p class="muted small">P1-574 的 Subaru 历史找回</p></a>
+<a class="card" href="archive/euclid-ees/subaru/validation/index.html" style="text-decoration:none;color:inherit"><h3 style="margin-top:0">Cross-epoch validation →</h3><p class="muted small">P1-574 跨历元独立验证 (was not linked from the old site)</p></a>
+<a class="card" href="archive/euclid-ees/subaru/des/index.html" style="text-decoration:none;color:inherit"><h3 style="margin-top:0">DES and CFHT recovery →</h3><p class="muted small">P1-574 的 DES 与 CFHT 历史找回</p></a>
 </div>
 <p class="small muted">The archived pages are served exactly as committed; a few of their internal links (for example "← My Pages") point to the old site's layout.</p>
 </main>

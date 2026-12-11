@@ -82,3 +82,17 @@ summary { cursor: pointer; color: var(--ink); font-weight: 600; }
 footer { max-width: 1120px; margin: 0 auto; padding: 20px; color: var(--ink2); font-size: 13px; border-top: 1px solid var(--grid); }
 @media (max-width: 640px) { h1 { font-size: 24px; } main { padding: 16px 14px 60px; } }
 @media (forced-colors: active) { .chip { border: 1px solid CanvasText; } }
+
+.blink { position: relative; width: 100%; max-width: 360px; aspect-ratio: 1; background: #fff; border-radius: 6px; overflow: hidden; margin: 0 auto; }
+.blink img { position: absolute; inset: 0; width: 100%; height: 100%; image-rendering: pixelated; }
+.blink svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.blinklab { text-align: center; color: var(--ink2); font-size: 13px; margin-top: 8px; font-variant-numeric: tabular-nums; }
+.blinkbtn { display: block; margin: 6px auto 0; background: var(--surface2); color: var(--ink); border: 1px solid var(--axis); border-radius: 6px; padding: 3px 14px; font: inherit; font-size: 13px; cursor: pointer; }
+.blinkstrip { display: grid; grid-template-columns: repeat(6, 1fr); gap: 4px; max-width: 360px; margin: 10px auto 0; }
+.blinkstrip img { width: 100%; image-rendering: pixelated; border-radius: 3px; cursor: pointer; opacity: .55; border: 2px solid transparent; }
+.blinkstrip img.on { opacity: 1; border-color: var(--c2); }
+.note { border-left: 3px solid var(--axis); background: var(--surface); padding: 8px 14px; margin: 14px 0; color: var(--ink2); font-size: 14px; max-width: none; border-radius: 0 6px 6px 0; }
+.feature { display: grid; grid-template-columns: minmax(260px, 360px) 1fr; gap: 24px; align-items: start; }
+@media (max-width: 760px) { .feature { grid-template-columns: 1fr; } }
+.kv { display: grid; grid-template-columns: max-content 1fr; gap: 4px 14px; font-size: 14px; margin: 0; }
+.kv dt { color: var(--ink2); } .kv dd { margin: 0; }
