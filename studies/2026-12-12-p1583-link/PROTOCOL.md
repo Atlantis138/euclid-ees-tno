@@ -19,3 +19,6 @@ After A1 peak 4.09 and P5 r+i matched signal, before opening g/z or held-out pix
 
 ## A5, git UTC
 Metadata show no 2020 Oct 15 visits in the sampled R tiles. Before scoring the unconditioned 2019 tiles, test the conditional family at indices 0,12,24,36,48,60,69 of eph.py with 45 arcsec half-width on Oct 2 R and Oct 23 Z. Use time-displaced R templates (>=75 min) and other-year Z references. Scan common physical states from the central range/velocity covariance and local radial grid. Both nights must reach 4, combined 7, adequate splits and no stationary source per frozen rule. Report sampled area only. Already saw H451856 and its Oct 2 checks. Fixed P5 g values and partial z seen. Combined g+z statistic post hoc, individual thresholds unchanged.
+
+## A6, UTC per commit
+Four P5 bands positive, neither new band passes individually. Original VIS veto known. Before direct full quadrant fixed-position stack at the DECam coordinates test a static counterpart within 1.2 arcsec, flag if >=5 empirical and both exposure halves >=3. Use aperture or PSF weighted forced positions with mask, compare to the same extraction at known candidate moving locations as a sensitivity control. No uplift from absence.
