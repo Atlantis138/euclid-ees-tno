@@ -22,3 +22,6 @@ Metadata show no 2020 Oct 15 visits in the sampled R tiles. Before scoring the u
 
 ## A6, UTC per commit
 Four P5 bands positive, neither new band passes individually. Original VIS veto known. Before direct full quadrant fixed-position stack at the DECam coordinates test a static counterpart within 1.2 arcsec, flag if >=5 empirical and both exposure halves >=3. Use aperture or PSF weighted forced positions with mask, compare to the same extraction at known candidate moving locations as a sensitivity control. No uplift from absence.
+
+## A7, git UTC
+After A5 null results, before pixel injections. Sensitivity only, central tile pair36. Inject Gaussian sigma 2.35 px at nominal profile 36 with independent common sky offsets spaced 8 arcsec, r=24.5 and illustrative z=24.0, time-specific shifts before template subtraction. Exclude central cell. Compare with unmodified apertures. Record coverage and fraction attaining same score gates at true positions. Not calibrated completeness.
