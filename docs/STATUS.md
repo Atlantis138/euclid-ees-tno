@@ -14,6 +14,10 @@ Assessment as of 11 December 2026. See the [survey results](RESULTS.md), [P1-574
 | P1-574 survey grade | C reflects the limited sensitivity of the survey tests at this brightness. The targeted observations are assessed separately below. | [Epoch record](P1-574.md) |
 | Phase 0 candidates (#1–#22) | Superseded: Phase 1 found all 23 tracks again independently (≤ 0.12″) under P1 names, and 2 of the 18 candidates were then rejected by rule 2 (bright star). Phase 0 statuses stay in `EXT_REPORT.md` | `RESULTS.md §1–2` |
 
+## P1-583
+
+[Euclid VIS audit](../studies/2026-12-12-p1583-vis/REPORT.md) [OBS] adds multi-frame leads in 66341 and 66344 and a single late lead in 66347. [CALC, post hoc] A 14-frame diagnostic fit suggests 32 AU, compatible with the doubtful DECam association. No adopted distance or grade change.
+
 ## P1-574
 
 **The evidence strongly supports the association with H200024.** P1-574 remains an unconfirmed candidate. The project has made no MPC submission.

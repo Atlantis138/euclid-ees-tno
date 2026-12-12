@@ -1,0 +1,1132 @@
+{
+ "66326_0L": {
+  "jd": 2460308.803386968,
+  "pos": [
+   12.815849042365135,
+   5.739258440841217
+  ],
+  "exp": 560.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66326/EUC_VIS_SWL-DET-066326-00-1-0000000__20250428T124423.955840Z.fits"
+ },
+ "66326_0S": {
+  "jd": 2460308.8108811877,
+  "pos": [
+   12.815860850518282,
+   5.73927537704012
+  ],
+  "exp": 89.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66326/EUC_VIS_SWL-DET-066326-00-2-0000000__20250428T124705.542283Z.fits"
+ },
+ "66326_1L": {
+  "jd": 2460308.815840694,
+  "pos": [
+   12.81586866488922,
+   5.7392865850367345
+  ],
+  "exp": 560.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66326/EUC_VIS_SWL-DET-066326-01-1-0000000__20250428T124726.890493Z.fits"
+ },
+ "66326_1S": {
+  "jd": 2460308.8233349137,
+  "pos": [
+   12.815880473042364,
+   5.739303521235637
+  ],
+  "exp": 89.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66326/EUC_VIS_SWL-DET-066326-01-2-0000000__20250428T124816.438623Z.fits"
+ },
+ "66326_2L": {
+  "jd": 2460308.8282944085,
+  "pos": [
+   12.815888287394959,
+   5.739314729205943
+  ],
+  "exp": 560.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66326/EUC_VIS_SWL-DET-066326-02-1-0000000__20250428T125052.207059Z.fits"
+ },
+ "66326_2S": {
+  "jd": 2460308.8357886397,
+  "pos": [
+   12.815900095566448,
+   5.739331665431154
+  ],
+  "exp": 89.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66326/EUC_VIS_SWL-DET-066326-02-2-0000000__20250428T124200.819759Z.fits"
+ },
+ "66326_3L": {
+  "jd": 2460308.8407481457,
+  "pos": [
+   12.815907909936652,
+   5.7393428734267165
+  ],
+  "exp": 560.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66326/EUC_VIS_SWL-DET-066326-03-1-0000000__20250428T124449.781923Z.fits"
+ },
+ "66327_0L": {
+  "jd": 2460308.855262049,
+  "pos": [
+   12.81593077854773,
+   5.739375673420166
+  ],
+  "exp": 560.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66327/EUC_VIS_SWL-DET-066327-00-1-0000000__20250429T150055.827011Z.fits"
+ },
+ "66327_0S": {
+  "jd": 2460308.8627562807,
+  "pos": [
+   12.815942586719952,
+   5.73939260964643
+  ],
+  "exp": 89.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66327/EUC_VIS_SWL-DET-066327-00-2-0000000__20250429T150053.744988Z.fits"
+ },
+ "66327_1L": {
+  "jd": 2460308.8677157867,
+  "pos": [
+   12.815950401090154,
+   5.739403817641992
+  ],
+  "exp": 560.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66327/EUC_VIS_SWL-DET-066327-01-1-0000000__20250429T150103.155733Z.fits"
+ },
+ "66327_1S": {
+  "jd": 2460308.875210018,
+  "pos": [
+   12.815962209261643,
+   5.739420753867202
+  ],
+  "exp": 89.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66327/EUC_VIS_SWL-DET-066327-01-2-0000000__20250429T150103.155668Z.fits"
+ },
+ "66327_2L": {
+  "jd": 2460308.8801695127,
+  "pos": [
+   12.815970023614238,
+   5.739431961837509
+  ],
+  "exp": 560.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66327/EUC_VIS_SWL-DET-066327-02-1-0000000__20250429T150102.987187Z.fits"
+ },
+ "66327_3L": {
+  "jd": 2460308.8926232387,
+  "pos": [
+   12.81598964613832,
+   5.739460106033025
+  ],
+  "exp": 560.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66327/EUC_VIS_SWL-DET-066327-03-1-0000000__20250429T150100.087533Z.fits"
+ },
+ "66329_0L": {
+  "jd": 2460308.9592205803,
+  "pos": [
+   12.81609457922708,
+   5.739610609472533
+  ],
+  "exp": 560.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66329/EUC_VIS_SWL-DET-066329-00-1-0000000__20250428T162404.594810Z.fits"
+ },
+ "66329_0S": {
+  "jd": 2460308.9667148115,
+  "pos": [
+   12.81610638739857,
+   5.7396275456977435
+  ],
+  "exp": 89.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66329/EUC_VIS_SWL-DET-066329-00-2-0000000__20250428T162716.231202Z.fits"
+ },
+ "66329_1L": {
+  "jd": 2460308.971674306,
+  "pos": [
+   12.81611420175043,
+   5.739638753666997
+  ],
+  "exp": 560.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66329/EUC_VIS_SWL-DET-066329-01-1-0000000__20250428T162744.810517Z.fits"
+ },
+ "66329_1S": {
+  "jd": 2460308.979168526,
+  "pos": [
+   12.816126009904309,
+   5.739655689866952
+  ],
+  "exp": 89.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66329/EUC_VIS_SWL-DET-066329-01-2-0000000__20250428T162945.453804Z.fits"
+ },
+ "66329_2S": {
+  "jd": 2460308.991622252,
+  "pos": [
+   12.816145632428393,
+   5.739683834062468
+  ],
+  "exp": 89.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66329/EUC_VIS_SWL-DET-066329-02-2-0000000__20250428T162249.232875Z.fits"
+ },
+ "66329_3L": {
+  "jd": 2460308.9965817463,
+  "pos": [
+   12.816153446780252,
+   5.739695042031722
+  ],
+  "exp": 560.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66329/EUC_VIS_SWL-DET-066329-03-1-0000000__20250428T162424.292803Z.fits"
+ },
+ "66330_0L": {
+  "jd": 2460309.011095673,
+  "pos": [
+   12.816176315428017,
+   5.739727842077789
+  ],
+  "exp": 560.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66330/EUC_VIS_SWL-DET-066330-00-1-0000000__20250429T100702.005393Z.fits"
+ },
+ "66330_0S": {
+  "jd": 2460309.018589893,
+  "pos": [
+   12.816188123581895,
+   5.739744778277744
+  ],
+  "exp": 89.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66330/EUC_VIS_SWL-DET-066330-00-2-0000000__20250429T100702.317084Z.fits"
+ },
+ "66330_1L": {
+  "jd": 2460309.023549399,
+  "pos": [
+   12.816195937952099,
+   5.739755986273306
+  ],
+  "exp": 560.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66330/EUC_VIS_SWL-DET-066330-01-1-0000000__20250429T100659.446041Z.fits"
+ },
+ "66330_1S": {
+  "jd": 2460309.0310436185,
+  "pos": [
+   12.816207746105245,
+   5.739772922472209
+  ],
+  "exp": 89.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66330/EUC_VIS_SWL-DET-066330-01-2-0000000__20250429T100659.496462Z.fits"
+ },
+ "66330_2L": {
+  "jd": 2460309.036003125,
+  "pos": [
+   12.816215560476182,
+   5.7397841304688235
+  ],
+  "exp": 560.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66330/EUC_VIS_SWL-DET-066330-02-1-0000000__20250429T100651.343990Z.fits"
+ },
+ "66330_3L": {
+  "jd": 2460309.048456851,
+  "pos": [
+   12.816235183000265,
+   5.73981227466434
+  ],
+  "exp": 560.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66330/EUC_VIS_SWL-DET-066330-03-1-0000000__20250429T100655.248340Z.fits"
+ },
+ "66332_0L": {
+  "jd": 2460309.115054192,
+  "pos": [
+   12.816340116088291,
+   5.739962778102795
+  ],
+  "exp": 560.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66332/EUC_VIS_SWL-DET-066332-00-1-0000000__20250428T191302.780658Z.fits"
+ },
+ "66332_0S": {
+  "jd": 2460309.122548412,
+  "pos": [
+   12.816351924242172,
+   5.739979714302749
+  ],
+  "exp": 89.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66332/EUC_VIS_SWL-DET-066332-00-2-0000000__20250428T191309.139639Z.fits"
+ },
+ "66332_1L": {
+  "jd": 2460309.127507918,
+  "pos": [
+   12.816359738612373,
+   5.739990922298312
+  ],
+  "exp": 560.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66332/EUC_VIS_SWL-DET-066332-01-1-0000000__20250428T191318.905639Z.fits"
+ },
+ "66332_1S": {
+  "jd": 2460309.135002138,
+  "pos": [
+   12.816371546766254,
+   5.740007858498267
+  ],
+  "exp": 89.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66332/EUC_VIS_SWL-DET-066332-01-2-0000000__20250428T191306.850220Z.fits"
+ },
+ "66332_2L": {
+  "jd": 2460309.1399616324,
+  "pos": [
+   12.816379361118114,
+   5.74001906646752
+  ],
+  "exp": 560.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66332/EUC_VIS_SWL-DET-066332-02-1-0000000__20250428T191311.927587Z.fits"
+ },
+ "66332_2S": {
+  "jd": 2460309.147455864,
+  "pos": [
+   12.816391169290336,
+   5.740036002693784
+  ],
+  "exp": 89.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66332/EUC_VIS_SWL-DET-066332-02-2-0000000__20250428T191251.258539Z.fits"
+ },
+ "66332_3L": {
+  "jd": 2460309.15241537,
+  "pos": [
+   12.81639898366054,
+   5.740047210689346
+  ],
+  "exp": 560.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66332/EUC_VIS_SWL-DET-066332-03-1-0000000__20250428T191303.207005Z.fits"
+ },
+ "66333_1L": {
+  "jd": 2460309.179383011,
+  "pos": [
+   12.816441474814043,
+   5.740108154904621
+  ],
+  "exp": 560.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66333/EUC_VIS_SWL-DET-066333-01-1-0000000__20250429T102536.734407Z.fits"
+ },
+ "66333_1S": {
+  "jd": 2460309.1868772423,
+  "pos": [
+   12.816453282985533,
+   5.7401250911298325
+  ],
+  "exp": 89.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66333/EUC_VIS_SWL-DET-066333-01-2-0000000__20250429T102531.003792Z.fits"
+ },
+ "66333_2L": {
+  "jd": 2460309.191836737,
+  "pos": [
+   12.816461097338127,
+   5.740136299100138
+  ],
+  "exp": 560.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66333/EUC_VIS_SWL-DET-066333-02-1-0000000__20250429T102529.812844Z.fits"
+ },
+ "66333_3L": {
+  "jd": 2460309.204290463,
+  "pos": [
+   12.81648071986221,
+   5.740164443295655
+  ],
+  "exp": 560.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66333/EUC_VIS_SWL-DET-066333-03-1-0000000__20250429T102527.602848Z.fits"
+ },
+ "66335_0L": {
+  "jd": 2460309.270887804,
+  "pos": [
+   12.816585652950236,
+   5.7403149467341095
+  ],
+  "exp": 560.52,
+  "inside": true,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66335/EUC_VIS_SWL-DET-066335-00-1-0000000__20250428T113313.689026Z.fits"
+ },
+ "66335_0S": {
+  "jd": 2460309.2783820243,
+  "pos": [
+   12.816597461104116,
+   5.740331882934065
+  ],
+  "exp": 89.52,
+  "inside": true,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66335/EUC_VIS_SWL-DET-066335-00-2-0000000__20250428T113500.358691Z.fits"
+ },
+ "66335_1L": {
+  "jd": 2460309.2833415302,
+  "pos": [
+   12.816605275474318,
+   5.740343090929627
+  ],
+  "exp": 560.52,
+  "inside": true,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66335/EUC_VIS_SWL-DET-066335-01-1-0000000__20250428T113458.093328Z.fits"
+ },
+ "66335_1S": {
+  "jd": 2460309.29083575,
+  "pos": [
+   12.816617083627465,
+   5.740360027128529
+  ],
+  "exp": 89.52,
+  "inside": true,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66335/EUC_VIS_SWL-DET-066335-01-2-0000000__20250428T113703.903730Z.fits"
+ },
+ "66335_2L": {
+  "jd": 2460309.2957952563,
+  "pos": [
+   12.816624897998402,
+   5.740371235125144
+  ],
+  "exp": 560.52,
+  "inside": true,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66335/EUC_VIS_SWL-DET-066335-02-1-0000000__20250428T113736.198420Z.fits"
+ },
+ "66335_2S": {
+  "jd": 2460309.303289476,
+  "pos": [
+   12.816636706151547,
+   5.740388171324046
+  ],
+  "exp": 89.52,
+  "inside": true,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66335/EUC_VIS_SWL-DET-066335-02-2-0000000__20250428T113117.860309Z.fits"
+ },
+ "66335_3L": {
+  "jd": 2460309.3082489707,
+  "pos": [
+   12.816644520504141,
+   5.7403993792943515
+  ],
+  "exp": 560.52,
+  "inside": true,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66335/EUC_VIS_SWL-DET-066335-03-1-0000000__20250428T113342.544670Z.fits"
+ },
+ "66336_0L": {
+  "jd": 2460309.3227628972,
+  "pos": [
+   12.816667389151906,
+   5.740432179340419
+  ],
+  "exp": 560.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66336/EUC_VIS_SWL-DET-066336-00-1-0000000__20250430T024705.537447Z.fits"
+ },
+ "66336_0S": {
+  "jd": 2460309.330257117,
+  "pos": [
+   12.816679197305051,
+   5.740449115539321
+  ],
+  "exp": 89.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66336/EUC_VIS_SWL-DET-066336-00-2-0000000__20250430T024704.706489Z.fits"
+ },
+ "66336_1L": {
+  "jd": 2460309.3352166233,
+  "pos": [
+   12.816687011675988,
+   5.7404603235359355
+  ],
+  "exp": 560.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66336/EUC_VIS_SWL-DET-066336-01-1-0000000__20250430T024710.643737Z.fits"
+ },
+ "66336_1S": {
+  "jd": 2460309.3427108545,
+  "pos": [
+   12.816698819847478,
+   5.740477259761147
+  ],
+  "exp": 89.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66336/EUC_VIS_SWL-DET-066336-01-2-0000000__20250430T024722.262803Z.fits"
+ },
+ "66336_2L": {
+  "jd": 2460309.3476703377,
+  "pos": [
+   12.816706634181728,
+   5.740488467705144
+  ],
+  "exp": 560.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66336/EUC_VIS_SWL-DET-066336-02-1-0000000__20250430T024722.516082Z.fits"
+ },
+ "66336_2S": {
+  "jd": 2460309.355164569,
+  "pos": [
+   12.816718442353217,
+   5.740505403930356
+  ],
+  "exp": 89.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66336/EUC_VIS_SWL-DET-066336-02-2-0000000__20250430T024702.069012Z.fits"
+ },
+ "66336_3L": {
+  "jd": 2460309.360124075,
+  "pos": [
+   12.81672625672342,
+   5.7405166119259174
+  ],
+  "exp": 560.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66336/EUC_VIS_SWL-DET-066336-03-1-0000000__20250430T024710.179798Z.fits"
+ },
+ "66338_0L": {
+  "jd": 2460309.426721405,
+  "pos": [
+   12.816831189793838,
+   5.740667115339115
+  ],
+  "exp": 560.52,
+  "inside": true,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66338/EUC_VIS_SWL-DET-066338-00-1-0000000__20250430T030532.172422Z.fits"
+ },
+ "66338_0S": {
+  "jd": 2460309.434215636,
+  "pos": [
+   12.816842997965326,
+   5.740684051564327
+  ],
+  "exp": 89.52,
+  "inside": true,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66338/EUC_VIS_SWL-DET-066338-00-2-0000000__20250430T030504.933698Z.fits"
+ },
+ "66338_1L": {
+  "jd": 2460309.4391751424,
+  "pos": [
+   12.816850812336263,
+   5.740695259560941
+  ],
+  "exp": 560.52,
+  "inside": true,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66338/EUC_VIS_SWL-DET-066338-01-1-0000000__20250430T030511.920918Z.fits"
+ },
+ "66338_1S": {
+  "jd": 2460309.446669362,
+  "pos": [
+   12.81686262048941,
+   5.740712195759844
+  ],
+  "exp": 89.52,
+  "inside": true,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66338/EUC_VIS_SWL-DET-066338-01-2-0000000__20250430T030520.695924Z.fits"
+ },
+ "66338_2L": {
+  "jd": 2460309.4516288685,
+  "pos": [
+   12.816870434860347,
+   5.7407234037564585
+  ],
+  "exp": 560.52,
+  "inside": true,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66338/EUC_VIS_SWL-DET-066338-02-1-0000000__20250430T030516.337865Z.fits"
+ },
+ "66338_2S": {
+  "jd": 2460309.459123088,
+  "pos": [
+   12.816882243013492,
+   5.7407403399553605
+  ],
+  "exp": 89.52,
+  "inside": true,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66338/EUC_VIS_SWL-DET-066338-02-2-0000000__20250430T030532.157089Z.fits"
+ },
+ "66338_3L": {
+  "jd": 2460309.464082583,
+  "pos": [
+   12.816890057366086,
+   5.740751547925666
+  ],
+  "exp": 560.52,
+  "inside": true,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66338/EUC_VIS_SWL-DET-066338-03-1-0000000__20250430T030511.933133Z.fits"
+ },
+ "66339_0L": {
+  "jd": 2460309.478596509,
+  "pos": [
+   12.816912926013115,
+   5.740784347970681
+  ],
+  "exp": 560.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66339/EUC_VIS_SWL-DET-066339-00-1-0000000__20250428T172225.331957Z.fits"
+ },
+ "66339_0S": {
+  "jd": 2460309.486090729,
+  "pos": [
+   12.816924734166996,
+   5.740801284170637
+  ],
+  "exp": 89.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66339/EUC_VIS_SWL-DET-066339-00-2-0000000__20250428T172225.263399Z.fits"
+ },
+ "66339_1L": {
+  "jd": 2460309.4910503277,
+  "pos": [
+   12.816932548683207,
+   5.740812492375616
+  ],
+  "exp": 560.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66339/EUC_VIS_SWL-DET-066339-01-1-0000000__20250428T172236.952433Z.fits"
+ },
+ "66339_1S": {
+  "jd": 2460309.4985444667,
+  "pos": [
+   12.81694435670942,
+   5.740829428392462
+  ],
+  "exp": 89.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66339/EUC_VIS_SWL-DET-066339-01-2-0000000__20250428T172236.368922Z.fits"
+ },
+ "66339_2L": {
+  "jd": 2460309.5035039494,
+  "pos": [
+   12.816952171042939,
+   5.740840636335407
+  ],
+  "exp": 560.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66339/EUC_VIS_SWL-DET-066339-02-1-0000000__20250428T172229.455965Z.fits"
+ },
+ "66339_2S": {
+  "jd": 2460309.510998181,
+  "pos": [
+   12.816963979215162,
+   5.74085757256167
+  ],
+  "exp": 89.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66339/EUC_VIS_SWL-DET-066339-02-2-0000000__20250428T172234.099905Z.fits"
+ },
+ "66339_3L": {
+  "jd": 2460309.515957687,
+  "pos": [
+   12.816971793585365,
+   5.740868780557232
+  ],
+  "exp": 560.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66339/EUC_VIS_SWL-DET-066339-03-1-0000000__20250428T172227.956798Z.fits"
+ },
+ "66340_0L": {
+  "jd": 2460309.5306799356,
+  "pos": [
+   12.816994990472455,
+   5.74090205139043
+  ],
+  "exp": 560.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66340/EUC_VIS_SWL-DET-066340-00-1-0000000__20250429T173845.826948Z.fits"
+ },
+ "66340_0S": {
+  "jd": 2460309.5381741556,
+  "pos": [
+   12.817006798626336,
+   5.740918987590384
+  ],
+  "exp": 89.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66340/EUC_VIS_SWL-DET-066340-00-2-0000000__20250429T173839.999031Z.fits"
+ },
+ "66341_0L": {
+  "jd": 2460309.582555017,
+  "pos": [
+   12.817076726655783,
+   5.741019283970431
+  ],
+  "exp": 560.52,
+  "inside": true,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66341/EUC_VIS_SWL-DET-066341-00-1-0000000__20250428T170643.320115Z.fits"
+ },
+ "66341_0S": {
+  "jd": 2460309.590049248,
+  "pos": [
+   12.81708853482727,
+   5.7410362201956415
+  ],
+  "exp": 89.52,
+  "inside": true,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66341/EUC_VIS_SWL-DET-066341-00-2-0000000__20250428T170652.609247Z.fits"
+ },
+ "66341_1L": {
+  "jd": 2460309.5950087546,
+  "pos": [
+   12.817096349198208,
+   5.741047428192256
+  ],
+  "exp": 560.52,
+  "inside": true,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66341/EUC_VIS_SWL-DET-066341-01-1-0000000__20250428T170649.757901Z.fits"
+ },
+ "66341_1S": {
+  "jd": 2460309.602502974,
+  "pos": [
+   12.817108157351354,
+   5.741064364391159
+  ],
+  "exp": 89.52,
+  "inside": true,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66341/EUC_VIS_SWL-DET-066341-01-2-0000000__20250428T170645.925749Z.fits"
+ },
+ "66341_2L": {
+  "jd": 2460309.60746248,
+  "pos": [
+   12.817115971721556,
+   5.741075572386721
+  ],
+  "exp": 560.52,
+  "inside": true,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66341/EUC_VIS_SWL-DET-066341-02-1-0000000__20250428T170639.307133Z.fits"
+ },
+ "66341_2S": {
+  "jd": 2460309.6149567002,
+  "pos": [
+   12.817127779875436,
+   5.741092508586675
+  ],
+  "exp": 89.52,
+  "inside": true,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66341/EUC_VIS_SWL-DET-066341-02-2-0000000__20250428T170647.347859Z.fits"
+ },
+ "66341_3L": {
+  "jd": 2460309.6199161946,
+  "pos": [
+   12.817135594227297,
+   5.741103716555929
+  ],
+  "exp": 560.52,
+  "inside": true,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66341/EUC_VIS_SWL-DET-066341-03-1-0000000__20250428T170648.938901Z.fits"
+ },
+ "66342_0L": {
+  "jd": 2460309.634430121,
+  "pos": [
+   12.81715846287506,
+   5.741136516601996
+  ],
+  "exp": 560.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66342/EUC_VIS_SWL-DET-066342-00-1-0000000__20250428T202047.832240Z.fits"
+ },
+ "66342_0S": {
+  "jd": 2460309.641924341,
+  "pos": [
+   12.81717027102894,
+   5.741153452801951
+  ],
+  "exp": 89.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66342/EUC_VIS_SWL-DET-066342-00-2-0000000__20250428T202053.751873Z.fits"
+ },
+ "66342_1L": {
+  "jd": 2460309.646883847,
+  "pos": [
+   12.817178085399144,
+   5.741164660797513
+  ],
+  "exp": 560.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66342/EUC_VIS_SWL-DET-066342-01-1-0000000__20250428T202103.910968Z.fits"
+ },
+ "66342_1S": {
+  "jd": 2460309.6543780784,
+  "pos": [
+   12.817189893570632,
+   5.741181597022725
+  ],
+  "exp": 89.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66342/EUC_VIS_SWL-DET-066342-01-2-0000000__20250428T202102.000041Z.fits"
+ },
+ "66342_2L": {
+  "jd": 2460309.659337573,
+  "pos": [
+   12.817197707923226,
+   5.74119280499303
+  ],
+  "exp": 560.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66342/EUC_VIS_SWL-DET-066342-02-1-0000000__20250428T202123.400398Z.fits"
+ },
+ "66342_2S": {
+  "jd": 2460309.666831793,
+  "pos": [
+   12.817209516076373,
+   5.741209741191932
+  ],
+  "exp": 89.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66342/EUC_VIS_SWL-DET-066342-02-2-0000000__20250428T202119.452888Z.fits"
+ },
+ "66342_3L": {
+  "jd": 2460309.6717912992,
+  "pos": [
+   12.817217330447308,
+   5.741220949188547
+  ],
+  "exp": 560.52,
+  "inside": true,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66342/EUC_VIS_SWL-DET-066342-03-1-0000000__20250428T202047.277067Z.fits"
+ },
+ "66344_0L": {
+  "jd": 2460309.7383886403,
+  "pos": [
+   12.817322263535337,
+   5.741371452627002
+  ],
+  "exp": 560.52,
+  "inside": true,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66344/EUC_VIS_SWL-DET-066344-00-1-0000000__20250430T013314.494216Z.fits"
+ },
+ "66344_0S": {
+  "jd": 2460309.745882872,
+  "pos": [
+   12.817334071707558,
+   5.741388388853265
+  ],
+  "exp": 89.52,
+  "inside": true,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66344/EUC_VIS_SWL-DET-066344-00-2-0000000__20250430T013321.546943Z.fits"
+ },
+ "66344_1L": {
+  "jd": 2460309.7508423664,
+  "pos": [
+   12.817341886059419,
+   5.741399596822519
+  ],
+  "exp": 560.52,
+  "inside": true,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66344/EUC_VIS_SWL-DET-066344-01-1-0000000__20250430T013339.324346Z.fits"
+ },
+ "66344_1S": {
+  "jd": 2460309.7583365864,
+  "pos": [
+   12.817353694213297,
+   5.741416533022473
+  ],
+  "exp": 89.52,
+  "inside": true,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66344/EUC_VIS_SWL-DET-066344-01-2-0000000__20250430T013347.770413Z.fits"
+ },
+ "66344_2L": {
+  "jd": 2460309.7632960924,
+  "pos": [
+   12.8173615085835,
+   5.741427741018035
+  ],
+  "exp": 560.52,
+  "inside": true,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66344/EUC_VIS_SWL-DET-066344-02-1-0000000__20250430T013339.340603Z.fits"
+ },
+ "66344_2S": {
+  "jd": 2460309.7707903124,
+  "pos": [
+   12.817373316737381,
+   5.741444677217991
+  ],
+  "exp": 89.52,
+  "inside": true,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66344/EUC_VIS_SWL-DET-066344-02-2-0000000__20250430T013336.997845Z.fits"
+ },
+ "66344_3L": {
+  "jd": 2460309.7757498184,
+  "pos": [
+   12.817381131107584,
+   5.741455885213552
+  ],
+  "exp": 560.52,
+  "inside": true,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66344/EUC_VIS_SWL-DET-066344-03-1-0000000__20250430T013314.494179Z.fits"
+ },
+ "66345_0L": {
+  "jd": 2460309.7902637217,
+  "pos": [
+   12.817403999718662,
+   5.741488685207003
+  ],
+  "exp": 560.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66345/EUC_VIS_SWL-DET-066345-00-1-0000000__20250428T190850.706126Z.fits"
+ },
+ "66345_0S": {
+  "jd": 2460309.7977579646,
+  "pos": [
+   12.817415807908494,
+   5.741505621458522
+  ],
+  "exp": 89.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66345/EUC_VIS_SWL-DET-066345-00-2-0000000__20250428T190839.531977Z.fits"
+ },
+ "66345_1L": {
+  "jd": 2460309.8027174594,
+  "pos": [
+   12.817423622261089,
+   5.741516829428828
+  ],
+  "exp": 560.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66345/EUC_VIS_SWL-DET-066345-01-1-0000000__20250428T190835.826878Z.fits"
+ },
+ "66345_1S": {
+  "jd": 2460309.810211679,
+  "pos": [
+   12.817435430414234,
+   5.7415337656277305
+  ],
+  "exp": 89.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66345/EUC_VIS_SWL-DET-066345-01-2-0000000__20250428T190832.781200Z.fits"
+ },
+ "66345_2L": {
+  "jd": 2460309.815171174,
+  "pos": [
+   12.817443244766828,
+   5.741544973598036
+  ],
+  "exp": 560.52,
+  "inside": true,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66345/EUC_VIS_SWL-DET-066345-02-1-0000000__20250428T190820.807039Z.fits"
+ },
+ "66345_2S": {
+  "jd": 2460309.822665405,
+  "pos": [
+   12.817455052938316,
+   5.741561909823247
+  ],
+  "exp": 89.52,
+  "inside": true,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66345/EUC_VIS_SWL-DET-066345-02-2-0000000__20250428T190917.750589Z.fits"
+ },
+ "66345_3L": {
+  "jd": 2460309.8276249114,
+  "pos": [
+   12.817462867309253,
+   5.741573117819862
+  ],
+  "exp": 560.52,
+  "inside": true,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66345/EUC_VIS_SWL-DET-066345-03-1-0000000__20250428T190837.003501Z.fits"
+ },
+ "66347_0L": {
+  "jd": 2460309.894222241,
+  "pos": [
+   12.817567800378937,
+   5.7417236212320075
+  ],
+  "exp": 560.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66347/EUC_VIS_SWL-DET-066347-00-1-0000000__20250429T112652.179376Z.fits"
+ },
+ "66347_0S": {
+  "jd": 2460309.901716507,
+  "pos": [
+   12.817579608605454,
+   5.741740557536145
+  ],
+  "exp": 89.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66347/EUC_VIS_SWL-DET-066347-00-2-0000000__20250429T112652.179551Z.fits"
+ },
+ "66347_1L": {
+  "jd": 2460309.906675967,
+  "pos": [
+   12.81758742290302,
+   5.741751765427525
+  ],
+  "exp": 560.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66347/EUC_VIS_SWL-DET-066347-01-1-0000000__20250429T112712.669521Z.fits"
+ },
+ "66347_1S": {
+  "jd": 2460309.91417021,
+  "pos": [
+   12.817599231092851,
+   5.741768701679044
+  ],
+  "exp": 89.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66347/EUC_VIS_SWL-DET-066347-01-2-0000000__20250429T112655.149681Z.fits"
+ },
+ "66347_2L": {
+  "jd": 2460309.9191297046,
+  "pos": [
+   12.817607045445445,
+   5.74177990964935
+  ],
+  "exp": 560.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66347/EUC_VIS_SWL-DET-066347-02-1-0000000__20250429T112701.900423Z.fits"
+ },
+ "66347_3L": {
+  "jd": 2460309.9315834306,
+  "pos": [
+   12.81762666796953,
+   5.741808053844867
+  ],
+  "exp": 560.52,
+  "inside": true,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66347/EUC_VIS_SWL-DET-066347-03-1-0000000__20250429T112654.212863Z.fits"
+ },
+ "66348_0L": {
+  "jd": 2460309.9460973456,
+  "pos": [
+   12.81764953659895,
+   5.741840853864626
+  ],
+  "exp": 560.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66348/EUC_VIS_SWL-DET-066348-00-1-0000000__20250428T202119.498003Z.fits"
+ },
+ "66348_0S": {
+  "jd": 2460309.953591565,
+  "pos": [
+   12.817661344752096,
+   5.741857790063528
+  ],
+  "exp": 89.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66348/EUC_VIS_SWL-DET-066348-00-2-0000000__20250428T202112.173799Z.fits"
+ },
+ "66348_1L": {
+  "jd": 2460309.9585510716,
+  "pos": [
+   12.817669159123032,
+   5.741868998060142
+  ],
+  "exp": 560.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66348/EUC_VIS_SWL-DET-066348-01-1-0000000__20250428T202054.674648Z.fits"
+ },
+ "66348_1S": {
+  "jd": 2460309.966045291,
+  "pos": [
+   12.817680967276178,
+   5.741885934259045
+  ],
+  "exp": 89.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66348/EUC_VIS_SWL-DET-066348-01-2-0000000__20250428T202103.945808Z.fits"
+ },
+ "66348_2L": {
+  "jd": 2460309.971004786,
+  "pos": [
+   12.817688781628773,
+   5.741897142229351
+  ],
+  "exp": 560.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66348/EUC_VIS_SWL-DET-066348-02-1-0000000__20250428T202051.177183Z.fits"
+ },
+ "66348_2S": {
+  "jd": 2460309.978499029,
+  "pos": [
+   12.817700589818603,
+   5.741914078480871
+  ],
+  "exp": 89.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66348/EUC_VIS_SWL-DET-066348-02-2-0000000__20250428T202112.265434Z.fits"
+ },
+ "66348_3L": {
+  "jd": 2460309.983458523,
+  "pos": [
+   12.817708404170464,
+   5.741925286450124
+  ],
+  "exp": 560.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66348/EUC_VIS_SWL-DET-066348-03-1-0000000__20250428T202204.130352Z.fits"
+ },
+ "66350_0L": {
+  "jd": 2460310.0500558647,
+  "pos": [
+   12.817813337259224,
+   5.742075789889631
+  ],
+  "exp": 560.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66350/EUC_VIS_SWL-DET-066350-00-1-0000000__20250429T183058.348322Z.fits"
+ },
+ "66350_0S": {
+  "jd": 2460310.0575500843,
+  "pos": [
+   12.817825145412371,
+   5.742092726088534
+  ],
+  "exp": 89.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66350/EUC_VIS_SWL-DET-066350-00-2-0000000__20250429T183122.795859Z.fits"
+ },
+ "66350_1L": {
+  "jd": 2460310.0625095908,
+  "pos": [
+   12.817832959783308,
+   5.742103934085148
+  ],
+  "exp": 560.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66350/EUC_VIS_SWL-DET-066350-01-1-0000000__20250429T183116.996066Z.fits"
+ },
+ "66350_1S": {
+  "jd": 2460310.0700038103,
+  "pos": [
+   12.817844767936453,
+   5.742120870284051
+  ],
+  "exp": 89.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66350/EUC_VIS_SWL-DET-066350-01-2-0000000__20250429T183132.942444Z.fits"
+ },
+ "66350_2L": {
+  "jd": 2460310.074963317,
+  "pos": [
+   12.81785258230739,
+   5.742132078280665
+  ],
+  "exp": 560.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66350/EUC_VIS_SWL-DET-066350-02-1-0000000__20250429T183121.382722Z.fits"
+ },
+ "66350_3L": {
+  "jd": 2460310.087417031,
+  "pos": [
+   12.81787220481313,
+   5.742160222449873
+  ],
+  "exp": 560.52,
+  "inside": false,
+  "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/66350/EUC_VIS_SWL-DET-066350-03-1-0000000__20250429T183131.657021Z.fits"
+ }
+}
