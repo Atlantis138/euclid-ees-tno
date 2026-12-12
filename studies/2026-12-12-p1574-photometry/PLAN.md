@@ -133,3 +133,20 @@ Chinese site pages. Record the review code error as a linked correction and leav
 | DES / DECam instcal (NOIRLab), CFHT (CADC), Euclid (IRSA), Legacy Surveys | Public |
 | HSC-SSP PDR3, HSCLA | Proxy-authenticated in this environment (`hsc-release`, `hscla`) |
 | `Atlantis138/hscla-cache` | Private GitHub repository (needs to be added to the session) |
+
+## Amendment 1 (2026-12-12, before any fixed-position target flux was computed)
+
+- **Positions.** The orbit without DES and without CFHT 2017 predicts the DES epochs with an along-track
+  σ of 4–6″, which is too large for fixed-position photometry (`no_cfht_sigma_major_arcsec` in
+  `results/positions_des.json`). The primary positions therefore use the "variant" of Step 2, which adds
+  the two CFHT 2017 positions supported by both analyses. This gives σ_major 0.06–0.23″. This orbit agrees
+  with the adopted orbit (which includes DES) to within 0.29″ at every DES exposure.
+- **Prior access.** Step 1 had already been run when this config was committed: both pipelines were
+  reproduced from pixels and the review was rerun with corrected colour signs. Season-peak S/N and
+  amplitudes near s ≈ 2.165 were therefore seen. No fixed-position flux at the positions in
+  `results/positions_des.json` had been computed.
+- **Development.** `code/forced.py` was debugged with `code/dev_check.py` on 2013 DES CCDs, where P1-574 is not
+  detected, at dummy positions, and on Legacy Surveys stars. For PSF-type stars of 18–23 mag the flux
+  ratio to the catalogue was 1.00 ± 0.03 per bin. Injections at the true position returned 1.000.
+- **Configuration.** The settings and assessment rules are in [`config/config.json`](config/config.json),
+  committed together with this amendment.
