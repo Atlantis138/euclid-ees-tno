@@ -33,7 +33,7 @@ Assessment as of 12 December 2026. See the [survey results](RESULTS.md), [P1-574
 
 ## Coverage and non-detections
 
-[CALC] [CFHT 2010 audit](../studies/2026-12-12-p1574-cfht2010/REPORT.md) found 16–26″ header errors. Four corrected frames give joint S/N 9.84 (post hoc). The original null cannot constrain brightness. R-08 is resolved. The possible counterpart needs independent validation before orbit use.
+[CALC] [CFHT 2010 audit](../studies/2026-12-12-p1574-cfht2010/REPORT.md) found 16–26″ header errors. Four corrected frames give joint S/N 9.84 (post hoc). The original null cannot constrain brightness. R-08 is resolved. The [Gaia and injection checks](../studies/2026-12-12-p1574-cfht2010-validation/REPORT.md) reproduce the signal (S/N 10.39). Later imaging disfavors a constant source as bright as i=23.66. Motion is favored in a post-hoc comparison. The single night stays outside the orbit.
 
 
 No designated or numbered object matched at the checked epochs in 2016–2026. The CFHT 2004 JPL query timed out.
