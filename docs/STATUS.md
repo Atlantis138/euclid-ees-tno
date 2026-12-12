@@ -18,6 +18,8 @@ Assessment as of 11 December 2026. See the [survey results](RESULTS.md), [P1-574
 
 [Euclid VIS audit](../studies/2026-12-12-p1583-vis/REPORT.md) [OBS] adds multi-frame leads in 66341 and 66344 and a single late lead in 66347. [CALC, post hoc] A 14-frame diagnostic fit suggests 32 AU, compatible with the doubtful DECam association. No adopted distance or grade change.
 
+[Targeted linkage search](../studies/2026-12-12-p1583-link/REPORT.md) [CALC] gives a conditional zero-radial-speed range of 34.37 AU with the doubtful P5 association. [OBS] No secure additional night. H451856 passes loose lead thresholds but strains the short arc and lacks support in Oct 2 Subaru data. [STAT] No paired passing track in the seven sampled Subaru tile pairs. No grade change.
+
 ## P1-574
 
 **The evidence strongly supports the association with H200024.** P1-574 remains an unconfirmed candidate. The project has made no MPC submission.

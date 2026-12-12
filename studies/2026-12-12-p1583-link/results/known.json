@@ -1,0 +1,85 @@
+{
+ "n_orbits": 9554,
+ "radius_arcsec": 600.0,
+ "mpc_file": "MPC Distant.txt",
+ "epochs": [
+  {
+   "utc": "2023-12-31T01:32:28",
+   "source": "P5",
+   "ra": 12.832269,
+   "dec": 5.751504,
+   "within_radius": [],
+   "nearest": [
+    {
+     "name": "2015 RN280",
+     "sep_arcsec": 936.4,
+     "a": 41.4275003,
+     "dist_au": 46.46
+    },
+    {
+     "name": "2013 SE106",
+     "sep_arcsec": 962.2,
+     "a": 42.8660914,
+     "dist_au": 42.51
+    },
+    {
+     "name": "2015 RM279",
+     "sep_arcsec": 1665.2,
+     "a": 44.1791395,
+     "dist_au": 46.72
+    },
+    {
+     "name": "(612579) 2003 QT91",
+     "sep_arcsec": 1967.5,
+     "a": 44.2342249,
+     "dist_au": 41.87
+    },
+    {
+     "name": "2015 RL279",
+     "sep_arcsec": 2222.8,
+     "a": 44.2909736,
+     "dist_au": 42.63
+    }
+   ]
+  },
+  {
+   "utc": "2023-12-31T01:32:28",
+   "source": "control field",
+   "ra": 12.737117,
+   "dec": 5.898348,
+   "within_radius": [],
+   "nearest": [
+    {
+     "name": "2013 SE106",
+     "sep_arcsec": 1397.6,
+     "a": 42.8660914,
+     "dist_au": 42.51
+    },
+    {
+     "name": "2015 RN280",
+     "sep_arcsec": 1557.8,
+     "a": 41.4275003,
+     "dist_au": 46.46
+    },
+    {
+     "name": "2015 RM279",
+     "sep_arcsec": 1952.1,
+     "a": 44.1791395,
+     "dist_au": 46.72
+    },
+    {
+     "name": "2015 RL279",
+     "sep_arcsec": 2184.7,
+     "a": 44.2909736,
+     "dist_au": 42.63
+    },
+    {
+     "name": "(612579) 2003 QT91",
+     "sep_arcsec": 2502.5,
+     "a": 44.2342249,
+     "dist_au": 41.87
+    }
+   ]
+  }
+ ]
+}

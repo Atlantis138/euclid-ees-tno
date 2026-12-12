@@ -34,7 +34,7 @@ Two kinds of item:
 | Q-02 | The review identified the weakest links: the static-source subtraction in its own pipeline (heavy-tailed blanks), and the missing VARIANCE plane in the HSCLA cache (absolute S/N overstated). Rebuilding the cache with the variance planes would allow calibrated S/N. | `ZERO_TRUST_REVIEW.md` R3 Subaru |
 | Q-03 | Independent pre-registered test of the CFHT 2004 epoch, and photometric consistency of P1-574 across epochs. | R-02, R-03 |
 | Q-04 | 2021 Subaru coverage of P1-574 (SMOKA returned HTTP 503; HSCLA2020 ends in 2020). | `validation/REPORT.md` |
-| Q-05 | Deeper DECam or Rubin data from 2024 onward for B-grade and DECam-"rediscovered" candidates, P1-583 in particular. Predictions are uncertain because the distances are only ±25 %. | `PHASE2_REPORT.md §4.3` |
+| Q-05 | Follow-up 2026-12-12: the [P1-583 search](../studies/2026-12-12-p1583-link/REPORT.md) sampled seven Subaru tile pairs without linkage. Continuous coverage, full end-to-end known-object control and independent astrometry remain open.  Deeper DECam or Rubin data from 2024 onward for B-grade and DECam-"rediscovered" candidates, P1-583 in particular. Predictions are uncertain because the distances are only ±25 %. | `PHASE2_REPORT.md §4.3` |
 | Q-06 | Next DECam method gate: pre-register leaving blended known objects out of the denominator, and VIS→r colour handling. | E-09 |
 | Q-07 | Pipeline rerun improvements: static rule B, fakes passed through the wrel and spike cuts, the 5 missing stacks rebuilt from DET. Also measure the spike-loss efficiency so the density can be corrected for it. | S-18 |
 | Q-08 | Surface-density paper: check the VIS→R conversion with NISP colours, and measure spike losses. | `PHASE1_REPORT.md §7.3` |
