@@ -36,7 +36,7 @@ def cmd_run(a):
     from astropy.time import Time
     from orbit import model, propagate, prepare_dynamics
     E = CFG["euclid_comparison"]
-    links = [l for l in json.loads((OUT / "links_real.json").read_text()) if l["in_catalogue_region"]]
+    links = [l for l in json.loads((OUT / f"links_{a.mode}.json").read_text()) if l["in_catalogue_region"]]
     epochs = sorted({t["t_jd"] for l in links for t in l["tracklets"]})
     eps = np.r_[epochs, np.array(epochs) - 1 / 48, np.array(epochs) + 1 / 48]
     with solar_system_ephemeris.set(str(a.kernel)):
@@ -89,16 +89,18 @@ def cmd_run(a):
                n_compatible=sum(o["compatible"] for o in out),
                outcome={0: "not recovered", 1: "unique"}.get(sum(o["compatible"] for o in out), "ambiguous"),
                movers=out)
-    (OUT / "euclid_comparison.json").write_text(json.dumps(res, indent=1) + "\n")
+    (OUT / ("euclid_comparison.json" if a.mode == "real" else f"euclid_comparison_{a.mode}.json")).write_text(json.dumps(res, indent=1) + "\n")
     print(json.dumps({k: v for k, v in res.items() if k != "movers"}, indent=1))
     for o in out:
-        print(json.dumps(o))
+        if o["compatible"] or o["best_max_offset_arcsec"] < 5:
+            print(json.dumps(o))
 
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("step", choices=["setup", "run"])
     p.add_argument("--kernel", type=Path, default=Path("/tmp/euclid-ees-tno-work/kernels/de440s.bsp"))
+    p.add_argument("--mode", default="real", choices=["real", "scramble"], help="scramble: post-hoc control")
     p.add_argument("--work", type=Path, default=Path("/tmp/euclid-ees-tno-work/blind2020-compare"))
     a = p.parse_args()
     globals()["cmd_" + a.step](a)
