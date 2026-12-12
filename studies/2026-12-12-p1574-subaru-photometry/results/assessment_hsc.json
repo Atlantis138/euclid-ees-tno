@@ -1,0 +1,178 @@
+{
+ "rules": [
+  "|z_DES| <= 2: the DES-Subaru tension is resolved",
+  "2 < |z_DES| <= 3: unresolved tension",
+  "|z_DES| > 3: significant tension; DES brighter -> investigate variability/calibration; orbit unchanged",
+  "archived Subaru magnitude reproduced if |H_Sub(2020-10-14, primary) - 8.01| < 0.15 mag (same pixels: compared as a method difference, not with statistical errors)",
+  "method consistency: on 2020-10-14 and -15, method B is compared with method A; |A-B| > 2 sigma of the difference flags static contamination and B is then preferred for that night"
+ ],
+ "variants": {
+  "prior": {
+   "method_consistency": {
+    "03209": {
+     "n": 24,
+     "mean_A_minus_B_nmgy": 0.009446078379092613,
+     "sem": 0.0051545300050701735,
+     "z": 1.832578017743834,
+     "dH_A_minus_B": -0.05402823896186604,
+     "flagged": false
+    },
+    "03210": {
+     "n": 24,
+     "mean_A_minus_B_nmgy": -0.004366246860990079,
+     "sem": 0.004066417641504042,
+     "z": -1.073733011687196,
+     "dH_A_minus_B": 0.049915540085827104,
+     "flagged": false
+    }
+   },
+   "method_per_night": {
+    "03209": "A",
+    "03210": "A",
+    "03211": "A",
+    "03212": "A"
+   },
+   "H_sub_all_nights": {
+    "H_r": 7.836726668599706,
+    "sigma_mag": 0.017918693302155054,
+    "chi2_nights": 73.12758680429941,
+    "n_nights": 4,
+    "nights": {
+     "03209": [
+      7.722095879218518,
+      0.022995805095055874
+     ],
+     "03210": [
+      8.064578402634368,
+      0.03710051499511336
+     ],
+     "03211": [
+      7.771944597237358,
+      0.05479603332016098
+     ],
+     "03212": [
+      7.72061579183811,
+      0.06652920309065115
+     ]
+    }
+   },
+   "H_sub_all_nights_methodA_only": {
+    "H_r": 7.836726668599706,
+    "sigma_mag": 0.017918693302155054,
+    "chi2_nights": 73.12758680429941,
+    "n_nights": 4,
+    "nights": {
+     "03209": [
+      7.722095879218518,
+      0.022995805095055874
+     ],
+     "03210": [
+      8.064578402634368,
+      0.03710051499511336
+     ],
+     "03211": [
+      7.771944597237358,
+      0.05479603332016098
+     ],
+     "03212": [
+      7.72061579183811,
+      0.06652920309065115
+     ]
+    }
+   },
+   "z_DES": -1.9717866535606512,
+   "verdict_DES": "resolved",
+   "archived_check": {
+    "H_new_2020_10_14": 7.722095879218518,
+    "sigma": 0.022995805095055874,
+    "H_archived": 8.01,
+    "dH_new_minus_archived": -0.28790412078148186,
+    "reproduced": false
+   }
+  },
+  "des_fitted": {
+   "method_consistency": {
+    "03209": {
+     "n": 24,
+     "mean_A_minus_B_nmgy": 0.009705308706647946,
+     "sem": 0.005295986644321186,
+     "z": 1.8325780177438356,
+     "dH_A_minus_B": -0.05402823896186604,
+     "flagged": false
+    },
+    "03210": {
+     "n": 24,
+     "mean_A_minus_B_nmgy": -0.004533725140014537,
+     "sem": 0.004222395223641791,
+     "z": -1.0737330116871973,
+     "dH_A_minus_B": 0.049915540085827104,
+     "flagged": false
+    }
+   },
+   "method_per_night": {
+    "03209": "A",
+    "03210": "A",
+    "03211": "A",
+    "03212": "A"
+   },
+   "H_sub_all_nights": {
+    "H_r": 7.799076012191364,
+    "sigma_mag": 0.029530976696153902,
+    "chi2_nights": 23.18871795642144,
+    "n_nights": 4,
+    "nights": {
+     "03209": [
+      7.692701356304813,
+      0.04376208740689077
+     ],
+     "03210": [
+      8.02371115066471,
+      0.06373428528912609
+     ],
+     "03211": [
+      7.743734180951385,
+      0.06543807671356663
+     ],
+     "03212": [
+      7.688546976196665,
+      0.07797070746749685
+     ]
+    }
+   },
+   "H_sub_all_nights_methodA_only": {
+    "H_r": 7.799076012191364,
+    "sigma_mag": 0.029530976696153902,
+    "chi2_nights": 23.18871795642144,
+    "n_nights": 4,
+    "nights": {
+     "03209": [
+      7.692701356304813,
+      0.04376208740689077
+     ],
+     "03210": [
+      8.02371115066471,
+      0.06373428528912609
+     ],
+     "03211": [
+      7.743734180951385,
+      0.06543807671356663
+     ],
+     "03212": [
+      7.688546976196665,
+      0.07797070746749685
+     ]
+    }
+   },
+   "z_DES": -1.7422183621750162,
+   "verdict_DES": "resolved",
+   "archived_check": {
+    "H_new_2020_10_14": 7.692701356304813,
+    "sigma": 0.04376208740689077,
+    "H_archived": 8.01,
+    "dH_new_minus_archived": -0.317298643695187,
+    "reproduced": false
+   }
+  }
+ },
+ "primary": "prior"
+}
