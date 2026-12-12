@@ -1,0 +1,73 @@
+{
+ "forced": {
+  "seed": 20261220,
+  "pixel_arcsec": 0.168,
+  "bkg_mesh_arcsec": 16.8,
+  "stamp_half_px": 19,
+  "fit_half_px": 10,
+  "core_mask_radius_px": 5,
+  "isolation_arcsec": 6.0,
+  "psf_star_mag_range": [
+   18.0,
+   22.5
+  ],
+  "psf_min_stars": 8,
+  "psf_max_stars": 60,
+  "zp_star_mag_range": [
+   18.0,
+   22.5
+  ],
+  "zp_min_stars": 8,
+  "check_star_mag_range": [
+   22.5,
+   23.5
+  ],
+  "ls_subtract_radius_arcsec": 6.0,
+  "ls_flag_radius_arcsec": 2.5,
+  "ls_flag_mag": 24.5,
+  "blank_avoid_bright_mag": 22.0,
+  "blank_avoid_bright_arcsec": 6.0,
+  "n_blanks": 400,
+  "n_inject": 150,
+  "inject_mag": 24.3,
+  "template_min_sep_min": 85,
+  "template_min_visits": 4
+ },
+ "combine": {
+  "colour_pivot_gr": 0.9,
+  "beta": 0.14,
+  "target_colours": {
+   "prior": [
+    0.9,
+    0.1
+   ],
+   "des_fitted": [
+    1.14,
+    0.32
+   ]
+  },
+  "primary": "prior_methodA"
+ },
+ "assessment": {
+  "des_reference": {
+   "H_r": 7.49,
+   "sigma": 0.09,
+   "source": "studies/2026-12-12-p1574-photometry results/assessment.json, DES 2016-2018 prior colours, all exposures"
+  },
+  "archived_subaru": {
+   "H_r": 8.01,
+   "sigma": 0.065,
+   "mag_r2": 24.3406,
+   "source": "archive/euclid-ees/subaru/validation/results/hsc/oct14_difference.json; geometry from the DES study"
+  },
+  "rotation_allowance_mag": 0.15,
+  "statistic": "z_DES = (H_DES - H_Sub) / sqrt(sigma_DES^2 + sigma_Sub^2 + 0.15^2), H_Sub = all-night value of the primary variant",
+  "rules": [
+   "|z_DES| <= 2: the DES-Subaru tension is resolved",
+   "2 < |z_DES| <= 3: unresolved tension",
+   "|z_DES| > 3: significant tension; DES brighter -> investigate variability/calibration; orbit unchanged",
+   "archived Subaru magnitude reproduced if |H_Sub(2020-10-14, primary) - 8.01| < 0.15 mag (same pixels: compared as a method difference, not with statistical errors)",
+   "method consistency: on 2020-10-14 and -15, method B is compared with method A; |A-B| > 2 sigma of the difference flags static contamination and B is then preferred for that night"
+  ]
+ }
+}
