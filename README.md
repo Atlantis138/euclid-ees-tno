@@ -34,7 +34,8 @@ An orbit fitted with three nights of Subaru imaging predicted the position on
 a fourth night in October 2020 to **0.023″**. The adopted 2016–2023 solution
 includes DES, Subaru, Euclid and an exploratory DECam position from 2023.
 It gives **a = 43.077 ± 0.006 AU**, conditional on the linkage and error model.
-The DES photometry remains discrepant and the evidence for extending the arc to 2004 is insufficient.
+On a [common calibration](studies/2026-12-12-p1574-photometry/REPORT.md) the DES photometry agrees with DECam 2023; the earlier discrepancy came from a sign error in the review code.
+The evidence for extending the arc to 2004 is insufficient.
 
 **Independent 2019 observations.** The evidence strongly supports identifying
 P1-574 with [H200024](brief/supplement/itf_H200024.txt), a third-party tracklet in the
