@@ -13,3 +13,6 @@ H451856 passed loose joint lead thresholds but with large chi-square penalty. HS
 
 ## A3, git UTC
 After A1 peak 4.09 and P5 r+i matched signal, before opening g/z or held-out pixels. Test P5 extra 15 z and four g frames at initial r+i position shifted by nominal W84 motion, and Dec 26 / Jan 3 and Dec 29 separately with the primary grid prediction and H451856 track. At fixed position require stacked empirical >=5 and both interleaved halves >=2 for extra-band support. No independence from field static sources assumed. For CFHT 2020 test 2513919p..21p within 180 arcsec of the central profile, single night only, fixed positions and split checks. Retain original A1 failure. No unblinded selection of a validation orbit.
+
+## A4 (git UTC)
+2019 Oct 2 tests failed. HSC SSP tile metadata show potential 2019 Dec 2 i and 2018 Nov 2 g visits, not inspected at H451856 orbit positions. Test both H451856 fits at predicted positions in these data with 40 arcsec half-windows. For fixed position support require 2+ exposures with median >=3 and combined >=7, verify no counterpart in off-date visits. Predictions from one-night linkage are uncertain and missed windows are not exclusions. Rubin databases metadata only. Diagnostic H451856 comparison at inflated 0.45 arcsec DECam errors. No orbit adoption.
