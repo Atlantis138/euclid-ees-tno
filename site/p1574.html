@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>P1-574 — Euclid EES TNO search</title>
-<link rel="stylesheet" href="assets/site.css?v=evidence4">
+<link rel="stylesheet" href="assets/site.css?v=annual5">
 <link rel="alternate" hreflang="zh-CN" href="zh/p1574.html">
-<script src="assets/charts.js?v=evidence4"></script>
+<script src="assets/charts.js?v=annual5"></script>
 </head>
 <body>
 <header class="top"><nav>
@@ -24,12 +24,12 @@
 <div class="factstrip"><div><small>Adopted arc</small><b>2016–2023</b></div><div><small>Positions in B</small><b>25</b></div><div><small>Semimajor axis</small><b>43.08 AU</b></div><div><small>Period</small><b>≈ 283 yr</b></div></div>
 <nav class="track-jumps"><a href="#record">Records</a><a href="#orbit">Sky & orbit</a><a href="#euclid">Discovery</a><a href="#subaru2020">Tracing back</a><a href="#early">Early leads</a><a href="#later">Later searches</a><a href="#brightness">Brightness</a><a href="#downloads">Data</a></nav>
 <h2 id="record">Observing log</h2>
-<p class="small">One row per UTC date and instrument. Select a date for the evidence. Seasonal results apply to groups of exposures. Positions refer to the first listed measurement or prediction.</p>
+<p class="small">Select a year for dates, positions and frames. Annual magnitudes prioritize observations used in the orbit.</p>
 <div class="log-tools"><select id="scope" aria-label="Result"><option value="all">All</option><option value="used">Orbit B</option><option value="lead">Other detections & leads</option><option value="limited">Searches without secure positions</option><option value="gap">No images</option></select>
-<select id="season" aria-label="Year"><option value="">All years</option></select>
+<select id="season" aria-label="Year"><option value="">Year summary</option></select>
 <select id="ordering" aria-label="Order"><option value="priority">Adopted first</option><option value="date">Newest first</option></select>
-<output id="count" aria-live="polite"></output><a href="data/p1574_nights.json">JSON ↓</a></div>
-<div class="tablewrap nightlog" tabindex="0"><table class="epoch-table"><thead><tr><th>Date (UTC)</th><th>Source</th><th>Result or limitation</th><th>B · positions</th><th>Apparent mag</th><th>Band</th><th>5σ depth</th><th>RA °</th><th>Dec °</th><th>Coordinates</th><th>Frames shown</th></tr></thead><tbody id="nights"></tbody></table></div>
+<button id="back-log" hidden>Back to years</button><output id="count" aria-live="polite"></output><a href="data/p1574_nights.json">JSON ↓</a></div>
+<div class="tablewrap nightlog" tabindex="0"><table class="epoch-table"><thead><tr><th>Date (UTC)</th><th>Source</th><th>Result or limitation</th><th>B · positions</th><th>Apparent mag</th><th>Band</th><th>5σ depth</th><th>RA °</th><th>Dec °</th><th>Coordinates</th><th>Frames shown</th></tr><tr hidden><th>Year</th><th>Source</th><th>Main result</th><th>B · positions</th><th>Apparent mag</th><th>Records</th></tr></thead><tbody id="nights"></tbody></table></div>
 <p class="small muted">Magnitudes retain the observed band. r* denotes a conversion to r. DES forced magnitudes require S/N ≥ 3 and no flagged neighbour. A forced flux alone cannot establish a detection. HSC g uses the six-image aperture analysis. The 2020 values use the revised calibration. Depth is the deepest documented single-visit value that night. Dashes indicate missing or inapplicable entries. Expand the last column for displayed frame IDs. Long sequences are sampled.</p>
 <h2 id="orbit">Two views of orbit B</h2>
 <div class="grid2 trajectory"><div class="card"><h3>From Earth · apparent sky path</h3><div id="skytrack"></div><p>Blue traces orbit B as seen from Earth’s centre. Orange marks the 25 measurements, many overlapping at this scale. Earth’s annual motion produces the apparent reversals.</p>
@@ -289,6 +289,6 @@ has not been formally determined.</p>
 
 loadViz().then(v => { chartOrbit("orbitchart", v.orbit); chartSubaruHA2("ha2", v.controls.subaru_HA2); chartDesA2("desa2", v.controls.des_A2); chartCfht("cfht", v.controls.cfht_stack); });
 </script>
-<script src="assets/p1574.js?v=evidence4"></script>
+<script src="assets/p1574.js?v=annual5"></script>
 </body>
 </html>

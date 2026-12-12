@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>P1-574 — Euclid EES 海王星外天体搜寻</title>
-<link rel="stylesheet" href="../assets/site.css?v=evidence4">
+<link rel="stylesheet" href="../assets/site.css?v=annual5">
 <link rel="alternate" hreflang="en" href="../p1574.html">
 <script>window.SITE_ROOT = "../";</script>
-<script src="../assets/charts.js?v=evidence4"></script>
+<script src="../assets/charts.js?v=annual5"></script>
 </head>
 <body>
 <header class="top"><nav>
@@ -25,12 +25,12 @@
 <div class="factstrip"><div><small>采用观测弧</small><b>2016–2023</b></div><div><small>轨道 B 测位</small><b>25</b></div><div><small>半长轴</small><b>43.08 AU</b></div><div><small>公转周期</small><b>约 283 年</b></div></div>
 <nav class="track-jumps"><a href="#record">观测表</a><a href="#orbit">天球与轨道</a><a href="#euclid">2023 发现</a><a href="#subaru2020">往年追踪</a><a href="#early">早期线索</a><a href="#later">后续搜寻</a><a href="#brightness">亮度</a><a href="#downloads">数据</a></nav>
 <h2 id="record">观测与排查记录</h2>
-<p class="small">按 UTC 日期和仪器列出，点击日期查看该观测季的证据。季节结果适用于整组曝光。坐标取首条测量或预报。</p>
+<p class="small">点击年份查看各观测日的结果、坐标和影像编号。年度亮度优先列出用于轨道的观测。</p>
 <div class="log-tools"><select id="scope" aria-label="结果筛选"><option value="all">全部</option><option value="used">用于轨道 B</option><option value="lead">其他检出与线索</option><option value="limited">无可靠测位</option><option value="gap">未取得影像</option></select>
-<select id="season" aria-label="年份"><option value="">全部年份</option></select>
+<select id="season" aria-label="年份"><option value="">年度总览</option></select>
 <select id="ordering" aria-label="排序"><option value="priority">轨道采用优先</option><option value="date">日期倒序</option></select>
-<output id="count" aria-live="polite"></output><a href="../data/p1574_nights.json">JSON ↓</a></div>
-<div class="tablewrap nightlog" tabindex="0"><table class="epoch-table"><thead><tr><th>日期 UTC</th><th>数据源</th><th>结果或限制</th><th>B 测位数</th><th>视星等</th><th>波段</th><th>5σ 深度</th><th>赤经 °</th><th>赤纬 °</th><th>坐标类型</th><th>展示帧</th></tr></thead><tbody id="nights"></tbody></table></div>
+<button id="back-log" hidden>返回年度总览</button><output id="count" aria-live="polite"></output><a href="../data/p1574_nights.json">JSON ↓</a></div>
+<div class="tablewrap nightlog" tabindex="0"><table class="epoch-table"><thead><tr><th>日期 UTC</th><th>数据源</th><th>结果或限制</th><th>B 测位数</th><th>视星等</th><th>波段</th><th>5σ 深度</th><th>赤经 °</th><th>赤纬 °</th><th>坐标类型</th><th>展示帧</th></tr><tr hidden><th>年份</th><th>数据源</th><th>主要结果</th><th>B 测位数</th><th>视星等</th><th>记录数</th></tr></thead><tbody id="nights"></tbody></table></div>
 <p class="small muted">视星等按观测波段列出，r* 为换算到 r 波段的视星等。DES 强制测光仅列信噪比 ≥ 3 且无邻源标记的值，单凭该读数无法确认检出。HSC 的 g 星等来自六帧孔径测光，2020 年采用新版标定。深度列为当晚有记录的最深单帧极限。横线表示缺值或不适用。末列可查看影像编号，长序列仅取样。</p>
 <h2 id="orbit">同一条轨道，两种视角</h2>
 <div class="grid2 trajectory"><div class="card"><h3>从地球看 · 天球轨迹</h3><div id="skytrack"></div><p>蓝线是按轨道 B 计算的地心视位置。橙点是 25 个实测位置，邻近点在这个尺度下会重叠。地球每年绕太阳一周，视差使轨迹看起来反复折返。</p>
@@ -289,6 +289,6 @@
 
 loadViz().then(v => { chartOrbit("orbitchart", v.orbit); chartSubaruHA2("ha2", v.controls.subaru_HA2); chartDesA2("desa2", v.controls.des_A2); chartCfht("cfht", v.controls.cfht_stack); });
 </script>
-<script src="../assets/p1574.js?v=evidence4"></script>
+<script src="../assets/p1574.js?v=annual5"></script>
 </body>
 </html>

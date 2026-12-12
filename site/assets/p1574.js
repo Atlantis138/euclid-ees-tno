@@ -193,8 +193,47 @@
       let used=0;
       const rank={used:0,lead:1,limited:2,gap:2};
       const ordered=get("ordering").value==="date"?rows:rows.slice().sort((a,b)=>rank[a.status]-rank[b.status]);
-      for(const r of ordered){
-        if(!r.day.startsWith(season.value) || (scope.value!=="all" && scope.value!==r.status)) continue;
+      const matching=ordered.filter(r=>r.day.startsWith(season.value) && (scope.value==="all" || scope.value===r.status));
+      const yearsShown=new Set(matching.map(r=>r.day.slice(0,4)));
+      const overview=!season.value;
+      const table=body.closest("table");
+      table.tHead.rows[0].hidden=overview;
+      table.tHead.rows[1].hidden=!overview;
+      get("back-log").hidden=overview;
+      if(overview){
+        for(const year of yearsShown){
+          const group=matching.filter(r=>r.day.startsWith(year));
+          const adopted=group.filter(r=>r.status==="used");
+          const count=adopted.reduce((n,r)=>n+r.positions,0);
+          used+=count;
+          const lead=group.some(r=>r.status==="lead");
+          const row=body.insertRow();
+          row.className="night-"+(count?"used":lead?"lead":"limited");
+          const button=make("button",row.insertCell(),year+" ›","year-button");
+          button.onclick=()=>{season.value=year;update();get("record").scrollIntoView();get("back-log").focus({preventScroll:true});};
+          const sources=[...new Set(group.map(r=>r.camera==="VIS"?"Euclid":r.camera))].join(" / ");
+          const reasons=[...new Set(group.map(r=>r.reason[ZH?0:1]))];
+          const brief=({
+            2025:tr("Depth & coverage","深度与覆盖受限"),
+            2024:tr("Extended residual","延展残差"),
+            2023:tr("Discovery & parallax","发现与视差"),
+            2020:tr("Four nights","四晚联合测位"),
+            2019:tr("H200024 · November","11 月 H200024"),
+            2018:tr("October position","10 月测位"),
+            2017:tr("CFHT · two nights","CFHT 两晚检出"),
+            2016:tr("Earliest adopted arc","最早采用"),
+            2015:tr("Edges & background","边缘与背景干扰"),
+            2014:tr("Short span / low S/N","时间短或信号弱"),
+            2006:tr("Pixel & edge defects","异常像素与边缘"),
+            2003:tr("Background & edges","背景与边缘干扰")
+          })[year];
+          const result=scope.value==="all" && brief?brief:reasons.length>1?tr("Multiple limitations","多项限制"):reasons[0];
+          const mags=[...new Set((adopted.length?adopted:group).flatMap(r=>r.mag))];
+          const brightness=year==="2020" && mags.length===4?"r* 24.05–24.40":
+            year==="2023" && mags.length===3?"VIS 24.10–24.37 / r* 24.36":mags.join(" / ");
+          for(const v of [sources,result,count,brightness,group.length]) row.insertCell().textContent=v||"—";
+        }
+      } else for(const r of matching){
         const row=body.insertRow();
         row.className="night-"+r.status;
         const link=make("a",row.insertCell(),r.day);
@@ -215,9 +254,15 @@
           for(const f of r.frames) make("div",list,f.join(" · "));
         } else cell.textContent="—";
       }
-      get("count").textContent=body.rows.length+tr(" records · "," 条记录 · ")+used+tr(" adopted positions"," 个采用位置");
+      get("count").textContent=body.rows.length+(overview?tr(" years · "," 个年份 · "):tr(" records · "," 条记录 · "))+used+tr(" adopted positions"," 个采用位置");
       body.closest(".nightlog").scrollTo(0,0);
     }
+    get("back-log").onclick=()=>{
+      const year=season.value;
+      season.value="";
+      update();
+      [...body.querySelectorAll("button")].find(b=>b.textContent.startsWith(year))?.focus();
+    };
     season.onchange=scope.onchange=get("ordering").onchange=update;
     update();
   }).catch(()=>get("count").textContent=tr("Log unavailable","记录未加载"));
