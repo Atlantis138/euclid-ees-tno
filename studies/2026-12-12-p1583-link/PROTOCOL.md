@@ -16,3 +16,6 @@ After A1 peak 4.09 and P5 r+i matched signal, before opening g/z or held-out pix
 
 ## A4 (git UTC)
 2019 Oct 2 tests failed. HSC SSP tile metadata show potential 2019 Dec 2 i and 2018 Nov 2 g visits, not inspected at H451856 orbit positions. Test both H451856 fits at predicted positions in these data with 40 arcsec half-windows. For fixed position support require 2+ exposures with median >=3 and combined >=7, verify no counterpart in off-date visits. Predictions from one-night linkage are uncertain and missed windows are not exclusions. Rubin databases metadata only. Diagnostic H451856 comparison at inflated 0.45 arcsec DECam errors. No orbit adoption.
+
+## A5, git UTC
+Metadata show no 2020 Oct 15 visits in the sampled R tiles. Before scoring the unconditioned 2019 tiles, test the conditional family at indices 0,12,24,36,48,60,69 of eph.py with 45 arcsec half-width on Oct 2 R and Oct 23 Z. Use time-displaced R templates (>=75 min) and other-year Z references. Scan common physical states from the central range/velocity covariance and local radial grid. Both nights must reach 4, combined 7, adequate splits and no stationary source per frozen rule. Report sampled area only. Already saw H451856 and its Oct 2 checks. Fixed P5 g values and partial z seen. Combined g+z statistic post hoc, individual thresholds unchanged.
