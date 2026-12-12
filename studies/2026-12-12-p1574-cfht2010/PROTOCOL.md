@@ -8,3 +8,6 @@ After seeing archived scans, discrepant stellar zero points and zero shifts, and
 
 ## A2 2026-12-12T09:10:01+00:00
 All A1 translations failed (median residual 0.57–1.05 arcsec, large common offsets). Before target photometry, test field distortion with affine fits to A1 pairs. Rematch at 1.0 then 0.6 arcsec. Apply same gate using leave-one-out median residual. Report all failures. Same photometry, check translated blanks on a 5 arcsec lattice within ±30 arcsec around prediction excluding center. Diagnostic only.
+
+## A3 2026-12-12T09:10:36+00:00
+A2 returned S/N 4.5–5.3 on four, 114 on last (corrected x=3.93 pixels from edge). Preserve A2 but reject positions within 4 Gaussian sigma + 2 pixels of boundary as in archived imaging. For remaining frames fit Gaussian centroids within ±1 arcsec of predictions with constant background, compare measured displacement to prediction and stationary case, check nearest catalog entry. Post hoc only.
