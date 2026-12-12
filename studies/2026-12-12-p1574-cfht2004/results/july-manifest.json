@@ -1,0 +1,26 @@
+[
+ [
+  "754246p.fits",
+  "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc%3ACFHT%2F754246p.fits.fz&CIRCLE=352.1496596920054+-3.128489646614572+0.044444444444444446",
+  6154560,
+  "e9aa199f63822982ee3d7a068df1962033c9f8b7e5d15217fa231c5cf218d772"
+ ],
+ [
+  "z.fits",
+  "https://www.legacysurvey.org/viewer/fits-cutout?ra=352.1496596920054&dec=-3.128489646614572&layer=ls-dr10&bands=z&pixscale=0.262&size=1300",
+  6765120,
+  "4a0b81382d3391d9bd12281b650aa87ef8f6d5ba6b4dda3f4dc1056ab8663dae"
+ ],
+ [
+  "754248p.fits",
+  "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc%3ACFHT%2F754248p.fits.fz&CIRCLE=352.14956527516983+-3.12852696857439+0.044444444444444446",
+  6154560,
+  "0f52ca9891f13beba0da69a0b48e7b05a4eb18349c34d59f8ed0da6e5cb97423"
+ ],
+ [
+  "g.fits",
+  "https://www.legacysurvey.org/viewer/fits-cutout?ra=352.14956527516983&dec=-3.12852696857439&layer=ls-dr10&bands=g&pixscale=0.262&size=1300",
+  6765120,
+  "b801588c13eadbe1848e186dfbbe5405bf4657fd501097db6153ddd34c8d9c05"
+ ]
+]
