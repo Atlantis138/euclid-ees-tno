@@ -66,3 +66,23 @@ Missing tiles (HTTP errors after 4 retries) are reported as uncovered area. They
 Stopping rule: one run. Any change goes in an amendment and is labelled post hoc.
 
 ## Amendments
+
+### Amendment 1 — 2026-12-12 (before any real-search output was examined)
+
+**Prior exposure.** One end tile (`b00s`, about 1000″ from P1-574's 2020 position) was processed in a scratch directory to test the code.
+Only tracklet counts, noise levels and the injected sources were examined. No real tracklet was inspected, and no linking was run.
+
+**Changes.**
+1. *Linking.* The nights of 16 and 17 Oct span only 0.95 h and 0.90 h, so their tracklet velocities are uncertain to about
+   1.2″/0.9 h ≈ 1.3″/h. The registered rule extrapolated tracklet velocities over 24 h within 6″, which would reject true
+   movers (an injected r 25.0 source was recovered at a velocity 0.4″/h off). New rule:
+   - Positional velocity v_pos = Δposition/Δt between nights.
+   - A pair links if |v_pos − v_tracklet| ≤ max(0.5, 1.2/span_h) ″/h for both tracklets, where span_h is that night's visit span.
+   - A 3-night chain additionally needs the middle-night position within 3″ of the line through the outer two.
+   - S/N and speed cuts are unchanged. The scramble control measures the false-link rate under the new rule.
+2. *Injection bookkeeping.* Injections are placed in a single tile, so on other nights they can move out of the tile or onto masked pixels.
+   - For each night, record the number of visits in which the injected centre falls on a valid pixel.
+   - A fake is eligible if at least 2 nights have at least 3 such visits.
+   - It is recovered if a link contains tracklets within 1.5″ of it on at least 2 nights. The velocity condition is replaced by the link rule above.
+
+**Effect on independence.** These changes were prompted by the code test on injections and on the visit timing. They precede any inspection of real candidates.

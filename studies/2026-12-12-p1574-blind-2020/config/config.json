@@ -58,11 +58,14 @@
   "min_visits": 3
  },
  "link": {
-  "max_dv_arcsec_per_h": 0.5,
-  "pos_tol_arcsec": 6.0,
+  "rule": "amendment 1: positional velocity",
+  "min_vel_tol_arcsec_per_h": 0.5,
+  "fwhm_over_span": 1.2,
+  "middle_night_tol_arcsec": 3.0,
   "min_nights": 2,
   "joint_snr_min": 8.0,
-  "min_speed_arcsec_per_h": 0.5
+  "min_speed_arcsec_per_h": 0.5,
+  "dedupe_arcsec": 1.0
  },
  "controls": {
   "scramble_seed": 2020,
@@ -73,7 +76,9 @@
    24.2,
    25.0
   ],
-  "injection_velocity": "uniform over the velocity grid"
+  "injection_velocity": "uniform over the velocity grid",
+  "recovery_radius_arcsec": 1.5,
+  "eligible": "at least 2 nights with at least 3 visits where the injected centre falls on a valid pixel"
  },
  "euclid_comparison": {
   "family": "Euclid DET + DECam bound-orbit profile recomputed with the archived orbit.py model (radial velocity -0.004..0.004 AU/d, step 1e-5)",
