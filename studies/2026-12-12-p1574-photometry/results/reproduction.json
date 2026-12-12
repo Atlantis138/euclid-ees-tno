@@ -1,0 +1,193 @@
+{
+ "note": "Step 1. Copies of the archived code run in $WORK on re-fetched NOIRLab pixels (review: r3_des.py scan, R3RULE=A1, NBLANK=0 then 200 for the fixed copy; Codex: subaru/des/code/scan.py with stored jobs.json and reference.npy).",
+ "fix": "review574/code/r3_des.py line 336: col = {r: 0, i: -0.25, g: 0.6} -> {r: 0, i: +0.25, g: -0.6} (the protocol's r-i = 0.25, g-r = 0.6); nothing else changed",
+ "review": {
+  "2016": {
+   "archived_peak": {
+    "s": -0.07732904482161818,
+    "snr": 9.469850662933455,
+    "flux": 7.6637864449946775,
+    "rmag": 27.788891513951057,
+    "sig_s": 0.0005925924358542407
+   },
+   "reproduced_peak": {
+    "s": -0.07732904482161818,
+    "snr": 9.469850662933455,
+    "flux": 7.6637864449946775,
+    "rmag": 27.788891513951057,
+    "sig_s": 0.0005925924358542407
+   },
+   "reproduced_identical": true,
+   "fixed_peak": {
+    "s": 2.1652090996519746,
+    "snr": 8.948430562808317,
+    "flux": 13.184601981614383,
+    "rmag": 27.199832440519685,
+    "sig_s": 0.0006271224693688044
+   },
+   "fixed_total_mag_median_fwhm": 23.91905373222497,
+   "archived_total_mag_median_fwhm": 24.508112805656342
+  },
+  "2017": {
+   "archived_peak": {
+    "s": -2.232869524367061,
+    "snr": 30.468974080319896,
+    "flux": 22.576590472576754,
+    "rmag": 26.61585411204525,
+    "sig_s": 0.000299603905408667
+   },
+   "reproduced_peak": {
+    "s": -2.232869524367061,
+    "snr": 30.468974080319896,
+    "flux": 22.576590472576754,
+    "rmag": 26.61585411204525,
+    "sig_s": 0.000299603905408667
+   },
+   "reproduced_identical": true,
+   "fixed_peak": {
+    "s": -2.2282676220867668,
+    "snr": 31.312884222155596,
+    "flux": 36.765483946737795,
+    "rmag": 26.08639928251195,
+    "sig_s": 0.0002915293130934353
+   },
+   "fixed_total_mag_median_fwhm": 22.802332599477467,
+   "archived_total_mag_median_fwhm": 23.331787429010763
+  },
+  "2018": {
+   "archived_peak": {
+    "s": 2.1661448097845444,
+    "snr": 6.107957520087536,
+    "flux": 6.161583579498018,
+    "rmag": 28.025769140265652,
+    "sig_s": 0.002634592880280895
+   },
+   "reproduced_peak": {
+    "s": 2.1661448097845444,
+    "snr": 6.107957520087536,
+    "flux": 6.161583579498018,
+    "rmag": 28.025769140265652,
+    "sig_s": 0.002634592880280895
+   },
+   "reproduced_identical": true,
+   "fixed_peak": {
+    "s": 2.1661448097845444,
+    "snr": 9.995456812780132,
+    "flux": 14.3158175805217,
+    "rmag": 27.11045961062363,
+    "sig_s": 0.0016099295606885782
+   },
+   "fixed_total_mag_median_fwhm": 23.830975537857135,
+   "archived_total_mag_median_fwhm": 24.74628506749916
+  }
+ },
+ "codex": {
+  "2016": {
+   "archived": {
+    "joint_snr": 7.70452587339032,
+    "mag_r_equiv": 23.90123551176955,
+    "grid_index": 9336
+   },
+   "reproduced": {
+    "joint_snr": 7.70452587339032,
+    "mag_r_equiv": 23.90123551176955,
+    "grid_index": 9336
+   },
+   "identical": true
+  },
+  "2018": {
+   "archived": {
+    "joint_snr": 8.588863685976277,
+    "mag_r_equiv": 23.72804610150586,
+    "grid_index": 2384
+   },
+   "reproduced": {
+    "joint_snr": 8.588863685976277,
+    "mag_r_equiv": 23.72804610150586,
+    "grid_index": 2384
+   },
+   "identical": true
+  }
+ },
+ "review_A1_grade": {
+  "archived_as_coded": {
+   "s16": -0.07732904482161818,
+   "snr16": 9.469850662933455,
+   "s18": 2.1661448097845444,
+   "snr18": 6.107957520087536,
+   "sig_s16": 0.0005925924358542407,
+   "sig_s18": 0.002634592880280895,
+   "p2_consistent": false,
+   "blank_coincidence": 0.01,
+   "n_blank_pairs": 200,
+   "blank_q95_2016": 258.24835918108454,
+   "blank_q95_2018": 23.981381327885174,
+   "grade_by_protocol_table": "not supported"
+  },
+  "colour_signs_fixed": {
+   "s16": 2.1652090996519746,
+   "snr16": 8.948430562808317,
+   "s18": 2.1661448097845444,
+   "snr18": 9.995456812780132,
+   "sig_s16": 0.0006271224693688044,
+   "sig_s18": 0.0016099295606885782,
+   "p2_consistent": true,
+   "blank_coincidence": 0.0,
+   "n_blank_pairs": 200,
+   "blank_q95_2016": 211.08061287632557,
+   "blank_q95_2018": 28.05328841880236,
+   "grade_by_protocol_table": "weak support"
+  }
+ },
+ "at_s_2165": {
+  "orig": {
+   "2016": {
+    "s": 2.1652090996519746,
+    "snr": 6.030837234112629,
+    "flux_amp": 4.8355768977926745,
+    "total_mag": 25.007072780398897
+   },
+   "2017": {
+    "s": 2.1642481044539634,
+    "snr": 6.807649646044107,
+    "flux_amp": 5.543451691479917,
+    "total_mag": 24.858742847494064
+   },
+   "2018": {
+    "s": 2.1661448097845444,
+    "snr": 6.107957520087536,
+    "flux_amp": 6.161583579498018,
+    "total_mag": 24.74396265579282
+   },
+   "A2_M": {
+    "M": 6.030837234112629,
+    "s": 2.1652090996519746
+   }
+  },
+  "fixed": {
+   "2016": {
+    "s": 2.1652090996519746,
+    "snr": 8.948430562808317,
+    "flux_amp": 13.184601981614383,
+    "total_mag": 23.918025956046854
+   },
+   "2017": {
+    "s": 2.1642481044539634,
+    "snr": 8.55314847288286,
+    "flux_amp": 10.155869862425268,
+    "total_mag": 24.201400697585164
+   },
+   "2018": {
+    "s": 2.1661448097845444,
+    "snr": 9.995456812780132,
+    "flux_amp": 14.3158175805217,
+    "total_mag": 23.828653126150797
+   },
+   "A2_M": {
+    "M": 8.576949377576268,
+    "s": 2.166625737772299
+   }
+  }
+ },
+ "at_s_2165_note": "Season S/N and amplitude->total magnitude (median FWHM 1.12\") at the grid point nearest s = 2.165; A2_M = max over s of the minimum S/N of the three seasons (review A2 statistic; blanks not rerun for A2)."
+}

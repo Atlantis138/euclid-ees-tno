@@ -1,0 +1,1773 @@
+{
+ "generated_utc": "2026-12-12T08:30:14Z",
+ "kernel": {
+  "file": "de440s.bsp",
+  "url": "https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/de440s.bsp",
+  "sha256": "c1c7feeab882263fc493a9d5a5b2ddd71b54826cdf65d8d17a76126b260a49f2"
+ },
+ "des_review_ccds": [
+  {
+   "file": "dq_09028ea4e0fe32a16d648752411dc63d.fits",
+   "product_md5": "09028ea4e0fe32a16d648752411dc63d",
+   "bytes": 322560,
+   "sha256": "e3893e4621bab3543ff5c7906157c86eedea26bf7bb4c731ffadbda878bda576",
+   "retrieved_utc": "2026-12-12T07:32:46Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "dq_1474f6221688ea97766da1b3a1e6eb24.fits",
+   "product_md5": "1474f6221688ea97766da1b3a1e6eb24",
+   "bytes": 264960,
+   "sha256": "c9bf7a6635330a02f4882e0c3054a38682a51c36631090ee417c1a3f18cf8398",
+   "retrieved_utc": "2026-12-12T07:33:52Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "dq_1c69dcca0d116f4a18bcf73e76750283.fits",
+   "product_md5": "1c69dcca0d116f4a18bcf73e76750283",
+   "bytes": 109440,
+   "sha256": "014500d221d86b5a8876ec15c2d2c59b32614a4aaa11c4ed2948d524bd7502d2",
+   "retrieved_utc": "2026-12-12T07:33:28Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "dq_210cd94676910e5a6f233422eee8dad1.fits",
+   "product_md5": "210cd94676910e5a6f233422eee8dad1",
+   "bytes": 89280,
+   "sha256": "ae7368a4b2e0267d690f3d988176b566e0439d5b19652f5e0ee35d82daa20f84",
+   "retrieved_utc": "2026-12-12T07:33:51Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "dq_24bc370f697273643629d4dbd3759fe8.fits",
+   "product_md5": "24bc370f697273643629d4dbd3759fe8",
+   "bytes": 184320,
+   "sha256": "ec2e91f4c2a77108fea80c3a9e34411b885f8cadfc76a64fa13056cbde566de8",
+   "retrieved_utc": "2026-12-12T07:31:24Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "dq_2817dd9286b2f20a1b445df6c66e32fe.fits",
+   "product_md5": "2817dd9286b2f20a1b445df6c66e32fe",
+   "bytes": 187200,
+   "sha256": "e4df9b78c3ac006f2530bfc802cd0536c7b0c90542d327ab7f8e946ac93c4ef4",
+   "retrieved_utc": "2026-12-12T07:31:26Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "dq_2bf67768f2bea27dc8cf7919e55db90d.fits",
+   "product_md5": "2bf67768f2bea27dc8cf7919e55db90d",
+   "bytes": 198720,
+   "sha256": "89bd50eaaa1d7013b83a1557fcd7239473458d7971485633760385bd8f1e26b8",
+   "retrieved_utc": "2026-12-12T07:32:17Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "dq_3147894746881114050321e4babacb1e.fits",
+   "product_md5": "3147894746881114050321e4babacb1e",
+   "bytes": 342720,
+   "sha256": "4c8ea4158938652684bef612060ab64850f1d28dd6847dbd1f8d200408572dca",
+   "retrieved_utc": "2026-12-12T07:32:00Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "dq_44f8d850ef91de1126e0cdcd929a15ab.fits",
+   "product_md5": "44f8d850ef91de1126e0cdcd929a15ab",
+   "bytes": 201600,
+   "sha256": "1a1f6763aa08bada292b877896b96f53f4d51d4499a1f0cbf64d7610e13969ea",
+   "retrieved_utc": "2026-12-12T07:33:53Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "dq_4a6ba479eb038d0a84d578920a1846c5.fits",
+   "product_md5": "4a6ba479eb038d0a84d578920a1846c5",
+   "bytes": 192960,
+   "sha256": "c0106a3d1e13365bb16b3d3a278fed1d37f331ea715e404bee180cc89deb86d6",
+   "retrieved_utc": "2026-12-12T07:31:52Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "dq_4d16fe253228805ec5c0389c4081b3e0.fits",
+   "product_md5": "4d16fe253228805ec5c0389c4081b3e0",
+   "bytes": 253440,
+   "sha256": "7792921ca34d77b85c9b6dbee31645dfa90bba1bdafb384553e4ca91c3f90cc9",
+   "retrieved_utc": "2026-12-12T07:33:22Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "dq_6deef98ce9e6350399d1ac8b87f9ccf5.fits",
+   "product_md5": "6deef98ce9e6350399d1ac8b87f9ccf5",
+   "bytes": 216000,
+   "sha256": "f8a04b816e53f7f08899df1588ca8affa8f047692a4f30c5e976aaf340f6b63c",
+   "retrieved_utc": "2026-12-12T07:33:21Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "dq_73594f0dae92a1a46258352f3b591570.fits",
+   "product_md5": "73594f0dae92a1a46258352f3b591570",
+   "bytes": 244800,
+   "sha256": "e5dd58eae1d4548387dd7fe75d31c5f390c7a72f771abdf7293a5f6a4af04208",
+   "retrieved_utc": "2026-12-12T07:31:44Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "dq_7e2cc423df35ae1f26ebffe3cd0985a6.fits",
+   "product_md5": "7e2cc423df35ae1f26ebffe3cd0985a6",
+   "bytes": 236160,
+   "sha256": "b207d869811d42274f16ff4f9be1a98dbc8080b1a0e75c9350b1ea2077f292bf",
+   "retrieved_utc": "2026-12-12T07:33:06Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "dq_804d8b98fa3a8fd7f1876be057f9f3d4.fits",
+   "product_md5": "804d8b98fa3a8fd7f1876be057f9f3d4",
+   "bytes": 135360,
+   "sha256": "5d8ae6c220c31d48fcd93b1b771a1d0030e7c40e2a97500822f94ce42fd6d9ee",
+   "retrieved_utc": "2026-12-12T07:33:44Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "dq_891e2986a9c55db42ae52978ac134bcc.fits",
+   "product_md5": "891e2986a9c55db42ae52978ac134bcc",
+   "bytes": 192960,
+   "sha256": "d475fc8b1dcbc1e41cc4a11189afab1a27aaa0391b913e685c912b41ac8407de",
+   "retrieved_utc": "2026-12-12T07:32:59Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "dq_8d75a49f73207c07c4eadb8aac4d05bb.fits",
+   "product_md5": "8d75a49f73207c07c4eadb8aac4d05bb",
+   "bytes": 175680,
+   "sha256": "1d61f4325ac8fd14c68fcec356cd082f61ba69d493598203d4247939f6d93ad8",
+   "retrieved_utc": "2026-12-12T07:31:28Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "dq_92a31185243a7a7498fa1bedd166394f.fits",
+   "product_md5": "92a31185243a7a7498fa1bedd166394f",
+   "bytes": 247680,
+   "sha256": "6980d3e4719597c6222a74ba4f3b490f67741668107657d385be85cfd2cf8735",
+   "retrieved_utc": "2026-12-12T07:32:54Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "dq_933ffe7828fff72dc6c44d31e21d7b15.fits",
+   "product_md5": "933ffe7828fff72dc6c44d31e21d7b15",
+   "bytes": 319680,
+   "sha256": "1e654c2a375f09fb075cb4f6c080c2635510fa2f2b61104e82e8d450c98af995",
+   "retrieved_utc": "2026-12-12T07:31:50Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "dq_93e5bee130edf379100b1d637f406492.fits",
+   "product_md5": "93e5bee130edf379100b1d637f406492",
+   "bytes": 97920,
+   "sha256": "a697bbf29487ffdb159cafb868c843022434873a6b23b8fe36ede759247a611a",
+   "retrieved_utc": "2026-12-12T07:31:30Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "dq_a1e6dfc369dff7e2d25d2db80a45ba07.fits",
+   "product_md5": "a1e6dfc369dff7e2d25d2db80a45ba07",
+   "bytes": 187200,
+   "sha256": "008166680a23b9e668b5979e2ac1a49b11c258ae135b83956a705af311a6512d",
+   "retrieved_utc": "2026-12-12T07:31:55Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "dq_b02e6c1278813dc49f5356e9dee7229b.fits",
+   "product_md5": "b02e6c1278813dc49f5356e9dee7229b",
+   "bytes": 129600,
+   "sha256": "c19b2c5ef1efe698384674476d8154050205955696f7d1990b520508809665be",
+   "retrieved_utc": "2026-12-12T07:33:46Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "dq_b159b046b60dc5af01d8e2649341ab13.fits",
+   "product_md5": "b159b046b60dc5af01d8e2649341ab13",
+   "bytes": 187200,
+   "sha256": "39f7390d6c3f6eec3d854d339243f9a4114abe05b35658b3e1a68665cd5aa3af",
+   "retrieved_utc": "2026-12-12T07:32:28Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "dq_b96bf10e746da93806acf13f52723b26.fits",
+   "product_md5": "b96bf10e746da93806acf13f52723b26",
+   "bytes": 270720,
+   "sha256": "4f1f1e7e225f7fad1c05279797c50db23ab39b3e29341fe058a2f4eaeec92d34",
+   "retrieved_utc": "2026-12-12T07:31:24Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "dq_bd4e62008a0545d25d28414869247417.fits",
+   "product_md5": "bd4e62008a0545d25d28414869247417",
+   "bytes": 164160,
+   "sha256": "f342524d504daaf250bb5692cbfc49b58c5104b935e24a8859c53ef2c8d001f8",
+   "retrieved_utc": "2026-12-12T07:32:36Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "dq_bdb96d56fcf458a5b18f578e30be3c60.fits",
+   "product_md5": "bdb96d56fcf458a5b18f578e30be3c60",
+   "bytes": 348480,
+   "sha256": "50aea6bf7a48a192eecca78b1eb31322f6a87aa80d3b035a9daf41966d6161b6",
+   "retrieved_utc": "2026-12-12T07:32:11Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "dq_c60abfee95ca49e03d0c9f01a465b40e.fits",
+   "product_md5": "c60abfee95ca49e03d0c9f01a465b40e",
+   "bytes": 184320,
+   "sha256": "e03b076039c75d72c265104070ff664964bd0d9436dfe01d510a9b72ef9fe212",
+   "retrieved_utc": "2026-12-12T07:32:38Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "dq_cd6e44122c42b9144b4916e31d18ce80.fits",
+   "product_md5": "cd6e44122c42b9144b4916e31d18ce80",
+   "bytes": 100800,
+   "sha256": "52c428338ba320ccf3fc8055eea4f4aacb632f10fa9940898f691c0ff2fca972",
+   "retrieved_utc": "2026-12-12T07:33:27Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "dq_cd94f08b821628b37cf774a82125e191.fits",
+   "product_md5": "cd94f08b821628b37cf774a82125e191",
+   "bytes": 227520,
+   "sha256": "e26c5243c43e3d44fe61eaffb1f686ce0e6ade22cd05eae32ed8c6ab00d2b48d",
+   "retrieved_utc": "2026-12-12T07:33:10Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "dq_ebe64028440e4a8b92737dd9ca73a365.fits",
+   "product_md5": "ebe64028440e4a8b92737dd9ca73a365",
+   "bytes": 241920,
+   "sha256": "9bcf037763a2077a09535ba07e520a19db2e0d7a661f2d251ea7f4903b0bfa20",
+   "retrieved_utc": "2026-12-12T07:32:56Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "dq_fab27830d0b82406ad3eac0e83fbf8c7.fits",
+   "product_md5": "fab27830d0b82406ad3eac0e83fbf8c7",
+   "bytes": 141120,
+   "sha256": "d77c98935c9ad8c0e6d7717d000ed766ac179000cb5d36adfa9eba8233be100c",
+   "retrieved_utc": "2026-12-12T07:32:42Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "dq_fea9343a7a9808888ab20a5ac0f39323.fits",
+   "product_md5": "fea9343a7a9808888ab20a5ac0f39323",
+   "bytes": 247680,
+   "sha256": "344d2ecb848f88f5931f72c2750bdadd8a874f8592dd52c526c3e0b45edab2b8",
+   "retrieved_utc": "2026-12-12T07:31:46Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "img_0248a92ee44ea1785c7c88e96200c5ed.fits",
+   "product_md5": "0248a92ee44ea1785c7c88e96200c5ed",
+   "bytes": 21026880,
+   "sha256": "c37135d35fef5d042eb089c6b0e98c64959c508eb696f54f583bdf63afedde8d",
+   "retrieved_utc": "2026-12-12T07:32:40Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "img_0bb20a97373739ae18a34171877e9a28.fits",
+   "product_md5": "0bb20a97373739ae18a34171877e9a28",
+   "bytes": 10503360,
+   "sha256": "a98d479e6987d5263c531f590d5816f9d01603033fab5b7b8d5c3fcef1854f1f",
+   "retrieved_utc": "2026-12-12T07:33:22Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "img_0e9bfbaafde86cd4ab221b84784a88df.fits",
+   "product_md5": "0e9bfbaafde86cd4ab221b84784a88df",
+   "bytes": 10532160,
+   "sha256": "1d6f5bf09ef24c5fffff0e03a112bd5504d71e89f369e99c8dbbbc079e6a9efe",
+   "retrieved_utc": "2026-12-12T07:32:34Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "img_1e18f956873686632e84a7242267fe1f.fits",
+   "product_md5": "1e18f956873686632e84a7242267fe1f",
+   "bytes": 5230080,
+   "sha256": "cc901871824727aada891579aeb76f3014bdf705c5b06eb6389ba8add05fc74a",
+   "retrieved_utc": "2026-12-12T07:33:43Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "img_22d6f0b53ea4a66ea3d2d2c3596742d8.fits",
+   "product_md5": "22d6f0b53ea4a66ea3d2d2c3596742d8",
+   "bytes": 10607040,
+   "sha256": "d850181757c8b530bfbfd511275fdd82793af2a332e7e47e6f277791aea3d5ce",
+   "retrieved_utc": "2026-12-12T07:34:07Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "img_2cafee69f835764fc19358e5a6cf64de.fits",
+   "product_md5": "2cafee69f835764fc19358e5a6cf64de",
+   "bytes": 10537920,
+   "sha256": "aceb9c2271644451a3bebd038d63797288c6255ac50bbe6554e51e1b07e7d11d",
+   "retrieved_utc": "2026-12-12T07:32:17Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "img_3c2607910ef6ef06473b44eaf705505e.fits",
+   "product_md5": "3c2607910ef6ef06473b44eaf705505e",
+   "bytes": 10437120,
+   "sha256": "a39197c3f08a7399e164f72254193fc5e660222d06a89cbbd4a52333f6fd34d8",
+   "retrieved_utc": "2026-12-12T07:33:11Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "img_3c4998ef954b62ffbb495fd36878b1e2.fits",
+   "product_md5": "3c4998ef954b62ffbb495fd36878b1e2",
+   "bytes": 10526400,
+   "sha256": "43128f22cb8183aa10ac1ce95bbc87c638968c9e64212ee7f4ece4c96c57b462",
+   "retrieved_utc": "2026-12-12T07:31:54Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "img_3d356d6055398cc806c52ecb972293c7.fits",
+   "product_md5": "3d356d6055398cc806c52ecb972293c7",
+   "bytes": 10457280,
+   "sha256": "cc889aa969a2bc84563b53776dc15add9fc305d96896b35e1e16c8a374305f75",
+   "retrieved_utc": "2026-12-12T07:33:21Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "img_4ee527631dca8f8ba28a813b80f5b5a0.fits",
+   "product_md5": "4ee527631dca8f8ba28a813b80f5b5a0",
+   "bytes": 15782400,
+   "sha256": "ad8b467958661e7233c43cf4bb5d1d4d4c198f8f6747627977e339996bcc295d",
+   "retrieved_utc": "2026-12-12T07:32:15Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "img_567e2fc9d0da897740abe4d53deea462.fits",
+   "product_md5": "567e2fc9d0da897740abe4d53deea462",
+   "bytes": 15684480,
+   "sha256": "15f8c5b0d42a3f88e690672a642744efcff16224a8e5f982a5f4b09dfe0f1726",
+   "retrieved_utc": "2026-12-12T07:31:48Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "img_5a54fd43c8a40c54c38275d9704a1a8d.fits",
+   "product_md5": "5a54fd43c8a40c54c38275d9704a1a8d",
+   "bytes": 15707520,
+   "sha256": "ace24d42c07d1dff9363b18d63a2b5a098f5c7bed838eb8b255c6c0496753cf3",
+   "retrieved_utc": "2026-12-12T07:31:54Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "img_65b47356cfdaf0f06e2294d39f264909.fits",
+   "product_md5": "65b47356cfdaf0f06e2294d39f264909",
+   "bytes": 5238720,
+   "sha256": "42262d95373fff62b5f83389ce941751fc95db6531e20f77a5da780fd4ca9e76",
+   "retrieved_utc": "2026-12-12T07:32:54Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "img_72827bfaf38588651893de804a734602.fits",
+   "product_md5": "72827bfaf38588651893de804a734602",
+   "bytes": 10546560,
+   "sha256": "fb490c830c142c45cf01514ce5029c148feba4c06ce1dcbce1a5de8e83e4428c",
+   "retrieved_utc": "2026-12-12T07:34:33Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "img_81aa62e238ab01493cea06db3a6768d8.fits",
+   "product_md5": "81aa62e238ab01493cea06db3a6768d8",
+   "bytes": 10460160,
+   "sha256": "4b5a7ef7f8266025dc6d7d887a764ad8c3f93355808875358da3ff2f37b15b50",
+   "retrieved_utc": "2026-12-12T07:33:14Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "img_86b2610726ca118329f63c924906c98a.fits",
+   "product_md5": "86b2610726ca118329f63c924906c98a",
+   "bytes": 5284800,
+   "sha256": "4f1abaae52d900695a8d884c062f474d99f7d639a481f9bcf5920ac3a6b842c6",
+   "retrieved_utc": "2026-12-12T07:34:00Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "img_8e06cf6d2d4549d0212d4c1da3ea4135.fits",
+   "product_md5": "8e06cf6d2d4549d0212d4c1da3ea4135",
+   "bytes": 15802560,
+   "sha256": "9112b6b5e3aea012b14a0c08c67612b9c15ee45f032bb6ffd27cc039400d855b",
+   "retrieved_utc": "2026-12-12T07:32:10Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "img_902388ef3f5c20742779b01ef1337d59.fits",
+   "product_md5": "902388ef3f5c20742779b01ef1337d59",
+   "bytes": 10445760,
+   "sha256": "f197ad3c2331cd2fb340474189b298869e552072fde0e33b1e922fab57b8d154",
+   "retrieved_utc": "2026-12-12T07:33:51Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "img_90889a860ed014a04339bdf09fc0b25e.fits",
+   "product_md5": "90889a860ed014a04339bdf09fc0b25e",
+   "bytes": 10474560,
+   "sha256": "8a1db644445d529ad275be9c685f062d0e87ac26a7d10a1c13b985baeeaa1f16",
+   "retrieved_utc": "2026-12-12T07:33:29Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "img_93016fac357b3d85ac28909c8c8ab78e.fits",
+   "product_md5": "93016fac357b3d85ac28909c8c8ab78e",
+   "bytes": 5230080,
+   "sha256": "9e2206c7577c2138361ca5d24541e53b2425bec4e4d75b32f4e542f56917a207",
+   "retrieved_utc": "2026-12-12T07:33:50Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "img_9abb74c398e2c6b1fa620ad5169e7d76.fits",
+   "product_md5": "9abb74c398e2c6b1fa620ad5169e7d76",
+   "bytes": 10537920,
+   "sha256": "41155c8da8f955661478feb8363df6f7ec71c4852012ea7ee1a361082911f013",
+   "retrieved_utc": "2026-12-12T07:33:04Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "img_a93dbb6e3f2c68da72701ff5b1d13f10.fits",
+   "product_md5": "a93dbb6e3f2c68da72701ff5b1d13f10",
+   "bytes": 10463040,
+   "sha256": "fd742bd4f95bd870c5cb154004883da1da05afe683aaa3ba5344d186cb3ef8e7",
+   "retrieved_utc": "2026-12-12T07:31:49Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "img_af69ae70d6652ff39dae0f03e4d17381.fits",
+   "product_md5": "af69ae70d6652ff39dae0f03e4d17381",
+   "bytes": 10509120,
+   "sha256": "9cfac535a489a9d9c8b48b5de414451527aa20e40d2b41348e02ea33b6dd54e5",
+   "retrieved_utc": "2026-12-12T07:33:08Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "img_b14d26cede6a31364730405b74a5d1eb.fits",
+   "product_md5": "b14d26cede6a31364730405b74a5d1eb",
+   "bytes": 5244480,
+   "sha256": "92dad4aa9fda9eb461c51110a3ade34b04893ee41810d3d240015f55a93e6add",
+   "retrieved_utc": "2026-12-12T07:31:43Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "img_b4a8a6eababc5b6271eacf7828f34afa.fits",
+   "product_md5": "b4a8a6eababc5b6271eacf7828f34afa",
+   "bytes": 10497600,
+   "sha256": "b2a073ae593bd2695b5c83704c66bf1fe2e8c2394233d6c2abcb392111f87760",
+   "retrieved_utc": "2026-12-12T07:33:28Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "img_c4131abd6f7adb93d9a8e47ec5142dc6.fits",
+   "product_md5": "c4131abd6f7adb93d9a8e47ec5142dc6",
+   "bytes": 10437120,
+   "sha256": "958853013a88026eb7e3d2adccd2d63ac3c39a9d11219102282f1ce649a3ff9f",
+   "retrieved_utc": "2026-12-12T07:32:55Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "img_cfee2b0e4a41200b8afe944b189edff9.fits",
+   "product_md5": "cfee2b0e4a41200b8afe944b189edff9",
+   "bytes": 21021120,
+   "sha256": "3d12caec28c2861ddbeaf67a191a8166e83433ffb242c0224c748fb7c7a9125f",
+   "retrieved_utc": "2026-12-12T07:32:45Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "img_d78c48cd5e6e39a4c3164c5024a12235.fits",
+   "product_md5": "d78c48cd5e6e39a4c3164c5024a12235",
+   "bytes": 10512000,
+   "sha256": "182dc48f3eae586f721b4191233c8f52a1def8f44606323db263e9124d6b0c48",
+   "retrieved_utc": "2026-12-12T07:32:53Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "img_d95cf967b3beccbb688246119c2b3dbc.fits",
+   "product_md5": "d95cf967b3beccbb688246119c2b3dbc",
+   "bytes": 5304960,
+   "sha256": "11bcdcf759fd5daf05208a59526dbb8098ae570ba3a9490e5be14925e973f7a6",
+   "retrieved_utc": "2026-12-12T07:33:51Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "img_df1adbd27008ea4afb1532c3a7115927.fits",
+   "product_md5": "df1adbd27008ea4afb1532c3a7115927",
+   "bytes": 5230080,
+   "sha256": "5d0cb7ef97e9085cb6b2aa4fdc3c3ce81e7c72573af740b9598eec8c474da1cd",
+   "retrieved_utc": "2026-12-12T07:33:44Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "img_e1e0198e9ea67dab5a7db21ce0b0c7d7.fits",
+   "product_md5": "e1e0198e9ea67dab5a7db21ce0b0c7d7",
+   "bytes": 10463040,
+   "sha256": "83a12422c714d425cf319cead7477300a78c379c95f35198317e57fd43cb5029",
+   "retrieved_utc": "2026-12-12T07:31:44Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  },
+  {
+   "file": "img_f934ede95832aac516ff8187650d22ba.fits",
+   "product_md5": "f934ede95832aac516ff8187650d22ba",
+   "bytes": 10535040,
+   "sha256": "57d183a70bc28e486ba836382df818e5d54cec9d89bf70343594c114f4247180",
+   "retrieved_utc": "2026-12-12T07:32:37Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "CCD HDUs listed in archive/euclid-ees/review574/results/r3_des_exposures.json (fetched with a copy of r3_des.py fetch); partial-HDU files, so the archive MD5 refers to the full product"
+  }
+ ],
+ "des_full_exposure": [
+  {
+   "file": "full_3d356d6055398cc806c52ecb972293c7.fits.fz",
+   "product_md5": "3d356d6055398cc806c52ecb972293c7",
+   "bytes": 312975360,
+   "sha256": "742d8f5553ed669e740a5710644bf7f8564fe68398ae8060faab2bdb39f7daed",
+   "retrieved_utc": "2026-12-12T07:59:09Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/",
+   "note": "full product; MD5 checked against the archive ID",
+   "md5_verified": true
+  },
+  {
+   "file": "full_891e2986a9c55db42ae52978ac134bcc.fits.fz",
+   "product_md5": "891e2986a9c55db42ae52978ac134bcc",
+   "bytes": 4878720,
+   "sha256": "d457600123a7cc2e8d24439b65a5295bb88481d7f02edbfdd064852969b8da38",
+   "retrieved_utc": "2026-12-12T07:51:53Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/",
+   "note": "full product; MD5 checked against the archive ID",
+   "md5_verified": true
+  }
+ ],
+ "codex_des_crops": [
+  {
+   "key": "c4d_160910_075017",
+   "ccd": "S6",
+   "file": "c4d_160910_075017-S6.fits",
+   "sha256": "47f9c1e9ad39effe52477e5a3e2379fe1679758caaff665b286b152f1280ef9c",
+   "shape": [
+    2514,
+    996
+   ],
+   "has_mask": true,
+   "image_md5": "8fd1046229299afffffcea9be53ffaa9",
+   "mask_md5": "fdb1bba28dcc789bcd7316e77cd6e4bc"
+  },
+  {
+   "key": "c4d_160910_075017",
+   "ccd": "N6",
+   "file": "c4d_160910_075017-N6.fits",
+   "sha256": "ff5b291e3672aed4b9ebdbbe417659d34214d71dfad5a2dc63897f90b92989bb",
+   "shape": [
+    2519,
+    1621
+   ],
+   "has_mask": true,
+   "image_md5": "8fd1046229299afffffcea9be53ffaa9",
+   "mask_md5": "fdb1bba28dcc789bcd7316e77cd6e4bc"
+  },
+  {
+   "key": "c4d_160910_075216",
+   "ccd": "S6",
+   "file": "c4d_160910_075216-S6.fits",
+   "sha256": "a86a153e1a046e17ca0d3ba33b3888f9b69798a5c9eccad39ae57db3bd6d1af4",
+   "shape": [
+    2521,
+    1002
+   ],
+   "has_mask": true,
+   "image_md5": "961d8e1cbbaddf2fb41fad91c35cc63e",
+   "mask_md5": "7976bf0e584cba25f9c17ce1d57e299f"
+  },
+  {
+   "key": "c4d_160910_075216",
+   "ccd": "N6",
+   "file": "c4d_160910_075216-N6.fits",
+   "sha256": "9140f9f8caa3d24f7c39469880f864aee2038bd7afaafcaf42d25b4bed43932e",
+   "shape": [
+    2526,
+    1615
+   ],
+   "has_mask": true,
+   "image_md5": "961d8e1cbbaddf2fb41fad91c35cc63e",
+   "mask_md5": "7976bf0e584cba25f9c17ce1d57e299f"
+  },
+  {
+   "key": "c4d_161118_023626",
+   "ccd": "N22",
+   "file": "c4d_161118_023626-N22.fits",
+   "sha256": "6e1f833ff7d51180e2595ea9d8b321374d88ff108094267bef60de74cad7dd1d",
+   "shape": [
+    3029,
+    771
+   ],
+   "has_mask": true,
+   "image_md5": "9abb74c398e2c6b1fa620ad5169e7d76",
+   "mask_md5": "09028ea4e0fe32a16d648752411dc63d"
+  },
+  {
+   "key": "c4d_161118_023626",
+   "ccd": "N26",
+   "file": "c4d_161118_023626-N26.fits",
+   "sha256": "1f94d55239cacc8053109cd84f387079f2bef6ec8fc048bfb092bc982881629e",
+   "shape": [
+    1817,
+    2046
+   ],
+   "has_mask": true,
+   "image_md5": "9abb74c398e2c6b1fa620ad5169e7d76",
+   "mask_md5": "09028ea4e0fe32a16d648752411dc63d"
+  },
+  {
+   "key": "c4d_161118_023626",
+   "ccd": "N27",
+   "file": "c4d_161118_023626-N27.fits",
+   "sha256": "66d97721ef80074aefc740591410a8acd3030b5deb65f84520ee4500a8f212ac",
+   "shape": [
+    1055,
+    2046
+   ],
+   "has_mask": true,
+   "image_md5": "9abb74c398e2c6b1fa620ad5169e7d76",
+   "mask_md5": "09028ea4e0fe32a16d648752411dc63d"
+  },
+  {
+   "key": "c4d_161118_023827",
+   "ccd": "N22",
+   "file": "c4d_161118_023827-N22.fits",
+   "sha256": "8b256b806cb69906a7a873ffecf65c68e628e4b9df5a1a9b332fcccd356b8477",
+   "shape": [
+    3029,
+    781
+   ],
+   "has_mask": true,
+   "image_md5": "af69ae70d6652ff39dae0f03e4d17381",
+   "mask_md5": "92a31185243a7a7498fa1bedd166394f"
+  },
+  {
+   "key": "c4d_161118_023827",
+   "ccd": "N26",
+   "file": "c4d_161118_023827-N26.fits",
+   "sha256": "917ab809f1f7f191dcf1c8506c3e004612a4224fe9c7d863ab4b7c3582590b60",
+   "shape": [
+    1830,
+    2043
+   ],
+   "has_mask": true,
+   "image_md5": "af69ae70d6652ff39dae0f03e4d17381",
+   "mask_md5": "92a31185243a7a7498fa1bedd166394f"
+  },
+  {
+   "key": "c4d_161118_023827",
+   "ccd": "N27",
+   "file": "c4d_161118_023827-N27.fits",
+   "sha256": "daace2e9c04a150b15db932b7048e65ddc61f5a92eee0da52d4e5418d7e4a778",
+   "shape": [
+    1041,
+    2041
+   ],
+   "has_mask": true,
+   "image_md5": "af69ae70d6652ff39dae0f03e4d17381",
+   "mask_md5": "92a31185243a7a7498fa1bedd166394f"
+  },
+  {
+   "key": "c4d_161205_020939",
+   "ccd": "S16",
+   "file": "c4d_161205_020939-S16.fits",
+   "sha256": "f14814035ba4f34c12c898402ed7896e69c301a75684b47652ed33bcc6d8d743",
+   "shape": [
+    1033,
+    1486
+   ],
+   "has_mask": true,
+   "image_md5": "605483b241e65cf0f97b5f38972df31f",
+   "mask_md5": "a04959619aec0f6e79af927126092722"
+  },
+  {
+   "key": "c4d_161205_020939",
+   "ccd": "S17",
+   "file": "c4d_161205_020939-S17.fits",
+   "sha256": "022753e9835f7eb353fbcc647605e6779b54ab487a797654c816c70e521d05bc",
+   "shape": [
+    1842,
+    1489
+   ],
+   "has_mask": true,
+   "image_md5": "605483b241e65cf0f97b5f38972df31f",
+   "mask_md5": "a04959619aec0f6e79af927126092722"
+  },
+  {
+   "key": "c4d_161205_020939",
+   "ccd": "S10",
+   "file": "c4d_161205_020939-S10.fits",
+   "sha256": "afddc9a702788a138fb873b951a5c021a91cf1f57582b89bec192983e0c070f3",
+   "shape": [
+    1032,
+    1341
+   ],
+   "has_mask": true,
+   "image_md5": "605483b241e65cf0f97b5f38972df31f",
+   "mask_md5": "a04959619aec0f6e79af927126092722"
+  },
+  {
+   "key": "c4d_161205_020939",
+   "ccd": "S11",
+   "file": "c4d_161205_020939-S11.fits",
+   "sha256": "9416a2053804a48f96f90975d59cb1e00daad71d533dc0213c4445d749b9b354",
+   "shape": [
+    1842,
+    1342
+   ],
+   "has_mask": true,
+   "image_md5": "605483b241e65cf0f97b5f38972df31f",
+   "mask_md5": "a04959619aec0f6e79af927126092722"
+  },
+  {
+   "key": "c4d_180909_075025",
+   "ccd": "N6",
+   "file": "c4d_180909_075025-N6.fits",
+   "sha256": "c3edb83461633d984102af79c3043c8eefaed8a1597f9483aeaf10ffc8c098a5",
+   "shape": [
+    1667,
+    1266
+   ],
+   "has_mask": true,
+   "image_md5": "d95cf967b3beccbb688246119c2b3dbc",
+   "mask_md5": "804d8b98fa3a8fd7f1876be057f9f3d4"
+  },
+  {
+   "key": "c4d_181018_043536",
+   "ccd": "N19",
+   "file": "c4d_181018_043536-N19.fits",
+   "sha256": "a267bbca951783305c4efad8610790238b44254d1723f36bbcb9c55929a4fb91",
+   "shape": [
+    1749,
+    1560
+   ],
+   "has_mask": true,
+   "image_md5": "86b2610726ca118329f63c924906c98a",
+   "mask_md5": "b02e6c1278813dc49f5356e9dee7229b"
+  },
+  {
+   "key": "c4d_181107_030711",
+   "ccd": "N23",
+   "file": "c4d_181107_030711-N23.fits",
+   "sha256": "19fc7d99e6889c2ee2752c9f8ae24914d38b7c783ec738b95158dd0563eb3cb6",
+   "shape": [
+    905,
+    1198
+   ],
+   "has_mask": true,
+   "image_md5": "22d6f0b53ea4a66ea3d2d2c3596742d8",
+   "mask_md5": "1474f6221688ea97766da1b3a1e6eb24"
+  },
+  {
+   "key": "c4d_181107_030711",
+   "ccd": "N24",
+   "file": "c4d_181107_030711-N24.fits",
+   "sha256": "1eb9cce2992369265d47df3c18550ea726d56419e18bb852b534c106ca13102b",
+   "shape": [
+    719,
+    1200
+   ],
+   "has_mask": true,
+   "image_md5": "22d6f0b53ea4a66ea3d2d2c3596742d8",
+   "mask_md5": "1474f6221688ea97766da1b3a1e6eb24"
+  }
+ ],
+ "decam_reference_ccds": [
+  {
+   "file": "dq_0056d0f1b09e11518b86a30503b3ff5a.fits",
+   "product_md5": "0056d0f1b09e11518b86a30503b3ff5a",
+   "bytes": 74880,
+   "sha256": "856edb088f8d48f1a3a57abe4d338fab00baf261ef07344778253e58f74819d7",
+   "retrieved_utc": "2026-12-12T08:17:33Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "dq_059aaafd8b1a4c54df92581abac17095.fits",
+   "product_md5": "059aaafd8b1a4c54df92581abac17095",
+   "bytes": 83520,
+   "sha256": "3c37db96f7df8be05b112080cb877a5c76d41cf2eeb8ce0a01c0f0df0a58e048",
+   "retrieved_utc": "2026-12-12T08:15:50Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "dq_0ebe73617cae7385817d678d3c28bbfb.fits",
+   "product_md5": "0ebe73617cae7385817d678d3c28bbfb",
+   "bytes": 74880,
+   "sha256": "2ced414f22f83d894fc74c7764ad79cc175caea23f6bf10d364c2ac975de50c6",
+   "retrieved_utc": "2026-12-12T08:16:29Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "dq_125bcc9d3e705f86dc35b3e6fc3d6260.fits",
+   "product_md5": "125bcc9d3e705f86dc35b3e6fc3d6260",
+   "bytes": 77760,
+   "sha256": "b2ba37913fe78fb4df1fbc7e835451d39dbf468a2e9a8974987a1d110c35e7dc",
+   "retrieved_utc": "2026-12-12T08:15:15Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "dq_165a4a5d354985d24f29fa444f035bc3.fits",
+   "product_md5": "165a4a5d354985d24f29fa444f035bc3",
+   "bytes": 74880,
+   "sha256": "cf01a397ca083ea3a235fa0a0f0019c21264bb56733912aec92c2259f3d244a8",
+   "retrieved_utc": "2026-12-12T08:16:58Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "dq_1f18ae5017bf7bc33d401802edaa9ec6.fits",
+   "product_md5": "1f18ae5017bf7bc33d401802edaa9ec6",
+   "bytes": 77760,
+   "sha256": "5684f4dcf7b8df788fa5723a2746cf797da0a33d630c1f1c3a25ee37dd6a57ee",
+   "retrieved_utc": "2026-12-12T08:17:08Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "dq_204a521b80f60f0d5d3891a55ebd5435.fits",
+   "product_md5": "204a521b80f60f0d5d3891a55ebd5435",
+   "bytes": 74880,
+   "sha256": "03bbc5a17fa6eac54100a54cfb2053967508bf1518c5f3b177077d7e42f2b5ee",
+   "retrieved_utc": "2026-12-12T08:18:00Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "dq_20d8c719053884c69b8d5cf9d5688bb7.fits",
+   "product_md5": "20d8c719053884c69b8d5cf9d5688bb7",
+   "bytes": 95040,
+   "sha256": "6303f5608a7a66d2152e274a40f094fb1368886f32181602944c7a50a08430ac",
+   "retrieved_utc": "2026-12-12T08:14:42Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "dq_216860948924ccbf13902e5f4ae42385.fits",
+   "product_md5": "216860948924ccbf13902e5f4ae42385",
+   "bytes": 92160,
+   "sha256": "6741e7223c3319572bc678819ee76423f62d428df3d4c14d18d33725d23cc887",
+   "retrieved_utc": "2026-12-12T08:02:15Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "dq_2a16e6a2ed72fb856ccf7999b4000445.fits",
+   "product_md5": "2a16e6a2ed72fb856ccf7999b4000445",
+   "bytes": 74880,
+   "sha256": "66d90e52db484b761ecc752eb0430bac8bbc5a668d830758babbab173376a493",
+   "retrieved_utc": "2026-12-12T08:15:49Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "dq_2e3597d80398f5abff85634c3a0a9f27.fits",
+   "product_md5": "2e3597d80398f5abff85634c3a0a9f27",
+   "bytes": 74880,
+   "sha256": "2df02c1f7a28e3692a2f552f3a6a98fb0962d4402f48734e23e87ce88fa26704",
+   "retrieved_utc": "2026-12-12T08:15:37Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "dq_317eb7b171bdda5239dc6ee0e0e88831.fits",
+   "product_md5": "317eb7b171bdda5239dc6ee0e0e88831",
+   "bytes": 86400,
+   "sha256": "8fb7a8287cd46389351dfd65fe0be377fe9722055aecfab92d075dda8eec9bc9",
+   "retrieved_utc": "2026-12-12T08:15:40Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "dq_35898213b810a7ada3433d0413ecd6a6.fits",
+   "product_md5": "35898213b810a7ada3433d0413ecd6a6",
+   "bytes": 83520,
+   "sha256": "41f77355aebfab38f7d7e86caac02e2994e9821900e40f7b97a361fae82b7c56",
+   "retrieved_utc": "2026-12-12T08:15:04Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "dq_37dbe41efe19d1c571a0bcafe6ae9990.fits",
+   "product_md5": "37dbe41efe19d1c571a0bcafe6ae9990",
+   "bytes": 83520,
+   "sha256": "07b4f1185dd6619beb1da41b7d9d0d99f58e84ca57ecf71d590c951418822eee",
+   "retrieved_utc": "2026-12-12T08:16:22Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "dq_3d9c00f154e24cd17497ed205dbca5dc.fits",
+   "product_md5": "3d9c00f154e24cd17497ed205dbca5dc",
+   "bytes": 74880,
+   "sha256": "3a3adb559eee6047cccf89682c0901117a7c8eceb81f2dc9e3db33d1a1af80f1",
+   "retrieved_utc": "2026-12-12T08:16:34Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "dq_54c187fd78b17291ddb5d72158f4f411.fits",
+   "product_md5": "54c187fd78b17291ddb5d72158f4f411",
+   "bytes": 74880,
+   "sha256": "6ae3711cdd6e585ed044f81d0788884c2c29f51d77df2b66d3b6220dc539f8f2",
+   "retrieved_utc": "2026-12-12T08:17:07Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "dq_757806f84fc8de5449a040a81f0bc2d1.fits",
+   "product_md5": "757806f84fc8de5449a040a81f0bc2d1",
+   "bytes": 72000,
+   "sha256": "c0cd2a32daf5632454c523c43a8ff9e0893a0129ebbc0b223b14d3a706bb9cc4",
+   "retrieved_utc": "2026-12-12T08:17:37Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "dq_75fd3515db46ee1e05f0d3b6ef939238.fits",
+   "product_md5": "75fd3515db46ee1e05f0d3b6ef939238",
+   "bytes": 100800,
+   "sha256": "23eab0d8e48c112fc5bec0ef0a3c4060ed2db424046f661e1da8b61903b398dc",
+   "retrieved_utc": "2026-12-12T08:14:55Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "dq_77f9c7944e8dd7ed1334c857ebe600db.fits",
+   "product_md5": "77f9c7944e8dd7ed1334c857ebe600db",
+   "bytes": 72000,
+   "sha256": "ff10d964bd06293947e6151d965389bdf2278922d7050364aafe8f5e1305d30d",
+   "retrieved_utc": "2026-12-12T08:17:31Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "dq_85fe9290133b2d76c35b15328905276b.fits",
+   "product_md5": "85fe9290133b2d76c35b15328905276b",
+   "bytes": 86400,
+   "sha256": "009759136a86e43cb98e084c2a13a0070a9b079ef00c3bf1d2694efbf10bb3b6",
+   "retrieved_utc": "2026-12-12T08:17:40Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "dq_863b950ade4216e7c4876c5c3530b62a.fits",
+   "product_md5": "863b950ade4216e7c4876c5c3530b62a",
+   "bytes": 83520,
+   "sha256": "efe1fa07e258dfa532bb40365b87e27ea92e8a9ad341aab7290cb6955c5b4744",
+   "retrieved_utc": "2026-12-12T08:15:54Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "dq_8e7c1f6235af76172c35c6cbb2b09621.fits",
+   "product_md5": "8e7c1f6235af76172c35c6cbb2b09621",
+   "bytes": 74880,
+   "sha256": "4408616c5f51bd1adcf65f3e515294822114f218a1166481d990d19233e2e50e",
+   "retrieved_utc": "2026-12-12T08:16:22Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "dq_8f3dd65568d2a371c50825f46e1da85b.fits",
+   "product_md5": "8f3dd65568d2a371c50825f46e1da85b",
+   "bytes": 103680,
+   "sha256": "9aa99887cf694080554675926afb3eb68c6e6145bab3dbca8cd4decf8e229e50",
+   "retrieved_utc": "2026-12-12T08:01:20Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "dq_99711fa2c3314a127fc679f5a0736055.fits",
+   "product_md5": "99711fa2c3314a127fc679f5a0736055",
+   "bytes": 72000,
+   "sha256": "fc298b1b3b8d4c0b9d55f7f5655161b8126154fde63b273d75f9d584f1e864bb",
+   "retrieved_utc": "2026-12-12T08:17:28Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "dq_9d504820d337a906a7e9f8ee6a90d57b.fits",
+   "product_md5": "9d504820d337a906a7e9f8ee6a90d57b",
+   "bytes": 89280,
+   "sha256": "7bdb290d5650889d0a7a824ca024e3b8ce71f80958e25f4a105920fdb686b295",
+   "retrieved_utc": "2026-12-12T08:04:41Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "dq_9e2962ba581133af9ed99ae3c3c512dd.fits",
+   "product_md5": "9e2962ba581133af9ed99ae3c3c512dd",
+   "bytes": 74880,
+   "sha256": "0f31ee71b88725899ea22b5d1583c2b332e88e123adff6da4c3396939772bce7",
+   "retrieved_utc": "2026-12-12T08:16:41Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "dq_9e2dca0f140eaf47c07673db9bc49f59.fits",
+   "product_md5": "9e2dca0f140eaf47c07673db9bc49f59",
+   "bytes": 97920,
+   "sha256": "599dc86ed65ede6687d81fe305ce3e88b9872414011d35791eab6b903ed3b0fb",
+   "retrieved_utc": "2026-12-12T08:07:49Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "dq_a6a6daa2c6b1a68f257acf071161bb66.fits",
+   "product_md5": "a6a6daa2c6b1a68f257acf071161bb66",
+   "bytes": 83520,
+   "sha256": "91fc62f0651a6fedc240a4dbdfc6ac8f8b06d64115c0af0663187e54973ac677",
+   "retrieved_utc": "2026-12-12T08:03:38Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "dq_a84391cb7e903d697581a48fcea314d5.fits",
+   "product_md5": "a84391cb7e903d697581a48fcea314d5",
+   "bytes": 77760,
+   "sha256": "c4e94abcbab0fee5d56143db4f3a279dd5b3ec4c0f61c104d30ef8b4b845eec0",
+   "retrieved_utc": "2026-12-12T08:10:20Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "dq_abb559e830dc819360f90cc53b883dfe.fits",
+   "product_md5": "abb559e830dc819360f90cc53b883dfe",
+   "bytes": 83520,
+   "sha256": "58321bf029c0b58a1eb29a988c65510eeea554cbed38b207abf66edaa4e67b09",
+   "retrieved_utc": "2026-12-12T08:08:47Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "dq_ad9ced51defea549e2c854dd5ec1c2cf.fits",
+   "product_md5": "ad9ced51defea549e2c854dd5ec1c2cf",
+   "bytes": 92160,
+   "sha256": "77fdf06ce95f830e922512597c9678afbc2d2f6a0999d02d1527952534484e1c",
+   "retrieved_utc": "2026-12-12T08:14:47Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "dq_b557d5351e66d60754a64086e4a63ccf.fits",
+   "product_md5": "b557d5351e66d60754a64086e4a63ccf",
+   "bytes": 95040,
+   "sha256": "dbb42fe5c5a062e3e6807ca0da43c0a6e7da5b7c009f4774d5cea337bde291dc",
+   "retrieved_utc": "2026-12-12T08:11:03Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "dq_bef8d443021122c3aa5d5154199c21ad.fits",
+   "product_md5": "bef8d443021122c3aa5d5154199c21ad",
+   "bytes": 92160,
+   "sha256": "37ddd35fda0e958c31bd78e18b51358e2f53f432407b6bc6a0b47a0db2b0a59b",
+   "retrieved_utc": "2026-12-12T08:06:55Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "dq_c19f248911c7883bffbfe7ebdf1831f7.fits",
+   "product_md5": "c19f248911c7883bffbfe7ebdf1831f7",
+   "bytes": 72000,
+   "sha256": "9cc7333e5f2b23602ec48d2fb2b4fae78e30a20146caef9d7864260166500341",
+   "retrieved_utc": "2026-12-12T08:17:08Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "dq_c305a9b01434441079b8a3a656a6183f.fits",
+   "product_md5": "c305a9b01434441079b8a3a656a6183f",
+   "bytes": 77760,
+   "sha256": "a1d479f9621e9b76cee0f002f6138300612de01f0aaf41124f962a3caf0e3cca",
+   "retrieved_utc": "2026-12-12T08:17:37Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "dq_ca2fb634e0b634aa76caa2a784aad964.fits",
+   "product_md5": "ca2fb634e0b634aa76caa2a784aad964",
+   "bytes": 86400,
+   "sha256": "bf609a6fb06788702558baf4d4378ba1da2a13de85d71355054647ab19152ec0",
+   "retrieved_utc": "2026-12-12T08:05:28Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "dq_cbc5f3ee84692674f5d930b72f6d03dc.fits",
+   "product_md5": "cbc5f3ee84692674f5d930b72f6d03dc",
+   "bytes": 95040,
+   "sha256": "b542e44f16496b82dc04627f88a897f3918dc7a0e7a725ebf4b8b7c4e2ecf41c",
+   "retrieved_utc": "2026-12-12T08:15:32Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "dq_cc260497f16df76736c6075b96e532b6.fits",
+   "product_md5": "cc260497f16df76736c6075b96e532b6",
+   "bytes": 92160,
+   "sha256": "fd373fdd6f4426a9819fc0c2c131b0da653d49b89cf05969b0798ab2e78e10a6",
+   "retrieved_utc": "2026-12-12T08:16:43Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "dq_cc4a0391a84e245ef0d24202b2978762.fits",
+   "product_md5": "cc4a0391a84e245ef0d24202b2978762",
+   "bytes": 74880,
+   "sha256": "4e843907ceaee5a3a87a819091dff350e19d764dfceea84a8823b3b6522c896d",
+   "retrieved_utc": "2026-12-12T08:17:02Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "dq_cd3e972eba95f7b2add50b475378c76e.fits",
+   "product_md5": "cd3e972eba95f7b2add50b475378c76e",
+   "bytes": 72000,
+   "sha256": "3cccc07160f9562e68198c621c60c938e58a7dc121de49b1ec17711dadf9d12f",
+   "retrieved_utc": "2026-12-12T08:17:05Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "dq_d14b09a7d292b982299933516c2178cc.fits",
+   "product_md5": "d14b09a7d292b982299933516c2178cc",
+   "bytes": 92160,
+   "sha256": "c3c7663acdb90ad809145120919d25368b05fd3a580a40d7021d2f6d4f4b683f",
+   "retrieved_utc": "2026-12-12T08:11:56Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "dq_d1c4c6d79fc9dcfd9de8f98d8a88c8d5.fits",
+   "product_md5": "d1c4c6d79fc9dcfd9de8f98d8a88c8d5",
+   "bytes": 86400,
+   "sha256": "bbae9dcf23f93c195f079f0cf28157075755392de92f0be05e61829baa11d306",
+   "retrieved_utc": "2026-12-12T08:16:20Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "dq_d4be4da432cbd19437ed59e1b831e248.fits",
+   "product_md5": "d4be4da432cbd19437ed59e1b831e248",
+   "bytes": 72000,
+   "sha256": "26abd45cc9b3499f8873d8a1ba86027421f3d849124a643a99e3748f44e302e9",
+   "retrieved_utc": "2026-12-12T08:17:45Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "dq_dd22c18f00309383f1ba65a8f223b3c0.fits",
+   "product_md5": "dd22c18f00309383f1ba65a8f223b3c0",
+   "bytes": 109440,
+   "sha256": "a84e04e5e40e0a549d512b7f4aa1ef798b266b78e9c8da6bd50227bac330f34d",
+   "retrieved_utc": "2026-12-12T08:03:58Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "dq_e70864e6184872de1a7bd813a4910c70.fits",
+   "product_md5": "e70864e6184872de1a7bd813a4910c70",
+   "bytes": 89280,
+   "sha256": "7cb1dd953ebf2360bb543f599aeada8994f7a8d1d93d3346bd47554c3b96088f",
+   "retrieved_utc": "2026-12-12T08:15:09Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "img_08ab7ca3641358824c43469657feac59.fits",
+   "product_md5": "08ab7ca3641358824c43469657feac59",
+   "bytes": 5218560,
+   "sha256": "018a61d5399c151f65c57f463bfdc55bab150a2bba857a9c6eabbaacdf6e87f5",
+   "retrieved_utc": "2026-12-12T08:16:41Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "img_1198e4542384d04e3b160ffe24ac6373.fits",
+   "product_md5": "1198e4542384d04e3b160ffe24ac6373",
+   "bytes": 5232960,
+   "sha256": "a2d588f93017d68295eacf583e193a43c6dfd2214334f3186ee0f75bbd371d43",
+   "retrieved_utc": "2026-12-12T08:04:39Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "img_17c31d711003ae2bde90c4b2664aac23.fits",
+   "product_md5": "17c31d711003ae2bde90c4b2664aac23",
+   "bytes": 5230080,
+   "sha256": "09d809a145e8dbcc6c8a6401f5942983f56fa4cddcbd3763ff798cef15eeb244",
+   "retrieved_utc": "2026-12-12T08:07:47Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "img_1ce31228bef849b0d7876ec61d88f014.fits",
+   "product_md5": "1ce31228bef849b0d7876ec61d88f014",
+   "bytes": 5212800,
+   "sha256": "98a2534d088c5eb152fee9291e554d86e72085b3534fc9e1d9be8c3f70ab5839",
+   "retrieved_utc": "2026-12-12T08:17:36Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "img_221ad8fbb63a5bd18a5acdf81ba73b37.fits",
+   "product_md5": "221ad8fbb63a5bd18a5acdf81ba73b37",
+   "bytes": 5215680,
+   "sha256": "69a8d071ced86d5a11a6cedd96a0655623621e2352e434f7d6a25194f95ce1b3",
+   "retrieved_utc": "2026-12-12T08:16:27Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "img_2a05eec77cef73032e49be600e062e48.fits",
+   "product_md5": "2a05eec77cef73032e49be600e062e48",
+   "bytes": 5218560,
+   "sha256": "a5d3b5cfe363bb0a5af53704c1602aee16547a55f21715ab9e6330a53512a103",
+   "retrieved_utc": "2026-12-12T08:15:48Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "img_2c17b851266058925483cbad645a29d7.fits",
+   "product_md5": "2c17b851266058925483cbad645a29d7",
+   "bytes": 5224320,
+   "sha256": "c5b9385e484653f2aafc58fd295dc9ca28b73a5e87fc3c69fe1cf48f682d1a00",
+   "retrieved_utc": "2026-12-12T08:08:45Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "img_32e1ef2f3f688c6aed172da9f59e0fce.fits",
+   "product_md5": "32e1ef2f3f688c6aed172da9f59e0fce",
+   "bytes": 5218560,
+   "sha256": "6287d313004db1034de735acbd22a1b54e2ce6e04bcc3b632799d475224b9e8b",
+   "retrieved_utc": "2026-12-12T08:17:32Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "img_3683cb756f824b74df707bb0d37cc43c.fits",
+   "product_md5": "3683cb756f824b74df707bb0d37cc43c",
+   "bytes": 5218560,
+   "sha256": "4b256396db32e1c2f203502052240d3f2024415c18be9f9afff6e031f9fc9398",
+   "retrieved_utc": "2026-12-12T08:17:38Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "img_37d7dee3645527527a4e606f72870198.fits",
+   "product_md5": "37d7dee3645527527a4e606f72870198",
+   "bytes": 5224320,
+   "sha256": "8c8eeb64b9ca6a51395ea158aeb11dcee5224e8d72d187b8198867e40461e92b",
+   "retrieved_utc": "2026-12-12T08:15:53Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "img_3afe83c8b1d67b57afd892ee3bffb128.fits",
+   "product_md5": "3afe83c8b1d67b57afd892ee3bffb128",
+   "bytes": 5230080,
+   "sha256": "19438694b78086de9e1aa6ba174a5b0ed12ee8349ff763813c7717d7e7ae38a8",
+   "retrieved_utc": "2026-12-12T08:11:01Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "img_3c339c4fe3a54f9aa7a98f643efff330.fits",
+   "product_md5": "3c339c4fe3a54f9aa7a98f643efff330",
+   "bytes": 5209920,
+   "sha256": "2506086387283966be08dba9596412fbdbd675ae8f071e8973f31cae4e2dd7fe",
+   "retrieved_utc": "2026-12-12T08:17:25Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "img_49774478956dc9464c52a2ee897e0b7a.fits",
+   "product_md5": "49774478956dc9464c52a2ee897e0b7a",
+   "bytes": 5232960,
+   "sha256": "e58d39308c7bad627f373840352ec5aefd8fb285534a257e04960948a2c2a3ca",
+   "retrieved_utc": "2026-12-12T08:06:53Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "img_4e434956b3a2654c9b6afd648013882c.fits",
+   "product_md5": "4e434956b3a2654c9b6afd648013882c",
+   "bytes": 5215680,
+   "sha256": "3fbf60676c6256ae2087494252e6ac9b7cceda827e9d8c4c36a45e0e254544aa",
+   "retrieved_utc": "2026-12-12T08:14:25Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "img_562b0c1ee2ab89210c2fab30f1ff73cb.fits",
+   "product_md5": "562b0c1ee2ab89210c2fab30f1ff73cb",
+   "bytes": 5221440,
+   "sha256": "987604e202389fc96d092a257173a0573e6a3329f9bc35f90ca20c7ef9e6dbdb",
+   "retrieved_utc": "2026-12-12T08:17:00Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "img_572d8d04f0d6d686b8bfeed03ee820f1.fits",
+   "product_md5": "572d8d04f0d6d686b8bfeed03ee820f1",
+   "bytes": 5221440,
+   "sha256": "e28665598be59ba0a5a42faab47d6591c5956af9b189b08dbb19f7d12e2fef94",
+   "retrieved_utc": "2026-12-12T08:15:13Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "img_57b6a9940061a511e56a93f52b1e2b63.fits",
+   "product_md5": "57b6a9940061a511e56a93f52b1e2b63",
+   "bytes": 5209920,
+   "sha256": "293901e01329592be3809c212cc00da534b87709acc17bb27557334e9b63cca1",
+   "retrieved_utc": "2026-12-12T08:17:57Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "img_5a688f186e4e3a10a79b21521f3a363d.fits",
+   "product_md5": "5a688f186e4e3a10a79b21521f3a363d",
+   "bytes": 5209920,
+   "sha256": "907b5a4f333d305c31b78562af0c99fecffddfdc82e1fb8a74e3c65893a65697",
+   "retrieved_utc": "2026-12-12T08:15:24Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "img_61e75d2352bfa28ae5a47764ec0b9bef.fits",
+   "product_md5": "61e75d2352bfa28ae5a47764ec0b9bef",
+   "bytes": 5215680,
+   "sha256": "8e0269ab9fbb272eaf2f75b5de54003b022448973a8848ee2c7fabbda573e3a1",
+   "retrieved_utc": "2026-12-12T08:15:52Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "img_65a9bdf915756203997bbb4b4f324edd.fits",
+   "product_md5": "65a9bdf915756203997bbb4b4f324edd",
+   "bytes": 5232960,
+   "sha256": "e9d366bc6fe4e0df7b4dbfa993b16b0990a14eccf68534a57cfd251a8bd72b50",
+   "retrieved_utc": "2026-12-12T08:03:56Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "img_65f2d3fc9f2618b8cc4b4aa5eaf5bee8.fits",
+   "product_md5": "65f2d3fc9f2618b8cc4b4aa5eaf5bee8",
+   "bytes": 5218560,
+   "sha256": "b0e860b3e3d67422180e0efa4048e96680c253d6262651b8102d5bea0adefb5a",
+   "retrieved_utc": "2026-12-12T08:15:39Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "img_6fe43fc4183dc2e478ea7c518201248e.fits",
+   "product_md5": "6fe43fc4183dc2e478ea7c518201248e",
+   "bytes": 5218560,
+   "sha256": "83e4c642a8fb80e2404d80b6a72f8a61efcfcd7d4dd2bb42f4242c2209f5aa56",
+   "retrieved_utc": "2026-12-12T08:14:44Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "img_73793003164e06e5c72e10f221790f07.fits",
+   "product_md5": "73793003164e06e5c72e10f221790f07",
+   "bytes": 5224320,
+   "sha256": "f98ee9d2442c85fdc28300f0b0b522abb174beb476cdc513491662be38be13b9",
+   "retrieved_utc": "2026-12-12T08:15:02Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "img_779fa7e3096c035c347093cd55d7764d.fits",
+   "product_md5": "779fa7e3096c035c347093cd55d7764d",
+   "bytes": 5224320,
+   "sha256": "7b5c0ce1ba1c5b194988a0efc7551a698d45c9ad96fa874f7f1b0a61529e9bf5",
+   "retrieved_utc": "2026-12-12T08:03:22Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "img_7cce2e9ba8624c0bafbe040961e7964a.fits",
+   "product_md5": "7cce2e9ba8624c0bafbe040961e7964a",
+   "bytes": 5218560,
+   "sha256": "732c6a43fa435fabbc1e64919604447fcb87e69079d8680eed1bf43bebae6f13",
+   "retrieved_utc": "2026-12-12T08:16:56Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "img_7f40c6658bc45c41d342f93e4ec85440.fits",
+   "product_md5": "7f40c6658bc45c41d342f93e4ec85440",
+   "bytes": 5232960,
+   "sha256": "0e1e4a0fec2f8ac26c53645516ee63e3f7a854cf3d97b6a10578cf9b71eebedc",
+   "retrieved_utc": "2026-12-12T08:05:26Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "img_829e091c101aca4b1f4a3637efd0123d.fits",
+   "product_md5": "829e091c101aca4b1f4a3637efd0123d",
+   "bytes": 5218560,
+   "sha256": "3a9dedc1f327b279d65cc145df32249c5a8b60c9e5b340389811c9c51707b3c2",
+   "retrieved_utc": "2026-12-12T08:16:39Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "img_835821874c23d75e391cb7ee43fe07d8.fits",
+   "product_md5": "835821874c23d75e391cb7ee43fe07d8",
+   "bytes": 5221440,
+   "sha256": "c66f80ad0e0dffc2540374f47a3d9b43c0a1b466a6eeba2b59a3306e19a90c04",
+   "retrieved_utc": "2026-12-12T08:15:55Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "img_8589b0835c501343d503b5886a685fd5.fits",
+   "product_md5": "8589b0835c501343d503b5886a685fd5",
+   "bytes": 5221440,
+   "sha256": "fa51a20f6133a63eb722090a6bfe4e9aa385a0fbb2a5c4d2fddc0d41fe5628a0",
+   "retrieved_utc": "2026-12-12T08:14:40Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "img_86454e36e51baac2780d2b9d9078e89c.fits",
+   "product_md5": "86454e36e51baac2780d2b9d9078e89c",
+   "bytes": 5221440,
+   "sha256": "1a0d2eb34e514ebe41d689bcbef8d003a6ca8793f3c5f1f89c9179a8233441aa",
+   "retrieved_utc": "2026-12-12T08:17:03Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "img_8aebbb710ea5fdfdaf81810be688c752.fits",
+   "product_md5": "8aebbb710ea5fdfdaf81810be688c752",
+   "bytes": 5232960,
+   "sha256": "65ed6caec8f0231e84ade3098bb098ee23cf5a8fe9ea95108d2fe0b8ab911575",
+   "retrieved_utc": "2026-12-12T08:02:10Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "img_9a9ded28eff8d5861c03c46a25fbaff3.fits",
+   "product_md5": "9a9ded28eff8d5861c03c46a25fbaff3",
+   "bytes": 5215680,
+   "sha256": "f33e7c8891129ed576c494aa1c2d8a5ffd8a09ac2819f0fa14e6664841e071b9",
+   "retrieved_utc": "2026-12-12T08:17:30Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "img_a107027dbc75ab2ba0c77c9ac5c22899.fits",
+   "product_md5": "a107027dbc75ab2ba0c77c9ac5c22899",
+   "bytes": 5227200,
+   "sha256": "7676e189f6ca9f01bbea2d766d59715dc0df1085c444cfd4e06de25b5964d658",
+   "retrieved_utc": "2026-12-12T08:09:40Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "img_a398f1e54441338e84a02f90da3bc9a7.fits",
+   "product_md5": "a398f1e54441338e84a02f90da3bc9a7",
+   "bytes": 5224320,
+   "sha256": "8f03018f0aaa18e6ebccc226718cbd709c8f3f8796b0f859f5eec65e900c152b",
+   "retrieved_utc": "2026-12-12T08:15:12Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "img_a582e98d5a0845a830083234e31f2c2a.fits",
+   "product_md5": "a582e98d5a0845a830083234e31f2c2a",
+   "bytes": 5218560,
+   "sha256": "cb29926d980605ffb58a61784c049cfb051b39b1c4e92ab3c0958f60c8bf5ef9",
+   "retrieved_utc": "2026-12-12T08:17:43Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "img_b04a5292a37f79fa85470abd18c15477.fits",
+   "product_md5": "b04a5292a37f79fa85470abd18c15477",
+   "bytes": 5218560,
+   "sha256": "df263b4aea0a77cebb55824f310b2bb6e17a76eeab6c75d0739162c52baf8484",
+   "retrieved_utc": "2026-12-12T08:15:07Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "img_b3e35244fceb8c0792446cdaec374b3b.fits",
+   "product_md5": "b3e35244fceb8c0792446cdaec374b3b",
+   "bytes": 5230080,
+   "sha256": "99938ef187040b0a930592ff2f35ea23cd65b1aa6354818f9a1c5fa2cb3cd2d8",
+   "retrieved_utc": "2026-12-12T08:11:54Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "img_bce3bf3b15b6b9479aa10e9250c8e82c.fits",
+   "product_md5": "bce3bf3b15b6b9479aa10e9250c8e82c",
+   "bytes": 5209920,
+   "sha256": "01a9a813479e3f2f234247c63ba080348774a76b77b4b1671196186381e69af4",
+   "retrieved_utc": "2026-12-12T08:17:36Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "img_bed9aa3193da34b680c659e154f0d576.fits",
+   "product_md5": "bed9aa3193da34b680c659e154f0d576",
+   "bytes": 5221440,
+   "sha256": "fde156836982f1ccead212ca1e9e2199ee7c462a99732728afc2a26575e95a28",
+   "retrieved_utc": "2026-12-12T08:17:05Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "img_c95a469ed6077194b8ccbad4afd63e47.fits",
+   "product_md5": "c95a469ed6077194b8ccbad4afd63e47",
+   "bytes": 5215680,
+   "sha256": "30cfe89e3f9dc40b0ffa4156a67f82190200e512838e1115888b6204b363faaf",
+   "retrieved_utc": "2026-12-12T08:15:44Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "img_cc780d6b36935ed18de3166e4e305295.fits",
+   "product_md5": "cc780d6b36935ed18de3166e4e305295",
+   "bytes": 5221440,
+   "sha256": "9e97d851a75c07cf0cd017cf7deec47257f0e3ed56eb5995bf6843df6c0dc790",
+   "retrieved_utc": "2026-12-12T08:15:38Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "img_cd84dcc5529b8406a263db9b179f71f5.fits",
+   "product_md5": "cd84dcc5529b8406a263db9b179f71f5",
+   "bytes": 5218560,
+   "sha256": "4d06e6c6c926f82554d357b7a6640f8ee942a295ab04c703f4eec767f849f188",
+   "retrieved_utc": "2026-12-12T08:17:05Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "img_d67c7dc4aa7921e560c9800aa8d1d9d5.fits",
+   "product_md5": "d67c7dc4aa7921e560c9800aa8d1d9d5",
+   "bytes": 5232960,
+   "sha256": "d0359dad83afff89be6e777a0fea2fc54c6403e3a63f733b289582cceee99ea8",
+   "retrieved_utc": "2026-12-12T08:01:19Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "img_e36b324e1d1e25d71d78d622b596858c.fits",
+   "product_md5": "e36b324e1d1e25d71d78d622b596858c",
+   "bytes": 5227200,
+   "sha256": "370ba240bdee543009dd9c38e22e9d1d79d9be9763be878878b5f934b065aced",
+   "retrieved_utc": "2026-12-12T08:17:05Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  },
+  {
+   "file": "img_fa32297deb6b3d0f6e4874faff5836fa.fits",
+   "product_md5": "fa32297deb6b3d0f6e4874faff5836fa",
+   "bytes": 5218560,
+   "sha256": "5a6063bd082a00ab81c91d808ac8cd75d3d884c8897246c4f8616bb6be0e4639",
+   "retrieved_utc": "2026-12-12T08:16:32Z",
+   "source": "https://astroarchive.noirlab.edu/api/retrieve/<md5>/?hdus=0,<ccd hdus>",
+   "note": "single CCD per exposure (code/fetch_decam.py)"
+  }
+ ],
+ "legacy_surveys": {
+  "source": "https://portal.nersc.gov/cfs/cosmo/data/legacysurvey/dr10/south/tractor/",
+  "bricks": [
+   "0018p012",
+   "0018p015",
+   "0021p012",
+   "0021p015",
+   "0023p012",
+   "0023p015",
+   "0026p012",
+   "0026p015",
+   "0043p022",
+   "0043p025",
+   "0046p022",
+   "0046p025",
+   "0048p022",
+   "0048p025",
+   "0053p027",
+   "0053p030",
+   "0056p027",
+   "0056p030",
+   "0058p027",
+   "0058p030",
+   "0061p027",
+   "0061p030",
+   "0061p032",
+   "0063p030",
+   "0063p032",
+   "0068p035",
+   "0071p032",
+   "0071p035",
+   "0071p037",
+   "0073p032",
+   "0073p035",
+   "0073p037",
+   "0076p035",
+   "0076p037",
+   "0081p040",
+   "0083p040",
+   "0124p057",
+   "0124p060",
+   "0126p057",
+   "0126p060",
+   "0129p057",
+   "0129p060",
+   "0137p062",
+   "0137p065",
+   "0139p062",
+   "0139p065",
+   "0142p062",
+   "0142p065",
+   "0142p067",
+   "0144p065",
+   "0144p067",
+   "0147p065",
+   "0147p067"
+  ],
+  "bricks_index_sha256": "dc943d702357f93553b9e5d15e87ace38df94eb7095f4100657407b3f9919c5f"
+ },
+ "gaia_dr3": {
+  "source": "https://gea.esac.esa.int/tap-server/tap/sync",
+  "queries": [
+   "12.695_5.875_0.17.json",
+   "12.696_5.874_0.17.json",
+   "12.696_5.875_0.17.json",
+   "12.696_5.876_0.17.json",
+   "13.962_6.344_0.17.json",
+   "13.963_6.342_0.17.json",
+   "13.963_6.343_0.17.json",
+   "13.963_6.344_0.17.json",
+   "13.964_6.343_0.17.json",
+   "13.964_6.344_0.17.json",
+   "13.965_6.341_0.17.json",
+   "13.965_6.342_0.17.json",
+   "13.965_6.343_0.17.json",
+   "13.966_6.343_0.17.json",
+   "13.966_6.510_0.17.json",
+   "13.967_6.343_0.17.json",
+   "13.967_6.509_0.17.json",
+   "13.968_6.342_0.17.json",
+   "13.968_6.343_0.17.json",
+   "13.969_6.342_0.17.json",
+   "13.969_6.509_0.17.json",
+   "13.970_6.508_0.17.json",
+   "14.280_6.507_0.17.json",
+   "14.281_6.507_0.17.json",
+   "14.281_6.508_0.17.json",
+   "14.282_6.508_0.17.json",
+   "14.433_6.672_0.17.json",
+   "14.435_6.671_0.17.json",
+   "14.436_6.672_0.17.json",
+   "14.437_6.673_0.17.json",
+   "2.029_1.336_0.17.json",
+   "2.177_1.359_0.17.json",
+   "2.244_1.410_0.17.json",
+   "2.379_1.477_0.17.json",
+   "2.455_1.385_0.17.json",
+   "2.536_1.528_0.17.json",
+   "4.584_2.393_0.17.json",
+   "4.586_2.393_0.17.json",
+   "4.587_2.392_0.17.json",
+   "4.712_2.447_0.17.json",
+   "5.582_2.849_0.17.json",
+   "5.892_2.847_0.17.json",
+   "5.892_2.848_0.17.json",
+   "6.281_3.149_0.17.json",
+   "6.283_3.147_0.17.json",
+   "7.061_3.471_0.17.json",
+   "7.063_3.469_0.17.json",
+   "7.178_3.440_0.17.json",
+   "7.179_3.439_0.17.json",
+   "7.182_3.603_0.17.json",
+   "7.492_3.603_0.17.json",
+   "7.531_3.633_0.17.json",
+   "8.193_3.996_0.17.json"
+  ]
+ }
+}

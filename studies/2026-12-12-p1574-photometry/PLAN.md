@@ -150,3 +150,30 @@ Chinese site pages. Record the review code error as a linked correction and leav
   ratio to the catalogue was 1.00 ± 0.03 per bin. Injections at the true position returned 1.000.
 - **Configuration.** The settings and assessment rules are in [`config/config.json`](config/config.json),
   committed together with this amendment.
+
+## Amendment 2 (2026-12-12, after the fixed-position fluxes were computed)
+
+This amendment records choices made after the target fluxes had been seen. It does not change the
+frozen assessment rule in `config/config.json`. Its consequences are assessed in `REPORT.md`.
+
+- **Exposure quality cuts (post hoc).** The first joint fit (`results/combined_noqc.json`) had χ² 886.
+  The excess came from 2024 exposures near a 14–14.6 mag star 3.8″ from the target and from exposures
+  under cloud. `code/qc.py` (`results/qc.json`) excludes an exposure for either of two reasons:
+  - Q1: a Legacy Surveys source brighter than 19 mag in the same band lies within 6″;
+  - Q2: the bright-star photometry check is off by more than 0.10 mag, or the zero point is more than
+    0.5 mag below the median for that band and epoch.
+
+  These cuts remove 5 of 61 exposures, all from 2024 (241126 g/r, 250113 g/i, 250114 g). They remove
+  no DES or DECam 2023 exposure, so the frozen comparison of DES with DECam 2023 does not depend on
+  them; only the 2024 value does.
+- **c4d_161205_020939 (2016 r).** The predicted position falls in the chip gap between S17 and S11.
+  This was confirmed on the full exposure (MD5 verified), so the exposure has no measurement.
+- **Additional analyses, not in the plan:**
+  - per-band, colour-free reduced magnitudes (`code/perband.py`);
+  - secondary references: archived Subaru 2020 r2, HSC 2019 g and Euclid VIS (`code/assess.py`);
+  - a static-source check at the DES positions in Legacy Surveys DR10 residual images (`code/static_ls.py`;
+    `code/static_check.py` was uninformative);
+  - a sensitivity run without the position-error flux-loss correction (`combine.py --no-inject-correction`).
+- **Correction to Step 0.** Step 0 suggested that peak selection (Eddington bias) of about 0.4–0.6 mag
+  explained why DES looked bright. This was not borne out. The fixed-position DES fluxes are as bright
+  as, or brighter than, the peak-selected Codex values.
