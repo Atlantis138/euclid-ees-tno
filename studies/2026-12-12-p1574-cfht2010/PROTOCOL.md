@@ -5,3 +5,6 @@ Require independent local stellar calibration, coverage of adopted prediction an
 
 ## Amendment A1 2026-12-12T09:09:16+00:00
 After seeing archived scans, discrepant stellar zero points and zero shifts, and retrieving one SODA file (only SIMPLE signature inspected), add a post-hoc diagnostic. Fetch same five 140 arcsec cuts. On target chips match Legacy point sources (i flux 3–240 nmgy) to SEP peaks within 30 arcsec by modal 1 arcsec translation, refine by median within 1.5 arcsec twice. Require ≥5 matches and radial median residual <0.5 arcsec for diagnostic use. Measure Gaussian matched flux with median stellar seeing and stellar zero point, noise from MAD across chip. Compare uncorrected and corrected fixed nominal positions, inverse variance combine. No blind significance or upgrade. No O-02 recovery test.
+
+## A2 2026-12-12T09:10:01+00:00
+All A1 translations failed (median residual 0.57–1.05 arcsec, large common offsets). Before target photometry, test field distortion with affine fits to A1 pairs. Rematch at 1.0 then 0.6 arcsec. Apply same gate using leave-one-out median residual. Report all failures. Same photometry, check translated blanks on a 5 arcsec lattice within ±30 arcsec around prediction excluding center. Diagnostic only.
