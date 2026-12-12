@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Euclid EES TNO search — overview</title>
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/site.css?v=20261212c">
 <link rel="alternate" hreflang="zh-CN" href="zh/index.html">
-<script src="assets/charts.js"></script>
+<script src="assets/charts.js?v=20261212c"></script>
 </head>
 <body>
 <header class="top"><nav>
@@ -20,45 +20,41 @@
 </nav></header>
 <main>
 <h1>Trans-Neptunian objects in the Ecliptic Euclid Survey</h1>
-<p class="lede">How abundant are faint objects beyond Neptune? We traced slow motion in public Euclid DR1 images across 16.01 deg² of the ecliptic. For one candidate, P1-574, archival images extend a 12.5-hour track to seven years.</p>
-<div class="resources"><a href="candidates.html">Browse 633 tracks</a><a href="survey.html#dens">Surface density</a><a href="p1574.html#latest">Latest results</a><a href="p1574.html#hsc2019">H200024 images</a><a href="p1574.html#orbit">Orbit fits</a><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/brief/Peng_2026_Euclid-EES_slow-movers_P1-574.pdf">Research brief · PDF</a></div>
-<h2>Highlights</h2>
-<div class="tiles">
-  <div class="tile"><div class="v">16.01 deg²</div><div class="k">searched to VIS 26.49 (50 % completeness), 6–7 mas astrometry</div></div>
-  <div class="tile"><div class="v">565</div><div class="k">unidentified moving-object candidates, plus 21 known TNOs recovered</div></div>
-  <div class="tile"><div class="v">27.5 ± 1.4</div><div class="k">objects per deg² brighter than VIS 26, consistent with published counts <span class="label">STAT</span></div></div>
-<div class="tile"><div class="v">86</div><div class="k">curvature distances at ≥3σ, biased towards nearer objects</div></div>
-  <div class="tile"><div class="v">0.023″</div><div class="k">P1-574: out-of-sample prediction of a held-out Subaru night <span class="label">CALC+OBS</span></div></div>
-  <div class="tile"><div class="v">43.0799 AU</div><div class="k">P1-574 semi-major axis, adopted 2016–2023 orbit <span class="label">CALC</span></div></div>
+<p class="lede">In December 2023, Euclid photographed the same patches of sky near the ecliptic several times. We searched the public images for points of light drifting slowly against the stars, looking for objects beyond Neptune.</p>
+<div class="tiles metrics">
+<a class="tile" href="survey.html#perf"><div class="v">16.01 deg²</div><div class="k">Area searched with at least three full-depth stacks</div></a>
+<a class="tile" href="survey.html#cat"><div class="v">565</div><div class="k">Unconfirmed candidates retained</div></a>
+<a class="tile" href="survey.html#dens"><div class="v">27.5 ± 1.4</div><div class="k">Estimated objects per square degree brighter than VIS 26</div></a>
+<a class="tile" href="survey.html#dist"><div class="v">86</div><div class="k">Candidates with measurable curvature (≥ 3σ) for distance estimates</div></a>
 </div>
-
-<h2>P1-574</h2>
+<div class="card sky">
+<h2>Where the 633 tracks appeared</h2>
+<p>Of 633 tracks, 21 matched known trans-Neptunian objects. Visual review of the remaining 612 excluded 47 and retained 565. Their identities still need confirmation.</p>
+<div class="sky-tools" role="group" aria-label="Show tracks"><button type="button" data-view="all" aria-pressed="true">All</button><button type="button" data-view="kept" aria-pressed="false">Candidates</button><button type="button" data-view="known" aria-pressed="false">Known</button><button type="button" data-view="rejected" aria-pressed="false">Rejected</button><button type="button" data-view="distance" aria-pressed="false">Distance subset</button></div>
+<div id="sky-map"></div>
+<div class="sky-foot"><a id="sky-link" href="candidates.html">Open catalogue →</a>
+<span id="sky-info" aria-live="polite"></span></div>
+<p class="small muted">Each point marks the first position of a track. Select a point for its ID and brightness. Right ascension increases leftward and declination upward, in degrees. Gaps may reflect survey coverage.</p>
+</div>
+<script src="assets/sky.js"></script>
+<h2>What can the sample tell us?</h2>
+<div class="grid2 insights">
+<div><h3><a href="survey.html#dens">How common are faint objects?</a></h3>
+<p>Higher magnitudes mean fainter objects. Extending the limit from VIS 25 to 26 nearly quadruples the estimated count per square degree, from 7.0 to 27.5 after correcting for missed detections.</p></div>
+<div><h3><a href="survey.html#nisp">How reliable are the signals?</a></h3>
+<p>Near-infrared measurements suggest a high fraction of genuine objects in two brightness ranges. Most candidates were too faint for the ground-based check. Confirming an individual object requires finding it again at another epoch.</p></div>
+</div>
+<h2>Case study · From 12.5 hours to seven years</h2>
 <div class="feature">
-  <div><div id="blink"></div></div>
-  <div>
-  <p>P1-574 was found in six Euclid VIS stacks taken over 12.5 hours on 30–31 December 2023: a VIS 24.2 point source moving
-  0.198″ per hour. Its motion curvature alone placed it at 37 AU (31.5–45.8 AU) <span class="label">CALC</span>.</p>
-  <ul>
-  <li><b>Subaru HSC, October 2020:</b> recovered on three nights with joint S/N 27.8 <span class="label">OBS</span>.</li>
-  <li><b>Out-of-sample prediction:</b> an orbit fitted without the fourth night predicted its position to 0.023″ <span class="label">CALC+OBS</span>.</li>
-<li><b>Subaru, November 2019.</b> Six exposures show a moving source. Five positions reported independently to the MPC as <a href="p1574.html#hsc2019">H200024</a> strongly support the association with P1-574.</li>
-  <li><b>DES 2016 and 2018, CFHT 2017:</b> measured at the predicted positions; 2018 was predicted from 2016 to 0.067″.</li>
-  <li><b>Adopted fit B with H200024:</b> a = 43.0799 ± 0.0046 AU, e = 0.037746, i = 0.506° <span class="label">CALC</span> — a low-inclination, low-eccentricity orbit typical of the cold classical Kuiper belt <span class="label">HYP</span>.</li>
-<li>Independent reductions support CFHT 2017. The DES evidence in the re-analysis is post hoc, and CFHT 2004 remains disputed.</li>
-  </ul>
-  <p><a href="p1574.html">Full P1-574 record →</a></p>
-  </div>
-</div>
-
-<h2>The survey at a glance</h2>
-<div class="card"><div class="legend"><span><i style="background:var(--c1)"></i>Survey selection</span><span><i style="background:var(--c2)"></i>Distance measurement</span><span><i style="background:var(--c3)"></i>Survey grades</span></div>
-<div id="funnel" class="chart"></div>
-<p class="small muted">Distances and grades are separate tests, each applied to the 565 kept candidates. Hover a bar for details.
-Sources: <code>docs/RESULTS.md</code> §3–4; <code>archive/euclid-ees/data/</code>.</p></div>
-
-<p>The survey grades describe photometric and parallax tests. NISP supports high purity in two magnitude bins but cannot establish motion. DECam recovered only 2 of 6 eligible known objects. The catalogue retains all 565 unconfirmed candidates, including P1-574, whose archival evidence is assessed separately.</p>
+<div><div id="blink"></div></div>
+<div><h3>P1-574</h3>
+<p>Follow the faint point near the marker. On 30–31 December 2023, Euclid recorded six positions in 12.5 hours. The source moved just 0.20 arcseconds per hour.</p>
+<p>Earlier observations in ground-based archives match this track. A prediction for one Subaru night held out of the fit missed the measured position by just 0.023 arcseconds.</p>
+<p>Orbit B spans 2016–2023 and includes five positions from H200024 in 2019. The 2004 and 2010 leads remain under investigation. The candidate is unconfirmed.</p>
+<div class="resources"><a href="p1574.html#latest">Latest findings</a><a href="p1574.html#orbit">Orbit plot</a><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/brief/Peng_2026_Euclid-EES_slow-movers_P1-574.pdf">Research brief · PDF</a></div>
+</div></div>
 <h2>Explore</h2>
-<div class="grid3">
+<div class="grid2 explore">
 <a class="card" href="survey.html" style="text-decoration:none;color:inherit"><h3 style="margin-top:0">Survey results →</h3><p class="muted small">Search performance, the candidate catalogue, distances, surface density and the NISP and DECam tests.</p></a>
 <a class="card" href="p1574.html" style="text-decoration:none;color:inherit"><h3 style="margin-top:0">P1-574 →</h3><p class="muted small">Euclid images, the 2016–2023 observations, the prediction test, the orbit and the independent re-analysis.</p></a>
 <a class="card" href="candidates.html" style="text-decoration:none;color:inherit"><h3 style="margin-top:0">Candidate catalogue →</h3><p class="muted small">All 633 tracks, searchable and sortable.</p></a>
@@ -68,6 +64,6 @@ Sources: <code>docs/RESULTS.md</code> §3–4; <code>archive/euclid-ees/data/</c
 </main>
 <footer>Built from <a href="https://github.com/Atlantis138/euclid-ees-tno">Atlantis138/euclid-ees-tno</a>. Euclid data: ESA Euclid DR1 public release, via NASA IRSA.
 Original pages are preserved under <a href="process.html#archived-pages">archived pages</a>.</footer>
-<script>chartFunnel("funnel"); loadStamps().then(m => euclidBlink("blink", m));</script>
+<script>loadStamps().then(m => euclidBlink("blink", m));</script>
 </body>
 </html>

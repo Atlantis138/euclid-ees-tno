@@ -157,9 +157,9 @@ def survey():
     for b in p2["nisp_bins"]:
         lo, hi = b["bin"]
         bins.append({"bin": f"{lo:.1f}–{hi:.1f}", "valid": b["valid"],
-                     "p_obs": r(b["p_obs"], 3), "n_real": b["n_real"],
-                     "p_b": r(b["p_b"], 3), "n_blank": b["n_blank"],
-                     "p_r": r(b["p_r"], 3), "n_inj": b["n_inj"],
+                     "p_obs": r(b["p_obs"], 3), "n_real": b["n_real"], "k_real": b["k_real"],
+                     "p_b": r(b["p_b"], 3), "n_blank": b["n_blank"], "k_blank": b["k_blank"],
+                     "p_r": r(b["p_r"], 3), "n_inj": b["n_inj"], "k_inj": b["k_inj"],
                      "purity": r(b["purity"], 2)})
     vet = load("data/phase1_vet.json")["counts"]
     decam = {DECAM_EN.get(k, k): v for k, v in p2["decam_counts"].items()}

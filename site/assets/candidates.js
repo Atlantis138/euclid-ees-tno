@@ -9,7 +9,7 @@
     "yes-out": tr("Met · excluded bin", "达标 · 该档不计"),
     "no-out": tr("Below · excluded bin", "未达标 · 该档不计")
   };
-  const rows = await (await fetch(ROOT + "data/candidates.json")).json();
+  const rows = await (await fetch(ROOT + "data/candidates.json?v=20261212c")).json();
   for (const r of rows) {
     if (r.nisp) r.nisp = (r.nisp === "support" ? "yes" : "no") + (r.nisp_bin_valid ? "" : "-out");
     if (r.status === "kept" && !r.decam) r.decam = "outside test";
@@ -44,6 +44,14 @@
   }));
   ["q", "fs", "fn", "fg", "fdist"].forEach(id => document.getElementById(id).addEventListener("input", render));
   fd.addEventListener("input", render);
-  const hash = new URLSearchParams(location.search).get("q"); if (hash) document.getElementById("q").value = hash;
+  const params = new URLSearchParams(location.search);
+  document.getElementById("q").value = params.get("q") || "";
+  const view = params.get("view");
+  if (["known", "rejected", "kept", "distance"].includes(view)) {
+    document.getElementById("fs").value = view === "distance" ? "kept" : view;
+    document.getElementById("fdist").checked = view === "distance";
+  }
+  if (params.has("decam")) fd.value = params.get("decam");
+  if (params.has("nisp")) document.getElementById("fn").value = params.get("nisp");
   render();
 })();

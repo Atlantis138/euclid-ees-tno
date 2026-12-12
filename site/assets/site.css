@@ -130,3 +130,52 @@ main code { overflow-wrap: anywhere; }
   .research [id] { scroll-margin-top: 9rem; }
   .controls :is(input, select) { max-width: 100%; }
 }
+
+/* Overview and survey evidence */
+.metrics { grid-template-columns: repeat(4, minmax(0,1fr)); }
+.metrics a, .explore a { text-decoration: none; color: inherit; }
+.metrics .v { color: #a5cfff; font-size: clamp(20px, 2.5vw, 28px); }
+.metrics .k { margin-top: 5px; color: #ccc; }
+.metrics a:hover, .explore a:hover { border-color: var(--link); }
+.explore a { margin: 0; }
+.sky { background: #11161d; }
+.sky h2, .insights h3, .feature h3 { margin-top: 0; padding: 0; border: 0; }
+.sky-tools, .sky-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.sky-tools button { background: transparent; color: var(--ink); border: 1px solid var(--axis); border-radius: 20px; padding: 7px 12px; cursor: pointer; font: inherit; font-size: 14px; }
+.sky-tools button[aria-pressed="true"] { background: #203956; border-color: #79baff; }
+.sky-tools button:hover { border-color: white; }
+.sky-tools button:is([data-view="kept"],[data-view="known"],[data-view="rejected"])::before { content: "●"; color: #70b9ff; margin-right: 6px; }
+.sky-tools button[data-view="known"]::before { color: #ffb567; }
+.sky-tools button[data-view="rejected"]::before { content: "×"; color: #aaa; }
+.sky-foot { justify-content: space-between; }
+#sky-map svg { display:block; width:100%; max-width:790px; margin:10px auto; cursor:crosshair; }
+#sky-map text { fill: #b8c7d5; font-size: 16px; }
+.survey h2 { scroll-margin-top: 7rem; }
+.survey .research-index div { border-color: #37618a; }
+.survey .result { padding-left: 1em; border-left: 3px solid var(--c3); font-size: 16px; }
+.survey .card details { margin-bottom: 0; }
+.rates { font-variant-numeric: tabular-nums; }
+.rates td, .rates th { text-align: right; vertical-align: middle; }
+.rates :is(th,td):first-child { text-align: left; }
+.rates td span { display: block; background: var(--grid); margin-top: 4px; }
+.rates td i { display:block; height:4px; background:var(--c1); }
+.rates td:nth-child(3) i { background:var(--c3); }
+.rates td:nth-child(4) i { background:var(--c2); }
+.rates .valid { color:#8fe1bb; }
+.outcomes { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
+.outcomes a { display:flex; flex-direction:column; text-decoration:none; border-left:2px solid var(--axis); padding:4px 12px; }
+.outcomes a:hover { border-color: var(--link); text-decoration:underline; }
+.outcomes strong { color:var(--ink); font-size:21px; }
+@media (max-width:760px) {
+  .metrics, .outcomes { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .metrics .tile, .sky, .survey .card { padding: 10px; }
+  .metrics .v { font-size:clamp(16px,4.9vw,22px); }
+  .sky-tools button { padding:6px 9px; font-size:13px; }
+  #sky-map text { font-size:25px; }
+  .survey h2 { scroll-margin-top:9rem; }
+  .rates :is(td,th) { padding:7px 3px; font-size:12px; }
+}
+h1, h2, .metrics .k { text-wrap: balance; }
+.metrics a .k { color: #b8cfeb; }
+.rates small { display: block; font-size: .88em; color: #bcbcbc; }
+#sky-map { max-width: 790px; margin-inline: auto; aspect-ratio: 840 / 530; }

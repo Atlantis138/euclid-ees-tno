@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Euclid EES 海王星外天体搜寻 — 总览</title>
-<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/site.css?v=20261212c">
 <link rel="alternate" hreflang="en" href="../index.html">
 <script>window.SITE_ROOT = "../";</script>
-<script src="../assets/charts.js"></script>
+<script src="../assets/charts.js?v=20261212c"></script>
 </head>
 <body>
 <header class="top"><nav>
@@ -21,45 +21,41 @@
 </nav></header>
 <main>
 <h1>Euclid 黄道巡天中的海王星外天体</h1>
-<p class="lede">海王星轨道以外的暗弱天体有多常见？我们在 Euclid DR1 公开影像中搜寻缓慢移动的点源，覆盖黄道附近 16.01 平方度。借助地面望远镜的存档影像，候选体 P1-574 的观测弧从 12.5 小时延伸到七年。</p>
-<div class="resources"><a href="candidates.html">浏览 633 条轨迹</a><a href="survey.html#dens">面密度</a><a href="p1574.html#latest">最新进展</a><a href="p1574.html#hsc2019">H200024 影像</a><a href="p1574.html#orbit">轨道拟合</a><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/brief/Peng_2026_Euclid-EES_slow-movers_P1-574_zh.pdf">科研简报 · PDF</a></div>
-<h2>主要成果</h2>
-<div class="tiles">
-  <div class="tile"><div class="v">16.01 deg²</div><div class="k">搜寻面积，VIS 26.49 处完备度 50 %，天体测量精度 6–7 mas</div></div>
-  <div class="tile"><div class="v">565</div><div class="k">未证认的移动天体候选，另找回 21 颗已知 TNO</div></div>
-  <div class="tile"><div class="v">27.5 ± 1.4</div><div class="k">VIS 26 以亮每平方度天体数，与已发表计数一致 <span class="label">STAT</span></div></div>
-<div class="tile"><div class="v">86</div><div class="k">个候选体的运动曲率达到 3σ，可据此估距。筛选偏向较近的天体。</div></div>
-  <div class="tile"><div class="v">0.023″</div><div class="k">P1-574：对留出的一晚 Subaru 数据的样本外预测误差 <span class="label">CALC+OBS</span></div></div>
-  <div class="tile"><div class="v">43.0799 AU</div><div class="k">P1-574 半长轴，采用的 2016–2023 轨道 <span class="label">CALC</span></div></div>
+<p class="lede">2023 年 12 月，Euclid 在黄道附近反复拍摄同一片天空。我们在公开影像中追踪相对背景恒星缓慢移动的光点，寻找可能位于海王星轨道以外的天体。</p>
+<div class="tiles metrics">
+<a class="tile" href="survey.html#perf"><div class="v">16.01 deg²</div><div class="k">搜寻面积，每处至少有三张全深度叠加图</div></a>
+<a class="tile" href="survey.html#cat"><div class="v">565</div><div class="k">保留的未确认候选体</div></a>
+<a class="tile" href="survey.html#dens"><div class="v">27.5 ± 1.4</div><div class="k">亮于 VIS 26 等的天体数，平均每平方度</div></a>
+<a class="tile" href="survey.html#dist"><div class="v">86</div><div class="k">可用轨迹弯曲估距的候选体（≥ 3σ）</div></a>
 </div>
-
-<h2>P1-574</h2>
+<div class="card sky">
+<h2>633 条轨迹在天空中的位置</h2>
+<p>633 条轨迹中，21 条对应已知海王星外天体。研究人员逐条检查其余 612 条，剔除 47 条，保留 565 条。确认这些候选的身份还需要更多观测。</p>
+<div class="sky-tools" role="group" aria-label="显示轨迹"><button type="button" data-view="all" aria-pressed="true">全部</button><button type="button" data-view="kept" aria-pressed="false">候选</button><button type="button" data-view="known" aria-pressed="false">已知</button><button type="button" data-view="rejected" aria-pressed="false">剔除</button><button type="button" data-view="distance" aria-pressed="false">可估距候选</button></div>
+<div id="sky-map"></div>
+<div class="sky-foot"><a id="sky-link" href="candidates.html">打开候选总表 →</a>
+<span id="sky-info" aria-live="polite"></span></div>
+<p class="small muted">每点代表一条轨迹的首次观测位置。点选查看编号和亮度。赤经向左增大，赤纬向上增大，单位为度。图中空白也可能来自观测覆盖的空隙。</p>
+</div>
+<script src="../assets/sky.js"></script>
+<h2>这批候选能告诉我们什么？</h2>
+<div class="grid2 insights">
+<div><h3><a href="survey.html#dens">暗弱天体有多常见？</a></h3>
+<p>星等越大，天体越暗。把亮度界限从 VIS 25 等放宽到 26 等，校正漏检后，每平方度估计的累计数量从 7.0 个增至 27.5 个，接近四倍。</p></div>
+<div><h3><a href="survey.html#nisp">怎样判断信号靠不靠谱？</a></h3>
+<p>近红外测量支持两个亮度档内的候选群体有较高的真实天体比例。同期地面影像对多数候选不够深。要确认单个天体，还需要在其他时间再次找到它。</p></div>
+</div>
+<h2>个案 · 从 12.5 小时到七年</h2>
 <div class="feature">
-  <div><div id="blink"></div></div>
-  <div>
-  <p>P1-574 出现在 2023 年 12 月 30–31 日跨越 12.5 小时的六个 Euclid VIS 叠加历元中：一个 VIS 24.2 的点源，每小时移动
-  0.198″。仅凭其运动曲率即可估计距离约 37 AU（31.5–45.8 AU）<span class="label">CALC</span>。</p>
-  <ul>
-  <li><b>Subaru HSC，2020 年 10 月：</b>在三个夜晚被找回，联合 S/N 27.8 <span class="label">OBS</span>。</li>
-  <li><b>样本外预测：</b>用 10 月 15–17 日的数据拟合轨道，预测 14 日的位置，偏差为 0.023″ <span class="label">CALC+OBS</span>。</li>
-<li><b>Subaru，2019 年 11 月。</b>六次曝光均显示同一移动源。第三方向小行星中心（MPC）报告的五个位置组成短弧 <a href="p1574.html#hsc2019">H200024</a>，与影像一起为两者属于同一天体提供了有力证据。</li>
-  <li><b>DES 2016、2018 与 CFHT 2017：</b>在预测位置上测得；2018 年位置由 2016 年数据预测，误差 0.067″。</li>
-  <li><b>采用的轨道 B（含 H200024）：</b>a = 43.0799 ± 0.0046 AU，e = 0.037746，i = 0.506° <span class="label">CALC</span>——低倾角、低偏心率，符合冷经典柯伊伯带天体的典型特征 <span class="label">HYP</span>。</li>
-<li>独立复核支持 CFHT 2017 年的观测。复核中支持 DES 关联的统计量来自事后分析，CFHT 2004 年的证据仍有争议。</li>
-  </ul>
-  <p><a href="p1574.html">P1-574 完整记录 →</a></p>
-  </div>
-</div>
-
-<h2>巡天概览</h2>
-<div class="card"><div class="legend"><span><i style="background:var(--c1)"></i>巡天筛选</span><span><i style="background:var(--c2)"></i>距离测量</span><span><i style="background:var(--c3)"></i>巡天评级</span></div>
-<div id="funnel" class="chart"></div>
-<p class="small muted">距离与评级是两项独立检验，各自作用于 565 个保留候选。悬停查看详情。
-来源：<code>docs/RESULTS.md</code> §3–4；<code>archive/euclid-ees/data/</code>。</p></div>
-
-<p>巡天评级依据测光和视差检验。NISP 在两个星等区间内支持较高的样本纯度，但无法验证单个天体的运动。DECam 仅找回符合条件的 6 个已知天体中的 2 个。目录保留全部 565 个未确认候选体，P1-574 的跨历元证据另行评估。</p>
+<div><div id="blink"></div></div>
+<div><h3>P1-574</h3>
+<p>留意橙色圆圈附近的光点。2023 年 12 月 30–31 日，Euclid 在 12.5 小时内记录了它的六个位置。它每小时只移动约 0.20 角秒。</p>
+<p>我们在地面望远镜的存档中找到与它吻合的更早观测。用其他观测预报 Subaru 留出的一晚，预报与实测只差 0.023 角秒。</p>
+<p>现用的轨道 B 跨越 2016–2023 年，包含 2019 年 H200024 的五个位置。2004 和 2010 年的线索仍待验证。该候选尚未确认。</p>
+<div class="resources"><a href="p1574.html#latest">最新进展</a><a href="p1574.html#orbit">轨道图</a><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/brief/Peng_2026_Euclid-EES_slow-movers_P1-574_zh.pdf">科研简报 · PDF</a></div>
+</div></div>
 <h2>继续浏览</h2>
-<div class="grid3">
+<div class="grid2 explore">
 <a class="card" href="survey.html" style="text-decoration:none;color:inherit"><h3 style="margin-top:0">巡天成果 →</h3><p class="muted small">搜寻性能、候选目录、距离、面密度以及 NISP 与 DECam 检验。</p></a>
 <a class="card" href="p1574.html" style="text-decoration:none;color:inherit"><h3 style="margin-top:0">P1-574 →</h3><p class="muted small">Euclid 影像、2016–2023 年的观测、独立预测检验、轨道与独立复核。</p></a>
 <a class="card" href="candidates.html" style="text-decoration:none;color:inherit"><h3 style="margin-top:0">候选目录 →</h3><p class="muted small">全部 633 条轨迹，可搜索、可排序。</p></a>
@@ -69,6 +65,6 @@
 </main>
 <footer>由 <a href="https://github.com/Atlantis138/euclid-ees-tno">Atlantis138/euclid-ees-tno</a> 构建。Euclid 数据：ESA Euclid DR1 公开发布，经 NASA IRSA 获取。
 原始页面保存在<a href="process.html#archived-pages">存档页面</a>。</footer>
-<script>chartFunnel("funnel"); loadStamps().then(m => euclidBlink("blink", m));</script>
+<script>loadStamps().then(m => euclidBlink("blink", m));</script>
 </body>
 </html>

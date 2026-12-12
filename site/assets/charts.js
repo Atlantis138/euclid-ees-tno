@@ -63,81 +63,57 @@ function xAxis(svg, x, ticks, y, fmt = v => v, label) {
 }
 function vgrid(svg, x, ticks, y0, y1) { for (const t of ticks) el("line", { x1: x(t), x2: x(t), y1: y0, y2: y1, stroke: C.grid }, svg); }
 
-// ---- 1. Survey funnel (horizontal bars; magnitude job) ----
-function chartFunnel(id) {
-  const rows = [
-    [tr("Linked tracks", "关联轨迹"), 633, tr("All tracks linked over 16.01 deg² of EES VIS stacks", "在 16.01 平方度 EES VIS 叠加图上关联出的全部轨迹")],
-    [tr("Unidentified tracks", "未识别轨迹"), 612, tr("Not matched to any known object (21 known TNOs were recovered)", "与任何已知天体都不匹配（另找回 21 个已知 TNO）")],
-    [tr("Kept after visual vetting", "目视审核后保留"), 565, tr("Passed frozen vetting rules 1–4; 47 rejected", "通过冻结的审核规则 1–4；剔除 47 条")],
-    [tr("Single-exposure distance fit", "单次曝光距离拟合"), 177, tr("Kept candidates with a single-exposure fit; method validated on 21 known TNOs (p = 0.64)", "有单次曝光拟合的保留候选；方法用 21 个已知 TNO 验证（p = 0.64）")],
-    [tr("Distance with ≥ 3σ curvature", "弯曲 ≥ 3σ 的距离"), 86, tr("24–59 AU (±25 %); biased low by selection", "24–59 AU（±25%）；因选择效应偏低")],
-    [tr("Grade B (NISP support in a valid bin)", "B 级（有效档内有 NISP 支持）"), 195, tr("NISP support in a bin where the test is valid (population-level evidence)", "在检验有效的亮度档内有 NISP 支持（群体层面的证据）")],
-    [tr("Grade A (requires reliable DECam recovery)", "A 级（需可靠的 DECam 检出）"), 0, tr("DECam recovered only 2 of 6 known objects, so no candidate received grade A", "DECam 仅找回 6 个已知天体中的 2 个，因此没有 A 级候选体")],
-  ];
-  const W = 760, rowH = 34, L = ZH ? 230 : 280, R = 60, H = rows.length * rowH + 30;
-  const svg = svgIn(id, W, H); if (!svg) return;
-  const x = scale(0, 650, L, W - R);
-  vgrid(svg, x, [0, 200, 400, 600], 4, H - 26);
-  rows.forEach(([lab, v, note], i) => {
-    const y = 6 + i * rowH;
-    txt(svg, L - 10, y + 17, lab, { "text-anchor": "end", class: "lbl" });
-    const w = Math.max(0, x(v) - L);
-    const bar = el("path", { d: roundedBar(L, y + 6, w, 16), fill: i >= 5 ? C.c3 : i >= 3 ? C.c2 : C.c1 }, svg);
-    txt(svg, L + w + 6, y + 18, v, { class: "lbl" });
-    const hit = el("rect", { x: 0, y, width: W, height: rowH, fill: "transparent" }, svg);
-    hover(hit, `<b>${lab}</b>: ${v}<br>${note}`);
-  });
-  xAxis(svg, x, [0, 200, 400, 600], H - 26, v => v);
-}
-function roundedBar(x, y, w, h, r = 4) { // 4px rounded data-end, square at the baseline
-  if (w <= 0) return `M${x},${y}h0v${h}h0z`;
-  r = Math.min(r, w, h / 2);
-  return `M${x},${y}h${w - r}a${r},${r} 0 0 1 ${r},${r}v${h - 2 * r}a${r},${r} 0 0 1 -${r},${r}h-${w - r}z`;
-}
-
-// ---- 2. NISP calibration per VIS bin (dot plot, three named series) ----
+// Survey checks. Show rates and counts without requiring pointer hover.
 function chartNisp(id, bins) {
-  const W = 760, H = 300, L = 120, R = 30, T = 20, B = 46;
-  const svg = svgIn(id, W, H); if (!svg) return;
-  const y = scale(0, 1, H - B, T);
-  const band = (W - L - R) / bins.length;
-  for (const t of [0, .25, .5, .75, 1]) { el("line", { x1: L, x2: W - R, y1: y(t), y2: y(t), stroke: C.grid }, svg); txt(svg, L - 8, y(t) + 4, Math.round(t * 100) + "%", { "text-anchor": "end" }); }
-  txt(svg, 14, (T + H - B) / 2, tr("NISP detection rate", "NISP 检出率"), { transform: `rotate(-90 14 ${(T + H - B) / 2})`, "text-anchor": "middle" });
-  el("line", { x1: L, x2: W - R, y1: y(0.05), y2: y(0.05), stroke: C.ink2, "stroke-dasharray": "4 4" }, svg);
-  txt(svg, L + 4, y(0.05) - 5, tr("5 % blank limit", "空白率 5% 上限"));
-  const series = [["p_obs", tr("Candidates", "候选"), C.c1, "n_real"], ["p_r", tr("Injections", "注入假源"), C.c3, "n_inj"], ["p_b", tr("Blank positions", "空白位置"), C.c2, "n_blank"]];
-  bins.forEach((b, i) => {
-    const cx = L + band * (i + .5);
-    txt(svg, cx, H - B + 18, b.bin, { "text-anchor": "middle", class: "lbl" });
-    txt(svg, cx, H - B + 34, b.valid ? tr("✓ valid bin", "✓ 有效档") : tr("✕ not valid", "✕ 不计入"), { "text-anchor": "middle", fill: b.valid ? "#8fe39a" : "#bdbdbd" });
-    series.forEach(([k, name, col], j) => {
-      el("circle", { cx: cx + (j - 1) * 14, cy: y(b[k]), r: 5, fill: col, stroke: C.surface, "stroke-width": 2 }, svg);
-    });
-    const hit = el("rect", { x: cx - band / 2, y: T, width: band, height: H - B - T + 40, fill: "transparent" }, svg);
-    hover(hit, `<b>VIS ${b.bin}</b> — ${b.valid ? tr("valid (blank rate < 5 %)", "有效（空白率 < 5%）") : tr("not valid", "不计入")}<br>` +
-      series.map(([k, n, , nk]) => `${n}: ${(b[k] * 100).toFixed(1)} % (n = ${b[nk]})`).join("<br>") +
-      (b.purity != null ? `<br>${tr("Purity estimate", "纯度估计")}: ${b.purity}` : ""));
-  });
+  const table = document.createElement("table");
+  table.className = "rates";
+  const header = table.createTHead().insertRow();
+  const labels = ZH ? ["VIS", "候选", "注入", "空白", "计入"] :
+    ["VIS", "Tracks", "Fakes", "Blanks", "Use"];
+  for (const label of labels) {
+    const th = document.createElement("th");
+    th.scope = "col";
+    th.textContent = label;
+    header.append(th);
+  }
+  const body = table.createTBody();
+  for (const b of bins) {
+    const row = body.insertRow();
+    const th = document.createElement("th");
+    th.textContent = b.bin;
+    th.scope = "row";
+    row.append(th);
+    for (const [rate, series] of [[b.p_obs, "real"], [b.p_r, "inj"], [b.p_b, "blank"]]) {
+      const cell = row.insertCell();
+      cell.textContent = +(100 * rate).toFixed(1) + "%";
+      const count = document.createElement("small");
+      count.textContent = b["k_" + series] + "/" + b["n_" + series];
+      cell.append(count);
+      const bar = document.createElement("i");
+      bar.style.width = (100 * rate) + "%";
+      cell.appendChild(document.createElement("span")).append(bar);
+    }
+    const result = row.insertCell();
+    result.textContent = b.valid ? tr("Yes", "是") : tr("No", "否");
+    if (b.valid) result.className = "valid";
+  }
+  document.getElementById(id).replaceChildren(table);
 }
 
-// ---- 3. Phase 2 DECam outcomes (bars, sorted) ----
 function chartDecam(id, counts) {
-  const zh = { "too faint": "太暗", "artefact": "假象", "no coverage": "无覆盖", "should be visible, not seen": "应可见但未见",
+  const names = { "too faint": "太暗", "artefact": "伪迹", "no coverage": "无有效覆盖",
+    "should be visible, not seen": "预期可见但未见",
     "rediscovery (doubtful: gate failed)": "可能匹配（存疑）", "doubtful": "存疑" };
-  const rows = Object.entries(counts).sort((a, b) => b[1] - a[1]).map(([k, v]) => [ZH ? (zh[k] || k) : k === "rediscovery (doubtful: gate failed)" ? "Possible match (doubtful)" : k, v]);
-  const W = 760, rowH = 30, L = 270, R = 60, H = rows.length * rowH + 30;
-  const svg = svgIn(id, W, H); if (!svg) return;
-  const x = scale(0, 400, L, W - R);
-  vgrid(svg, x, [0, 100, 200, 300, 400], 4, H - 26);
-  rows.forEach(([lab, v], i) => {
-    const yy = 6 + i * rowH;
-    txt(svg, L - 10, yy + 16, lab, { "text-anchor": "end", class: "lbl" });
-    const w = Math.max(2, x(v) - L);
-    el("path", { d: roundedBar(L, yy + 5, w, 16), fill: C.c1 }, svg);
-    txt(svg, L + w + 6, yy + 17, v, { class: "lbl" });
-    hover(el("rect", { x: 0, y: yy, width: W, height: rowH, fill: "transparent" }, svg), `<b>${lab}</b>: ${v} ${tr("of 402 candidates", "/ 402 条候选")}`);
-  });
-  xAxis(svg, x, [0, 100, 200, 300, 400], H - 26);
+  const host = document.getElementById(id);
+  host.className = "outcomes";
+  for (const [key, count] of Object.entries(counts).sort((a,b) => b[1]-a[1])) {
+    const link = document.createElement("a");
+    link.href = "candidates.html?decam=" + encodeURIComponent(key);
+    const number = document.createElement("strong");
+    number.textContent = count;
+    link.append(number, ZH ? names[key] : key.startsWith("rediscovery") ? "Possible match (doubtful)" : key);
+    host.append(link);
+  }
 }
 
 // ---- 4. P1-574 illustrative orbit (top-down, ecliptic) ----
@@ -315,5 +291,5 @@ document.addEventListener("DOMContentLoaded", () => {
   document.querySelectorAll("figure img").forEach(img => img.addEventListener("click", () => { li.src = img.src; li.alt = img.alt; lb.style.display = "flex"; }));
 });
 
-async function loadViz() { const r = await fetch(ROOT + "data/viz.json?v=20261212b"); return r.json(); }
+async function loadViz() { const r = await fetch(ROOT + "data/viz.json?v=20261212c"); return r.json(); }
 async function loadStamps() { const r = await fetch(ROOT + "data/p1574_euclid.json"); return r.json(); }
