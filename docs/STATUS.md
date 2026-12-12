@@ -35,6 +35,10 @@ Assessment as of 12 December 2026. See the [survey results](RESULTS.md), [P1-574
 
 [CALC] An [exploratory check](../studies/2026-12-12-p1574-backcast-2023/REPORT.md) leaves out the 2023 data. DES 2016/2018, the 2019 tracklet and Subaru 2020 predict the mean Euclid position within 0.34″ (0.66σ of a 0.54″ × 0.11″ ellipse) and its rate within about 1%. The 2019 and 2020 data alone confine 2023 to a line 0.31″ wide, which Euclid lies 0.18″ from. A single opposition (2019 or 2020 alone) does not constrain 2023. Because the earlier epochs were found near orbits that used Euclid, this tests consistency rather than independence.
 
+### Euclid-agnostic search of the 2020 corridor
+
+[OBS] An [Euclid-agnostic search](../studies/2026-12-12-p1574-blind-2020/REPORT.md) covered the whole 2020 corridor, including the outer tiles unavailable in 2020. It recovered P1-574 without Euclid input. Its registered compatibility test failed because the criterion was too strict ("not recovered"). Its catalogue is dominated by false links (real 1 276, scrambled 1 297). A post-hoc criterion finds P1-574 and one faint mover X (r ≈ 25.5, same rate, detected on 14–16 Oct but not on 17 Oct). X is about 1.2 mag fainter than the Euclid source and would need a ≈ 141 AU, so P1-574 remains the only consistent counterpart [HYP, post hoc] (Q-14).
+
 ### Conditional orbit comparisons and early search
 
 [CALC] [Four fits and 1999–2015 archive search](../studies/2026-12-12-p1574-early-search/REPORT.md) reproduce the original A fit. Adding H200024 and the provisional 2010 normal point to A narrows the September 2004 major-axis uncertainty from 1.68″ to 0.40″. [STAT] No additional epoch passes the fixed criteria. A single 2006 image contains a pixel spike and a nearby residual. The 2015 signal weakens after template subtraction. Incomplete Suprime-Cam coverage and low recovery limit the search. The 2010 extension remains exploratory.
