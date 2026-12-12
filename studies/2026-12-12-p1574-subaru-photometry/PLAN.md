@@ -92,3 +92,13 @@ The question is whether this difference is in the object or in the measurement. 
     0.02–0.09 mag; the zero-point systematic per night is 0.005–0.022 mag.
 - **Start of measurement:** the target flux is measured only after this plan, the config and the code
   are committed.
+
+## Amendment 1 (2026-12-12, after the target fluxes were computed)
+
+- **Post-hoc analyses added to `code/hsc_diag.py`:**
+  - control light curves of LS point sources with r = 23–24.5, measured in the same way as the target;
+  - the correlation between target flux and seeing.
+
+  Both were prompted by the night-to-night and within-night scatter of the target. D1–D3 were run as
+  planned. D2 emulates Codex's estimator on stacks of stars, not of difference images.
+- **No change** to the frozen rule, the primary variant or the settings.

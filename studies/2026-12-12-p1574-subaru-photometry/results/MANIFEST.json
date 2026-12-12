@@ -1,0 +1,569 @@
+{
+ "generated_utc": "2026-12-12T09:35:13Z",
+ "hscla_corr": {
+  "access": "HSCLA account (proxy-injected in this environment; credentials not stored)",
+  "files": [
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03209/HSC-R2/corr/CORR-0229758-029.fits",
+    "bytes": 58795200,
+    "sha256": "b2257b8d9c851e4a7e853201a2506d42d76841f3638af5f6ee382859c10e1c88"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03209/HSC-R2/corr/CORR-0229760-029.fits",
+    "bytes": 58792320,
+    "sha256": "a7797ddf42fb4cdb1c2acc00561f63c89b496aa100dedaf1100bb83237db1a08"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03209/HSC-R2/corr/CORR-0229770-029.fits",
+    "bytes": 58806720,
+    "sha256": "212688e8cc11b7566934ff5541508784fad66a1492c478bbe113fc39cbd85bcb"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03209/HSC-R2/corr/CORR-0229772-029.fits",
+    "bytes": 58844160,
+    "sha256": "b77e0b92191d59fbc9602b5bee9aed4dce762d6451fb73637dc17e4201fdd4f6"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03209/HSC-R2/corr/CORR-0229782-029.fits",
+    "bytes": 58783680,
+    "sha256": "4072f24e4a95e599698e0425eb477a47c7118958d99c73e0116a0a7af9808b93"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03209/HSC-R2/corr/CORR-0229784-029.fits",
+    "bytes": 58800960,
+    "sha256": "7d493213982971c2d7897e46ff9f4cef1e51c376b5bae802b7df447397116c4f"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03209/HSC-R2/corr/CORR-0229794-029.fits",
+    "bytes": 58849920,
+    "sha256": "457b9c96fe0a320cb0c6240f1b1e074faff27143f1638d3d01100f5eb9e1c24d"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03209/HSC-R2/corr/CORR-0229796-029.fits",
+    "bytes": 58841280,
+    "sha256": "7fe2c92b80995b7d827d4136d7177beaa19fd3afea8ea1b4c07f8f0b6cc07a7a"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03209/HSC-R2/corr/CORR-0229806-029.fits",
+    "bytes": 58887360,
+    "sha256": "ae7be4b3660637b0fc0433b88b5d5ed7cca7f9673fb837dfe25b98d031cdbe2d"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03209/HSC-R2/corr/CORR-0229808-029.fits",
+    "bytes": 58896000,
+    "sha256": "b277d772ef1193a1858a3ce5a2093ad6a658e67965b280395a30770c21ad3b30"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03209/HSC-R2/corr/CORR-0229818-029.fits",
+    "bytes": 58893120,
+    "sha256": "56eeba84608c5e1c3155c96072be76f6ea7b841b03bbe04bbb041a63c237e04f"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03209/HSC-R2/corr/CORR-0229820-029.fits",
+    "bytes": 58890240,
+    "sha256": "8904aefa074ea184e29cf2a8ae13bd842a3247db527811e132b1dbea6d502e9b"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03209/HSC-R2/corr/CORR-0229830-029.fits",
+    "bytes": 58901760,
+    "sha256": "8e22d933ec433439c996e3b0c09b641f3ea489e6686da1c74e89c99fd7eccff0"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03209/HSC-R2/corr/CORR-0229832-029.fits",
+    "bytes": 58887360,
+    "sha256": "aef2b4e659bd01399ba31a4393a6a603c0f5ec81edc867e36c607c91c19f5997"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03209/HSC-R2/corr/CORR-0229842-029.fits",
+    "bytes": 59057280,
+    "sha256": "ddcfebb952c21e6e70a7a785836b0cdc5b0b8be666bebccbf7f32bec549453f0"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03209/HSC-R2/corr/CORR-0229844-029.fits",
+    "bytes": 59057280,
+    "sha256": "a5b5f589711bc06554746c33761b996c42f22bc3730f2fbe3f02b99918eeca8b"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03209/HSC-R2/corr/CORR-0229854-029.fits",
+    "bytes": 59040000,
+    "sha256": "eb4b09cc0ec02df55fca5b3433b97b3eeafe678a659938ac57090c2ac23d32af"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03209/HSC-R2/corr/CORR-0229856-029.fits",
+    "bytes": 59051520,
+    "sha256": "423a31d503dbe40523da84c3e923761d5a73279266e80e5673b05dfe4e05648b"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03209/HSC-R2/corr/CORR-0229866-029.fits",
+    "bytes": 59120640,
+    "sha256": "2ab5f968cd54b76aeadca7650d9f658c1c5c8c86620300eac6817edbf80bfd4e"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03209/HSC-R2/corr/CORR-0229868-029.fits",
+    "bytes": 59060160,
+    "sha256": "141d926bed04b5536a25d79b7a557bf649bd19a6edf46a087fcf4b4ef5d93263"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03209/HSC-R2/corr/CORR-0229878-029.fits",
+    "bytes": 59040000,
+    "sha256": "abaefb41ae4a01850422cc42999601fda909250c9a3a5e3c2fe43c91ba9584db"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03209/HSC-R2/corr/CORR-0229880-029.fits",
+    "bytes": 59019840,
+    "sha256": "22ddb1bf1198c1bed6db43f0056aef1e5bda3defed9c139f071cd37571d57abf"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03209/HSC-R2/corr/CORR-0229890-029.fits",
+    "bytes": 58893120,
+    "sha256": "8fae9ad11bb3dd988e03063f5207666b0f1f995753971edf30b4cf5116011036"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03209/HSC-R2/corr/CORR-0229892-029.fits",
+    "bytes": 58633920,
+    "sha256": "9e9c63f8f2db5dbcc27cf771c5160775f16b51d9a24684e6d3ab0995d431d60b"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03210/HSC-R2/corr/CORR-0230168-029.fits",
+    "bytes": 58872960,
+    "sha256": "cf29d673131695e3cf64ce75651a69d44295ff756aad03ace8739ec842183bb8"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03210/HSC-R2/corr/CORR-0230170-029.fits",
+    "bytes": 58852800,
+    "sha256": "cb3dc2c7dcd42f25292057fa1af7066667a1205e1664d08b9a3755b406cd42ff"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03210/HSC-R2/corr/CORR-0230180-029.fits",
+    "bytes": 58919040,
+    "sha256": "0a946d24b19f4f7e5b6acd8f9102182217093b34bffbb54e15b77db72e9cc19b"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03210/HSC-R2/corr/CORR-0230182-029.fits",
+    "bytes": 58904640,
+    "sha256": "b1edda9d41543375a54c9c5552e743a3d7330c2c0fbd23ce3f29e90ba3e0e304"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03210/HSC-R2/corr/CORR-0230192-029.fits",
+    "bytes": 58861440,
+    "sha256": "13d86d2360a801f6e59e81d54b2b1abe3a4cf24cbf00748021e64043e76f93f7"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03210/HSC-R2/corr/CORR-0230194-029.fits",
+    "bytes": 58844160,
+    "sha256": "5d46ca75750f95d29ca1a536ce88b93567e099eff23e04ec19e442b0328eb7cd"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03210/HSC-R2/corr/CORR-0230204-029.fits",
+    "bytes": 58864320,
+    "sha256": "0d07437257602e3beb45ddac63dcb06e33958dd39595fdf7a0b57dddcb0aad39"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03210/HSC-R2/corr/CORR-0230206-029.fits",
+    "bytes": 58792320,
+    "sha256": "d7bbff9bb1ac545ad42c89ac81d8dc4d5cda956b5e3cd4eb2fa87c7d242d39b1"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03210/HSC-R2/corr/CORR-0230216-029.fits",
+    "bytes": 58913280,
+    "sha256": "f8187c08343ede4fe55377011b212d7592364be0402313a3acb7f2d6af539c12"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03210/HSC-R2/corr/CORR-0230218-029.fits",
+    "bytes": 58901760,
+    "sha256": "d746edd41b408ad57a62972c397f7ad622d8eb20c083e92d28bd54d12151de3e"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03210/HSC-R2/corr/CORR-0230228-029.fits",
+    "bytes": 58936320,
+    "sha256": "f19a41a0f0992937673b1433b86e4af046820f5dcbb363b5d401c59259bb7a84"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03210/HSC-R2/corr/CORR-0230230-029.fits",
+    "bytes": 58953600,
+    "sha256": "f8784b8cf9bc347cdfe75ef4d7c5af7a0212c36ceb5f837aa0c8a44af5ee25df"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03210/HSC-R2/corr/CORR-0230240-029.fits",
+    "bytes": 58982400,
+    "sha256": "e7ac1a25334084f10171b987c3bbb9f2dd18754c4c61f5fb89a49a48566f59d3"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03210/HSC-R2/corr/CORR-0230242-029.fits",
+    "bytes": 58953600,
+    "sha256": "c6740b7877ab9c6cf40830a966c95978478f3dfbed13e2c32b9bcb4ecfee3125"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03210/HSC-R2/corr/CORR-0230252-029.fits",
+    "bytes": 58783680,
+    "sha256": "ce4691b9de9600fefab18869a4fffa7781abf183e5b02cf5ad95266488f72487"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03210/HSC-R2/corr/CORR-0230254-029.fits",
+    "bytes": 58904640,
+    "sha256": "f19e94ddc8215b3586b0441e2b161661fe32230fd03a4260295168e969c2892f"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03210/HSC-R2/corr/CORR-0230264-029.fits",
+    "bytes": 58838400,
+    "sha256": "6214cff6055d8fff084ad9d2139385f5037bae0498041d1f8d4f2f1a88490ae2"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03210/HSC-R2/corr/CORR-0230266-029.fits",
+    "bytes": 58875840,
+    "sha256": "0789e5080b366e9def08eac319765066167a1bb4c5662c1ae2bb60049f017332"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03210/HSC-R2/corr/CORR-0230276-029.fits",
+    "bytes": 58973760,
+    "sha256": "67aa364c366c0231c92bd652777a000ae7701f6e35d756c470040b79921574e2"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03210/HSC-R2/corr/CORR-0230278-029.fits",
+    "bytes": 58959360,
+    "sha256": "d6382a38d0660f52664c2d489a4054bf6b32dbb676e8dd465f32a20ca288045a"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03210/HSC-R2/corr/CORR-0230288-029.fits",
+    "bytes": 59048640,
+    "sha256": "e40da203f0d0a259ad1c8b44131d094d83885f5da2794a47ecd5dabc4014eccd"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03210/HSC-R2/corr/CORR-0230290-029.fits",
+    "bytes": 59065920,
+    "sha256": "aa696bdcb45d326c9c94f35817274a8f046477a9303cae11bf57ff54f40189f4"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03210/HSC-R2/corr/CORR-0230300-029.fits",
+    "bytes": 59022720,
+    "sha256": "38cb1f26031205f24221785e3e20002b17dd2ce23fa1bf993883f4613bb1090e"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03210/HSC-R2/corr/CORR-0230302-029.fits",
+    "bytes": 59008320,
+    "sha256": "f0ed1b11bbbed03d8ab2fed746e8f904ee5e3d0abd63fcde3e8d848ac6302156"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03211/HSC-R2/corr/CORR-0230488-036.fits",
+    "bytes": 57274560,
+    "sha256": "cee4ee8cb2993ff8859a01304751e68d1c0b6e4fe1fc3d9d2b28e09e8cac4bbb"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03211/HSC-R2/corr/CORR-0230490-036.fits",
+    "bytes": 57291840,
+    "sha256": "fdb5d65a200679c4823327fb12031584404e9875a562e2461abd36b420c76377"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03211/HSC-R2/corr/CORR-0230500-036.fits",
+    "bytes": 57297600,
+    "sha256": "ffe5127df5771ad942ded742db305b023aed63051dd0b36b290d0e259c166fc2"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03211/HSC-R2/corr/CORR-0230502-036.fits",
+    "bytes": 57303360,
+    "sha256": "258f1daca5703c8c1f20649538dbd7981f6d0e18369f882f77ced4cea396dd25"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03211/HSC-R2/corr/CORR-0230512-036.fits",
+    "bytes": 57389760,
+    "sha256": "3fbc3b4a2bd14f71772fdea18c733d8c914ebd4fbd29f77ce46b83492ad25462"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03211/HSC-R2/corr/CORR-0230514-036.fits",
+    "bytes": 57358080,
+    "sha256": "5ee2449db6bf71035307c816a9eebcf6653ef50753fb206ca4b22d9ef237a2a9"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03211/HSC-R2/corr/CORR-0230524-036.fits",
+    "bytes": 57430080,
+    "sha256": "e907a463851a814402d51809009336a0ba0f6c8bfb10a47c8eed2243312d9983"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03211/HSC-R2/corr/CORR-0230526-036.fits",
+    "bytes": 57427200,
+    "sha256": "08fb416c498bedd158f562e61c2ce87c2395af2b74a5367568a2ff74b9112e46"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03212/HSC-R2/corr/CORR-0230796-036.fits",
+    "bytes": 57539520,
+    "sha256": "bc100c439b5d161d1491a4ddea05d5cd1239cd276a10f2865e2b8038546f3e38"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03212/HSC-R2/corr/CORR-0230806-036.fits",
+    "bytes": 57268800,
+    "sha256": "6e05060e5c4c2d184edc5bee401bdb03033d082c1e1336b76957863b8c14f722"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03212/HSC-R2/corr/CORR-0230808-036.fits",
+    "bytes": 57274560,
+    "sha256": "230fd0a2c2691d546bc61ff8a8ee5b61b4aeac1572b4db7da922ee125b4745de"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03212/HSC-R2/corr/CORR-0230818-036.fits",
+    "bytes": 57317760,
+    "sha256": "e02718ea2deef2e7ad769db6fef9cb0190d931f5e54050a4ac90f7751be97e72"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03212/HSC-R2/corr/CORR-0230820-036.fits",
+    "bytes": 57294720,
+    "sha256": "9ba72ec83ebc57989decaebc6c6edc61b14da4207fe0bda6709985c2b54f8577"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03212/HSC-R2/corr/CORR-0230830-036.fits",
+    "bytes": 57274560,
+    "sha256": "274d947f1c4ff51f67d127464c8e1452cde4baa7db69059625e4ecd2b3786b80"
+   },
+   {
+    "url": "https://hscla.mtk.nao.ac.jp/archive/files/la2020/03212/HSC-R2/corr/CORR-0230832-036.fits",
+    "bytes": 57294720,
+    "sha256": "b24526e8a96f637053ef5f70b1f01fbd6a0b7be2690626828c92e16258325e57"
+   }
+  ]
+ },
+ "hscla_cache": {
+  "repository": "Atlantis138/hscla-cache (private)",
+  "commit": "01ca995226afcbaa7ddc9248655854a026fa127f",
+  "group": "oct14-only",
+  "warps": [
+   {
+    "file": "warp-229756.fits",
+    "sha256": "bbfd3ec874f42a34db4711689b2db458701efa03adb42ab107d8f928a3bfc797"
+   },
+   {
+    "file": "warp-229758.fits",
+    "sha256": "1593bcf542839018ec460694f22ace05f95b63a8865eb43fb6c1c2f0d670ebd0"
+   },
+   {
+    "file": "warp-229760.fits",
+    "sha256": "84cb0e6650a86c694bd7ae62480f4e427f10d6dfcdcfd0c3ac026bb46b6af1f9"
+   },
+   {
+    "file": "warp-229770.fits",
+    "sha256": "5f46b087af6f1df0da5e557cd39d15a2de34ca4e82387f2784785a92708ff771"
+   },
+   {
+    "file": "warp-229772.fits",
+    "sha256": "c88fa390ee53e047dae3fed045606846ddbee9f849752ed2965238a1d3af05a6"
+   },
+   {
+    "file": "warp-229782.fits",
+    "sha256": "cb2bf31c4946bf3ae3b39a7bedbda9a2e50295b8d2c691c2f767ab7d10c162d6"
+   },
+   {
+    "file": "warp-229784.fits",
+    "sha256": "05db7554f3efefa5d45d8b29a35afd04cbaaf556c494518f448910128095ab97"
+   },
+   {
+    "file": "warp-229794.fits",
+    "sha256": "a803ca1b811b6e0505890d7d0dd73a782989f7680b2454e35df1f2a0ca25c601"
+   },
+   {
+    "file": "warp-229796.fits",
+    "sha256": "c7b25c392e9b4670df4801c5d649e17aea9587bb3af2fcea9b1bad16a9bff546"
+   },
+   {
+    "file": "warp-229806.fits",
+    "sha256": "59b95b123ce25885f37b0f66ae7a6327c9aeac3363a230328691b8ebaad677a5"
+   },
+   {
+    "file": "warp-229808.fits",
+    "sha256": "e962bd43ecdcdda1d4ef2bf088c350fce767b9791b2f736daa4a3bddddfc462d"
+   },
+   {
+    "file": "warp-229818.fits",
+    "sha256": "055d7d1ab1a0532777263241039c6e28589dfc05d8bae30b9b0eccfcd5e14d8d"
+   },
+   {
+    "file": "warp-229820.fits",
+    "sha256": "1c76eca721d55574cff5f851f2a39b41142757a9649b0b535ea55f93f3f5822f"
+   },
+   {
+    "file": "warp-229830.fits",
+    "sha256": "aa22f7b0750d5d4fb93f7a41b56848e86d7e0c5fd600b6bd1913df6352d1812a"
+   },
+   {
+    "file": "warp-229832.fits",
+    "sha256": "5a406436f864b42584e19f57b17b949768592937a8a13d1409a7f626595c94a3"
+   },
+   {
+    "file": "warp-229842.fits",
+    "sha256": "75bcba4f2976f002d41117aab7f4b704d6ff5111bb25d32754f848cb8ccacdaf"
+   },
+   {
+    "file": "warp-229844.fits",
+    "sha256": "5a547980ff9960016cd472cb888c241e967f3dc51c84de85c6f44748f68186e7"
+   },
+   {
+    "file": "warp-229854.fits",
+    "sha256": "901b3149da077fb2c23c2cda65e099137ccf2a9cc020fccccf09067dc1350c34"
+   },
+   {
+    "file": "warp-229856.fits",
+    "sha256": "acef411c59e47edf48384e292b8563d73223774626a6d79fbc2ea3326dd4ab77"
+   },
+   {
+    "file": "warp-229866.fits",
+    "sha256": "6ea826b4a7b6d27802d0d18d5384336ef7cdf7a3fc86bc555a9dea104e1cf500"
+   },
+   {
+    "file": "warp-229868.fits",
+    "sha256": "29cbd83453c00e6ca42c3336352cfe4feef5e5b0456a354617ff90422f2babc8"
+   },
+   {
+    "file": "warp-229878.fits",
+    "sha256": "bbd3d437791b7c0d3eb96b5a19d5399a4cafc064ca3b78bfab92deb0f4f25cea"
+   },
+   {
+    "file": "warp-229880.fits",
+    "sha256": "f75bbd6974a2c27b56ae204b69f12ca5568306623c1bdcb57910ef2b23649882"
+   },
+   {
+    "file": "warp-229890.fits",
+    "sha256": "098963a06b6b2725162468ab2f368337bcc0bc8806538d8a385c515a85f353b7"
+   },
+   {
+    "file": "warp-229892.fits",
+    "sha256": "d030b10c9b195039dd190e65bba62b7314a8f10c33b84ca41673241cc97eade5"
+   }
+  ]
+ },
+ "kernel": {
+  "file": "de440s.bsp",
+  "sha256": "c1c7feeab882263fc493a9d5a5b2ddd71b54826cdf65d8d17a76126b260a49f2"
+ },
+ "legacy_surveys": {
+  "source": "https://portal.nersc.gov/cfs/cosmo/data/legacysurvey/dr10/south/tractor/",
+  "bricks": [
+   "0018p012",
+   "0018p015",
+   "0021p012",
+   "0021p015",
+   "0023p012",
+   "0023p015",
+   "0026p012",
+   "0026p015",
+   "0043p022",
+   "0043p025",
+   "0046p022",
+   "0046p025",
+   "0048p022",
+   "0048p025",
+   "0053p027",
+   "0053p030",
+   "0056p027",
+   "0056p030",
+   "0058p027",
+   "0058p030",
+   "0061p027",
+   "0061p030",
+   "0061p032",
+   "0063p030",
+   "0063p032",
+   "0068p035",
+   "0071p032",
+   "0071p035",
+   "0071p037",
+   "0073p032",
+   "0073p035",
+   "0073p037",
+   "0076p035",
+   "0076p037",
+   "0081p040",
+   "0083p040",
+   "0096p045",
+   "0096p047",
+   "0099p045",
+   "0099p047",
+   "0101p047",
+   "0124p057",
+   "0124p060",
+   "0126p057",
+   "0126p060",
+   "0129p057",
+   "0129p060",
+   "0137p062",
+   "0137p065",
+   "0139p062",
+   "0139p065",
+   "0142p062",
+   "0142p065",
+   "0142p067",
+   "0144p065",
+   "0144p067",
+   "0147p065",
+   "0147p067"
+  ]
+ },
+ "gaia_dr3": {
+  "source": "https://gea.esac.esa.int/tap-server/tap/sync",
+  "queries": [
+   "12.695_5.875_0.17.json",
+   "12.696_5.874_0.17.json",
+   "12.696_5.875_0.17.json",
+   "12.696_5.876_0.17.json",
+   "13.962_6.344_0.17.json",
+   "13.963_6.342_0.17.json",
+   "13.963_6.343_0.17.json",
+   "13.963_6.344_0.17.json",
+   "13.964_6.343_0.17.json",
+   "13.964_6.344_0.17.json",
+   "13.965_6.341_0.17.json",
+   "13.965_6.342_0.17.json",
+   "13.965_6.343_0.17.json",
+   "13.966_6.343_0.17.json",
+   "13.966_6.510_0.17.json",
+   "13.967_6.343_0.17.json",
+   "13.967_6.509_0.17.json",
+   "13.968_6.342_0.17.json",
+   "13.968_6.343_0.17.json",
+   "13.969_6.342_0.17.json",
+   "13.969_6.509_0.17.json",
+   "13.970_6.508_0.17.json",
+   "14.280_6.507_0.17.json",
+   "14.281_6.507_0.17.json",
+   "14.281_6.508_0.17.json",
+   "14.282_6.508_0.17.json",
+   "14.433_6.672_0.17.json",
+   "14.435_6.671_0.17.json",
+   "14.436_6.672_0.17.json",
+   "14.437_6.673_0.17.json",
+   "2.029_1.336_0.17.json",
+   "2.177_1.359_0.17.json",
+   "2.244_1.410_0.17.json",
+   "2.379_1.477_0.17.json",
+   "2.455_1.385_0.17.json",
+   "2.536_1.528_0.17.json",
+   "4.584_2.393_0.17.json",
+   "4.586_2.393_0.17.json",
+   "4.587_2.392_0.17.json",
+   "4.712_2.447_0.17.json",
+   "5.582_2.849_0.17.json",
+   "5.892_2.847_0.17.json",
+   "5.892_2.848_0.17.json",
+   "6.281_3.149_0.17.json",
+   "6.283_3.147_0.17.json",
+   "7.061_3.471_0.17.json",
+   "7.063_3.469_0.17.json",
+   "7.178_3.440_0.17.json",
+   "7.179_3.439_0.17.json",
+   "7.182_3.603_0.17.json",
+   "7.492_3.603_0.17.json",
+   "7.531_3.633_0.17.json",
+   "8.193_3.996_0.17.json",
+   "9.833_4.667_0.12.json",
+   "9.833_4.668_0.12.json",
+   "9.870_4.663_0.12.json",
+   "9.870_4.664_0.12.json",
+   "9.871_4.664_0.12.json",
+   "9.948_4.712_0.12.json",
+   "9.986_4.709_0.12.json",
+   "9.987_4.708_0.12.json",
+   "9.987_4.709_0.12.json",
+   "9.987_4.710_0.12.json"
+  ]
+ },
+ "orbit_state": {
+  "file": "$WORK/phot/nodes_state.json (written by studies/2026-12-12-p1574-photometry/code/positions.py)",
+  "sha256": "f365e901956ea07eee8aea1513c1b4c1942440efa162f56b65fc96858fe8196d"
+ }
+}
