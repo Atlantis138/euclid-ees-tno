@@ -1,0 +1,16 @@
+{
+  "study_id": "2026-12-12-p1574-backcast-2023",
+  "kernel_sha256": "c1c7feeab882263fc493a9d5a5b2ddd71b54826cdf65d8d17a76126b260a49f2",
+  "b_reference": {"file": "studies/2026-12-11-p1574-refit-2019/results/f1.json", "chi2": 19.91, "a_au": 43.0799},
+  "reproduction_tolerance": {"chi2_abs": 0.01, "a_au_abs": 1e-5},
+  "fits": {
+    "T1": ["subaru2020", "des", "h200024"],
+    "T2": ["subaru2020", "h200024"],
+    "T3": ["subaru2020"],
+    "T4": ["h200024"]
+  },
+  "profile_rv_au_per_day": {"min": -0.004, "max": 0.004, "step": 1e-05},
+  "chi2_threshold_22": 40.29,
+  "density_per_deg2": 7.0,
+  "ellipse_nsigma": 3
+}
