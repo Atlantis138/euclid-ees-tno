@@ -1,18 +1,32 @@
 # Decisions and constraints register
 
-This file lists every rule, decision and amendment in the original record. Each entry says
-whether it **still applies**. It replaces the overlapping D-series numbering of the
-originals. The originals are not edited. Each entry cites its source, and the source
-text in `archive/euclid-ees/` (in Chinese) is binding if this summary disagrees with it.
+Use the [work guide](../AGENTS.md) to choose the level of preparation and
+[study instructions](../studies/README.md) for the research record. Section G
+applies to new work from 12 December 2026. Instrument and method entries apply
+within their stated domains. A rule for a particular dataset, test or catalogue
+does not automatically extend to unrelated work.
+
+For a historical result, the original report, registered protocol and amendments
+govern interpretation. Consult the Chinese source in `archive/euclid-ees/` where
+a summary differs. The [previous register](https://github.com/Atlantis138/euclid-ees-tno/blob/pre-agent-guidance-20261212/docs/CONSTRAINTS.md)
+preserves the earlier wording. Existing commitments and verdicts stand.
+
+## Maintaining the register
+
+Keep a stable ID for each decision. When a method changes, record its scope,
+reason, evidence, effective date and successor. Mark a completed study-specific
+rule CLOSED and a replaced rule SUPERSEDED. Preserve its source and the meaning
+of earlier results. A one-off debugging choice belongs in the study record.
+Changes to adopted project results or release permissions require explicit approval.
 
 **Status vocabulary**
 
-- **ACTIVE**: applies to all new work unless a new pre-registered protocol replaces it explicitly.
-- **ACTIVE-DEFAULT**: a frozen setting of a finished phase. Reuse it as the default when you rerun or extend that analysis. A new protocol may change it, but must say so.
+- **ACTIVE**: applies within the stated scope. Document and justify a proposed alternative before using it for a new formal test.
+- **ACTIVE-DEFAULT**: use the original setting for reproduction. Record alternatives as separate comparisons.
 - **CLOSED**: applied only within one finished phase. Keep it for interpreting that phase's results. It does not bind new work.
 - **SUPERSEDED**: replaced. The entry names what replaced it.
 - **WITHDRAWN**: a claim or rule that was retracted. The retraction stays visible.
-- **PENDING**: proposed, not adopted. The owner decides.
+- **PENDING**: a proposal. It may be explored within an authorised task. Adoption is a separate decision.
 
 **Source abbreviations** (all under `archive/euclid-ees/`)
 
@@ -35,23 +49,25 @@ P1-574 follow-up), `W-` (withdrawn claims and corrections).
 
 ---
 
-## G. Research governance (all ACTIVE)
+<a id="g-research-governance-all-active"></a>
 
-| ID | Rule | Source |
+## G. Research practice and permissions
+
+| ID | Current practice | Historical basis |
 |---|---|---|
-| G-01 | **Pre-register before looking.** Commit the selection rules, criteria and pass/fail thresholds before you download or inspect the data they judge. Commit time is the evidence. | P0 §5.1; every plan |
+| G-01 | **Pre-register confirmatory tests.** Commit the protocol and configuration before fetching or inspecting evaluation data. State prior exposure, controls and criteria. Exploration, debugging and reproduction need a proportionate record and no advance protocol. | P0 §5.1; every plan |
 | G-02 | **Log every change.** Any change made after pre-registration is logged with its time, what had already been seen, and why it was made. The result under the original rule is still reported. | P0 §5.1; D-series; R3 A1/A2 |
-| G-03 | **Cap post-hoc statistics.** A statistic chosen after seeing results stays labelled "post hoc". Its verdict can be at most one grade above the frozen-rule verdict, as R3-A2 and H-A2 declared (e.g. at most "weak support"). | R3 A2, H-A2; D16; X-D12 |
-| G-04 | **Freeze before reveal.** In a survey search, commit the candidate list before anyone views any unidentified candidate's image. | P1 §6; D11 |
-| G-05 | **Test vetting on real objects first.** Run every automated vetting or classification step on known real objects before it touches candidates. If it rejects real objects at the candidate rate, it is a bug. | P1 report §5.1 (lesson of D11/D12) |
+| G-03 | **Assess post-hoc evidence separately.** Identify data-dependent choices, trials and selection effects. Consider sensitivity and independence. Keep the registered outcome visible. The one-grade limit remains binding for R3-A2 and H-A2 and any protocol specifying it. New studies have no automatic grade adjustment. | R3 A2, H-A2; D16; X-D12 |
+| G-04 | **Blind survey selection.** Commit the candidate list before inspecting unidentified candidate images for a blind evaluation. Document prior inspection when developing methods on familiar images. | P1 §6; D11 |
+| G-05 | **Validate automated vetting.** Apply cuts to known real objects before candidate classification. Investigate unexpected rejection rates and document failures before relying on the classifier. | P1 report §5.1 (lesson of D11/D12) |
 | G-06 | **Trace every loss.** Every lost known object and every lost injected source needs a stated cause. "Unknown" is a valid answer only after you have investigated. | P0 §5.3 |
 | G-07 | **A deep image is not a stationarity test.** "Something is in the deep image there" is not evidence that a source is stationary. A TNO appears in deep stacks of its own field. | P0 §5.2 |
-| G-08 | **Label every number** as measured or estimated. Never fill a failed step with simulated data. | P0 §5.17 |
-| G-09 | **No MPC submission** of any object or measurement without an explicit decision by the project owner. | every plan and report |
-| G-10 | **Candidates stay candidates.** Every candidate, **including P1-574**, is "unconfirmed" until the owner declares otherwise. Reports must keep observational facts, computed results, statistical inference and hypotheses visibly apart (`docs/STATUS.md` defines the labels). | all reports; owner instruction 2026-12-11 |
+| G-08 | **Explain the origin of results.** Distinguish measurements, model outputs and estimates in prose, table headings or captions. Report limitations, failed controls and null results. Never fill a failed step with simulated data. | P0 §5.17 |
+| G-09 | **External actions.** Obtain explicit approval for MPC submissions, correspondence and publication of new results. Keep private communications out of public records. | every plan and report |
+| G-10 | **Evaluate each claim separately.** Assess source reality, linkage, orbit quality and catalogue identity from evidence. Cite MPC records for official status. Changing project designations or adopted claims requires approval. Use [OBS], [CALC], [STAT] and [HYP] for key findings in formal reports. Clear prose suffices elsewhere. | all reports; owner instruction 2026-12-11 |
 | G-11 | **Keep large data out of git.** Large intermediate files are deleted after processing, or kept in external caches with checksums (`docs/DATA.md`). Only small derived products go in git. | P0 §5.12 |
 | G-12 | **Credentials come from the environment** (e.g. `HSCLA_USERNAME`, `HSCLA_PASSWORD`) and are never committed. | SUB REPRODUCE |
-| G-13 | **The archive is read-only.** New analyses go in `studies/<id>/` with their own frozen protocol. | this migration |
+| G-13 | **Preserve original records.** Keep the archive read-only. Place new research in `studies/<id>/` and link corrections to their sources. Use a registered protocol for confirmatory tests. | this migration |
 
 ## T. Time, geometry and astrometric conventions
 
@@ -160,3 +176,4 @@ P1-574 follow-up), `W-` (withdrawn claims and corrections).
 | 2026-12-11 | Register created during the migration to `euclid-ees-tno`. No scientific rule was added, removed or changed. Statuses only classify the existing rules. |
 | 2026-12-11 | Re-imported after `my-pages` `main` advanced to `529a87d` (final review commit, H-A2 recalculated). O-08 updated. |
 | 2026-12-11 | Owner decision on R-02: the project claims only the 2016–2023 arc for P1-574. O-09 changed from PROPOSED to ACTIVE. No archived result was changed. |
+| 2026-12-12 | Revised G-01, G-03–05, G-08–10 and G-13 at the project lead’s request. Separate exploration, technical verification, registered tests and release decisions. No prior protocol, study grade or adopted result changed. |

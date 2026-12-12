@@ -1,0 +1,47 @@
+{
+  "study_id": "2026-12-12-p1574-photometry",
+  "positions": {
+    "code": "code/positions.py",
+    "fit": "nodes: Euclid 2023 + DECam 2023 pilot + Subaru 2020-10-14..17 + H200024 (5 ITF positions) + CFHT 2017 (2 Codex positions); no DES",
+    "fit_code": "archive/euclid-ees/subaru/validation/code/refit.py, unmodified, from a copy in $WORK",
+    "kernel_sha256": "c1c7feeab882263fc493a9d5a5b2ddd71b54826cdf65d8d17a76126b260a49f2",
+    "file": "results/positions_des.json"
+  },
+  "forced": {
+    "seed": 20261219,
+    "stamp_half_px": 12,
+    "fit_half_px": 6,
+    "core_mask_radius_px": 3,
+    "isolation_arcsec": 6.0,
+    "psf_star_mag_range": [17.5, 21.0],
+    "psf_min_stars": 8,
+    "psf_max_stars": 60,
+    "zp_star_mag_range": [17.5, 21.5],
+    "zp_min_stars": 8,
+    "check_star_mag_range": [21.0, 23.0],
+    "ls_subtract_radius_arcsec": 6.0,
+    "ls_flag_radius_arcsec": 2.5,
+    "ls_flag_mag": 24.5,
+    "blank_avoid_bright_mag": 22.0,
+    "blank_avoid_bright_arcsec": 6.0,
+    "n_blanks": 400,
+    "n_inject": 150,
+    "inject_mag": 24.3
+  },
+  "combine": {
+    "flux_estimator": "per exposure: (flux - blank_median) / inject_ratio_offset; sigma = blank MAD sigma / inject_ratio_offset (+ zp error in quadrature)",
+    "exposures": "all DES 2016-2018 g, r, i exposures in review574/results/r3_des_exposures.json whose CCDs contain the position, status ok",
+    "colour_model": "per season one r magnitude; global g-r and r-i fitted jointly to all DES exposures (flux-domain least squares); also reported with fixed g-r = 0.9 +- 0.1, r-i = 0.30 +- 0.10 (cold classical prior)",
+    "reduced_magnitude": "H = m - 5 log10(r Delta) - beta * alpha, beta = 0.14 +- 0.05 mag/deg; r, Delta, alpha from the nodes orbit (two-body heliocentric propagation, DE440s Earth/Sun)",
+    "rotation_allowance_mag": 0.15
+  },
+  "assessment": {
+    "reference": "other epochs: Subaru 2020 r2 (Codex holdout 24.34), DECam 2023 pilot r 24.36, HSC 2019 g (study 2026-12-11-p1574-h200024), Euclid VIS 24.21; plus DECam 2023/2024 re-measured with forced.py where pixels are obtained",
+    "statistic": "z = (H_DES - H_ref) / sqrt(sigma_DES^2 + sigma_ref^2 + rotation_allowance^2), per season and combined DES",
+    "resolved_if": "|z| <= 2 for the combined DES value",
+    "des_fainter_if": "z > 3, or combined DES flux consistent with zero (flux/sigma < 2): DES association questionable; report to owner; adopted orbit unchanged",
+    "des_brighter_if": "z < -3: investigate blending, calibration, variability; orbit unchanged",
+    "intermediate": "2 < |z| <= 3: unresolved tension, reported as such"
+  },
+  "development": "Code is debugged only on 2013 DES CCDs (P1-574 not detected in 2013) at dummy positions, and on stars and blanks; the target flux is not computed before this config is committed."
+}

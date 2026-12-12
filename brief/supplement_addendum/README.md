@@ -24,3 +24,4 @@ The file is for exchange with experts. Before any MPC submission, the following 
 
 - `studies/2026-12-11-p1574-h200024/REPORT.md`: in the HSC-SSP PDR3 images of 2019-11-01, P1-574 is detected in all six g visits, including one not in H200024. No static source is there.
 - `studies/2026-12-11-p1574-refit-2019/REPORT.md`: the 2019 positions are consistent with the 2016–2023 orbit (largest residual 1.2σ). With them included, a = 43.0799 ± 0.0046 AU.
+- `studies/2026-12-12-p1574-photometry/REPORT.md` (2026-12-12): supersedes the photometry note in `brief/supplement/MISSING.md`. The second analysis's DES r ≈ 24.7–25.0 came from a colour-sign error in its code. On a common Legacy Surveys calibration at fixed positions, DES gives H_r = 7.49 ± 0.09 and DECam 2023 7.62 ± 0.14 (consistent). The archived Subaru 2020 r2 magnitude (H_r 8.01 ± 0.07) is 2.8σ fainter than DES. Fitted colours: g−r = 1.14 ± 0.32, r−i = 0.40 ± 0.14.

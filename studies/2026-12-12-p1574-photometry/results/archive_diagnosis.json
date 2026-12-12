@@ -1,0 +1,350 @@
+{
+ "inputs": [
+  "archive/euclid-ees/review574/results/r3_scan_true_A1.json",
+  "archive/euclid-ees/subaru/des/results/analysis-2016/calibration.json",
+  "archive/euclid-ees/subaru/des/results/analysis-2018/calibration.json",
+  "archive/euclid-ees/subaru/des/results/forced-2016/measurements.json",
+  "archive/euclid-ees/subaru/des/results/forced-2018/measurements.json"
+ ],
+ "r_true_assumed": 24.3,
+ "colour_convention": {
+  "review_m_r_minus_m_band": {
+   "r": 0.0,
+   "i": -0.25,
+   "g": 0.6
+  },
+  "review_implied": {
+   "r-i": -0.25,
+   "g-r": -0.6
+  },
+  "codex_implied": {
+   "r-i": 0.25,
+   "g-r": 0.65
+  },
+  "source": [
+   "archive/euclid-ees/review574/code/r3_des.py (Chip.__init__)",
+   "archive/euclid-ees/subaru/validation/code/imaging.py COLORS"
+  ]
+ },
+ "review_season_colour_bias": {
+  "2016": {
+   "bands": {
+    "g": 3,
+    "r": 6,
+    "i": 4
+   },
+   "fwhm_median_arcsec": 1.11947002,
+   "peak": {
+    "s": -0.07732904482161818,
+    "snr": 9.469850662933455,
+    "flux": 7.6637864449946775,
+    "rmag": 27.788891513951057,
+    "sig_s": 0.0005925924358542407
+   },
+   "peak_total_mag_median_fwhm": 24.508112805656342,
+   "bias_mag": {
+    "g-r=0.65,r-i=0.25": {
+     "as_coded": 0.23186170961805846,
+     "sign_fixed": 0.0023793869377838773
+    },
+    "g-r=0.65,r-i=0.35": {
+     "as_coded": 0.2118687838324537,
+     "sign_fixed": -0.02861839797484594
+    },
+    "g-r=0.9,r-i=0.25": {
+     "as_coded": 0.2642682710815058,
+     "sign_fixed": 0.012824641508325272
+    },
+    "g-r=0.9,r-i=0.35": {
+     "as_coded": 0.24367531944819262,
+     "sign_fixed": -0.018468517368577027
+    },
+    "g-r=1.0,r-i=0.25": {
+     "as_coded": 0.27550475002124486,
+     "sign_fixed": 0.01639719358736163
+    },
+    "g-r=1.0,r-i=0.35": {
+     "as_coded": 0.2546996111611321,
+     "sign_fixed": -0.014997626301359882
+    }
+   }
+  },
+  "2017": {
+   "bands": {
+    "g": 5,
+    "r": 3,
+    "i": 3
+   },
+   "fwhm_median_arcsec": 1.12116637,
+   "peak": {
+    "s": -2.232869524367061,
+    "snr": 30.468974080319896,
+    "flux": 22.576590472576754,
+    "rmag": 26.61585411204525,
+    "sig_s": 0.000299603905408667
+   },
+   "peak_total_mag_median_fwhm": 23.331787429010763,
+   "bias_mag": {
+    "g-r=0.65,r-i=0.25": {
+     "as_coded": 0.746112887480106,
+     "sign_fixed": 0.010626352777611371
+    },
+    "g-r=0.65,r-i=0.35": {
+     "as_coded": 0.7301105477915659,
+     "sign_fixed": -0.022193439177272067
+    },
+    "g-r=0.9,r-i=0.25": {
+     "as_coded": 0.8597727426393493,
+     "sign_fixed": 0.058257747893694506
+    },
+    "g-r=0.9,r-i=0.35": {
+     "as_coded": 0.8420187437781632,
+     "sign_fixed": 0.023989088403326576
+    },
+    "g-r=1.0,r-i=0.25": {
+     "as_coded": 0.9012744301327691,
+     "sign_fixed": 0.07493173402169577
+    },
+    "g-r=1.0,r-i=0.35": {
+     "as_coded": 0.8828344989848633,
+     "sign_fixed": 0.04014114580339769
+    }
+   }
+  },
+  "2018": {
+   "bands": {
+    "g": 2,
+    "r": 2,
+    "i": 2
+   },
+   "fwhm_median_arcsec": 1.118802789,
+   "peak": {
+    "s": 2.1661448097845444,
+    "snr": 6.107957520087536,
+    "flux": 6.161583579498018,
+    "rmag": 28.025769140265652,
+    "sig_s": 0.002634592880280895
+   },
+   "peak_total_mag_median_fwhm": 24.74628506749916,
+   "bias_mag": {
+    "g-r=0.65,r-i=0.25": {
+     "as_coded": 0.70098409308072,
+     "sign_fixed": 0.009449658933590085
+    },
+    "g-r=0.65,r-i=0.35": {
+     "as_coded": 0.6824476384844451,
+     "sign_fixed": -0.026819580174792843
+    },
+    "g-r=0.9,r-i=0.25": {
+     "as_coded": 0.8064334656250485,
+     "sign_fixed": 0.051679222161550686
+    },
+    "g-r=0.9,r-i=0.35": {
+     "as_coded": 0.7860240435324399,
+     "sign_fixed": 0.013996184423451907
+    },
+    "g-r=1.0,r-i=0.25": {
+     "as_coded": 0.8447332646109117,
+     "sign_fixed": 0.06641210109950128
+    },
+    "g-r=1.0,r-i=0.35": {
+     "as_coded": 0.8235981298268209,
+     "sign_fixed": 0.02822318846956147
+    }
+   }
+  }
+ },
+ "review_season_colour_bias_note": "Positive = review r too faint. All chips of the season used as weights; the chips that actually covered the peak position and the template variance term are not stored, so this is approximate.",
+ "same_exposure_depths": [
+  {
+   "exposure": "c4d_160910_075017",
+   "band": "r",
+   "codex_depth5_r": 23.683640411461624,
+   "review_depth5_r": 23.929036558762533,
+   "codex_zp_LS": 29.833985275847958,
+   "header_MAGZERO": 30.179,
+   "review_zp": 30.142,
+   "review_minus_codex": 0.24539614730090875
+  },
+  {
+   "exposure": "c4d_160910_075216",
+   "band": "i",
+   "codex_depth5_r": 23.57757481972447,
+   "review_depth5_r": 23.265768186145078,
+   "codex_zp_LS": 29.72074201006412,
+   "header_MAGZERO": null,
+   "review_zp": 30.157,
+   "review_minus_codex": -0.3118066335793941
+  },
+  {
+   "exposure": "c4d_161118_023626",
+   "band": "i",
+   "codex_depth5_r": 23.411655142516647,
+   "review_depth5_r": 23.164664193058154,
+   "codex_zp_LS": 29.851492418094942,
+   "header_MAGZERO": 30.094,
+   "review_zp": 30.094,
+   "review_minus_codex": -0.24699094945849254
+  },
+  {
+   "exposure": "c4d_161118_023827",
+   "band": "r",
+   "codex_depth5_r": 23.709300583963717,
+   "review_depth5_r": 23.95150825704676,
+   "codex_zp_LS": 29.875914073504095,
+   "header_MAGZERO": 30.139,
+   "review_zp": 30.139,
+   "review_minus_codex": 0.24220767308304403
+  },
+  {
+   "exposure": "c4d_161205_020939",
+   "band": "r",
+   "codex_depth5_r": 23.827839250793446,
+   "review_depth5_r": 23.88655946363491,
+   "codex_zp_LS": 29.873917794007916,
+   "header_MAGZERO": 30.189,
+   "review_zp": 30.179,
+   "review_minus_codex": 0.05872021284146456
+  },
+  {
+   "exposure": "c4d_180909_075025",
+   "band": "i",
+   "codex_depth5_r": 23.90513790321362,
+   "review_depth5_r": 23.541454514433813,
+   "codex_zp_LS": 29.807884406309597,
+   "header_MAGZERO": 30.264,
+   "review_zp": 30.264,
+   "review_minus_codex": -0.3636833887798083
+  },
+  {
+   "exposure": "c4d_181018_043536",
+   "band": "i",
+   "codex_depth5_r": 23.451720469714274,
+   "review_depth5_r": 23.162304762345098,
+   "codex_zp_LS": 29.959049576785823,
+   "header_MAGZERO": 30.218,
+   "review_zp": 30.218,
+   "review_minus_codex": -0.28941570736917654
+  },
+  {
+   "exposure": "c4d_181107_030711",
+   "band": "r",
+   "codex_depth5_r": 23.68877826139512,
+   "review_depth5_r": 24.031120205727632,
+   "codex_zp_LS": 29.77900579191944,
+   "header_MAGZERO": 30.226,
+   "review_zp": 30.226,
+   "review_minus_codex": 0.3423419443325102
+  }
+ ],
+ "same_exposure_depth_offset_median_r": 0.2438019101919764,
+ "same_exposure_depth_offset_median_i": -0.3006111704742853,
+ "codex_forced_at_selected_peak": [
+  {
+   "exposure": "c4d_160910_075017",
+   "band": "r",
+   "r_equiv_at_peak": 23.777005484533458,
+   "snr": 5.321759987624453,
+   "expected_snr_if_r_true": 3.2874372943900902,
+   "excess_sigma": 2.0343226932343623
+  },
+  {
+   "exposure": "c4d_160910_075216",
+   "band": "i",
+   "r_equiv_at_peak": 23.378843329151596,
+   "snr": 6.787360361341936,
+   "expected_snr_if_r_true": 2.905616141425539,
+   "excess_sigma": 3.8817442199163974
+  },
+  {
+   "exposure": "c4d_161118_023626",
+   "band": "i",
+   "r_equiv_at_peak": 23.861467353897115,
+   "snr": 3.0501657861973164,
+   "expected_snr_if_r_true": 2.036621793842094,
+   "excess_sigma": 1.0135439923552223
+  },
+  {
+   "exposure": "c4d_161118_023827",
+   "band": "r",
+   "r_equiv_at_peak": 24.26017909108272,
+   "snr": 2.7291791248127644,
+   "expected_snr_if_r_true": 2.6308959789902095,
+   "excess_sigma": 0.09828314582255482
+  },
+  {
+   "exposure": "c4d_180909_075025",
+   "band": "i",
+   "r_equiv_at_peak": 23.642505040839787,
+   "snr": 6.344484385538308,
+   "expected_snr_if_r_true": 3.462568303901283,
+   "excess_sigma": 2.8819160816370255
+  },
+  {
+   "exposure": "c4d_181018_043536",
+   "band": "i",
+   "r_equiv_at_peak": 23.48851968706935,
+   "snr": 5.2144514434627025,
+   "expected_snr_if_r_true": 2.4695424880694734,
+   "excess_sigma": 2.744908955393229
+  },
+  {
+   "exposure": "c4d_181107_030711",
+   "band": "r",
+   "r_equiv_at_peak": 24.272082517993503,
+   "snr": 2.65110467295761,
+   "expected_snr_if_r_true": 2.5838058811283413,
+   "excess_sigma": 0.0672987918292689
+  }
+ ],
+ "codex_scan_2016": {
+  "joint_snr": 7.70452587339032,
+  "mag_r_equiv": 23.90123551176955,
+  "median_joint_depth5": 24.370236507304092,
+  "max_expected_snr_r2436": 5.8827527211647945,
+  "median_expected_snr_r_true": 5.3341424226629455,
+  "injection_24.36": {
+   "injected": 19,
+   "two_nights": 17,
+   "pass_snr": 2,
+   "pass_snr_and_flux": 2,
+   "pass_snr_in_two_nights": 2,
+   "median_delta_snr": 4.855683793028635
+  },
+  "injection_24.9": {
+   "injected": 19,
+   "two_nights": 19,
+   "pass_snr": 0,
+   "pass_snr_and_flux": 0,
+   "pass_snr_in_two_nights": 0,
+   "median_delta_snr": 2.9602727288685142
+  },
+  "excess_sigma_vs_median": 2.370383450727375,
+  "excess_sigma_vs_max": 1.8217731522255258
+ },
+ "codex_scan_2018": {
+  "joint_snr": 8.588863685976277,
+  "mag_r_equiv": 23.72804610150586,
+  "median_joint_depth5": 24.29869728892894,
+  "max_expected_snr_r2436": 4.820029939299285,
+  "median_expected_snr_r_true": 4.994004391423076,
+  "injection_24.36": {
+   "injected": 13,
+   "two_nights": 13,
+   "pass_snr": 0,
+   "pass_snr_and_flux": 0,
+   "pass_snr_in_two_nights": 0,
+   "median_delta_snr": 4.554985315851951
+  },
+  "injection_24.9": {
+   "injected": 12,
+   "two_nights": 11,
+   "pass_snr": 0,
+   "pass_snr_and_flux": 0,
+   "pass_snr_in_two_nights": 0,
+   "median_delta_snr": 2.336135512600121
+  },
+  "excess_sigma_vs_median": 3.594859294553201,
+  "excess_sigma_vs_max": 3.7688337466769912
+ }
+}

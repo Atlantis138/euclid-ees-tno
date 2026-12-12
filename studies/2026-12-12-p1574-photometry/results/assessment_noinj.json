@@ -1,0 +1,553 @@
+{
+ "rules": {
+  "reference": "other epochs: Subaru 2020 r2 (Codex holdout 24.34), DECam 2023 pilot r 24.36, HSC 2019 g (study 2026-12-11-p1574-h200024), Euclid VIS 24.21; plus DECam 2023/2024 re-measured with forced.py where pixels are obtained",
+  "statistic": "z = (H_DES - H_ref) / sqrt(sigma_DES^2 + sigma_ref^2 + rotation_allowance^2), per season and combined DES",
+  "resolved_if": "|z| <= 2 for the combined DES value",
+  "des_fainter_if": "z > 3, or combined DES flux consistent with zero (flux/sigma < 2): DES association questionable; report to owner; adopted orbit unchanged",
+  "des_brighter_if": "z < -3: investigate blending, calibration, variability; orbit unchanged",
+  "intermediate": "2 < |z| <= 3: unresolved tension, reported as such"
+ },
+ "rotation_allowance_mag": 0.15,
+ "variants": {
+  "all": {
+   "des": {
+    "DES 2016-2018 (prior colours)": {
+     "F_nmgy": 962174.4962424766,
+     "sigma_nmgy": 75329.96042573609,
+     "snr": 12.77279970418987,
+     "H_r": 7.541865397132671,
+     "sigma_mag": 0.08500094146499902,
+     "n": 16
+    },
+    "DES 2016-2018 (fitted colours)": {
+     "F_nmgy": 930564.0132149803,
+     "sigma_nmgy": 103980.31897961213,
+     "snr": 8.949424490584992,
+     "H_r": 7.57813436630129,
+     "sigma_mag": 0.12131506345935231,
+     "n": 16
+    },
+    "DES 2016 (prior colours)": {
+     "F_nmgy": 1222247.6107336364,
+     "sigma_nmgy": 135753.90837698136,
+     "snr": 9.00340642377323,
+     "H_r": 7.282102007570241,
+     "sigma_mag": 0.12058769191327866,
+     "n": 6
+    },
+    "DES 2017 (prior colours)": {
+     "F_nmgy": 776567.3864513768,
+     "sigma_nmgy": 124352.22526452139,
+     "snr": 6.244901406464314,
+     "H_r": 7.774552131248102,
+     "sigma_mag": 0.17385382559861623,
+     "n": 6
+    },
+    "DES 2018 (prior colours)": {
+     "F_nmgy": 925361.5533135436,
+     "sigma_nmgy": 132113.7359865118,
+     "snr": 7.004279656492484,
+     "H_r": 7.584221371044908,
+     "sigma_mag": 0.15500523297833077,
+     "n": 4
+    }
+   },
+   "references": {
+    "DECam 2023 (forced.py, fitted_colours)": {
+     "H_r": 7.653533738463114,
+     "sigma": 0.1626533231498239,
+     "primary": false
+    },
+    "DECam 2024 (forced.py, fitted_colours)": {
+     "H_r": 7.89958137632941,
+     "sigma": 0.21144937914453868,
+     "primary": false
+    },
+    "DECam 2023 (forced.py, prior_colours)": {
+     "H_r": 7.625129473802225,
+     "sigma": 0.144900199575957,
+     "primary": true
+    },
+    "DECam 2024 (forced.py, prior_colours)": {
+     "H_r": 7.872482653040047,
+     "sigma": 0.19733132400654227,
+     "primary": false
+    },
+    "Subaru 2020-10-14 r2 (archived)": {
+     "H_r": 8.009718636429923,
+     "sigma": 0.06504128489595588,
+     "primary": false,
+     "detail": {
+      "mag": 24.340572922600824,
+      "sigma": 0.06504128489595588,
+      "utc": "2020-10-14T11:37:20.792",
+      "r_au": 43.12884453617052,
+      "delta_au": 42.147207564623166,
+      "alpha_deg": 0.236936717329348,
+      "H_r": 8.009718636429923
+     }
+    },
+    "HSC-SSP 2019-11-01 g -> r (archived pixels)": {
+     "H_r": 7.54542833234765,
+     "sigma": 0.3417579341123045,
+     "primary": false,
+     "detail": {
+      "mag": 23.934924988613105,
+      "sigma": 0.3417579341123045,
+      "utc": "2019-11-01T09:43:45.901",
+      "r_au": 43.09447934318453,
+      "delta_au": 42.223714091787855,
+      "alpha_deg": 0.6400450375621587,
+      "H_r": 7.54542833234765,
+      "g_aperture": 25.187414575173783,
+      "g_total": 25.067414575173782,
+      "g_r_used": 1.1324895865606759
+     }
+    },
+    "Euclid VIS 2023-12-30 -> r (archived)": {
+     "H_r": 7.9544823208780775,
+     "sigma": 0.20615528128088303,
+     "primary": false,
+     "detail": {
+      "mag": 24.490000000000002,
+      "sigma": 0.20615528128088303,
+      "utc": "2023-12-30T19:00:00",
+      "r_au": 43.24414265976025,
+      "delta_au": 43.13828994114237,
+      "alpha_deg": 1.296904261973158,
+      "H_r": 7.9544823208780775
+     }
+    }
+   },
+   "comparisons": {
+    "DES 2016-2018 (prior colours) vs DECam 2023 (forced.py, fitted_colours)": {
+     "dH": -0.1116683413304429,
+     "z": -0.47112300780236155
+    },
+    "DES 2016-2018 (prior colours) vs DECam 2024 (forced.py, fitted_colours)": {
+     "dH": -0.3577159791967386,
+     "z": -1.3111332374479105
+    },
+    "DES 2016-2018 (prior colours) vs DECam 2023 (forced.py, prior_colours)": {
+     "dH": -0.08326407666955404,
+     "z": -0.3697113565287199
+    },
+    "DES 2016-2018 (prior colours) vs DECam 2024 (forced.py, prior_colours)": {
+     "dH": -0.33061725590737545,
+     "z": -1.2617066757251338
+    },
+    "DES 2016-2018 (prior colours) vs Subaru 2020-10-14 r2 (archived)": {
+     "dH": -0.4678532392972521,
+     "z": -2.538951422830532
+    },
+    "DES 2016-2018 (prior colours) vs HSC-SSP 2019-11-01 g -> r (archived pixels)": {
+     "dH": -0.0035629352149788573,
+     "z": -0.009307950560151008
+    },
+    "DES 2016-2018 (prior colours) vs Euclid VIS 2023-12-30 -> r (archived)": {
+     "dH": -0.41261692374540626,
+     "z": -1.5353336921748357
+    },
+    "DES 2016-2018 (fitted colours) vs DECam 2023 (forced.py, fitted_colours)": {
+     "dH": -0.07539937216182402,
+     "z": -0.2988054710302017
+    },
+    "DES 2016-2018 (fitted colours) vs DECam 2024 (forced.py, fitted_colours)": {
+     "dH": -0.3214470100281197,
+     "z": -1.123033534432261
+    },
+    "DES 2016-2018 (fitted colours) vs DECam 2023 (forced.py, prior_colours)": {
+     "dH": -0.04699510750093516,
+     "z": -0.19477854541137313
+    },
+    "DES 2016-2018 (fitted colours) vs DECam 2024 (forced.py, prior_colours)": {
+     "dH": -0.29434828673875657,
+     "z": -1.0666123541880472
+    },
+    "DES 2016-2018 (fitted colours) vs Subaru 2020-10-14 r2 (archived)": {
+     "dH": -0.4315842701286332,
+     "z": -2.1198997308342458
+    },
+    "DES 2016-2018 (fitted colours) vs HSC-SSP 2019-11-01 g -> r (archived pixels)": {
+     "dH": 0.032706033953640024,
+     "z": 0.08333840853742693
+    },
+    "DES 2016-2018 (fitted colours) vs Euclid VIS 2023-12-30 -> r (archived)": {
+     "dH": -0.3763479545767874,
+     "z": -1.3329478179223344
+    },
+    "DES 2016 (prior colours) vs DECam 2023 (forced.py, fitted_colours)": {
+     "dH": -0.37143173089287274,
+     "z": -1.4740109370829004
+    },
+    "DES 2016 (prior colours) vs DECam 2024 (forced.py, fitted_colours)": {
+     "dH": -0.6174793687591684,
+     "z": -2.159596643721556
+    },
+    "DES 2016 (prior colours) vs DECam 2023 (forced.py, prior_colours)": {
+     "dH": -0.3430274662319839,
+     "z": -1.4238842934631137
+    },
+    "DES 2016 (prior colours) vs DECam 2024 (forced.py, prior_colours)": {
+     "dH": -0.5903806454698053,
+     "z": -2.141802821931571
+    },
+    "DES 2016 (prior colours) vs Subaru 2020-10-14 r2 (archived)": {
+     "dH": -0.7276166288596819,
+     "z": -3.5815920729203143
+    },
+    "DES 2016 (prior colours) vs HSC-SSP 2019-11-01 g -> r (archived pixels)": {
+     "dH": -0.2633263247774087,
+     "z": -0.6713667301606435
+    },
+    "DES 2016 (prior colours) vs Euclid VIS 2023-12-30 -> r (archived)": {
+     "dH": -0.6723803133078361,
+     "z": -2.384066675578474
+    },
+    "DES 2017 (prior colours) vs DECam 2023 (forced.py, fitted_colours)": {
+     "dH": 0.12101839278498794,
+     "z": 0.4300710280872064
+    },
+    "DES 2017 (prior colours) vs DECam 2024 (forced.py, fitted_colours)": {
+     "dH": -0.12502924508130775,
+     "z": -0.4005455415838278
+    },
+    "DES 2017 (prior colours) vs DECam 2023 (forced.py, prior_colours)": {
+     "dH": 0.1494226574458768,
+     "z": 0.5503262106039776
+    },
+    "DES 2017 (prior colours) vs DECam 2024 (forced.py, prior_colours)": {
+     "dH": -0.09793052179194461,
+     "z": -0.3234571541268218
+    },
+    "DES 2017 (prior colours) vs Subaru 2020-10-14 r2 (archived)": {
+     "dH": -0.23516650518182125,
+     "z": -0.9853886351794985
+    },
+    "DES 2017 (prior colours) vs HSC-SSP 2019-11-01 g -> r (archived pixels)": {
+     "dH": 0.22912379890045198,
+     "z": 0.5564870587668975
+    },
+    "DES 2017 (prior colours) vs Euclid VIS 2023-12-30 -> r (archived)": {
+     "dH": -0.17993018962997542,
+     "z": -0.5830800721396755
+    },
+    "DES 2018 (prior colours) vs DECam 2023 (forced.py, fitted_colours)": {
+     "dH": -0.06931236741820612,
+     "z": -0.256566939115358
+    },
+    "DES 2018 (prior colours) vs DECam 2024 (forced.py, fitted_colours)": {
+     "dH": -0.3153600052845018,
+     "z": -1.0440469184357282
+    },
+    "DES 2018 (prior colours) vs DECam 2023 (forced.py, prior_colours)": {
+     "dH": -0.040908102757317266,
+     "z": -0.1574289033301644
+    },
+    "DES 2018 (prior colours) vs DECam 2024 (forced.py, prior_colours)": {
+     "dH": -0.2882612819951387,
+     "z": -0.9860272768271521
+    },
+    "DES 2018 (prior colours) vs Subaru 2020-10-14 r2 (archived)": {
+     "dH": -0.4254972653850153,
+     "z": -1.888638502989653
+    },
+    "DES 2018 (prior colours) vs HSC-SSP 2019-11-01 g -> r (archived pixels)": {
+     "dH": 0.03879303869725792,
+     "z": 0.09599029423974262
+    },
+    "DES 2018 (prior colours) vs Euclid VIS 2023-12-30 -> r (archived)": {
+     "dH": -0.3702609498331695,
+     "z": -1.240931939780892
+    }
+   },
+   "verdict": {
+    "primary_reference": "DECam 2023 (forced.py, prior_colours)",
+    "z": -0.3697113565287199,
+    "des_snr": 12.77279970418987,
+    "verdict": "R-03 resolved (|z| <= 2)"
+   },
+   "colours": {
+    "g_r": {
+     "value": 1.1324895865606759,
+     "sigma": 0.3217508425073471
+    },
+    "r_i": {
+     "value": 0.40227514501139294,
+     "sigma": 0.14251962055723133
+    }
+   },
+   "references_weighted_mean_H_r": 7.930381421501009
+  },
+  "exclude_flagged_neighbours": {
+   "des": {
+    "DES 2016-2018 (prior colours)": {
+     "F_nmgy": 999705.3301756198,
+     "sigma_nmgy": 82323.25840580212,
+     "snr": 12.14365599145382,
+     "H_r": 7.500319980843443,
+     "sigma_mag": 0.08940470652034849,
+     "n": 14
+    },
+    "DES 2016-2018 (fitted colours)": {
+     "F_nmgy": 935078.8872185731,
+     "sigma_nmgy": 104714.80443168596,
+     "snr": 8.92976778492292,
+     "H_r": 7.572879371646227,
+     "sigma_mag": 0.12158210898082963,
+     "n": 14
+    },
+    "DES 2016 (prior colours)": {
+     "F_nmgy": 1214481.701873344,
+     "sigma_nmgy": 136076.60624032552,
+     "snr": 8.924985237568626,
+     "H_r": 7.28902256039188,
+     "sigma_mag": 0.12164726003465864,
+     "n": 5
+    },
+    "DES 2017 (prior colours)": {
+     "F_nmgy": 776567.3863313285,
+     "sigma_nmgy": 124352.22488956444,
+     "snr": 6.2449014243290595,
+     "H_r": 7.774552131415945,
+     "sigma_mag": 0.17385382510127384,
+     "n": 6
+    },
+    "DES 2018 (prior colours)": {
+     "F_nmgy": 1097725.9782810588,
+     "sigma_nmgy": 186074.52134568227,
+     "snr": 5.899388967078113,
+     "H_r": 7.398765144643722,
+     "sigma_mag": 0.1840360088237634,
+     "n": 3
+    }
+   },
+   "references": {
+    "DECam 2023 (forced.py, fitted_colours)": {
+     "H_r": 7.707245145692202,
+     "sigma": 0.16638058572416795,
+     "primary": false
+    },
+    "DECam 2024 (forced.py, fitted_colours)": {
+     "H_r": 7.793148118033264,
+     "sigma": 0.21340943510620425,
+     "primary": false
+    },
+    "DECam 2023 (forced.py, prior_colours)": {
+     "H_r": 7.625129474446384,
+     "sigma": 0.1449001994975494,
+     "primary": true
+    },
+    "DECam 2024 (forced.py, prior_colours)": {
+     "H_r": 7.732818885036981,
+     "sigma": 0.2017170935461333,
+     "primary": false
+    },
+    "Subaru 2020-10-14 r2 (archived)": {
+     "H_r": 8.009718636429923,
+     "sigma": 0.06504128489595588,
+     "primary": false,
+     "detail": {
+      "mag": 24.340572922600824,
+      "sigma": 0.06504128489595588,
+      "utc": "2020-10-14T11:37:20.792",
+      "r_au": 43.12884453617052,
+      "delta_au": 42.147207564623166,
+      "alpha_deg": 0.236936717329348,
+      "H_r": 8.009718636429923
+     }
+    },
+    "HSC-SSP 2019-11-01 g -> r (archived pixels)": {
+     "H_r": 7.557387146248806,
+     "sigma": 0.3438035822235654,
+     "primary": false,
+     "detail": {
+      "mag": 23.94688380251426,
+      "sigma": 0.3438035822235654,
+      "utc": "2019-11-01T09:43:45.901",
+      "r_au": 43.09447934318453,
+      "delta_au": 42.223714091787855,
+      "alpha_deg": 0.6400450375621587,
+      "H_r": 7.557387146248806,
+      "g_aperture": 25.187414575173783,
+      "g_total": 25.067414575173782,
+      "g_r_used": 1.1205307726595204
+     }
+    },
+    "Euclid VIS 2023-12-30 -> r (archived)": {
+     "H_r": 7.9544823208780775,
+     "sigma": 0.20615528128088303,
+     "primary": false,
+     "detail": {
+      "mag": 24.490000000000002,
+      "sigma": 0.20615528128088303,
+      "utc": "2023-12-30T19:00:00",
+      "r_au": 43.24414265976025,
+      "delta_au": 43.13828994114237,
+      "alpha_deg": 1.296904261973158,
+      "H_r": 7.9544823208780775
+     }
+    }
+   },
+   "comparisons": {
+    "DES 2016-2018 (prior colours) vs DECam 2023 (forced.py, fitted_colours)": {
+     "dH": -0.20692516484875867,
+     "z": -0.8579115166261563
+    },
+    "DES 2016-2018 (prior colours) vs DECam 2024 (forced.py, fitted_colours)": {
+     "dH": -0.2928281371898205,
+     "z": -1.0619423038133708
+    },
+    "DES 2016-2018 (prior colours) vs DECam 2023 (forced.py, prior_colours)": {
+     "dH": -0.12480949360294069,
+     "z": -0.5500336460750226
+    },
+    "DES 2016-2018 (prior colours) vs DECam 2024 (forced.py, prior_colours)": {
+     "dH": -0.23249890419353747,
+     "z": -0.871430598366009
+    },
+    "DES 2016-2018 (prior colours) vs Subaru 2020-10-14 r2 (archived)": {
+     "dH": -0.5093986555864802,
+     "z": -2.7336669858255407
+    },
+    "DES 2016-2018 (prior colours) vs HSC-SSP 2019-11-01 g -> r (archived pixels)": {
+     "dH": -0.05706716540536316,
+     "z": -0.14799240435736893
+    },
+    "DES 2016-2018 (prior colours) vs Euclid VIS 2023-12-30 -> r (archived)": {
+     "dH": -0.4541623400346344,
+     "z": -1.6810085121199614
+    },
+    "DES 2016-2018 (fitted colours) vs DECam 2023 (forced.py, fitted_colours)": {
+     "dH": -0.13436577404597472,
+     "z": -0.527169057529609
+    },
+    "DES 2016-2018 (fitted colours) vs DECam 2024 (forced.py, fitted_colours)": {
+     "dH": -0.22026874638703653,
+     "z": -0.7653675945176736
+    },
+    "DES 2016-2018 (fitted colours) vs DECam 2023 (forced.py, prior_colours)": {
+     "dH": -0.05225010280015674,
+     "z": -0.21643814215984025
+    },
+    "DES 2016-2018 (fitted colours) vs DECam 2024 (forced.py, prior_colours)": {
+     "dH": -0.15993951339075352,
+     "z": -0.5727781561595354
+    },
+    "DES 2016-2018 (fitted colours) vs Subaru 2020-10-14 r2 (archived)": {
+     "dH": -0.4368392647836963,
+     "z": -2.144034727053009
+    },
+    "DES 2016-2018 (fitted colours) vs HSC-SSP 2019-11-01 g -> r (archived pixels)": {
+     "dH": 0.015492225397420789,
+     "z": 0.039289110285399914
+    },
+    "DES 2016-2018 (fitted colours) vs Euclid VIS 2023-12-30 -> r (archived)": {
+     "dH": -0.38160294923185045,
+     "z": -1.3510104039506066
+    },
+    "DES 2016 (prior colours) vs DECam 2023 (forced.py, fitted_colours)": {
+     "dH": -0.4182225853003221,
+     "z": -1.640649360501041
+    },
+    "DES 2016 (prior colours) vs DECam 2024 (forced.py, fitted_colours)": {
+     "dH": -0.5041255576413839,
+     "z": -1.7515170284078172
+    },
+    "DES 2016 (prior colours) vs DECam 2023 (forced.py, prior_colours)": {
+     "dH": -0.3361069140545041,
+     "z": -1.3920827674154101
+    },
+    "DES 2016 (prior colours) vs DECam 2024 (forced.py, prior_colours)": {
+     "dH": -0.4437963246451009,
+     "z": -1.5891696068275665
+    },
+    "DES 2016 (prior colours) vs Subaru 2020-10-14 r2 (archived)": {
+     "dH": -0.7206960760380436,
+     "z": -3.5365469602511377
+    },
+    "DES 2016 (prior colours) vs HSC-SSP 2019-11-01 g -> r (archived pixels)": {
+     "dH": -0.2683645858569266,
+     "z": -0.680552230237953
+    },
+    "DES 2016 (prior colours) vs Euclid VIS 2023-12-30 -> r (archived)": {
+     "dH": -0.6654597604861978,
+     "z": -2.3557307123479485
+    },
+    "DES 2017 (prior colours) vs DECam 2023 (forced.py, fitted_colours)": {
+     "dH": 0.06730698572374294,
+     "z": 0.23736214166867126
+    },
+    "DES 2017 (prior colours) vs DECam 2024 (forced.py, fitted_colours)": {
+     "dH": -0.01859598661731887,
+     "z": -0.059321419172601766
+    },
+    "DES 2017 (prior colours) vs DECam 2023 (forced.py, prior_colours)": {
+     "dH": 0.14942265696956092,
+     "z": 0.5503262095799668
+    },
+    "DES 2017 (prior colours) vs DECam 2024 (forced.py, prior_colours)": {
+     "dH": 0.04173324637896414,
+     "z": 0.13654443462500176
+    },
+    "DES 2017 (prior colours) vs Subaru 2020-10-14 r2 (archived)": {
+     "dH": -0.23516650501397862,
+     "z": -0.9853886359721392
+    },
+    "DES 2017 (prior colours) vs HSC-SSP 2019-11-01 g -> r (archived pixels)": {
+     "dH": 0.21716498516713845,
+     "z": 0.5252737128346737
+    },
+    "DES 2017 (prior colours) vs Euclid VIS 2023-12-30 -> r (archived)": {
+     "dH": -0.1799301894621328,
+     "z": -0.5830800721252056
+    },
+    "DES 2018 (prior colours) vs DECam 2023 (forced.py, fitted_colours)": {
+     "dH": -0.30848000104847983,
+     "z": -1.0640294020441026
+    },
+    "DES 2018 (prior colours) vs DECam 2024 (forced.py, fitted_colours)": {
+     "dH": -0.39438297338954165,
+     "z": -1.2353889312279318
+    },
+    "DES 2018 (prior colours) vs DECam 2023 (forced.py, prior_colours)": {
+     "dH": -0.22636432980266186,
+     "z": -0.813832123406713
+    },
+    "DES 2018 (prior colours) vs DECam 2024 (forced.py, prior_colours)": {
+     "dH": -0.33405374039325864,
+     "z": -1.0722556586251348
+    },
+    "DES 2018 (prior colours) vs Subaru 2020-10-14 r2 (archived)": {
+     "dH": -0.6109534917862014,
+     "z": -2.4818366649478993
+    },
+    "DES 2018 (prior colours) vs HSC-SSP 2019-11-01 g -> r (archived pixels)": {
+     "dH": -0.15862200160508433,
+     "z": -0.3796456483530124
+    },
+    "DES 2018 (prior colours) vs Euclid VIS 2023-12-30 -> r (archived)": {
+     "dH": -0.5557171762343556,
+     "z": -1.767352566193198
+    }
+   },
+   "verdict": {
+    "primary_reference": "DECam 2023 (forced.py, prior_colours)",
+    "z": -0.5500336460750226,
+    "des_snr": 12.14365599145382,
+    "verdict": "R-03 resolved (|z| <= 2)"
+   },
+   "colours": {
+    "g_r": {
+     "value": 1.1205307726595204,
+     "sigma": 0.3239228646996586
+    },
+    "r_i": {
+     "value": 0.5114682011078128,
+     "sigma": 0.14652214998879606
+    }
+   },
+   "references_weighted_mean_H_r": 7.920902960011169
+  }
+ }
+}

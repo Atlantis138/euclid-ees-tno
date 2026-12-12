@@ -149,13 +149,12 @@ as tests.</p>
 <p>A second analysis (Claude, <code>review574/</code>) re-tested each epoch with its own archive queries, downloads and code, treating the
 follow-up results as claims to check. Each scan used a protocol committed in advance. In these fields the blank windows used as
 controls have heavy tails from residuals of static sources, so several pre-registered statistics were inconclusive; the review then added
-statistics designed after seeing the data. Under the project rules (G-03) these are labelled <i>post hoc</i> and can raise a verdict by
-at most one grade.</p>
+statistics designed after seeing the data. The review labelled these statistics <i>post hoc</i> and limited any increase in the original assessment to one grade.</p>
 <div class="card tablewrap"><table>
 <thead><tr><th>Epoch</th><th>Re-analysis result</th><th>Verdict</th></tr></thead>
 <tbody>
 <tr><td>Subaru 2020 (four nights)</td><td>Blind search finds its global peak on the follow-up track (S/N 58/76/23/21 by night); the follow-up positions lie within 0.05–0.07″ of the search line. Pre-registered H1 not met (blank p = 0.11), H2 met. Post hoc: the minimum per-night S/N at a common position is 20.9, against at most 1.8 for 181 clean blank windows</td><td><span class="chip warn">weak support (frozen)</span> <span class="chip good">support (post hoc)</span><br><span class="small muted">The review judges the support strong in substance.</span></td></tr>
-<tr><td>DES 2016–2018</td><td>Pre-registered rule inconclusive; amendment A1 not supported (season maxima disagree). Post hoc A2: S/N ≈ 6 in each of 2016, 2017 and 2018 at one common distance; blank p = 1.5×10⁻⁴; shifted orbits stay at blank level</td><td><span class="chip warn">weak support (post hoc)</span></td></tr>
+<tr><td>DES 2016–2018</td><td>Pre-registered rule inconclusive; amendment A1 not supported (season maxima disagree). Post hoc A2: S/N ≈ 6 in each of 2016, 2017 and 2018 at one common distance; blank p = 1.5×10⁻⁴; shifted orbits stay at blank level. <i>Correction (Dec 2026): the A1 result came from inverted colour signs in the review code; corrected, A1 gives weak support (<a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/studies/2026-12-12-p1574-photometry/REPORT.md">study</a>).</i></td><td><span class="chip warn">weak support (post hoc)</span></td></tr>
 <tr><td>CFHT 2017</td><td>At a position predicted without any CFHT input: S/N 13.2 and 19.6 within 0.2″; stack p ≈ 0.007</td><td><span class="chip good">support</span></td></tr>
 <tr><td>CFHT 2004</td><td>Stack S/N 9.5 at the follow-up position, but blank p ≈ 0.08</td><td><span class="chip serious">insufficient evidence</span></td></tr>
 <tr><td>CFHT 2003</td><td>No signal at the prediction; the strongest peak lies 3–4″ away, near a static source</td><td><span class="chip crit">not supported</span></td></tr>
@@ -181,7 +180,7 @@ P1-574 was the pilot target. These survey-stage ratings are separate from the ar
 
 <h2 id="open">Open questions</h2>
 <ul>
-<li><b>Photometry.</b> The DES measurements give r ≈ 23.4–23.8; the re-analysis estimates r ≈ 24.7–25.0 at the same orbit; other epochs give 24.2–24.4.</li>
+<li><b>Photometry</b> <span class="chip good">resolved 12 Dec 2026</span>. The DES measurements gave r ≈ 23.4–23.8, the re-analysis r ≈ 24.7–25.0 at the same orbit, and other epochs 24.2–24.4. The re-analysis value came from a sign error in its colour terms; corrected, it agrees with the DES measurements. Forced photometry at fixed positions on one Legacy Surveys calibration gives reduced magnitudes H<sub>r</sub> = 7.49 ± 0.09 for DES and 7.62 ± 0.14 for DECam 2023, which agree. The DES geometry alone makes it look about 0.2 mag brighter. The archived Subaru 2020 magnitude (H<sub>r</sub> 8.01 ± 0.07) is still 2.8σ fainter than DES. <a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/studies/2026-12-12-p1574-photometry/REPORT.md">Study report</a>.</li>
 <li><b>Which 2016–2023 fit.</b> Whether the adopted fit should include CFHT 2017; this needs the element convention of the review's fits documented first.</li>
 <li><b>CFHT 2004.</b> A new pre-registered test could decide whether the arc extends to 2004.</li>
 <li><b>Calibrated Subaru S/N.</b> Rebuilding the HSC cache with variance planes.</li>

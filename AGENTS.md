@@ -1,54 +1,46 @@
-# AGENTS.md: rules for AI agents working in this repository
+# Working on the Euclid EES TNO search
 
-Applies to every agent (Codex, Claude Code, others) in any environment. Read this file, then
-`docs/STATUS.md`, `docs/CONSTRAINTS.md` and `docs/OPEN_ISSUES.md` before you do anything.
+Work independently within the requested scope. Follow promising leads, look for
+counterexamples and explain what would change your assessment. A request to edit
+documentation or check a citation does not authorise a new scientific investigation.
 
-## 1. Non-negotiables
+## Choose the work by the question
 
-1. **The archive is read-only.** Never edit, move, reformat or delete anything under `archive/euclid-ees/`. Run `python3 tools/verify_archive.py` before every commit, and it must pass. Do not run archived scripts in place, because they write next to themselves. Copy them to `$WORK` (`docs/REPRODUCIBILITY.md §3`).
-2. **Candidates stay candidates.** Every candidate, **including P1-574**, is unconfirmed. Never write "confirmed", "discovered", "new TNO" or similar as established fact. Label claims **[OBS] / [CALC] / [STAT] / [HYP]** (`docs/STATUS.md`).
-3. **Pre-register.** Commit a study's `PROTOCOL.md` and config before you fetch or inspect the data it judges. Amendments are appended with time, what had been seen and why. Results under the frozen rule are always reported. Post-hoc statistics stay labelled and capped (G-01 to G-03).
-4. **No new science without a request.** Do not start new experiments or change conclusions on your own initiative. Ask the owner (the project lead) first.
-5. **No MPC submission** and no external publication of results without the owner's explicit decision (G-09).
-6. **Report failures.** Failures, null results and uncertainties are reported, never hidden or smoothed over (G-08). Never fill a failed step with simulated data.
-7. **Conflicts go to the owner.** If you find a conflict or ambiguity, add it to `docs/OPEN_ISSUES.md` as an `R-` item. Do not resolve it silently.
-8. **No secrets in git.** Credentials come from environment variables only (`HSCLA_USERNAME`, `HSCLA_PASSWORD`).
+| Request | What you can do | What to record |
+|---|---|---|
+| Review documents or existing results | Trace claims to sources, check counts, reconcile wording and repair links. | Cite the source of material corrections. A documentation review needs no study directory. |
+| Reproduce or debug | Reproduce the original calculation, isolate errors, test a correction and assess its impact. | Record the original behaviour, fix, checks and affected results. Keep the original outputs intact. |
+| Explore an authorised question | Compare methods, inspect anomalies, pursue alternative explanations and change direction as evidence develops. | Keep a reproducible note on inputs, choices, negative results and limitations. Identify choices made after inspection. |
+| Test a prediction or evaluate a new selection rule on independent data | Commit the protocol and configuration before accessing the test data. Keep the evaluation separate from development. | Report the original test, deviations and follow-up analyses separately. See [study guidance](studies/README.md). |
 
-## 2. Language
+A task can change character. For example, diagnose a photometric discrepancy on
+existing images freely within scope. Before testing the resulting correction on
+withheld exposures, specify the test. If those exposures have already informed the
+correction, disclose that dependence and keep the comparison exploratory.
 
-- New documents, code, comments, file names, figures and commit messages: **English**. Exception: the Chinese pages of the website (`site/zh/`), at the owner's request.
-- Archived Chinese material stays as it is. Translations go in `archive/translations/`, and name their source and its SHA-256.
-- Talk to the project owner in **Chinese** (中文).
+## Decisions and evidence
 
-## 3. Where things go
+- Resolve technical questions from evidence. Document a material correction and its impact where the result is used. Track unresolved issues in [Open questions](docs/OPEN_ISSUES.md). Continue independent work while a decision is pending.
+- Distinguish the detection of a moving source, its association across epochs, the quality of an orbit, catalogue identity and MPC status. Use plain language in summaries and evidence labels for key claims in formal reports. Check [current assessments](docs/STATUS.md) before changing scientific wording.
+- Within an authorised study, update the evidence assessment when warranted and cite the study. Bring changes to an adopted orbit, official catalogue, project identification or discovery claim to Wenhan Peng for a decision. Keep the existing adopted result visible until then.
+- Obtain explicit approval for a new research objective, commitments beyond the agreed resources, external correspondence, MPC submission or publication of new results. This repository is public. Check the intended audience before pushing, including automatic Pages deployment. Keep private correspondence and credentials out of Git.
 
-| Kind | Location |
-|---|---|
-| Current scientific state | `docs/STATUS.md` (update it whenever a study changes a belief) |
-| Rules and decisions | `docs/CONSTRAINTS.md`: new IDs, a status, a source. Never renumber old IDs |
-| Owner decisions needed / open questions | `docs/OPEN_ISSUES.md` (`R-`, `Q-`) |
-| New analysis | `studies/YYYY-MM-DD-name/` (copy `studies/_template/`) |
-| Large data | `$WORK` (default `/tmp/euclid-ees-tno-work`) or external caches (`docs/DATA.md`), never git |
-| Website (presentation only) | `site/`; data via `tools/build_site_data.py`. Never put new results there first: a result enters `docs/` through a study, then the site may show it. When `docs/STATUS.md` changes, check the site's wording still matches. The site is bilingual by owner request: every page in `site/` has a Chinese twin in `site/zh/`; update both |
+## Research record
 
-## 4. Working in ephemeral cloud environments
+- Preserve archived material, completed reports, original data, registered protocols and sent briefs with their supplements. Use a linked correction or follow-up for completed work. Append dated amendments to an active protocol. Honour each study’s original criteria.
+- Report uncertainty, null results, failed controls and missing coverage. Distinguish a failed query from an empty result. Never substitute simulated values for missing observations.
+- Consult the relevant sections of [the register](docs/CONSTRAINTS.md) for the instrument or method in use. Preserve existing identifiers and paths. Record durable changes with scope, rationale and source.
+- Keep new studies under `studies/YYYY-MM-DD-name/`. Use [data notes](docs/DATA.md) and [reproduction instructions](docs/REPRODUCIBILITY.md) for storage and execution. Never run archived scripts in place. Copy them to `$WORK` (default `/tmp/euclid-ees-tno-work`).
 
-- Containers are reclaimed. Commit and push small results often, on the assigned branch.
-- Large downloads: stream, process, delete. Keep the working set under about 30 GB. Resume after interruption with completion markers.
-- Before auditing history, make sure the clone is not shallow (`git rev-parse --is-shallow-repository`, then `git fetch --unshallow`). A shallow clone once made a nonexistent "history gap" appear during the migration.
-- Pixel cache: `Atlantis138/hscla-cache`. Clone it outside this repo, only when needed (about 0.8 GB). Restore with `restore.py`.
-- External archives are flaky (HSCLA 502/503/504, SMOKA 503, SkyBoT 204, JPL timeouts). Retry with backoff, log the failures in results, and never report a failed query as "no data".
+## Scientific checks for the relevant analysis
 
-## 5. Science conventions you will get wrong if you skip them
+- Use Horizons observer `500@-680`, VIS start + EXPTIME/2 + 9.3 s and HSC `DATE-AVG` in TAI. Model observer acceleration (k = C/Δ) with the Sun direction in GCRS.
+- Check both orbit quality and epoch motion (K-02). Recompute rates from positions for the epoch of interest. The rates in `known.json` refer to a different epoch.
+- Validate automated vetting on known objects first. NISP photometry alone cannot establish motion. Heavy-tailed blank distributions preclude converting peak S/N directly into a global false-alarm probability.
 
-- The Euclid observer is Horizons `500@-680`. Euclid VIS mid-time = start + EXPTIME/2 **+ 9.3 s**. HSC `DATE-AVG` is TAI.
-- The track model needs the observer-acceleration term (k = C/Δ). Compute the Sun direction in GCRS.
-- `known.json` rates are not epoch rates. Known-object identification needs a good orbit **and** consistent motion (K-02).
-- NISP cannot show motion. The old NISP "confirmation" claims are withdrawn (W-02, W-03).
-- Blank and null distributions are heavy-tailed. Never turn a peak S/N into a global false-alarm probability.
-- Run any automated vetting on known real objects first (G-05).
+## Practical checks
 
-## 6. Commits
-
-- English, imperative subject, with the study ID if relevant (`p1574-cfht2004: freeze protocol`).
-- Keep the protocol-freeze commit separate from the results commit, so the freeze is provable.
+- Use English for repository content and imperative commit subjects. Reply to Wenhan in Chinese. Keep English and Chinese pages in sync. The website summarises documented results. Use `tools/build_site_data.py` for derived site data.
+- Before each commit, run `python3 tools/verify_archive.py` and require a pass. Check the diff and test affected outputs. Keep registration and results in separate commits. Save checkpoints for long jobs on the assigned branch within publication permissions.
+- For history audits, check `git rev-parse --is-shallow-repository` and fetch missing history before drawing conclusions. Keep translations under `archive/translations/` with the source and SHA-256.
+- Stream large downloads in batches (aim for a working set under 30 GB). Retry transient errors with backoff and log gaps. Restore the HSC cache outside the repository only when needed. Read credentials from the environment.

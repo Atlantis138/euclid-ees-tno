@@ -145,12 +145,12 @@
 <h2 id="review">独立复核</h2>
 <p>第二项分析（Claude，<code>review574/</code>）使用自己的存档查询、下载和代码重新检验了每个历元，把后续研究的结果作为待检验的结论。每次扫描都使用事先提交的协议。
 在这些视场中，作为对照的空白窗口受静止源残差影响而有重尾分布，因此若干预注册统计量没有给出结论；复核随后加入了看过数据后设计的统计量。
-按项目规则（G-03），这些统计量标注为<i>事后</i>，最多只能把结论提高一级。</p>
+这次复核将这些统计量标为<i>事后分析</i>，并约定最多将原评价提高一级。</p>
 <div class="card tablewrap"><table>
 <thead><tr><th>历元</th><th>复核结果</th><th>结论</th></tr></thead>
 <tbody>
 <tr><td>Subaru 2020（四晚）</td><td>盲搜的全局峰值落在后续研究的轨迹上（各晚 S/N 58/76/23/21）；后续位置距搜索线 0.05–0.07″。预注册 H1 未满足（空白 p = 0.11），H2 满足。事后统计：公共位置上的最小单晚 S/N 为 20.9，而 181 个干净空白窗口最多为 1.8</td><td><span class="chip warn">弱支持（冻结）</span> <span class="chip good">支持（事后）</span><br><span class="small muted">复核的实质判断为强支持。</span></td></tr>
-<tr><td>DES 2016–2018</td><td>预注册规则无结论；修订 A1 不支持（各季最大值不一致）。事后 A2：2016、2017、2018 三季在同一距离上各约 S/N 6；空白 p = 1.5×10⁻⁴；偏移轨道保持在空白水平</td><td><span class="chip warn">弱支持（事后）</span></td></tr>
+<tr><td>DES 2016–2018</td><td>预注册规则无结论；修订 A1 不支持（各季最大值不一致）。事后 A2：2016、2017、2018 三季在同一距离上各约 S/N 6；空白 p = 1.5×10⁻⁴；偏移轨道保持在空白水平。<i>更正（2026 年 12 月）：A1 的结果来自复核代码中颜色项符号颠倒；改正后 A1 为弱支持（<a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/studies/2026-12-12-p1574-photometry/REPORT.md">研究</a>）。</i></td><td><span class="chip warn">弱支持（事后）</span></td></tr>
 <tr><td>CFHT 2017</td><td>在完全不用 CFHT 数据预测的位置：0.2″ 内 S/N 13.2 与 19.6；叠加 p ≈ 0.007</td><td><span class="chip good">支持</span></td></tr>
 <tr><td>CFHT 2004</td><td>后续位置叠加 S/N 9.5，但空白 p ≈ 0.08</td><td><span class="chip serious">证据不足</span></td></tr>
 <tr><td>CFHT 2003</td><td>预测位置无信号；最强峰在 3–4″ 外，靠近一个静止源</td><td><span class="chip crit">不支持</span></td></tr>
@@ -175,7 +175,7 @@
 
 <h2 id="open">未决问题</h2>
 <ul>
-<li><b>测光。</b>DES 测量给出 r ≈ 23.4–23.8；复核在同一轨道上估计 r ≈ 24.7–25.0；其他历元为 24.2–24.4。</li>
+<li><b>测光</b> <span class="chip good">2026 年 12 月 12 日已解决</span>。DES 测量给出 r ≈ 23.4–23.8，复核在同一轨道上估计 r ≈ 24.7–25.0，其他历元为 24.2–24.4。复核的数值来自其颜色项的符号错误；改正后与 DES 测量一致。在固定位置上、以同一 Legacy Surveys 定标做强制测光，得到约化星等 H<sub>r</sub>：DES 为 7.49 ± 0.09，DECam 2023 为 7.62 ± 0.14，两者一致。仅观测几何一项就使 DES 看起来亮约 0.2 星等。存档的 Subaru 2020 星等（H<sub>r</sub> 8.01 ± 0.07）仍比 DES 暗 2.8σ。<a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/studies/2026-12-12-p1574-photometry/REPORT.md">研究报告</a>。</li>
 <li><b>采用哪个 2016–2023 拟合。</b>采用的拟合是否应纳入 CFHT 2017；这需要先说明复核拟合所用的根数约定。</li>
 <li><b>CFHT 2004。</b>一项新的预注册检验可以确定观测弧能否延伸到 2004 年。</li>
 <li><b>经定标的 Subaru S/N。</b>用方差平面重建 HSC 缓存。</li>

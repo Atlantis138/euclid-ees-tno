@@ -1,28 +1,30 @@
-# <Study title>: protocol
+# <Study title> — confirmatory protocol
 
-- **Study ID:** YYYY-MM-DD-short-name
-- **Frozen:** <UTC time>. Commit this file before you access the data it judges.
-- **Question:** <one sentence>
-- **Already seen (disclose):** <data, results or images already viewed that bear on this question>
+Study ID and registration time (UTC) · <YYYY-MM-DD-short-name, timestamp>
 
-## Inputs
-- Data (with manifests): …
-- Prior results used (file and commit): …
-- Rules in force from `docs/CONSTRAINTS.md` (IDs): …
+## Prediction and scope
 
-## Method
-…
+What would support or challenge the prediction? Which conclusions are outside the test?
 
-## Controls
-- Blank / null / injection / wrong-orbit controls, and their seeds: …
+## Inputs and independence
 
-## Decision criteria (verdict grades and thresholds)
-| Verdict | Condition |
-|---|---|
-| … | … |
+List datasets, manifests, prior results and versions. Describe previous inspection,
+selection or tuning, the development sample and how the evaluation sample remains independent.
 
-## What this study will NOT claim
-…
+## Method and controls
+
+Specify the model, selection criteria, uncertainty treatment, configuration, seeds,
+relevant register entries and controls. Include the trial count or search space,
+stopping rule and treatment of missing data or failed controls.
+
+## Evaluation
+
+| Outcome | Statistic and threshold | Interpretation |
+|---|---|---|
+| … | … | … |
+
+Commit this protocol and configuration before fetching or inspecting the evaluation data.
 
 ## Amendments
-<!-- Append only. Each amendment: UTC time, what had been seen, the change, why. -->
+
+<!-- Append the UTC time, prior exposure to results, change, reason and impact on independence. -->

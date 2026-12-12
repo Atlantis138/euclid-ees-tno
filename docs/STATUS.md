@@ -1,6 +1,6 @@
 # Current scientific status
 
-Assessment as of 11 December 2026. See the [survey results](RESULTS.md), [P1-574 observations](P1-574.md) and [methods](METHODS.md) for the measurements behind this summary.
+Assessment as of 12 December 2026. See the [survey results](RESULTS.md), [P1-574 observations](P1-574.md) and [methods](METHODS.md) for the measurements behind this summary.
 
 ## Survey and follow-up
 
@@ -19,7 +19,7 @@ Assessment as of 11 December 2026. See the [survey results](RESULTS.md), [P1-574
 **The evidence strongly supports the association with H200024.** P1-574 remains an unconfirmed candidate. The project has made no MPC submission.
 
 1. **Prediction.** Subaru detected a moving source over four nights in October 2020. The predicted and measured positions on the withheld night agree to 0.023″. An independent reduction recovered the same track. Its original statistical test gave weak support and its stronger result is post hoc.
-2. **Earlier observations.** Two analyses support CFHT 2017 and DES 2016–2018, with weak, post-hoc DES support in the independent reduction. The DES photometry remains inconsistent. CFHT 2004 has insufficient evidence (blank p ≈ 0.08), and 2003 is unsupported.
+2. **Earlier observations.** Two analyses support CFHT 2017 and DES 2016–2018, with weak, post-hoc DES support in the independent reduction. A [forced-photometry study](../studies/2026-12-12-p1574-photometry/REPORT.md) traced the DES photometric disagreement to a sign error in the review code; on a common calibration, DES agrees with DECam 2023 (H_r 7.49 ± 0.09 vs 7.62 ± 0.14), and the archived Subaru 2020 magnitude is 2.8σ fainter (R-03 resolved). CFHT 2004 has insufficient evidence (blank p ≈ 0.08), and 2003 is unsupported.
 3. **Adopted solution [CALC].** The 2016–2023 fit includes DES 2016/2018, Subaru 2020, Euclid and an exploratory DECam position in 2023. It excludes CFHT 2017 and H200024. Conditional on the linkage and astrometric errors, a = 43.077 ± 0.006 AU, e = 0.0377 ± 0.0001 and i = 0.506°. The disputed 2004 epoch drives the smaller uncertainties of the extended solution.
 
 ### Independent test with Subaru in 2019
@@ -33,7 +33,7 @@ Assessment as of 11 December 2026. See the [survey results](RESULTS.md), [P1-574
 
 ## Coverage and non-detections
 
-[CALC] [CFHT 2010 audit](../studies/2026-12-12-p1574-cfht2010/REPORT.md) found 16–26″ header errors. Four corrected frames give joint S/N 9.84 (post hoc). The original null cannot constrain brightness. Independent validation remains open (R-08).
+[CALC] [CFHT 2010 audit](../studies/2026-12-12-p1574-cfht2010/REPORT.md) found 16–26″ header errors. Four corrected frames give joint S/N 9.84 (post hoc). The original null cannot constrain brightness. R-08 is resolved. The possible counterpart needs independent validation before orbit use.
 
 
 No designated or numbered object matched at the checked epochs in 2016–2026. The CFHT 2004 JPL query timed out.
