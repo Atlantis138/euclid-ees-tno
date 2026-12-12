@@ -20,14 +20,14 @@
 </nav></header>
 <main class="survey">
 <h1>Survey results</h1>
-<p class="lede">The search linked 633 moving tracks across 16.01 square degrees. We checked the method against known objects and artificial sources before estimating how abundant and how distant the faint objects are.</p>
+<p class="lede">The search linked 633 moving tracks across 16.01 square degrees. The survey tested the method against known objects and artificial sources before estimating how abundant and how distant the faint objects are.</p>
 <nav class="research-index" aria-label="Survey contents">
 <div><b>The search</b><a href="#perf">Detection limits</a><a href="#cat">Track selection</a></div>
 <div><b>The population</b><a href="#dens">Surface density</a><a href="#dist">Distance estimates</a></div>
 <div><b>Cross-checks</b><a href="#nisp">NISP infrared</a><a href="#decam">DECam imaging</a></div>
 <div><b>Interpretation</b><a href="#limits">Limitations</a><a href="#dev">Pilot studies</a></div>
 </nav>
-<h2 id="perf">How faint can Euclid see?</h2>
+<h2 id="perf">Euclid detection efficiency</h2>
 <p class="result">At VIS magnitude 26.49 the search detects about half of the injected sources. Higher magnitudes mean fainter objects.</p>
 <p>The survey pipeline processed 144 of the 149 EES observations (5 lack DR1 stacks), covering <b>16.01 deg²</b> with at least three
 full-depth stacks. Injected fake objects give 50 % completeness at <b>VIS 26.49 ± 0.03</b> and a linking efficiency of 94 % overall
@@ -60,15 +60,15 @@ in the whole survey <span class="label">STAT</span>.</p>
 <p class="small muted">First epoch of each; the blinking multi-epoch viewer of the original page is at <a href="archive/euclid-ees/index.html#qd">archived page, section D</a>.</p>
 </details>
 
-<h2 id="dens">How many objects per square degree?</h2>
-<p class="result">We estimate 27.5 ± 1.4 objects per square degree brighter than VIS 26. The estimate accounts for missed detections and applies a brightness limit. Dividing the full candidate count by area would give a different quantity.</p>
+<h2 id="dens">Surface density</h2>
+<p class="result">The estimated density is 27.5 ± 1.4 objects per square degree brighter than VIS 26. The estimate accounts for missed detections and applies a brightness limit. Dividing the full candidate count by area would give a different quantity.</p>
 <p>Corrected for detection efficiency, the cumulative surface density is <b>N(&lt;25) = 7.0 ± 0.7</b> and <b>N(&lt;26) = 27.5 ± 1.4</b> deg⁻²,
 with a slope of 0.66 mag⁻¹ between 24 and 26 <span class="label">STAT</span>. This agrees with Fraser et al. (2008) after an estimated
 VIS→R conversion (VIS ≈ R + 0.4 ± 0.2). The density is not yet corrected for objects lost behind diffraction spikes.</p>
 <figure><img src="archive/euclid-ees/figures/p1_fig4_density.png" alt="Surface density" loading="lazy"><figcaption>Cumulative surface density compared with the literature.<span class="src">Source: <code>PHASE1_REPORT.md</code></span></figcaption></figure>
 
-<h2 id="dist">How can a short track yield a distance?</h2>
-<p class="result">Nearby trees appear to move faster than distant hills through a car window. Euclid’s own motion also affects what it sees. Here we measure the slight bend in a track as the spacecraft accelerates.</p>
+<h2 id="dist">Short-arc distances</h2>
+<p class="result">Euclid’s acceleration induces curvature in the apparent track. The measured curvature constrains distance.</p>
 <p>Euclid observes from near L2, and its own acceleration bends the apparent track of a distant object by an amount that scales as 1/distance.
 Fitting single exposures measures this curvature. The method was validated on the 21 known TNOs (χ² 18.1/21, p = 0.64) and gives
 distances for 177 candidates; <b>86</b> have curvature detected at ≥ 3σ, at <b>24–59 AU</b> (median 40 AU, ±25 %) <span class="label">CALC</span>.
@@ -76,7 +76,7 @@ One AU is approximately the mean Earth–Sun distance. Because they are selected
 <figure><img src="archive/euclid-ees/figures/p1_fig5_distance.png" alt="Curvature distances" loading="lazy"><figcaption>Single-exposure curvature distances.<span class="src">Source: <code>PHASE1_REPORT.md</code></span></figcaption></figure>
 <p><a href="candidates.html?view=distance">Browse the 86 candidates with significant curvature →</a></p>
 
-<h2 id="nisp">NISP · Can infrared light establish motion?</h2>
+<h2 id="nisp">NISP · Infrared photometry and motion</h2>
 <p class="result">No. A background galaxy can occupy the same position. The original rule passed 41 of 160 blank tracks. After rejecting outlying exposures and requiring a signal-to-noise ratio of at least four in two bands, 62 of 1,186 blanks passed the new test.</p>
 <p>Euclid's near-infrared instrument observed the same fields. All candidates were measured in NISP Y/J/H with a pre-registered rule,
 together with 1 186 blank tracks and 200 injected fakes. Blank positions pass about 5 % of the time, because they land on background
@@ -90,7 +90,7 @@ are detected as often as injected real objects: estimated purity <b>0.98 ± 0.02
 <figure><img src="archive/euclid-ees/figures/p2_nisp.png" alt="NISP support rate and purity" loading="lazy"><figcaption>Original figure: support rate per bin and the purity estimate (candidate − blank) / (injection − blank); open points are bins whose blank rate is too high to count.<span class="src">Source: <code>PHASE2_REPORT.md</code></span></figcaption></figure>
 </details>
 
-<h2 id="decam">DECam · What did ground-based images show?</h2>
+<h2 id="decam">DECam · Contemporaneous ground imaging</h2>
 <p class="result">Of 565 candidates, 402 entered the test and 386 of those were too faint. Another <a href="candidates.html?decam=outside%20test">163 were outside the test</a>. The main images date from 31 December 2023. The previous night was too shallow for an effective cross-check.</p>
 <p>Dark Energy Camera images taken during the EES observations in late December 2023 (proposal 2022B-926258) were used to look for each candidate on its predicted
 parallax line, which also gives a distance. 419 targets (402 candidates, 17 known objects) fell on DECam images. Of the known objects above the local detection limit, <b>2 of 6</b> were recovered. Each miss has a traced cause in the

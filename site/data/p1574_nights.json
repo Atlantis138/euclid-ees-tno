@@ -1,0 +1,2424 @@
+[
+ {
+  "day": "2025-09-30",
+  "camera": "DECam",
+  "bands": [
+   "r"
+  ],
+  "mag": [],
+  "anchor": "decam2025",
+  "status": "limited",
+  "reason": [
+   "无可用芯片",
+   "No usable CCD"
+  ]
+ },
+ {
+  "day": "2025-09-27",
+  "camera": "DECam",
+  "bands": [
+   "r"
+  ],
+  "mag": [],
+  "anchor": "decam2025",
+  "status": "limited",
+  "reason": [
+   "无可用芯片",
+   "No usable CCD"
+  ]
+ },
+ {
+  "day": "2025-07-23",
+  "camera": "Rubin",
+  "bands": [
+   "z"
+  ],
+  "mag": [],
+  "anchor": "decam2025",
+  "status": "limited",
+  "reason": [
+   "深度不足",
+   "Too shallow"
+  ],
+  "depth": 22.63
+ },
+ {
+  "day": "2025-07-22",
+  "camera": "Rubin",
+  "bands": [
+   "r"
+  ],
+  "mag": [],
+  "anchor": "decam2025",
+  "status": "limited",
+  "reason": [
+   "深度不足",
+   "Too shallow"
+  ],
+  "depth": 23.82
+ },
+ {
+  "day": "2025-07-11",
+  "camera": "Rubin",
+  "bands": [
+   "z"
+  ],
+  "mag": [],
+  "anchor": "decam2025",
+  "status": "limited",
+  "reason": [
+   "深度不足",
+   "Too shallow"
+  ],
+  "depth": 22.44
+ },
+ {
+  "day": "2025-07-10",
+  "camera": "Rubin",
+  "bands": [
+   "r"
+  ],
+  "mag": [],
+  "anchor": "decam2025",
+  "status": "limited",
+  "reason": [
+   "深度不足",
+   "Too shallow"
+  ],
+  "depth": 22.94
+ },
+ {
+  "day": "2025-06-03",
+  "camera": "DECam",
+  "bands": [
+   "r"
+  ],
+  "mag": [],
+  "anchor": "decam2025",
+  "status": "limited",
+  "reason": [
+   "深度不足",
+   "Too shallow"
+  ],
+  "prediction": [
+   16.62672053,
+   7.51158117
+  ],
+  "frames": [
+   [
+    "09:38:14",
+    "r",
+    "c4d_250603_093749"
+   ],
+   [
+    "09:51:07",
+    "r",
+    "c4d_250603_095042"
+   ],
+   [
+    "10:03:27",
+    "r",
+    "c4d_250603_100302"
+   ],
+   [
+    "10:15:48",
+    "r",
+    "c4d_250603_101523"
+   ]
+  ]
+ },
+ {
+  "day": "2025-01-14",
+  "camera": "DECam",
+  "bands": [
+   "g"
+  ],
+  "mag": [],
+  "anchor": "decam2025",
+  "status": "limited",
+  "reason": [
+   "深度不足",
+   "Too shallow"
+  ],
+  "prediction": [
+   13.96074062260581,
+   6.41415713633003
+  ]
+ },
+ {
+  "day": "2025-01-13",
+  "camera": "DECam",
+  "bands": [
+   "g",
+   "i"
+  ],
+  "mag": [],
+  "anchor": "decam2025",
+  "status": "limited",
+  "reason": [
+   "深度不足",
+   "Too shallow"
+  ],
+  "prediction": [
+   13.954443912533161,
+   6.411698621164447
+  ],
+  "frames": [
+   [
+    "01:25:19",
+    "i",
+    "c4d_250113_012454"
+   ]
+  ]
+ },
+ {
+  "day": "2025-01-12",
+  "camera": "DECam",
+  "bands": [
+   "r",
+   "i"
+  ],
+  "mag": [],
+  "anchor": "decam2025",
+  "status": "limited",
+  "reason": [
+   "深度不足",
+   "Too shallow"
+  ],
+  "prediction": [
+   13.948667122326425,
+   6.409453833244662
+  ],
+  "frames": [
+   [
+    "01:16:51",
+    "r",
+    "c4d_250112_011626"
+   ]
+  ]
+ },
+ {
+  "day": "2025-01-10",
+  "camera": "DECam",
+  "bands": [
+   "r",
+   "i"
+  ],
+  "mag": [],
+  "anchor": "decam2025",
+  "status": "limited",
+  "reason": [
+   "深度不足",
+   "Too shallow"
+  ],
+  "prediction": [
+   13.93823080426451,
+   6.405428996974799
+  ],
+  "frames": [
+   [
+    "01:23:15",
+    "r",
+    "c4d_250110_012250"
+   ]
+  ]
+ },
+ {
+  "day": "2025-01-04",
+  "camera": "DECam",
+  "bands": [
+   "i",
+   "z"
+  ],
+  "mag": [],
+  "anchor": "decam2025",
+  "status": "limited",
+  "reason": [
+   "深度不足",
+   "Too shallow"
+  ],
+  "prediction": [
+   13.915725440035146,
+   6.397020322918923
+  ],
+  "frames": [
+   [
+    "01:11:52",
+    "i",
+    "c4d_250104_011127"
+   ]
+  ]
+ },
+ {
+  "day": "2025-01-01",
+  "camera": "DECam",
+  "bands": [
+   "g",
+   "r"
+  ],
+  "mag": [],
+  "anchor": "decam2025",
+  "status": "limited",
+  "reason": [
+   "深度不足",
+   "Too shallow"
+  ],
+  "prediction": [
+   13.909601811207626,
+   6.394946528591524
+  ],
+  "frames": [
+   [
+    "02:23:45",
+    "r",
+    "c4d_250101_022320"
+   ]
+  ]
+ },
+ {
+  "day": "2024-12-29",
+  "camera": "DECam",
+  "bands": [
+   "g",
+   "i"
+  ],
+  "mag": [],
+  "anchor": "decam2024",
+  "status": "limited",
+  "reason": [
+   "季节残差延展",
+   "Extended seasonal residual"
+  ],
+  "prediction": [
+   13.90676022588832,
+   6.394241488770493
+  ]
+ },
+ {
+  "day": "2024-12-23",
+  "camera": "DECam",
+  "bands": [
+   "g",
+   "r"
+  ],
+  "mag": [],
+  "anchor": "decam2024",
+  "status": "limited",
+  "reason": [
+   "季节残差延展",
+   "Extended seasonal residual"
+  ],
+  "prediction": [
+   13.911163097149192,
+   6.397022473632272
+  ],
+  "frames": [
+   [
+    "02:32:38",
+    "r",
+    "c4d_241223_023213"
+   ]
+  ]
+ },
+ {
+  "day": "2024-12-20",
+  "camera": "DECam",
+  "bands": [
+   "g",
+   "i"
+  ],
+  "mag": [],
+  "anchor": "decam2024",
+  "status": "limited",
+  "reason": [
+   "季节残差延展",
+   "Extended seasonal residual"
+  ],
+  "prediction": [
+   13.918340756741207,
+   6.400474580498261
+  ]
+ },
+ {
+  "day": "2024-12-17",
+  "camera": "DECam",
+  "bands": [
+   "r",
+   "i"
+  ],
+  "mag": [],
+  "anchor": "decam2024",
+  "status": "limited",
+  "reason": [
+   "季节残差延展",
+   "Extended seasonal residual"
+  ],
+  "prediction": [
+   13.928850845072866,
+   6.405305242118039
+  ],
+  "frames": [
+   [
+    "02:10:47",
+    "r",
+    "c4d_241217_021022"
+   ]
+  ]
+ },
+ {
+  "day": "2024-12-08",
+  "camera": "DECam",
+  "bands": [
+   "z"
+  ],
+  "mag": [],
+  "anchor": "decam2024",
+  "status": "limited",
+  "reason": [
+   "季节残差延展",
+   "Extended seasonal residual"
+  ]
+ },
+ {
+  "day": "2024-12-02",
+  "camera": "DECam",
+  "bands": [
+   "g",
+   "r"
+  ],
+  "mag": [],
+  "anchor": "decam2024",
+  "status": "limited",
+  "reason": [
+   "季节残差延展",
+   "Extended seasonal residual"
+  ],
+  "prediction": [
+   14.028166033553816,
+   6.448712334415015
+  ],
+  "frames": [
+   [
+    "02:33:34",
+    "r",
+    "c4d_241202_023309"
+   ]
+  ]
+ },
+ {
+  "day": "2024-11-29",
+  "camera": "DECam",
+  "bands": [
+   "g",
+   "i"
+  ],
+  "mag": [],
+  "anchor": "decam2024",
+  "status": "limited",
+  "reason": [
+   "季节残差延展",
+   "Extended seasonal residual"
+  ],
+  "prediction": [
+   14.05655720636368,
+   6.460894318579283
+  ]
+ },
+ {
+  "day": "2024-11-26",
+  "camera": "DECam",
+  "bands": [
+   "g",
+   "r"
+  ],
+  "mag": [],
+  "anchor": "decam2024",
+  "status": "limited",
+  "reason": [
+   "季节残差延展",
+   "Extended seasonal residual"
+  ],
+  "prediction": [
+   14.088242695197206,
+   6.474428260520724
+  ],
+  "frames": [
+   [
+    "03:07:14",
+    "r",
+    "c4d_241126_030649"
+   ]
+  ]
+ },
+ {
+  "day": "2024-11-23",
+  "camera": "DECam",
+  "bands": [
+   "g",
+   "i"
+  ],
+  "mag": [],
+  "anchor": "decam2024",
+  "status": "limited",
+  "reason": [
+   "季节残差延展",
+   "Extended seasonal residual"
+  ]
+ },
+ {
+  "day": "2024-11-20",
+  "camera": "DECam",
+  "bands": [
+   "g",
+   "r"
+  ],
+  "mag": [],
+  "anchor": "decam2024",
+  "status": "limited",
+  "reason": [
+   "季节残差延展",
+   "Extended seasonal residual"
+  ],
+  "prediction": [
+   14.159197594228107,
+   6.504578573243065
+  ],
+  "frames": [
+   [
+    "02:48:15",
+    "r",
+    "c4d_241120_024750"
+   ]
+  ]
+ },
+ {
+  "day": "2024-11-11",
+  "camera": "DECam",
+  "bands": [
+   "i",
+   "z"
+  ],
+  "mag": [],
+  "anchor": "decam2024",
+  "status": "limited",
+  "reason": [
+   "季节残差延展",
+   "Extended seasonal residual"
+  ],
+  "prediction": [
+   14.283513337872224,
+   6.557026944315013
+  ]
+ },
+ {
+  "day": "2024-11-08",
+  "camera": "DECam",
+  "bands": [
+   "r"
+  ],
+  "mag": [],
+  "anchor": "decam2024",
+  "status": "limited",
+  "reason": [
+   "季节残差延展",
+   "Extended seasonal residual"
+  ],
+  "prediction": [
+   14.326713057482344,
+   6.575191134009276
+  ],
+  "frames": [
+   [
+    "04:36:46",
+    "r",
+    "c4d_241108_043621"
+   ]
+  ]
+ },
+ {
+  "day": "2024-11-05",
+  "camera": "DECam",
+  "bands": [
+   "g",
+   "i"
+  ],
+  "mag": [],
+  "anchor": "decam2024",
+  "status": "limited",
+  "reason": [
+   "季节残差延展",
+   "Extended seasonal residual"
+  ]
+ },
+ {
+  "day": "2024-10-30",
+  "camera": "DECam",
+  "bands": [
+   "g",
+   "r"
+  ],
+  "mag": [],
+  "anchor": "decam2024",
+  "status": "limited",
+  "reason": [
+   "季节残差延展",
+   "Extended seasonal residual"
+  ],
+  "prediction": [
+   14.472260797769245,
+   6.6361084129787855
+  ],
+  "frames": [
+   [
+    "05:02:04",
+    "r",
+    "c4d_241030_050139"
+   ]
+  ]
+ },
+ {
+  "day": "2024-10-27",
+  "camera": "DECam",
+  "bands": [
+   "i"
+  ],
+  "mag": [],
+  "anchor": "decam2024",
+  "status": "limited",
+  "reason": [
+   "季节残差延展",
+   "Extended seasonal residual"
+  ],
+  "prediction": [
+   14.524649096400204,
+   6.657949850833035
+  ]
+ },
+ {
+  "day": "2024-10-24",
+  "camera": "DECam",
+  "bands": [
+   "g",
+   "r"
+  ],
+  "mag": [],
+  "anchor": "decam2024",
+  "status": "limited",
+  "reason": [
+   "季节残差延展",
+   "Extended seasonal residual"
+  ],
+  "prediction": [
+   14.576192026480754,
+   6.6794138464011485
+  ],
+  "frames": [
+   [
+    "04:53:56",
+    "r",
+    "c4d_241024_045331"
+   ]
+  ]
+ },
+ {
+  "day": "2024-10-22",
+  "camera": "DECam",
+  "bands": [
+   "g"
+  ],
+  "mag": [],
+  "anchor": "decam2024",
+  "status": "limited",
+  "reason": [
+   "无可用芯片",
+   "No usable CCD"
+  ]
+ },
+ {
+  "day": "2024-10-21",
+  "camera": "DECam",
+  "bands": [
+   "r"
+  ],
+  "mag": [],
+  "anchor": "decam2024",
+  "status": "limited",
+  "reason": [
+   "无可用芯片",
+   "No usable CCD"
+  ]
+ },
+ {
+  "day": "2024-10-18",
+  "camera": "DECam",
+  "bands": [
+   "z"
+  ],
+  "mag": [],
+  "anchor": "decam2024",
+  "status": "limited",
+  "reason": [
+   "无可用芯片",
+   "No usable CCD"
+  ]
+ },
+ {
+  "day": "2024-01-04",
+  "camera": "DECam",
+  "bands": [
+   "r"
+  ],
+  "mag": [],
+  "anchor": "decam2024",
+  "status": "limited",
+  "reason": [
+   "无可用芯片",
+   "No usable CCD"
+  ]
+ },
+ {
+  "day": "2023-12-31",
+  "camera": "VIS",
+  "bands": [
+   "VIS"
+  ],
+  "mag": [
+   "VIS 24.22–24.37"
+  ],
+  "anchor": "euclid",
+  "status": "used",
+  "reason": [
+   "短弧",
+   "Short arc"
+  ],
+  "measured": [
+   12.72508874532044,
+   5.889958817547407
+  ],
+  "positions": 4,
+  "frames": [
+   [
+    "03:40:40",
+    "VIS",
+    "observation 66342 (VIS stack)"
+   ],
+   [
+    "07:25:04",
+    "VIS",
+    "observation 66345 (VIS stack)"
+   ]
+  ]
+ },
+ {
+  "day": "2023-12-31",
+  "camera": "DECam",
+  "bands": [
+   "r",
+   "g",
+   "i"
+  ],
+  "mag": [
+   "r* 24.36"
+  ],
+  "anchor": "survey",
+  "status": "used",
+  "reason": [
+   "视差叠加",
+   "Parallax stack"
+  ],
+  "prediction": [
+   12.737080784616778,
+   5.898353435308935
+  ],
+  "measured": [
+   12.737116927817963,
+   5.898347658403643
+  ],
+  "positions": 1,
+  "frames": [
+   [
+    "01:20:31",
+    "r",
+    "c4d_231231_011931"
+   ],
+   [
+    "01:23:03",
+    "r",
+    "c4d_231231_012203"
+   ],
+   [
+    "01:28:41",
+    "i",
+    "c4d_231231_012741"
+   ],
+   [
+    "01:31:12",
+    "i",
+    "c4d_231231_013012"
+   ],
+   [
+    "01:33:42",
+    "i",
+    "c4d_231231_013242"
+   ],
+   [
+    "01:36:14",
+    "i",
+    "c4d_231231_013514"
+   ],
+   [
+    "01:41:51",
+    "r",
+    "c4d_231231_014051"
+   ],
+   [
+    "01:44:23",
+    "r",
+    "c4d_231231_014323"
+   ]
+  ]
+ },
+ {
+  "day": "2023-12-30",
+  "camera": "VIS",
+  "bands": [
+   "VIS"
+  ],
+  "mag": [
+   "VIS 24.10–24.24"
+  ],
+  "anchor": "euclid",
+  "status": "used",
+  "reason": [
+   "短弧",
+   "Short arc"
+  ],
+  "measured": [
+   12.724589434714737,
+   5.8898321145566666
+  ],
+  "positions": 7,
+  "frames": [
+   [
+    "18:57:10",
+    "VIS",
+    "observation 66335 (VIS stack)"
+   ],
+   [
+    "20:11:52",
+    "VIS",
+    "observation 66336 (VIS stack)"
+   ],
+   [
+    "22:41:34",
+    "VIS",
+    "observation 66338 (VIS stack)"
+   ],
+   [
+    "23:56:16",
+    "VIS",
+    "observation 66339 (VIS stack)"
+   ]
+  ]
+ },
+ {
+  "day": "2021",
+  "camera": "HSC",
+  "bands": [],
+  "mag": [],
+  "anchor": "subaru2021",
+  "status": "gap",
+  "reason": [
+   "未取得影像",
+   "Images unavailable"
+  ]
+ },
+ {
+  "day": "2020-10-17",
+  "camera": "HSC",
+  "bands": [
+   "r2"
+  ],
+  "mag": [
+   "r* 24.06"
+  ],
+  "anchor": "subaru2020",
+  "status": "used",
+  "reason": [
+   "联合测位",
+   "Joint astrometry"
+  ],
+  "measured": [
+   9.912793784410933,
+   4.691320392418331
+  ],
+  "positions": 1,
+  "prediction": [
+   9.91307959,
+   4.69144167
+  ],
+  "frames": [
+   [
+    "10:15:08",
+    "r2",
+    "230796"
+   ],
+   [
+    "10:30:14",
+    "r2",
+    "230806"
+   ],
+   [
+    "10:33:15",
+    "r2",
+    "230808"
+   ],
+   [
+    "10:51:20",
+    "r2",
+    "230820"
+   ],
+   [
+    "11:06:24",
+    "r2",
+    "230830"
+   ],
+   [
+    "11:09:24",
+    "r2",
+    "230832"
+   ]
+  ]
+ },
+ {
+  "day": "2020-10-16",
+  "camera": "HSC",
+  "bands": [
+   "r2"
+  ],
+  "mag": [
+   "r* 24.11"
+  ],
+  "anchor": "subaru2020",
+  "status": "used",
+  "reason": [
+   "联合测位",
+   "Joint astrometry"
+  ],
+  "measured": [
+   9.928820625217446,
+   4.698144428990467
+  ],
+  "positions": 1,
+  "prediction": [
+   9.92898157,
+   4.69821878
+  ],
+  "frames": [
+   [
+    "12:43:42",
+    "r2",
+    "230488"
+   ],
+   [
+    "12:46:43",
+    "r2",
+    "230490"
+   ],
+   [
+    "13:04:47",
+    "r2",
+    "230502"
+   ],
+   [
+    "13:19:50",
+    "r2",
+    "230512"
+   ],
+   [
+    "13:37:55",
+    "r2",
+    "230524"
+   ],
+   [
+    "13:40:56",
+    "r2",
+    "230526"
+   ]
+  ]
+ },
+ {
+  "day": "2020-10-15",
+  "camera": "HSC",
+  "bands": [
+   "r2"
+  ],
+  "mag": [
+   "r* 24.40"
+  ],
+  "anchor": "subaru2020",
+  "status": "used",
+  "reason": [
+   "联合测位",
+   "Joint astrometry"
+  ],
+  "measured": [
+   9.947376614932308,
+   4.7060369021976864
+  ],
+  "positions": 1,
+  "prediction": [
+   9.94849516,
+   4.7065079
+  ],
+  "frames": [
+   [
+    "10:31:26",
+    "r2",
+    "230168"
+   ],
+   [
+    "11:10:38",
+    "r2",
+    "230194"
+   ],
+   [
+    "11:46:48",
+    "r2",
+    "230218"
+   ],
+   [
+    "12:38:04",
+    "r2",
+    "230252"
+   ],
+   [
+    "13:14:27",
+    "r2",
+    "230276"
+   ],
+   [
+    "13:53:38",
+    "r2",
+    "230302"
+   ]
+  ]
+ },
+ {
+  "day": "2020-10-14",
+  "camera": "HSC",
+  "bands": [
+   "r2"
+  ],
+  "mag": [
+   "r* 24.05"
+  ],
+  "anchor": "subaru2020",
+  "status": "used",
+  "reason": [
+   "联合测位",
+   "Joint astrometry"
+  ],
+  "measured": [
+   9.965579934842026,
+   4.7137744511964454
+  ],
+  "positions": 1,
+  "prediction": [
+   9.96647242,
+   4.71414872
+  ],
+  "frames": [
+   [
+    "10:27:42",
+    "r2",
+    "229758"
+   ],
+   [
+    "11:06:56",
+    "r2",
+    "229784"
+   ],
+   [
+    "11:43:17",
+    "r2",
+    "229808"
+   ],
+   [
+    "12:34:31",
+    "r2",
+    "229842"
+   ],
+   [
+    "13:10:42",
+    "r2",
+    "229866"
+   ],
+   [
+    "13:49:52",
+    "r2",
+    "229892"
+   ]
+  ]
+ },
+ {
+  "day": "2019-11-01",
+  "camera": "HSC",
+  "bands": [
+   "g"
+  ],
+  "mag": [
+   "g 25.0–25.4"
+  ],
+  "anchor": "hsc2019",
+  "status": "used",
+  "reason": [
+   "H200024"
+  ],
+  "measured": [
+   8.484,
+   4.07425
+  ],
+  "positions": 5,
+  "prediction": [
+   8.48474276,
+   4.07457702
+  ],
+  "frames": [
+   [
+    "06:09:36",
+    "g",
+    "warp-190194"
+   ],
+   [
+    "07:18:46",
+    "g",
+    "warp-190250"
+   ],
+   [
+    "07:37:09",
+    "g",
+    "warp-190262"
+   ],
+   [
+    "09:43:45",
+    "g",
+    "warp-190336"
+   ],
+   [
+    "10:02:04",
+    "g",
+    "warp-190348"
+   ],
+   [
+    "11:38:15",
+    "g",
+    "warp-190402"
+   ]
+  ]
+ },
+ {
+  "day": "2019-10-02",
+  "camera": "HSC",
+  "bands": [
+   "r"
+  ],
+  "mag": [],
+  "anchor": "hsc2019",
+  "status": "limited",
+  "reason": [
+   "背景残差",
+   "Background residuals"
+  ],
+  "prediction": [
+   9.00342555,
+   4.29635437
+  ],
+  "frames": [
+   [
+    "11:15:42",
+    "r",
+    "warp-185602"
+   ],
+   [
+    "11:17:14",
+    "r",
+    "warp-185604"
+   ],
+   [
+    "11:20:16",
+    "r",
+    "warp-185608"
+   ],
+   [
+    "11:23:18",
+    "r",
+    "warp-185612"
+   ],
+   [
+    "11:26:20",
+    "r",
+    "warp-185616"
+   ],
+   [
+    "11:27:50",
+    "r",
+    "warp-185618"
+   ]
+  ]
+ },
+ {
+  "day": "2018-11-08",
+  "camera": "DES",
+  "bands": [
+   "g"
+  ],
+  "mag": [],
+  "anchor": "des2018",
+  "status": "limited",
+  "reason": [
+   "仅强制测光",
+   "Forced photometry only"
+  ],
+  "prediction": [
+   7.191265133065492,
+   3.512298424686214
+  ],
+  "frames": [
+   [
+    "03:17:53",
+    "g",
+    "c4d_181108_031708"
+   ]
+  ]
+ },
+ {
+  "day": "2018-11-07",
+  "camera": "DES",
+  "bands": [
+   "r"
+  ],
+  "mag": [
+   "r 23.99"
+  ],
+  "anchor": "des2018",
+  "status": "limited",
+  "reason": [
+   "仅强制测光",
+   "Forced photometry only"
+  ],
+  "prediction": [
+   7.205229083446063,
+   3.518362094463224
+  ],
+  "frames": [
+   [
+    "03:07:56",
+    "r",
+    "c4d_181107_030711"
+   ]
+  ]
+ },
+ {
+  "day": "2018-10-18",
+  "camera": "DES",
+  "bands": [
+   "i"
+  ],
+  "mag": [
+   "i 23.16"
+  ],
+  "anchor": "des2018",
+  "status": "used",
+  "reason": [
+   "跨季测位",
+   "Cross-season link"
+  ],
+  "prediction": [
+   7.522134635294791,
+   3.6551701377272376
+  ],
+  "measured": [
+   7.522121941813228,
+   3.6551491168539467
+  ],
+  "positions": 1,
+  "frames": [
+   [
+    "04:36:21",
+    "i",
+    "c4d_181018_043536"
+   ]
+  ]
+ },
+ {
+  "day": "2018-09-09",
+  "camera": "DES",
+  "bands": [
+   "i"
+  ],
+  "mag": [],
+  "anchor": "des2018",
+  "status": "limited",
+  "reason": [
+   "邻近星系",
+   "Extended neighbour"
+  ],
+  "prediction": [
+   8.21596255659792,
+   3.9507684382837396
+  ],
+  "frames": [
+   [
+    "07:51:10",
+    "i",
+    "c4d_180909_075025"
+   ]
+  ]
+ },
+ {
+  "day": "2017-12-23",
+  "camera": "CFHT",
+  "bands": [],
+  "mag": [],
+  "anchor": "cfht2017",
+  "status": "limited",
+  "reason": [
+   "季节检验未获可靠测位",
+   "No secure seasonal position"
+  ]
+ },
+ {
+  "day": "2017-11-22",
+  "camera": "CFHT",
+  "bands": [
+   "gri"
+  ],
+  "mag": [],
+  "anchor": "cfht2017",
+  "status": "lead",
+  "reason": [
+   "两夜联合检出",
+   "Two-night detection"
+  ],
+  "measured": [
+   5.837845160901644,
+   2.9207756201176758
+  ],
+  "positions": 1,
+  "prediction": [
+   5.83779488,
+   2.92078234
+  ],
+  "frames": [
+   [
+    "09:01:02",
+    "gri",
+    "2229134p"
+   ]
+  ]
+ },
+ {
+  "day": "2017-10-22",
+  "camera": "DES",
+  "bands": [
+   "r",
+   "i",
+   "g"
+  ],
+  "mag": [],
+  "anchor": "cfht2017",
+  "status": "limited",
+  "reason": [
+   "仅强制测光",
+   "Forced photometry only"
+  ],
+  "prediction": [
+   6.2584458329401125,
+   3.1040860299553916
+  ],
+  "frames": [
+   [
+    "04:05:34",
+    "r",
+    "c4d_171022_040449"
+   ],
+   [
+    "04:07:34",
+    "i",
+    "c4d_171022_040649"
+   ],
+   [
+    "04:09:34",
+    "g",
+    "c4d_171022_040849"
+   ]
+  ]
+ },
+ {
+  "day": "2017-10-12",
+  "camera": "DES",
+  "bands": [
+   "g"
+  ],
+  "mag": [],
+  "anchor": "cfht2017",
+  "status": "limited",
+  "reason": [
+   "像素掩膜",
+   "Masked"
+  ],
+  "prediction": [
+   6.432808391628359,
+   3.1792455147649124
+  ]
+ },
+ {
+  "day": "2017-09-22",
+  "camera": "CFHT",
+  "bands": [
+   "gri"
+  ],
+  "mag": [],
+  "anchor": "cfht2017",
+  "status": "lead",
+  "reason": [
+   "两夜联合检出",
+   "Two-night detection"
+  ],
+  "measured": [
+   6.788779607935136,
+   3.331692190049693
+  ],
+  "positions": 1,
+  "prediction": [
+   6.78874447,
+   3.33174087
+  ],
+  "frames": [
+   [
+    "12:27:56",
+    "gri",
+    "2184180p"
+   ]
+  ]
+ },
+ {
+  "day": "2017-09-15",
+  "camera": "CFHT",
+  "bands": [],
+  "mag": [],
+  "anchor": "cfht2017",
+  "status": "limited",
+  "reason": [
+   "季节检验未获可靠测位",
+   "No secure seasonal position"
+  ]
+ },
+ {
+  "day": "2017-08-28",
+  "camera": "DES",
+  "bands": [
+   "r",
+   "g"
+  ],
+  "mag": [
+   "r 23.81"
+  ],
+  "anchor": "cfht2017",
+  "status": "limited",
+  "reason": [
+   "仅强制测光",
+   "Forced photometry only"
+  ],
+  "prediction": [
+   7.211857873714669,
+   3.51127644486329
+  ],
+  "frames": [
+   [
+    "06:27:13",
+    "r",
+    "c4d_170828_062628"
+   ],
+   [
+    "06:29:11",
+    "g",
+    "c4d_170828_062826"
+   ]
+  ]
+ },
+ {
+  "day": "2017-08-22",
+  "camera": "DES",
+  "bands": [
+   "i"
+  ],
+  "mag": [
+   "i 23.29"
+  ],
+  "anchor": "cfht2017",
+  "status": "limited",
+  "reason": [
+   "仅强制测光",
+   "Forced photometry only"
+  ],
+  "prediction": [
+   7.296116814597761,
+   3.546697823512171
+  ],
+  "frames": [
+   [
+    "07:35:31",
+    "i",
+    "c4d_170822_073446"
+   ]
+  ]
+ },
+ {
+  "day": "2017-01-28",
+  "camera": "CFHT",
+  "bands": [],
+  "mag": [],
+  "anchor": "cfht2017",
+  "status": "limited",
+  "reason": [
+   "季节检验未获可靠测位",
+   "No secure seasonal position"
+  ]
+ },
+ {
+  "day": "2017-01-27",
+  "camera": "CFHT",
+  "bands": [],
+  "mag": [],
+  "anchor": "cfht2017",
+  "status": "limited",
+  "reason": [
+   "季节检验未获可靠测位",
+   "No secure seasonal position"
+  ]
+ },
+ {
+  "day": "2017-01-26",
+  "camera": "CFHT",
+  "bands": [],
+  "mag": [],
+  "anchor": "cfht2017",
+  "status": "limited",
+  "reason": [
+   "季节检验未获可靠测位",
+   "No secure seasonal position"
+  ]
+ },
+ {
+  "day": "2016-12-05",
+  "camera": "DES",
+  "bands": [
+   "r"
+  ],
+  "mag": [],
+  "anchor": "des2016",
+  "status": "limited",
+  "reason": [
+   "芯片间隙",
+   "Chip gap"
+  ],
+  "prediction": [
+   4.567560725145013,
+   2.3629081731297403
+  ]
+ },
+ {
+  "day": "2016-11-24",
+  "camera": "DES",
+  "bands": [
+   "g"
+  ],
+  "mag": [],
+  "anchor": "des2016",
+  "status": "limited",
+  "reason": [
+   "邻近背景源",
+   "Nearby source"
+  ],
+  "prediction": [
+   4.639548836763905,
+   2.3952432774083987
+  ],
+  "frames": [
+   [
+    "01:56:24",
+    "g",
+    "c4d_161124_015757"
+   ]
+  ]
+ },
+ {
+  "day": "2016-11-18",
+  "camera": "DES",
+  "bands": [
+   "i",
+   "r"
+  ],
+  "mag": [
+   "r 23.80"
+  ],
+  "anchor": "des2016",
+  "status": "used",
+  "reason": [
+   "测位",
+   "Astrometry"
+  ],
+  "prediction": [
+   4.695190290927466,
+   2.419868068062938
+  ],
+  "measured": [
+   4.6951153595316,
+   2.41984539738191
+  ],
+  "positions": 1,
+  "frames": [
+   [
+    "02:34:52",
+    "i",
+    "c4d_161118_023626"
+   ],
+   [
+    "02:36:52",
+    "r",
+    "c4d_161118_023827"
+   ]
+  ]
+ },
+ {
+  "day": "2016-11-03",
+  "camera": "CFHT",
+  "bands": [],
+  "mag": [],
+  "anchor": "des2016",
+  "status": "limited",
+  "reason": [
+   "单帧主导季节峰",
+   "Season peak dominated by one frame"
+  ]
+ },
+ {
+  "day": "2016-09-26",
+  "camera": "CFHT",
+  "bands": [],
+  "mag": [],
+  "anchor": "des2016",
+  "status": "limited",
+  "reason": [
+   "单帧主导季节峰",
+   "Season peak dominated by one frame"
+  ]
+ },
+ {
+  "day": "2016-09-22",
+  "camera": "DES",
+  "bands": [
+   "g"
+  ],
+  "mag": [],
+  "anchor": "des2016",
+  "status": "limited",
+  "reason": [
+   "仅强制测光",
+   "Forced photometry only"
+  ],
+  "prediction": [
+   5.598327776496311,
+   2.811027706300188
+  ],
+  "frames": [
+   [
+    "02:57:12",
+    "g",
+    "c4d_160922_025848"
+   ]
+  ]
+ },
+ {
+  "day": "2016-09-10",
+  "camera": "DES",
+  "bands": [
+   "r",
+   "i"
+  ],
+  "mag": [
+   "r 23.50",
+   "i 22.88"
+  ],
+  "anchor": "des2016",
+  "status": "used",
+  "reason": [
+   "测位",
+   "Astrometry"
+  ],
+  "prediction": [
+   5.807271739591167,
+   2.9003168149937664
+  ],
+  "measured": [
+   5.807257791641834,
+   2.9003296526461013
+  ],
+  "positions": 2,
+  "frames": [
+   [
+    "07:48:40",
+    "r",
+    "c4d_160910_075017"
+   ],
+   [
+    "07:50:38",
+    "i",
+    "c4d_160910_075216"
+   ]
+  ]
+ },
+ {
+  "day": "2016-09-07",
+  "camera": "CFHT",
+  "bands": [],
+  "mag": [],
+  "anchor": "des2016",
+  "status": "limited",
+  "reason": [
+   "单帧主导季节峰",
+   "Season peak dominated by one frame"
+  ]
+ },
+ {
+  "day": "2016-09-05",
+  "camera": "CFHT",
+  "bands": [],
+  "mag": [],
+  "anchor": "des2016",
+  "status": "limited",
+  "reason": [
+   "单帧主导季节峰",
+   "Season peak dominated by one frame"
+  ]
+ },
+ {
+  "day": "2016-01-01",
+  "camera": "CFHT",
+  "bands": [],
+  "mag": [],
+  "anchor": "des2016",
+  "status": "limited",
+  "reason": [
+   "单帧主导季节峰",
+   "Season peak dominated by one frame"
+  ]
+ },
+ {
+  "day": "2015-12-07",
+  "camera": "CFHT",
+  "bands": [],
+  "mag": [],
+  "anchor": "des2013",
+  "status": "limited",
+  "reason": [
+   "窗口边缘为主",
+   "Mostly edge coverage"
+  ]
+ },
+ {
+  "day": "2015-11-10",
+  "camera": "CFHT",
+  "bands": [],
+  "mag": [],
+  "anchor": "des2013",
+  "status": "limited",
+  "reason": [
+   "窗口边缘为主",
+   "Mostly edge coverage"
+  ]
+ },
+ {
+  "day": "2015-11-08",
+  "camera": "CFHT",
+  "bands": [],
+  "mag": [],
+  "anchor": "des2013",
+  "status": "limited",
+  "reason": [
+   "窗口边缘为主",
+   "Mostly edge coverage"
+  ]
+ },
+ {
+  "day": "2015-11-07",
+  "camera": "DECam",
+  "bands": [
+   "r",
+   "i"
+  ],
+  "mag": [],
+  "anchor": "des2013",
+  "status": "limited",
+  "reason": [
+   "扣背景后减弱",
+   "Weaker after subtraction"
+  ],
+  "prediction": [
+   3.647308283599294,
+   1.959086616889055
+  ],
+  "frames": [
+   [
+    "01:45:17",
+    "r",
+    "c4d_151107_014656_ooi_r_v1"
+   ],
+   [
+    "01:47:16",
+    "i",
+    "c4d_151107_014849_ooi_i_v1"
+   ]
+  ]
+ },
+ {
+  "day": "2015-11-07",
+  "camera": "CFHT",
+  "bands": [],
+  "mag": [],
+  "anchor": "des2013",
+  "status": "limited",
+  "reason": [
+   "窗口边缘为主",
+   "Mostly edge coverage"
+  ]
+ },
+ {
+  "day": "2015-11-05",
+  "camera": "CFHT",
+  "bands": [],
+  "mag": [],
+  "anchor": "des2013",
+  "status": "limited",
+  "reason": [
+   "窗口边缘为主",
+   "Mostly edge coverage"
+  ]
+ },
+ {
+  "day": "2015-10-07",
+  "camera": "CFHT",
+  "bands": [],
+  "mag": [],
+  "anchor": "des2013",
+  "status": "limited",
+  "reason": [
+   "窗口边缘为主",
+   "Mostly edge coverage"
+  ]
+ },
+ {
+  "day": "2015-10-03",
+  "camera": "CFHT",
+  "bands": [],
+  "mag": [],
+  "anchor": "des2013",
+  "status": "limited",
+  "reason": [
+   "窗口边缘为主",
+   "Mostly edge coverage"
+  ]
+ },
+ {
+  "day": "2015-09-08",
+  "camera": "CFHT",
+  "bands": [],
+  "mag": [],
+  "anchor": "des2013",
+  "status": "limited",
+  "reason": [
+   "窗口边缘为主",
+   "Mostly edge coverage"
+  ]
+ },
+ {
+  "day": "2015-08-11",
+  "camera": "CFHT",
+  "bands": [],
+  "mag": [],
+  "anchor": "des2013",
+  "status": "limited",
+  "reason": [
+   "窗口边缘为主",
+   "Mostly edge coverage"
+  ]
+ },
+ {
+  "day": "2015-07-19",
+  "camera": "CFHT",
+  "bands": [],
+  "mag": [],
+  "anchor": "des2013",
+  "status": "limited",
+  "reason": [
+   "窗口边缘为主",
+   "Mostly edge coverage"
+  ]
+ },
+ {
+  "day": "2015-07-14",
+  "camera": "CFHT",
+  "bands": [],
+  "mag": [],
+  "anchor": "des2013",
+  "status": "limited",
+  "reason": [
+   "窗口边缘为主",
+   "Mostly edge coverage"
+  ]
+ },
+ {
+  "day": "2015-06-23",
+  "camera": "CFHT",
+  "bands": [],
+  "mag": [],
+  "anchor": "des2013",
+  "status": "limited",
+  "reason": [
+   "窗口边缘为主",
+   "Mostly edge coverage"
+  ]
+ },
+ {
+  "day": "2014-11-14",
+  "camera": "DECam",
+  "bands": [
+   "z"
+  ],
+  "mag": [],
+  "anchor": "des2013",
+  "status": "limited",
+  "reason": [
+   "单帧信号弱",
+   "Weak single exposure"
+  ],
+  "prediction": [
+   2.3721398943680416,
+   1.397259164766921
+  ]
+ },
+ {
+  "day": "2014-09-19",
+  "camera": "CFHT",
+  "bands": [
+   "r"
+  ],
+  "mag": [],
+  "anchor": "des2013",
+  "status": "limited",
+  "reason": [
+   "时间跨度仅 3 分钟",
+   "Only 3 min"
+  ],
+  "prediction": [
+   3.267472694059721,
+   1.78611714264887
+  ],
+  "frames": [
+   [
+    "07:28:06",
+    "r",
+    "1741736p"
+   ],
+   [
+    "07:29:55",
+    "r",
+    "1741737p"
+   ],
+   [
+    "07:31:43",
+    "r",
+    "1741738p"
+   ]
+  ]
+ },
+ {
+  "day": "2013-11-23",
+  "camera": "DECam",
+  "bands": [
+   "r",
+   "i"
+  ],
+  "mag": [],
+  "anchor": "des2013",
+  "status": "limited",
+  "reason": [
+   "季节信号弱",
+   "Weak seasonal signal"
+  ],
+  "prediction": [
+   1.1000953677206433,
+   0.835550741550643
+  ],
+  "frames": [
+   [
+    "02:09:29",
+    "r",
+    "c4d_131123_020844_ooi_r_v1"
+   ],
+   [
+    "02:11:29",
+    "i",
+    "c4d_131123_021044_ooi_i_v1"
+   ]
+  ]
+ },
+ {
+  "day": "2013-09-28",
+  "camera": "DECam",
+  "bands": [
+   "g"
+  ],
+  "mag": [],
+  "anchor": "des2013",
+  "status": "limited",
+  "reason": [
+   "季节信号弱",
+   "Weak seasonal signal"
+  ],
+  "prediction": [
+   1.903819602719718,
+   1.1864558725503265
+  ]
+ },
+ {
+  "day": "2013-09-02",
+  "camera": "DECam",
+  "bands": [
+   "g"
+  ],
+  "mag": [],
+  "anchor": "des2013",
+  "status": "limited",
+  "reason": [
+   "季节信号弱",
+   "Weak seasonal signal"
+  ],
+  "prediction": [
+   2.362386995857779,
+   1.383753819659782
+  ]
+ },
+ {
+  "day": "2012-11-16",
+  "camera": "DECam",
+  "bands": [
+   "z"
+  ],
+  "mag": [],
+  "anchor": "des2013",
+  "status": "limited",
+  "reason": [
+   "季节对照未通过",
+   "Season controls failed"
+  ],
+  "prediction": [
+   359.96784635100823,
+   0.33541657624500554
+  ]
+ },
+ {
+  "day": "2012-11-06",
+  "camera": "DECam",
+  "bands": [
+   "r"
+  ],
+  "mag": [],
+  "anchor": "des2013",
+  "status": "limited",
+  "reason": [
+   "季节对照未通过",
+   "Season controls failed"
+  ],
+  "prediction": [
+   0.07569681317402713,
+   0.38297947598480286
+  ]
+ },
+ {
+  "day": "2012-11-05",
+  "camera": "DECam",
+  "bands": [
+   "r"
+  ],
+  "mag": [],
+  "anchor": "des2013",
+  "status": "limited",
+  "reason": [
+   "季节对照未通过",
+   "Season controls failed"
+  ],
+  "prediction": [
+   0.08794308424097727,
+   0.3883612455601266
+  ]
+ },
+ {
+  "day": "2012-11-03",
+  "camera": "DECam",
+  "bands": [
+   "r"
+  ],
+  "mag": [],
+  "anchor": "des2013",
+  "status": "limited",
+  "reason": [
+   "季节对照未通过",
+   "Season controls failed"
+  ],
+  "prediction": [
+   0.1133717709853037,
+   0.3995248863232747
+  ]
+ },
+ {
+  "day": "2012-10-20",
+  "camera": "DECam",
+  "bands": [
+   "g",
+   "r",
+   "z"
+  ],
+  "mag": [],
+  "anchor": "des2013",
+  "status": "limited",
+  "reason": [
+   "季节对照未通过",
+   "Season controls failed"
+  ],
+  "prediction": [
+   0.31580125410730403,
+   0.48803765539151905
+  ],
+  "frames": [
+   [
+    "01:45:05",
+    "g",
+    "c4d_121020_014450_ooi_g_ls11"
+   ],
+   [
+    "01:46:04",
+    "g",
+    "c4d_121020_014549_ooi_g_ls11"
+   ],
+   [
+    "04:20:34",
+    "g",
+    "c4d_121020_042019_ooi_g_ls11"
+   ],
+   [
+    "04:22:51",
+    "r",
+    "c4d_121020_042236_ooi_r_ls11"
+   ],
+   [
+    "04:24:55",
+    "z",
+    "c4d_121020_042440_ooi_z_v1"
+   ]
+  ]
+ },
+ {
+  "day": "2010-11-05",
+  "camera": "CFHT",
+  "bands": [
+   "i"
+  ],
+  "mag": [],
+  "anchor": "cfht2010",
+  "status": "lead",
+  "reason": [
+   "单晚运动证据不足",
+   "Weak motion constraint"
+  ],
+  "prediction": [
+   357.6919479839323,
+   -0.6705351029673513
+  ],
+  "frames": [
+   [
+    "05:18:44",
+    "i",
+    "1257738p"
+   ],
+   [
+    "05:26:26",
+    "i",
+    "1257739p"
+   ],
+   [
+    "05:34:09",
+    "i",
+    "1257740p"
+   ],
+   [
+    "05:41:48",
+    "i",
+    "1257741p"
+   ]
+  ]
+ },
+ {
+  "day": "2006-08-21",
+  "camera": "CFHT",
+  "bands": [
+   "i"
+  ],
+  "mag": [],
+  "anchor": "cfht2006",
+  "status": "limited",
+  "reason": [
+   "边缘噪声",
+   "Edge noise"
+  ],
+  "prediction": [
+   354.105456090561,
+   -2.262785540701606
+  ],
+  "frames": [
+   [
+    "13:07:14",
+    "i",
+    "863083p"
+   ]
+  ]
+ },
+ {
+  "day": "2006-08-20",
+  "camera": "CFHT",
+  "bands": [
+   "i"
+  ],
+  "mag": [],
+  "anchor": "cfht2006",
+  "status": "limited",
+  "reason": [
+   "异常像素",
+   "Defective pixel"
+  ],
+  "prediction": [
+   354.1220096837872,
+   -2.255744823200366
+  ],
+  "frames": [
+   [
+    "12:31:07",
+    "i",
+    "862954p"
+   ]
+  ]
+ },
+ {
+  "day": "2006-08-19",
+  "camera": "CFHT",
+  "bands": [
+   "i"
+  ],
+  "mag": [],
+  "anchor": "cfht2006",
+  "status": "limited",
+  "reason": [
+   "校准后脱靶",
+   "Outside calibrated footprint"
+  ],
+  "prediction": [
+   354.13815678699,
+   -2.2488776485717077
+  ]
+ },
+ {
+  "day": "2004-09-14",
+  "camera": "CFHT",
+  "bands": [
+   "r"
+  ],
+  "mag": [],
+  "anchor": "cfht2004",
+  "status": "lead",
+  "reason": [
+   "联合对照未通过",
+   "Joint controls failed"
+  ],
+  "prediction": [
+   351.23840694,
+   -3.51305001
+  ],
+  "frames": [
+   [
+    "09:23:59",
+    "r",
+    "761661p"
+   ]
+  ]
+ },
+ {
+  "day": "2004-09-12",
+  "camera": "CFHT",
+  "bands": [
+   "r"
+  ],
+  "mag": [],
+  "anchor": "cfht2004",
+  "status": "lead",
+  "reason": [
+   "联合对照未通过",
+   "Joint controls failed"
+  ],
+  "prediction": [
+   351.27460768,
+   -3.4976521
+  ],
+  "frames": [
+   [
+    "10:11:48",
+    "r",
+    "761421p"
+   ],
+   [
+    "10:55:34",
+    "r",
+    "761436p"
+   ],
+   [
+    "11:28:21",
+    "r",
+    "761448p"
+   ],
+   [
+    "12:06:36",
+    "r",
+    "761461p"
+   ]
+  ]
+ },
+ {
+  "day": "2004-07-14",
+  "camera": "CFHT",
+  "bands": [
+   "r"
+  ],
+  "mag": [],
+  "anchor": "cfht2004",
+  "status": "lead",
+  "reason": [
+   "联合对照未通过",
+   "Joint controls failed"
+  ],
+  "prediction": [
+   352.14941328,
+   -3.12857365
+  ],
+  "frames": [
+   [
+    "13:35:30",
+    "r",
+    "754247p"
+   ]
+  ]
+ },
+ {
+  "day": "2003-11-22",
+  "camera": "CFHT",
+  "bands": [
+   "i"
+  ],
+  "mag": [],
+  "anchor": "cfht2003",
+  "status": "limited",
+  "reason": [
+   "背景残差",
+   "Background residuals"
+  ],
+  "prediction": [
+   349.1315084292608,
+   -4.421885687947816
+  ],
+  "frames": [
+   [
+    "05:46:24",
+    "i",
+    "727764p"
+   ],
+   [
+    "07:00:22",
+    "i",
+    "727779p"
+   ],
+   [
+    "08:09:50",
+    "i",
+    "727793p"
+   ]
+  ]
+ },
+ {
+  "day": "2003-09-27",
+  "camera": "CFHT",
+  "bands": [
+   "g"
+  ],
+  "mag": [],
+  "anchor": "cfht2003",
+  "status": "limited",
+  "reason": [
+   "边缘噪声",
+   "Edge noise"
+  ],
+  "prediction": [
+   349.79259573456073,
+   -4.13966118878
+  ]
+ },
+ {
+  "day": "2003-09-25",
+  "camera": "CFHT",
+  "bands": [
+   "g"
+  ],
+  "mag": [],
+  "anchor": "cfht2003",
+  "status": "limited",
+  "reason": [
+   "背景残差",
+   "Background residuals"
+  ],
+  "prediction": [
+   349.8274127403703,
+   -4.1248896568385
+  ],
+  "frames": [
+   [
+    "09:35:20",
+    "g",
+    "719112p"
+   ],
+   [
+    "10:43:25",
+    "g",
+    "719143p"
+   ],
+   [
+    "10:56:04",
+    "g",
+    "719147p"
+   ],
+   [
+    "12:28:11",
+    "g",
+    "719183p"
+   ]
+  ]
+ }
+]

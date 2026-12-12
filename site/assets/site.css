@@ -263,3 +263,28 @@ html[lang^="zh"] .epoch p { max-width:48em; }
   .stack-view .plate { width:192px; margin:auto; }
 }
 @media(max-width:520px) { #orbitchart svg { min-width:485px; } }
+
+/* Candidate record and evidence panels */
+.factstrip { display:grid; grid-template-columns:repeat(4,1fr); margin:18px 0; border-block:1px solid var(--grid); padding:14px 0; gap:14px; }
+.factstrip small { display:block; color:#b2bdcd; }
+.factstrip b { font-size:1.3rem; font-variant-numeric:tabular-nums; }
+.log-tools { display:flex; gap:10px; align-items:center; flex-wrap:wrap; font-size:14px; }
+.log-tools select { max-width:100%; font:inherit; color:var(--ink); background:var(--surface); padding:6px 10px; border:1px solid var(--axis); border-radius:6px; }
+.log-tools a { margin-left:auto; }
+.nightlog { max-height:min(53vh,440px); overflow:auto; border:1px solid var(--grid); border-radius:8px; margin-top:10px; }
+.nightlog table { margin:0; border-collapse:separate; border-spacing:0; width:100%; }
+.nightlog :is(th,td) { padding:7px 9px; white-space:nowrap; font-size:13px; }
+.nightlog th { position:sticky; top:0; z-index:2; background:#222931; }
+.nightlog th:first-child { left:0; z-index:3; }
+.nightlog .night-used td:nth-child(3), .nightlog .night-used td:nth-child(4) { color:#82e7c7; font-weight:600; }
+.nightlog .night-lead td:nth-child(3) { color:#ffcb8b; }
+.nightlog tr:hover td { background:#222931; }
+.proof > div { display:flex; flex-wrap:wrap; gap:12px; justify-content:center; }
+.proof > div > div { flex:1 0 120px; max-width:210px; text-align:center; font-size:14px; }
+.proof img { width:100%; aspect-ratio:1; display:block; margin-bottom:6px; }
+@media(max-width:660px) {
+  .factstrip { grid-template-columns:repeat(2,1fr); }
+  .proof > div > div { flex-basis:44%; }
+  .log-tools select { font-size:13px; padding:6px; }
+  .nightlog :is(th,td) { font-size:12px; padding:6px; }
+}

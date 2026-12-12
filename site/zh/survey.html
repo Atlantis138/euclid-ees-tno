@@ -21,14 +21,14 @@
 </nav></header>
 <main class="survey">
 <h1>巡天成果</h1>
-<p class="lede">Euclid 在 16.01 平方度内留下了 633 条移动轨迹。我们用已知天体和人工加入的光点检验搜寻程序，再估计暗弱天体的数量和距离。下列结果覆盖整片巡天区域。</p>
+<p class="lede">Euclid 在 16.01 平方度内留下了 633 条移动轨迹。以已知天体和人工注入源检验搜寻程序，再估计暗弱天体的数量和距离。下列结果覆盖整片巡天区域。</p>
 <nav class="research-index" aria-label="巡天成果目录">
 <div><b>搜寻与筛选</b><a href="#perf">能找到多暗？</a><a href="#cat">哪些轨迹被保留？</a></div>
-<div><b>数量与距离</b><a href="#dens">每平方度有多少？</a><a href="#dist">离我们有多远？</a></div>
+<div><b>数量与距离</b><a href="#dens">面密度</a><a href="#dist">距离分布</a></div>
 <div><b>交叉检验</b><a href="#nisp">NISP 近红外</a><a href="#decam">DECam 地面影像</a></div>
 <div><b>局限与记录</b><a href="#limits">结论的边界</a><a href="#dev">早期试验与原图</a></div>
 </nav>
-<h2 id="perf">Euclid 能找到多暗的天体？</h2>
+<h2 id="perf">Euclid 探测效率</h2>
 <p class="result">在 VIS 26.49 等附近，每放入 100 个人工光点，平均能检出约 50 个。星等数字越大，天体越暗。</p>
 <p>本次搜寻处理了 149 个 EES 观测中的 144 个（5 个缺少 DR1 叠加图），以至少三张全深度叠加覆盖 <b>16.01 平方度</b>。
 注入假天体给出 <b>VIS 26.49 ± 0.03</b> 处完备度 50 %，总体关联效率 94 %（23–25 等为 97 %）。天体测量与 Gaia DR3 每坐标相差 5.7–7.5 mas。
@@ -61,21 +61,21 @@
 <p class="small muted">每个候选的第一个历元；原页面的多历元闪烁查看器见<a href="../archive/euclid-ees/index.html#qd">存档页面 D 节</a>。</p>
 </details>
 
-<h2 id="dens">每平方度有多少天体？</h2>
+<h2 id="dens">天体面密度</h2>
 <p class="result">亮于 VIS 26 等的天体约有 27.5 ± 1.4 个。这个估计补偿了部分漏检，并限定了亮度范围，因此不能直接用候选总数除以面积来计算。</p>
 <p>经检测效率改正，累积面密度为 <b>N(&lt;25) = 7.0 ± 0.7</b>、<b>N(&lt;26) = 27.5 ± 1.4</b> deg⁻²，24–26 等之间斜率 0.66 mag⁻¹
 <span class="label">STAT</span>。经估计的 VIS→R 换算（VIS ≈ R + 0.4 ± 0.2）后，与 Fraser et al.（2008）一致。面密度尚未改正衍射芒造成的丢失。</p>
 <figure><img src="../archive/euclid-ees/figures/p1_fig4_density.png" alt="面密度" loading="lazy"><figcaption>累积面密度与文献比较。<span class="src">来源：<code>PHASE1_REPORT.md</code></span></figcaption></figure>
 
-<h2 id="dist">短时间内怎样估计距离？</h2>
-<p class="result">想象从行驶的车窗看出去，近处的树比远山移动得快。Euclid 自身的运动也会影响观测。这里用的是它加速时光点轨迹产生的细微弯曲。</p>
+<h2 id="dist">短弧测距</h2>
+<p class="result">Euclid 的加速度使目标的视轨迹产生弯曲。测量短弧曲率可约束目标距离。</p>
 <p>Euclid 在 L2 附近观测，其自身加速度会使远处天体的视轨迹产生与 1/距离 成正比的弯曲。拟合单次曝光即可测出这一弯曲。
 该方法在 21 个已知 TNO 上得到验证（χ² 18.1/21，p = 0.64），为 177 个候选给出距离；其中 <b>86</b> 个的弯曲检测达到 ≥ 3σ，距离 <b>24–59 AU</b>
 （中位数 40 AU，±25 %）<span class="label">CALC</span>。1 AU 约为地球到太阳的平均距离。由于按显著弯曲选出，这 86 个偏向较近的天体。</p>
 <figure><img src="../archive/euclid-ees/figures/p1_fig5_distance.png" alt="弯曲距离" loading="lazy"><figcaption>单次曝光弯曲距离。<span class="src">来源：<code>PHASE1_REPORT.md</code></span></figcaption></figure>
 <p><a href="candidates.html?view=distance">查看 86 个弯曲显著的候选体 →</a></p>
 
-<h2 id="nisp">NISP · 近红外光能证明运动吗？</h2>
+<h2 id="nisp">NISP · 近红外测光与运动检验</h2>
 <p class="result">不能。相同位置可能恰好有背景星系。原规则下 160 条空白轨迹有 41 条通过。剔除异常曝光并要求至少两个波段信噪比达到 4 后，新检验中 1,186 条空白轨迹有 62 条通过（5.2%）。</p>
 <p>Euclid 的近红外仪器观测了同一天区。所有候选都按预注册规则做了 NISP Y/J/H 测量，同时测量 1 186 条空白轨迹与 200 个注入假天体。
 空白位置约有 5 % 会通过，因为它们落在背景星系上；只有空白通过率低于 5 % 的亮度档才计入。在符合条件的两个档 <b>VIS 24.5–25</b> 与
@@ -88,7 +88,7 @@
 <figure><img src="../archive/euclid-ees/figures/p2_nisp.png" alt="NISP 支持率与纯度" loading="lazy"><figcaption>原图：各档支持率与纯度估计 (候选 − 空白) / (注入 − 空白)；空心点所在档因空白通过率过高而不计入。<span class="src">来源：<code>PHASE2_REPORT.md</code></span></figcaption></figure>
 </details>
 
-<h2 id="decam">DECam · 地面望远镜也看到了吗？</h2>
+<h2 id="decam">DECam · 地面同步观测</h2>
 <p class="result">565 个候选中，402 个进入检验，其中 386 个太暗。另有 <a href="candidates.html?decam=outside%20test">163 个未纳入</a>。主要影像来自 2023 年 12 月 31 日，前一晚的影像太浅，无法充分核对。</p>
 <p>利用 2023 年 12 月下旬 EES 观测期间拍摄的暗能量相机（DECam）影像（提案 2022B-926258），在每个候选的预测视差线上寻找对应源，
 同时得到距离。419 个目标（402 个候选、17 个已知天体）落在 DECam 影像上。在亮度达到检测要求的已知天体中，

@@ -184,6 +184,43 @@
     }
   }
   load("sky").then(draw).catch(()=>get("skytrack").textContent=tr("Could not load sky track.","天球轨迹加载失败。"));
+  load("nights").then(rows=>{
+    const season=get("season"), scope=get("scope"), body=get("nights");
+    const years=new Set(rows.map(r=>r.day.slice(0,4)));
+    for(const year of years) season.add(new Option(year,year));
+    function update(){
+      body.replaceChildren();
+      let used=0;
+      const rank={used:0,lead:1,limited:2,gap:2};
+      const ordered=get("ordering").value==="date"?rows:rows.slice().sort((a,b)=>rank[a.status]-rank[b.status]);
+      for(const r of ordered){
+        if(!r.day.startsWith(season.value) || (scope.value!=="all" && scope.value!==r.status)) continue;
+        const row=body.insertRow();
+        row.className="night-"+r.status;
+        const link=make("a",row.insertCell(),r.day);
+        link.href="#"+r.anchor;
+        const xy=r.measured || r.prediction;
+        const count=r.status==="used"?r.positions:0;
+        used+=count;
+        const kind=r.measured?tr("Measured","实测"):xy?tr("Predicted","预报"):"—";
+        const source=({HSC:"Subaru HSC",VIS:"Euclid VIS"})[r.camera]||r.camera;
+        const result=r.reason[ZH?0:1];
+        const values=[source,result,count,r.mag.join(" / "),r.bands.join(" "),r.depth?.toFixed(2),
+          xy?.[0].toFixed(5),xy?.[1].toFixed(5),kind];
+        for(const v of values) row.insertCell().textContent=v||"—";
+        const cell=row.insertCell();
+        if(r.frames){
+          const list=make("details",cell);
+          make("summary",list,String(r.frames.length));
+          for(const f of r.frames) make("div",list,f.join(" · "));
+        } else cell.textContent="—";
+      }
+      get("count").textContent=body.rows.length+tr(" records · "," 条记录 · ")+used+tr(" adopted positions"," 个采用位置");
+      body.closest(".nightlog").scrollTo(0,0);
+    }
+    season.onchange=scope.onchange=get("ordering").onchange=update;
+    update();
+  }).catch(()=>get("count").textContent=tr("Log unavailable","记录未加载"));
   Promise.all([load("frames"),loadStamps()]).then(([sets,m])=>{
     sets.VIS={fixed:true,width:9.1,frames:m.epochs.map(f=>({
       img:f.img,id:f.obs,band:"VIS",utc:new Date((f.jd-2440587.5)*86400000).toISOString(),

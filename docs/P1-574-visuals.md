@@ -63,3 +63,38 @@ on the fixed grid. Its contrast is rescaled after averaging. The quoted S/N
 comes from the pilot, not this illustration. Markers indicate predictions,
 including in non-detections. Neither a moving marker nor a recentered spot
 establishes motion. Use the linked study measurements for inference.
+
+## Observing log and evidence panels
+
+Run `python3 tools/p1574_nights.py` to rebuild the [observing log](../site/data/p1574_nights.json).
+Rows group UTC dates by instrument, with an annual gap for HSC 2021.
+The list includes footprint checks without a usable CCD. A seasonal limitation
+describes the combined search and cannot be interpreted as an upper limit on
+every exposure. The final column lists only the frames illustrated, including
+six VIS stacks. Coordinates prefer measured directions from the astrometry CSV.
+Other coordinates are search predictions from the corresponding study or frame
+index. They are not new astrometric positions.
+
+Additional sources beyond the frame index and early search include
+[CFHT coverage](../archive/euclid-ees/subaru/validation/results/cfht/halo/imaging.json),
+[DECam coverage](../archive/euclid-ees/subaru/validation/results/decam/jobs.json),
+[combined depths and injection counts](../archive/euclid-ees/subaru/validation/results/epoch_summary.csv)
+and [Rubin limits](../studies/2026-12-11-p1574-rubin-check/REPORT.md).
+The DECam recovery fractions use model flux added to matched samples, including
+uncovered grid points. Only the Rubin single-visit depths are tabulated by night.
+
+Apparent magnitudes use the [DES forced photometry](../studies/2026-12-12-p1574-photometry/REPORT.md)
+with a display cut of S/N ≥ 3 and no flagged neighbour,
+[HSC aperture measurements](../studies/2026-12-11-p1574-h200024/REPORT.md),
+[recalibrated HSC nights](../studies/2026-12-12-p1574-subaru-photometry/REPORT.md),
+VIS stack ranges and the pilot r-equivalent from the astrometry CSV.
+The DES display cut has no effect on selection or the orbit.
+The pilot uses r and i. The log also lists g from the wider photometry search.
+
+Run `python3 tools/p1574_panels.py "$cache"` to regenerate the 10 arcsecond
+HSC and DES panels. The fixed HSC field uses the mean of the predicted directions.
+The moving frames use the individual B predictions with no recentering on maxima.
+Odd and even groups follow UTC order. DES pairs combine the two displayed bands
+at equal weight after local noise normalization. The single 2018 frame uses
+the same rendering. Display contrast is scaled independently per panel.
+These comparisons reuse observations in the fit and provide no new validation.

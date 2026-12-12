@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>P1-574 — Euclid EES 海王星外天体搜寻</title>
-<link rel="stylesheet" href="../assets/site.css?v=timeline3">
+<link rel="stylesheet" href="../assets/site.css?v=evidence4">
 <link rel="alternate" hreflang="en" href="../p1574.html">
 <script>window.SITE_ROOT = "../";</script>
-<script src="../assets/charts.js?v=timeline3"></script>
+<script src="../assets/charts.js?v=evidence4"></script>
 </head>
 <body>
 <header class="top"><nav>
@@ -21,36 +21,17 @@
 </nav></header>
 <main class="research">
 <h1>P1-574 的观测时间线</h1>
-<p class="lede">2023 年底，Euclid 拍到一个缓慢移动的光点。沿着它可能走过的路线回查旧照片，最早能可靠追溯到哪一年？</p>
-<section class="card" id="latest"><b>2026 年 12 月 12 日 · 最新进展</b>
-<p>最早可追溯到 <b>2016 年</b>。<a href="#orbit">轨道 B</a> 采用 2016 至 2023 年间五个年份的 25 个位置。2004 和 2010 年都有线索，尚不足以延长这段记录。</p><p class="small muted">P1-574 是项目内部编号。候选体尚未确认，本项目尚未向小行星中心（MPC）提交观测。</p></section>
+<p class="muted">海王星外天体候选体 · 项目内部编号 · 尚未确认，项目未向 MPC 提交观测</p>
+<div class="factstrip"><div><small>采用观测弧</small><b>2016–2023</b></div><div><small>轨道 B 测位</small><b>25</b></div><div><small>半长轴</small><b>43.08 AU</b></div><div><small>公转周期</small><b>约 283 年</b></div></div>
 <nav class="track-jumps"><a href="#record">观测表</a><a href="#orbit">天球与轨道</a><a href="#euclid">2023 发现</a><a href="#subaru2020">往年追踪</a><a href="#early">早期线索</a><a href="#later">后续搜寻</a><a href="#brightness">亮度</a><a href="#downloads">数据</a></nav>
-<h2 id="record">哪些观测用来计算轨道？</h2>
-<div class="tablewrap"><table class="epoch-table"><thead><tr><th>首日 UTC</th><th>数据源</th><th>结果</th><th>亮度</th><th>赤经 °</th><th>赤纬 °</th></tr></thead><tbody>
-<tr><td><a href="#euclid">2023-12-30</a></td><td>Euclid VIS</td><td>11 个位置 · 发现</td><td>VIS 24.21</td><td>12.72459</td><td>+5.88983</td></tr>
-<tr><td><a href="#survey">2023-12-31</a></td><td>DECam</td><td>1 个位置 · 试点视差</td><td>Hᵣ 7.62</td><td>12.73712</td><td>+5.89835</td></tr>
-<tr><td><a href="#subaru2020">2020-10-14</a></td><td>Subaru HSC</td><td>4 晚 · 预报命中</td><td>Hᵣ 7.84</td><td>9.96558</td><td>+4.71377</td></tr>
-<tr><td><a href="#hsc2019">2019-11-01</a></td><td>Subaru HSC</td><td>5 个位置 · H200024</td><td>g ≈ 25.0–25.4</td><td>8.48400</td><td>+4.07425</td></tr>
-<tr><td><a href="#des2018">2018-10-18</a></td><td>DES / DECam</td><td>1 个位置 · 跨季验证</td><td>Hᵣ 7.54</td><td>7.52212</td><td>+3.65515</td></tr>
-<tr><td><a href="#cfht2017">2017-09-22</a></td><td>CFHT</td><td>两晚检出 · 未纳入</td><td>—</td><td>6.78878</td><td>+3.33169</td></tr>
-<tr><td><a href="#des2016">2016-09-10</a></td><td>DES / DECam</td><td>3 个位置 · 最早采用</td><td>Hᵣ 7.18</td><td>5.80726</td><td>+2.90033</td></tr>
-</tbody></table></div>
-<p>表格可左右滑动。日期与坐标取各组首个测量，亮度概括整组。VIS、g 是视星等，Hᵣ 已扣除距离和光照角度的影响，两类数值不能直接比较。2017 年 CFHT 仅作对照。点击日期查看当年的照片。</p>
-<details><summary>未纳入轨道的其他搜寻 · 下表均为预报坐标</summary>
-<div class="tablewrap"><table class="epoch-table"><thead><tr><th>首日 UTC</th><th>数据源</th><th>结果</th><th>亮度</th><th>赤经 °</th><th>赤纬 °</th></tr></thead><tbody>
-<tr><td><a href="#des2013">2015-11-07</a></td><td>DES</td><td>背景残差</td><td>—</td><td>3.64731</td><td>+1.95909</td></tr>
-<tr><td><a href="#des2013">2014-09-19</a></td><td>CFHT</td><td>仅三分钟</td><td>—</td><td>3.26747</td><td>+1.78612</td></tr>
-<tr><td><a href="#des2013">2013-11-23</a></td><td>DES</td><td>信号弱</td><td>—</td><td>1.10010</td><td>+0.83555</td></tr>
-<tr><td><a href="#des2013">2012-10-20</a></td><td>DECam</td><td>未通过检验</td><td>—</td><td>0.31580</td><td>+0.48804</td></tr>
-<tr><td><a href="#cfht2010">2010-11-05</a></td><td>CFHT</td><td>单晚线索</td><td>—</td><td>357.69221</td><td>-0.67042</td></tr>
-<tr><td><a href="#cfht2006">2006-08-20</a></td><td>CFHT</td><td>异常像素</td><td>—</td><td>354.12201</td><td>-2.25574</td></tr>
-<tr><td><a href="#cfht2004">2004-07-14</a></td><td>CFHT</td><td>对照未通过</td><td>—</td><td>352.14941</td><td>-3.12857</td></tr>
-<tr><td><a href="#cfht2003">2003-09-25</a></td><td>CFHT</td><td>未能证实</td><td>—</td><td>349.82741</td><td>-4.12489</td></tr>
-<tr><td><a href="#decam2024">2024-10-24</a></td><td>DECam</td><td>延展残差</td><td>—</td><td>14.57610</td><td>+6.67937</td></tr>
-<tr><td><a href="#decam2025">2025-01-01</a></td><td>DECam</td><td>不够深</td><td>—</td><td>13.90961</td><td>+6.39495</td></tr>
-</tbody></table></div>
-
-</details>
+<h2 id="record">观测与排查记录</h2>
+<p class="small">按 UTC 日期和仪器列出，点击日期查看该观测季的证据。季节结果适用于整组曝光。坐标取首条测量或预报。</p>
+<div class="log-tools"><select id="scope" aria-label="结果筛选"><option value="all">全部</option><option value="used">用于轨道 B</option><option value="lead">其他检出与线索</option><option value="limited">无可靠测位</option><option value="gap">未取得影像</option></select>
+<select id="season" aria-label="年份"><option value="">全部年份</option></select>
+<select id="ordering" aria-label="排序"><option value="priority">轨道采用优先</option><option value="date">日期倒序</option></select>
+<output id="count" aria-live="polite"></output><a href="../data/p1574_nights.json">JSON ↓</a></div>
+<div class="tablewrap nightlog" tabindex="0"><table class="epoch-table"><thead><tr><th>日期 UTC</th><th>数据源</th><th>结果或限制</th><th>B 测位数</th><th>视星等</th><th>波段</th><th>5σ 深度</th><th>赤经 °</th><th>赤纬 °</th><th>坐标类型</th><th>展示帧</th></tr></thead><tbody id="nights"></tbody></table></div>
+<p class="small muted">视星等按观测波段列出，r* 为换算到 r 波段的视星等。DES 强制测光仅列信噪比 ≥ 3 且无邻源标记的值，单凭该读数无法确认检出。HSC 的 g 星等来自六帧孔径测光，2020 年采用新版标定。深度列为当晚有记录的最深单帧极限。横线表示缺值或不适用。末列可查看影像编号，长序列仅取样。</p>
 <h2 id="orbit">同一条轨道，两种视角</h2>
 <div class="grid2 trajectory"><div class="card"><h3>从地球看 · 天球轨迹</h3><div id="skytrack"></div><p>蓝线是按轨道 B 计算的地心视位置。橙点是 25 个实测位置，邻近点在这个尺度下会重叠。地球每年绕太阳一周，视差使轨迹看起来反复折返。</p>
 </div><div class="card"><h3>从黄道面上方看 · 绕日轨道</h3>
@@ -69,8 +50,8 @@
 <span class="label">HYP</span>；动力学分类尚未正式确定。</p>
 <p>误差以跨年关联成立、测量误差模型适用为前提。</p><div class="resources"><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/studies/2026-12-12-p1574-early-search/REPORT.md">联合轨道与档案报告</a> <a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/studies/2026-12-12-p1574-early-search/results/holdout.csv">13 组留出检验 · CSV</a> <a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/studies/2026-12-12-p1574-early-search/results/fits.json">四套轨道 · JSON</a></div>
 </details>
-<h2 id="discovery">从 2023 年的 12.5 小时出发</h2>
-<div class="note" id="images">读图提示　同一天区的连续曝光可闪烁播放。Euclid 圈出实测位置，地面图的圆圈只标出轨道 B 预报的位置。关闭标记可检查光点是否真的移动。“各自居中”的图片取自不同天区，不能用它们判断位移。 地面图上北左东，Euclid 保留原图方向。各帧单独调节对比度，不能直接比较亮度。多帧序列有选取代表曝光的情况，手机上可左右滑动。</div>
+<h2 id="discovery">2023 年 · 短弧发现与视差测距</h2>
+<p id="images" class="small muted">主图展示测量或叠加结果。展开曝光序列可查看单帧。序列圆圈标记 VIS 实测位置或地面轨道 B 预报位置，地面图上北左东。各帧对比度独立调整，不能直接比较亮度。</p>
 <section class="epoch used" id="euclid">
 <header><h3>2023 · Euclid / DECam</h3><span>用于轨道 B</span></header>
 <p>12 月 30–31 日，Euclid 连续六张叠加图中的光点移动了约 2.5 角秒。看它相对背景的位置如何变化。六张叠加图用于展示，测量轨道用的是 11 次单曝光。</p>
@@ -87,8 +68,9 @@
   </dl>
 </details>
 <h4 id="survey">12 月 31 日 · 从地球上再看一次</h4>
-<p>Euclid 在距地球约 150 万公里的 L2 附近观测。像交替闭上左右眼看手指一样，从地球和从 Euclid 看，光点相对背景恒星会有偏移。找到同一光点，就能用两处观测的位置和时间约束距离。</p>
-<div data-frames="2023-12-31"></div>
+<p>Euclid 位于日地 L2 附近，与地面望远镜形成约 150 万公里的观测基线。扣除曝光时间差引起的运动后，两处观测的视差可约束距离。</p>
+
+<details><summary>展开曝光序列 · 2023-12-31</summary><div data-frames="2023-12-31"></div></details>
 <figure class="stack-view"><div class="plate"><img loading="lazy" src="../img/p1574/decam-pilot-stack.png" alt="DECam 的八张曝光叠加，圆圈标出预测位置"><i></i></div><div><p>这八次曝光只跨约 23 分钟，单张很难辨认。把四张 r 和四张 i 叠加后，预期的视差线上出现信噪比 7.0 的峰。Euclid 单独估距为 31.5–45.8 AU，结合这次地面试点测得 <b>43.09 ± 0.06 AU</b>。这是当时的距离，和轨道半长轴含义不同。</p><figcaption>图为同一天区八帧按噪声归一后取平均，供辨认。信噪比和距离来自原试点分析。</figcaption></div></figure>
 <div class="parallax-pair"><div id="short-arc"></div><div id="two-sites"></div></div>
 <p>左图放大 Euclid 的 11 个实测位置，右图加入 DECam 叠加位置。两图均以第一张 Euclid 单曝光为原点，向左为东，向上为北。两地曝光有时间差，图上间隔包含目标运动。</p>
@@ -98,29 +80,28 @@
 </details>
 </section>
 <a class="back-years" href="#record">回到观测表 ↑</a>
-<h2 id="arc">沿预报位置，从 2023 年往回找</h2>
+<h2 id="arc">历史观测追溯 · 2021–2016</h2>
 <section class="epoch" id="subaru2021">
 <header><h3>2021 · Subaru</h3><span>缺少影像</span></header>
 <p>当时可查的 Subaru HSC 档案截止于 2020 年，SMOKA 查询未能取得影像。2021 年没有可供检验的照片。</p>
 </section>
 <section class="epoch used" id="subaru2020">
 <header><h3>2020 · Subaru HSC</h3><span>四晚用于 B</span></header>
-<p>用 2023 年的短弧预报，先在 10 月 15–17 日连续三晚找到光点，联合信噪比为 27.8。每晚按时间均匀选取六帧。15 日跨度较长，位移最容易看清。</p>
-<div data-frames="2020-10-15 2020-10-16 2020-10-17"></div>
-<h4 id="prediction">留出的 10 月 14 日 · 预报误差仅 0.023″</h4>
-<p>打开 10 月 14 日的影像前，研究人员已保存轨道和检验方案（<code>a71e53f</code>）。实测位置离预报点只有 <b>0.023″</b>。将当晚曝光分成独立的两组，两组信噪比分别为 22.3 和 22.0，整晚为 26.1。光点的运动方向和速度也符合预报。这是连接 2020 与 2023 年观测最有力的一次检验。通过检验后，这晚的位置才加入轨道。</p><div data-frames="2020-10-14"></div>
-<details><summary>处理过程、对照与来源</summary>
+<p>依据 2023 年短弧回溯，在 2020 年 10 月 15–17 日连续三晚找回目标，联合信噪比为 27.8。</p>
 <figure><img src="../archive/euclid-ees/subaru/results/peak-1.png" alt="2020 年 10 月 15、16、17 日 HSC 叠加" loading="lazy"><figcaption>每晚：原始叠加、静止模板、差分叠加以及两组独立的差分。<span class="src">来源：<code>subaru/REPORT.md</code></span></figcaption></figure>
+<details><summary>展开曝光序列 · 2020-10-15 – 17</summary><div data-frames="2020-10-15 2020-10-16 2020-10-17"></div></details>
+<h4 id="prediction">留出的 10 月 14 日 · 预报误差仅 0.023″</h4>
+<p>10 月 14 日为留出验证夜，轨道与检验方案已事先冻结（<code>a71e53f</code>）。实测位置离预报点只有 <b>0.023″</b>。将当晚曝光分成独立的两组，两组信噪比分别为 22.3 和 22.0，整晚为 26.1。光点的运动方向和速度也符合预报。这是连接 2020 与 2023 年观测最有力的一次检验。通过检验后，这晚的位置才加入轨道。</p><figure><img src="../archive/euclid-ees/subaru/validation/results/hsc/hsc_holdout_stamps.png" alt="留出夜截图" loading="lazy"><figcaption>留出夜：两组 Subaru 科学影像、静止参考与差分叠加。<span class="src">来源：<code>subaru/validation/REPORT.md</code></span></figcaption></figure><figure><img src="../archive/euclid-ees/subaru/validation/results/hsc/hsc_motion.png" alt="逐曝光位置与事先拟合的轨道" loading="lazy"><figcaption>逐曝光位置与事先拟合的轨道比较；两个方向的残差都围绕零分布。</figcaption></figure>
+<details><summary>展开曝光序列 · 2020-10-14</summary><div data-frames="2020-10-14"></div></details>
+<details><summary>处理过程、对照与来源</summary>
+
 <details><summary>搜寻范围与早期轨道</summary>
 <div class="grid2">
 <figure><img src="../archive/euclid-ees/subaru/results/search.png" alt="搜寻覆盖与匹配滤波得分" loading="lazy"><figcaption>沿轨道网格覆盖的夜晚（上）与匹配滤波得分（下）。</figcaption></figure>
 <figure><img src="../archive/euclid-ees/subaru/results/linked_orbit.png" alt="关联轨道残差" loading="lazy"><figcaption>逐夜残差（左）与 2020–2023 年 a、e 的抽样（右）。</figcaption></figure>
 </div>
 </details>
-<div class="grid2">
-<figure><img src="../archive/euclid-ees/subaru/validation/results/hsc/hsc_holdout_stamps.png" alt="留出夜截图" loading="lazy"><figcaption>留出夜：两组 Subaru 科学影像、静止参考与差分叠加。<span class="src">来源：<code>subaru/validation/REPORT.md</code></span></figcaption></figure>
-<figure><img src="../archive/euclid-ees/subaru/validation/results/hsc/hsc_motion.png" alt="逐曝光位置与事先拟合的轨道" loading="lazy"><figcaption>逐曝光位置与事先拟合的轨道比较；两个方向的残差都围绕零分布。</figcaption></figure>
-</div>
+
 <p>另一次处理也找到了同一条轨迹。按事先制定的统计规则，支持较弱。看过数据后设计的对照检验给出更强的支持。</p>
 <details><summary>查看对照检验图</summary>
 <div class="card"><h3 style="margin-top:0">Subaru 2020</h3><div id="ha2" class="chart"></div>
@@ -133,9 +114,11 @@
 <section class="epoch used" id="hsc2019">
 <header><h3>2019 · Subaru HSC</h3><span>11 月五个位置用于 B</span></header>
 <p>11 月 1 日 · 其他观测者向 MPC 报告的五个位置组成短弧 H200024。不使用这五个位置拟合的轨道与其事后比对只差 0.10″。六次曝光都能看到移动源，第一张恰好是报告中缺少的一次。轨道 B 只用报告中的五个位置。</p>
-<div data-frames="2019-11-01"></div>
+<figure class="proof"><div><div><img loading="lazy" src="../img/p1574/proof-sky.png" alt="固定天区"><b>固定天区</b></div><div><img loading="lazy" src="../img/p1574/proof-motion.png" alt="沿轨迹对齐"><b>沿轨迹对齐</b></div><div><img loading="lazy" src="../img/p1574/proof-odd.png" alt="奇数帧"><b>奇数帧</b></div><div><img loading="lazy" src="../img/p1574/proof-even.png" alt="偶数帧"><b>偶数帧</b></div></div><figcaption>六张 g 波段曝光按时间编号。后三图按轨道 B 对齐，两组中央均有集中的信号。重绘沿用六帧复核的数据，每图宽 10″。</figcaption></figure>
+<details><summary>展开曝光序列 · 2019-11-01</summary><div data-frames="2019-11-01"></div></details>
 <p>10 月 2 日 · 在当天预报位置附近，明亮背景源的残差妨碍了测量。另查 11 月的那片天区，10 月未见静止对应源。</p>
-<div data-frames="2019-10-02"></div>
+
+<details><summary>展开曝光序列 · 2019-10-02</summary><div data-frames="2019-10-02"></div></details>
 <details><summary>处理过程、对照与来源</summary>
 <p><b>10 月 2 日</b>　当天预报位置附近有延展残差，无法量出可靠位置。另查 11 月目标经过的那片天空，10 月的影像深至 r 约 26 等，未见同位置的静止源。</p>
 <details><summary>10 月 2 日的搜寻图</summary>
@@ -148,13 +131,14 @@
 </section>
 <section class="epoch used" id="des2018">
 <header><h3>2018 · DES / DECam</h3><span>用于轨道 B</span></header>
-<p>10 月 18 日实测位置距结合 2016 年数据得到的预报点仅 0.067″。四张图来自不同夜晚，只有 10 月 18 日的位置用于轨道。</p>
-<div data-frames="DES18"></div>
+<p>10 月 18 日实测位置与结合 2016 年观测得到的预报相差 0.067″，是该季唯一采用的测位。i 波段强制测光信噪比为 4.4。</p>
+<figure class="proof"><div><div><img loading="lazy" src="../img/p1574/proof-10-18.png" alt="2018-10-18 · i"><b>2018-10-18 · i</b></div></div><figcaption>单帧宽 10″，预报位置在中央。下方差分图用于检查背景。</figcaption></figure><figure><img src="../archive/euclid-ees/subaru/des/results/difference-2018/stamps.png" alt="DES 2018 差分" loading="lazy"><figcaption>DES 2018 差分影像</figcaption></figure>
+<details><summary>展开曝光序列 · DES 2018</summary><div data-frames="DES18"></div></details>
 <details><summary>处理过程、对照与来源</summary>
 
 <div class="grid2">
 <figure><img src="../archive/euclid-ees/subaru/des/results/forced-2018/stamps.png" alt="DES 2018" loading="lazy"><figcaption>DES 2018</figcaption></figure>
-<figure><img src="../archive/euclid-ees/subaru/des/results/difference-2018/stamps.png" alt="DES 2018 差分" loading="lazy"><figcaption>DES 2018 差分影像</figcaption></figure>
+
 </div>
 <details><summary>查看跨季位置偏差</summary>
 <figure><img src="../archive/euclid-ees/subaru/des/results/cross-season.png" alt="DES 跨季残差" loading="lazy"><figcaption>各 DES 夜相对早期轨道的偏移（左）与加入另一季后的残差（右）。</figcaption></figure>
@@ -169,14 +153,15 @@
 <section class="epoch" id="cfht2017">
 <header><h3>2017 · CFHT</h3><span>两晚检出 · 未纳入</span></header>
 <p>9 月 22 日和 11 月 22 日的两次 CFHT 曝光联合信噪比为 17.1。不使用 CFHT 的预报与两晚信号都相距不到 0.2″。它们能补充中间年份，但尚未纳入轨道 B。</p>
-<div data-frames="CFHT17"></div>
+<figure><img src="../archive/euclid-ees/subaru/des/results/cfht/difference-2017/stacks.png" alt="CFHT 2017 叠加" loading="lazy"><figcaption>CFHT 2017 科学与差分叠加（联合 S/N 17.1）。</figcaption></figure>
+<details><summary>展开曝光序列 · CFHT 2017</summary><div data-frames="CFHT17"></div></details>
 <details><summary>同年 DES · 仅用于检验和测光</summary>
 <div data-frames="DES17"></div>
 
 </details>
 <details><summary>处理过程、对照与来源</summary>
 
-<figure><img src="../archive/euclid-ees/subaru/des/results/cfht/difference-2017/stacks.png" alt="CFHT 2017 叠加" loading="lazy"><figcaption>CFHT 2017 科学与差分叠加（联合 S/N 17.1）。</figcaption></figure>
+
 <p>即使用完全不含 CFHT 数据的轨道来预报，两晚的信号都在预报点 0.2″ 以内。这说明两晚的信号与轨道相符。由于搜寻时已参考轨道预报，仍需评估把这些位置加入拟合的影响。</p>
 <details><summary>查看对照检验图</summary>
 <div class="card"><h3 style="margin-top:0">CFHT 叠加</h3><div id="cfht" class="chart"></div>
@@ -186,20 +171,22 @@
 </section>
 <section class="epoch used" id="des2016">
 <header><h3>2016 · DES / DECam</h3><span>用于轨道 B</span></header>
-<p>9 月 10 日的两次曝光和 11 月 18 日的一次曝光给出了三个位置。它们把观测弧延长到七年，也让我们能用 2018 年的影像检验这次关联。</p>
-<div data-frames="DES16"></div>
+<p>三个位置将观测弧延伸至 2016 年 9 月。9 月双帧比 11 月更清楚。11 月两次强制测光的信噪比分别为 i 2.4、r 3.9，当晚只有 i 波段位置纳入 B。 同年 CFHT 的季节峰主要由单帧贡献。</p>
+<figure class="proof"><div><div><img loading="lazy" src="../img/p1574/proof-09-10.png" alt="09-10 · r + i"><b>09-10 · r + i</b></div><div><img loading="lazy" src="../img/p1574/proof-11-18.png" alt="11-18 · i + r"><b>11-18 · i + r</b></div></div><figcaption>每晚两张曝光按 B 对齐，图宽 10″。11 月图右上方的亮源偏离目标位置。</figcaption></figure>
+<details><summary>展开曝光序列 · DES 2016</summary><div data-frames="DES16"></div></details>
 <details><summary>处理过程、对照与来源</summary>
 
 <figure><img src="../archive/euclid-ees/subaru/des/results/forced-2016/stamps.png" alt="DES 2016 截图" loading="lazy"><figcaption>DES 2016：四次曝光的科学影像、静止天空与差分。<span class="src">来源：<code>subaru/des/REPORT.md</code></span></figcaption></figure>
 </details>
 </section>
 <a class="back-years" href="#record">回到观测表 ↑</a>
-<h2 id="early">再往前，为什么停在 2016 年？</h2>
+<h2 id="early">2016 年前的线索与排除依据</h2>
 <p>搜寻覆盖 1999–2015 年的多个档案。以下按年份展示与候选位置有关的代表性影像，预报的不确定性随外推而增加。</p>
 <section class="epoch" id="des2013">
 <header><h3>2015 → 2012 · DECam 与 CFHT</h3><span>证据不足</span></header>
-<p>2015 年的信号扣除静止背景后从 5.61 降到 2.94。2014 年三张曝光只跨三分钟。2013 和 2012 年的候选信号也未通过检验。</p>
-<div data-frames="2015-11-07 2014-09-19 2013-11-23 2012-10-20"></div>
+<p>2015 年的信号扣除静止背景后从 5.61 降到 2.94。2014 年三张曝光只跨三分钟。2013 和 2012 年的候选信号也未通过检验。 2015 年 CFHT 的可用像素主要位于窗口边缘。</p>
+
+<details><summary>展开曝光序列 · 2015 – 2012</summary><div data-frames="2015-11-07 2014-09-19 2013-11-23 2012-10-20"></div></details>
 <details><summary>处理过程、对照与来源</summary>
 
 <div class="grid2">
@@ -212,19 +199,21 @@
 </section>
 <section class="epoch" id="cfht2010">
 <header><h3>2010 · CFHT</h3><span>单晚线索 · 未纳入</span></header>
-<p>原来查错了位置。用 Gaia 恒星重新校正 16–26″ 的坐标偏差后，11 月 5 日四次曝光中都出现了信号，联合信噪比 10.39。后来的深图不支持同样亮的静止源，但单晚的运动检验属于事后分析，仍可能混有更暗的背景源。</p>
-<div data-frames="2010-11-05"></div>
+<p>原来查错了位置。用 Gaia 恒星重新校正 16–26″ 的坐标偏差后，11 月 5 日四次曝光中均有信号，联合信噪比 10.39。后来的深图不支持同样亮的静止源，但单晚的运动检验属于事后分析，仍可能混有更暗的背景源。</p>
+<figure><img loading="lazy" src="../img/p1574/cfht2010.png" alt="上排是原搜索位置，下排是第一次用 Legacy 参考星校正后的位置。橙圈中心是预报点。随后用 Gaia 独立复核了坐标。"><figcaption>上排是原搜索位置，下排是第一次用 Legacy 参考星校正后的位置。橙圈中心是预报点。随后用 Gaia 独立复核了坐标。</figcaption></figure>
+<details><summary>展开曝光序列 · 2010-11-05</summary><div data-frames="2010-11-05"></div></details>
 <details><summary>处理过程、对照与来源</summary>
 
-<figure><img loading="lazy" src="../img/p1574/cfht2010.png" alt="上排是原搜索位置，下排是第一次用 Legacy 参考星校正后的位置。橙圈中心是预报点。随后用 Gaia 独立复核了坐标。"><figcaption>上排是原搜索位置，下排是第一次用 Legacy 参考星校正后的位置。橙圈中心是预报点。随后用 Gaia 独立复核了坐标。</figcaption></figure>
+
 <figure><img loading="lazy" src="../img/p1574/cfht2010-checks.png" alt="左侧三幅是后来的深图，未见同等亮度的持续光源。右图显示人为加入的模拟天体有多少能找回。"><figcaption>左侧三幅是后来的深图，未见同等亮度的持续光源。右图显示人为加入的模拟天体有多少能找回。</figcaption></figure>
 <p>模拟天体为 i = 23.66 等时，1,000 个位置中有 954 个通过亮度信号检验。变暗至 24.11 等时，只剩 252 个。这个比例衡量图像的探测能力。单晚移动的证据来自事后分析，仍可能混有较暗背景源。</p><div class="resources"><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/studies/2026-12-12-p1574-cfht2010/REPORT.md">坐标偏差排查</a> <a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/studies/2026-12-12-p1574-cfht2010-validation/REPORT.md">Gaia、深图与注入实验</a></div>
 </details>
 </section>
 <section class="epoch" id="cfht2006">
 <header><h3>2006 · CFHT</h3><span>异常像素</span></header>
-<p>8 月 20 日有一个异常亮的像素。屏蔽它后，局部信噪比从 9.76 降到 4.77。</p>
-<div data-frames="2006-08-21 2006-08-20"></div>
+<p>8 月 20 日有一个异常亮的像素。屏蔽它后，局部信噪比从 9.76 降到 4.77。 8 月 19 日校准后未覆盖预报位置，21 日受边缘噪声影响。</p>
+
+<details><summary>展开曝光序列 · 2006-08-20 – 21</summary><div data-frames="2006-08-21 2006-08-20"></div></details>
 <details><summary>处理过程、对照与来源</summary>
 
 <figure><img loading="lazy" src="../img/p1574/early-diagnostics.png" alt="上排依次为 2006 年原始像素、屏蔽异常像素后及更晚的深图。下排为 2014 年三张短曝光。"><figcaption>上排依次为 2006 年原始像素、屏蔽异常像素后及更晚的深图。下排为 2014 年三张短曝光。</figcaption></figure>
@@ -233,19 +222,21 @@
 <section class="epoch" id="cfht2004">
 <header><h3>2004 · CFHT</h3><span>证据不足</span></header>
 <p>三晚合计信噪比达到 10.59，但把轨迹平移到附近 2,000 处，仍有 56 处的信号至少一样强。校正后的排名为 2.85%，没有通过低于 1% 的预设要求。</p>
-<div data-frames="2004-09-14 2004-09-12 2004-07-14"></div>
+<figure><img loading="lazy" src="../img/p1574/cfht2004-offset.png" alt="探索性检验。只用 9 月 12 日估计共同偏移，再应用于另外两晚。上排是 CFHT，下排是后来的深图。此方法在看过照片后选定。"><figcaption>探索性检验。只用 9 月 12 日估计共同偏移，再应用于另外两晚。上排是 CFHT，下排是后来的深图。此方法在看过照片后选定。</figcaption></figure>
+<details><summary>展开曝光序列 · 2004-07 / 09</summary><div data-frames="2004-09-14 2004-09-12 2004-07-14"></div></details>
 <details><summary>处理过程、对照与来源</summary>
 
 <figure><img src="../archive/euclid-ees/subaru/des/results/cfht/difference-2004/stacks.png" alt="CFHT 2004 叠加" loading="lazy"><figcaption>CFHT 三晚影像的叠加图。下文用现用轨道 B 的预报位置重新测量。</figcaption></figure>
 <p>在轨道 B 预报的位置，三晚信噪比分别为 5.31、7.91 和 4.82，联合为 10.59。把同一条轨迹平移到附近 2,000 个位置，有 56 个信号至少一样强。加一校正后的排名是 2.85%，没有达到事先要求的低于 1%。</p>
-<figure><img loading="lazy" src="../img/p1574/cfht2004-offset.png" alt="探索性检验。只用 9 月 12 日估计共同偏移，再应用于另外两晚。上排是 CFHT，下排是后来的深图。此方法在看过照片后选定。"><figcaption>探索性检验。只用 9 月 12 日估计共同偏移，再应用于另外两晚。上排是 CFHT，下排是后来的深图。此方法在看过照片后选定。</figcaption></figure><div class="resources"><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/studies/2026-12-12-p1574-cfht2004/REPORT.md">跨夜偏移与新增 g、z 曝光</a> <a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/studies/2026-12-12-p1574-early-search/results/measure04.txt">四套预报的逐夜测量</a></div>
+<div class="resources"><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/studies/2026-12-12-p1574-cfht2004/REPORT.md">跨夜偏移与新增 g、z 曝光</a> <a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/studies/2026-12-12-p1574-early-search/results/measure04.txt">四套预报的逐夜测量</a></div>
 <p>在另一组空白位置对照中，约 8% 的对照也有这么强的信号。现有照片还不足以把观测记录延伸到 2004 年。</p>
 </details>
 </section>
 <section class="epoch" id="cfht2003">
 <header><h3>2003 · CFHT</h3><span>未能重现</span></header>
 <p>11 月 22 日的亮点未能在预报位置重现，最强峰靠近静止源。9 月的画面也受到背景残差影响。</p>
-<div data-frames="2003-11-22 2003-09-25"></div>
+
+<details><summary>展开曝光序列 · 2003-09 / 11</summary><div data-frames="2003-11-22 2003-09-25"></div></details>
 <details><summary>处理过程、对照与来源</summary>
 
 <figure><img src="../archive/euclid-ees/subaru/des/results/cfht/difference-2003/stamps.png" alt="CFHT 2003" loading="lazy"><figcaption>CFHT 2003（留出）</figcaption></figure>
@@ -253,11 +244,12 @@
 </details>
 </section>
 <a class="back-years" href="#record">回到观测表 ↑</a>
-<h2 id="later">另一路搜寻 · 2023 年之后</h2>
+<h2 id="later">2023 年后的观测限制</h2>
 <section class="epoch" id="decam2024">
 <header><h3>2024 · DECam</h3><span>证据不足</span></header>
-<p>10–12 月的影像在预报位置有微弱信号（S/N 5.58）。扣除静止背景后残差呈延展状，无法可靠量出一个点源的位置。</p>
-<div data-frames="D24"></div>
+<p>10–12 月的影像在预报位置有微弱信号（S/N 5.58）。扣除静止背景后残差呈延展状，无法可靠量出一个点源的位置。 2024 年 10 月至 2025 年 1 月的联合强制测光信噪比为 5.5，无法据此独立测位。</p>
+
+<details><summary>展开曝光序列 · 2024-10 – 12</summary><div data-frames="D24"></div></details>
 <details><summary>处理过程、对照与来源</summary>
 
 <figure><img src="../archive/euclid-ees/subaru/des/results/forced-2024/stacks.png" alt="DECam 2024" loading="lazy"><figcaption>DECam 2024（留出）</figcaption></figure>
@@ -265,23 +257,25 @@
 </section>
 <section class="epoch" id="decam2025">
 <header><h3>2025 · DECam / Rubin</h3><span>影像不够深</span></header>
-<p>DECam 信噪比只有 2.4。Rubin 在 7 月的七次曝光中最深达到 r 约 23.8 等，目标预计约 24.3 等，比这个极限还暗。两组影像都未能延长观测记录。</p>
-<div data-frames="Jan25 2025-06-03"></div>
+<p>1 月、6 月 DECam 联合搜寻的中位 5σ 深度分别为 r 约 23.76、20.81 等。注入 r = 24.36 等的模拟源后，分别仅 3/1,839 和 0/5,000 个位置通过检验。7 月 Rubin 最深的 r 波段曝光达到 23.82 等，目标预计约 24.3 等，更暗。9 月 DECam 覆盖检查未找到可用芯片。</p>
+
+<details><summary>展开曝光序列 · 2025-01 / 06</summary><div data-frames="Jan25 2025-06-03"></div></details>
 <details><summary>处理过程、对照与来源</summary>
 
 <figure><img src="../archive/euclid-ees/subaru/des/results/revisit-decam-2025.png" alt="DECam 2025" loading="lazy"><figcaption>DECam 2025</figcaption></figure>
 <a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/studies/2026-12-11-p1574-rubin-check/REPORT.md">Rubin 档案检查</a>
 </details>
 </section>
-<h2 id="brightness">不同年份的亮度一致吗？</h2>
+<h2 id="brightness">跨年测光与亮度变化</h2>
 <p>用同一套参考星校准，并扣除距离与光照角度的影响后，DES、Subaru 和 DECam 的亮度通过了预先约定的一致性检验。单看 Subaru 四晚，亮度仍有变化。</p><div class="grid2"><div class="card"><b>不同观测的约化星等 Hᵣ</b><div class="magrow"><span>DES 2016–18</span><span class="range" aria-hidden="true"><i style="left:10.0%;width:18.0%"></i></span><span>7.49 ± 0.09</span></div><div class="magrow"><span>Subaru 2020</span><span class="range" aria-hidden="true"><i style="left:52.0%;width:4.0%"></i></span><span>7.84 ± 0.02</span></div><div class="magrow"><span>DECam 2023</span><span class="range" aria-hidden="true"><i style="left:18.0%;width:28.0%"></i></span><span>7.62 ± 0.14</span></div><div class="small muted">← 亮　7.3 至 8.3 等　暗 →</div></div><div class="card"><b>Subaru 2020 年 10 月 · 63 次曝光</b><div class="magrow"><span>10 月 14 日</span><span class="range" aria-hidden="true"><i style="left:40.0%;width:4.0%"></i></span><span>7.72 ± 0.02</span></div><div class="magrow"><span>10 月 15 日</span><span class="range" aria-hidden="true"><i style="left:72.0%;width:8.0%"></i></span><span>8.06 ± 0.04</span></div><div class="magrow"><span>10 月 16 日</span><span class="range" aria-hidden="true"><i style="left:42.0%;width:10.0%"></i></span><span>7.77 ± 0.05</span></div><div class="magrow"><span>10 月 17 日</span><span class="range" aria-hidden="true"><i style="left:35.0%;width:14.0%"></i></span><span>7.72 ± 0.07</span></div><div class="small muted">← 亮　7.3 至 8.3 等　暗 →</div></div></div>
 <p>星等数字越小越亮。横线表示测量误差。10 月 15 日比 14 日暗了 0.34 等，可能和天体自转有关，四晚数据还不足以确定周期。</p><div class="resources"><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/studies/2026-12-12-p1574-photometry/REPORT.md">DES 测光复核</a> <a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/studies/2026-12-12-p1574-subaru-photometry/REPORT.md">Subaru 四晚复测</a></div>
-<h2 id="open">还需要哪些观测？</h2>
+<h2 id="open">待验证问题</h2>
 <p>更深、时间间隔更长的影像可以检验 2004 和 2010 年的亮点是否随目标移动。2017 年的两个位置仍需评估能否加入轨道。要判断亮度变化是否与自转有关，还需要更密集的连续测光。</p>
 <h2 id="downloads">数据与历史简报</h2>
 <p>第一项为现用轨道。PDF 简报及其附件保留当时的研究结果。</p>
 <div class="resources"><a href="../data/p1574_orbit.json" download>现用轨道 B · JSON</a><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/brief/Peng_2026_Euclid-EES_slow-movers_P1-574_zh.pdf">图文简报 · PDF</a><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/brief/supplement/astrometry.csv">天体测量 · CSV</a><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/brief/supplement/observation_index.csv">曝光索引</a><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/brief/supplement/orbits.json">简报原轨道 · JSON</a><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/brief/supplement/MISSING.md">缺失数据说明</a></div>
 <div class="resources"><a href="../data/p1574_sky.json">天球轨迹与测位</a><a href="../data/p1574_frames.json">地面曝光索引</a><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/docs/P1-574-visuals.md">制图与数据来源（英文）</a></div>
+<div class="resources"><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/archive/euclid-ees/subaru/validation/results/epoch_summary.csv">注入检验与深度</a><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/studies/2026-12-11-p1574-rubin-check/REPORT.md">Rubin 覆盖与深度</a></div>
 <div class="resources" id="review"><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/docs/P1-574.md">逐年测量与来源</a><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/archive/euclid-ees/review574/ZERO_TRUST_REVIEW.md">独立复核报告</a><a href="#record">回到年表 ↑</a></div>
 <h2 id="originals">原始后续页面（中文，原样存档）</h2>
 <div class="grid3">
@@ -295,6 +289,6 @@
 
 loadViz().then(v => { chartOrbit("orbitchart", v.orbit); chartSubaruHA2("ha2", v.controls.subaru_HA2); chartDesA2("desa2", v.controls.des_A2); chartCfht("cfht", v.controls.cfht_stack); });
 </script>
-<script src="../assets/p1574.js"></script>
+<script src="../assets/p1574.js?v=evidence4"></script>
 </body>
 </html>
