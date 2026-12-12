@@ -1,0 +1,8 @@
+post hoc fitted position [354.1220172   -2.25581366] deep nearest 5sigma SEP arcsec 11.801682904467082
+1.5 DR10 i S/N -0.77214575
+2.0 DR10 i S/N -0.89514375
+2.5 DR10 i S/N -0.9713382
+A [-0.49365623 -0.4064953 ] distance adding 0.25 arcsec 0.7557792946366851
+B [ 0.0270416  -0.24781371] distance adding 0.25 arcsec 0.8407261199263332
+C [-0.48128172 -0.38964375] distance adding 0.25 arcsec 1.5587493971619593
+D [-0.42423041 -0.32356305] distance adding 0.25 arcsec 1.388640613402463

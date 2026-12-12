@@ -1,0 +1,1535 @@
+[
+ {
+  "key": "cadc-2015",
+  "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/argus/sync",
+  "query": "SELECT o.collection,o.observationID,p.productID,p.calibrationLevel,o.proposal_id,o.instrument_name,\n p.time_bounds_lower,p.time_bounds_upper,p.time_exposure,p.energy_bandpassName,p.position_bounds,\n p.position_resolution,p.metrics_magLimit,p.dataRelease FROM caom2.Observation o JOIN caom2.Plane p ON o.obsID=p.obsID WHERE o.collection IN ('CFHT','SUBARU') AND p.time_exposure>=20 AND ((p.time_bounds_lower BETWEEN 57023.0 AND 57084.0 AND INTERSECTS(POLYGON('ICRS',2.18369,1.27612,3.24682,1.27612,3.24682,1.79917,2.18369,1.79917),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 57084.0 AND 57145.0 AND INTERSECTS(POLYGON('ICRS',3.12682,1.67917,4.63463,1.67917,4.63463,2.40130,3.12682,2.40130),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 57145.0 AND 57206.0 AND INTERSECTS(POLYGON('ICRS',4.51463,2.28130,5.32743,2.28130,5.32743,2.70915,4.51463,2.70915),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 57206.0 AND 57267.0 AND INTERSECTS(POLYGON('ICRS',4.70562,2.38151,5.33051,2.38151,5.33051,2.71130,4.70562,2.71130),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 57267.0 AND 57328.0 AND INTERSECTS(POLYGON('ICRS',3.65700,1.92948,4.82562,1.92948,4.82562,2.50151,3.65700,2.50151),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 57328.0 AND 57388.0 AND INTERSECTS(POLYGON('ICRS',3.30711,1.77352,3.77700,1.77352,3.77700,2.04948,3.30711,2.04948),p.position_bounds)=1))",
+  "failures": [],
+  "count": 54,
+  "bytes": 23954,
+  "sha256": "9c73fe45212e7d837c7479caa00b5e1c9a6e0833fef796d014a57ef87f17d9ee"
+ },
+ {
+  "key": "eso-2015",
+  "url": "https://archive.eso.org/tap_obs/sync",
+  "query": "SELECT TOP 30000 dp_id,instrument,ra,dec,mjd_obs,exposure,filter_path FROM dbo.raw WHERE mjd_obs BETWEEN 57023.0 AND 57388.0 AND dp_cat='SCIENCE' AND dp_tech LIKE 'IMAGE%' AND exposure>=20 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',4.05698,2.12586,3.2778))",
+  "failures": [
+   "400 Client Error: Bad Request for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+dp_id%2Cinstrument%2Cra%",
+   "400 Client Error: Bad Request for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+dp_id%2Cinstrument%2Cra%",
+   "400 Client Error: Bad Request for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+dp_id%2Cinstrument%2Cra%"
+  ]
+ },
+ {
+  "key": "west-2015",
+  "url": "https://astroarchive.noirlab.edu/api/adv_search/find/",
+  "query": {
+   "outfields": [
+    "archive_filename",
+    "md5sum",
+    "dateobs_center",
+    "caldat",
+    "ra_center",
+    "dec_center",
+    "proposal",
+    "exposure",
+    "ifilter",
+    "prod_type",
+    "proc_type",
+    "release_date",
+    "instrument"
+   ],
+   "search": [
+    [
+     "caldat",
+     "2015-01-01",
+     "2015-12-31"
+    ],
+    [
+     "ra_center",
+     0.9436892551276514,
+     6.5705215502944725
+    ],
+    [
+     "dec_center",
+     0.036120807603886806,
+     3.9512877128679804
+    ],
+    [
+     "obs_type",
+     "object"
+    ],
+    [
+     "prod_type",
+     "image"
+    ],
+    [
+     "exposure",
+     20,
+     9999
+    ]
+   ]
+  },
+  "failures": [],
+  "count": 213,
+  "bytes": 197846,
+  "sha256": "5ffd5df059fda3d7acf7dc9034373827effd93be67d61dd8289752aa1c25c6e5"
+ },
+ {
+  "key": "cadc-2014",
+  "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/argus/sync",
+  "query": "SELECT o.collection,o.observationID,p.productID,p.calibrationLevel,o.proposal_id,o.instrument_name,\n p.time_bounds_lower,p.time_bounds_upper,p.time_exposure,p.energy_bandpassName,p.position_bounds,\n p.position_resolution,p.metrics_magLimit,p.dataRelease FROM caom2.Observation o JOIN caom2.Plane p ON o.obsID=p.obsID WHERE o.collection IN ('CFHT','SUBARU') AND p.time_exposure>=20 AND ((p.time_bounds_lower BETWEEN 56658.0 AND 56719.0 AND INTERSECTS(POLYGON('ICRS',1.01826,0.76158,2.10728,0.76158,2.10728,1.29663,1.01826,1.29663),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 56719.0 AND 56780.0 AND INTERSECTS(POLYGON('ICRS',1.98728,1.17663,3.49185,1.17663,3.49185,1.89855,1.98728,1.89855),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 56780.0 AND 56841.0 AND INTERSECTS(POLYGON('ICRS',3.37185,1.77855,4.15640,1.77855,4.15640,2.19480,3.37185,2.19480),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 56841.0 AND 56902.0 AND INTERSECTS(POLYGON('ICRS',3.50758,1.85474,4.15758,1.85474,4.15758,2.19584,3.50758,2.19584),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 56902.0 AND 56963.0 AND INTERSECTS(POLYGON('ICRS',2.46250,1.40321,3.62758,1.40321,3.62758,1.97474,2.46250,1.97474),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 56963.0 AND 57023.0 AND INTERSECTS(POLYGON('ICRS',2.13459,1.25679,2.58250,1.25679,2.58250,1.52321,2.13459,1.52321),p.position_bounds)=1))",
+  "failures": [],
+  "count": 6,
+  "bytes": 2075,
+  "sha256": "771f64b8e9859a527f7a271313d50f6d4662459ed6ebde770051bbcbb3aaeee9"
+ },
+ {
+  "key": "eso-2014",
+  "url": "https://archive.eso.org/tap_obs/sync",
+  "query": "SELECT TOP 30000 dp_id,instrument,ra,dec,mjd_obs,exposure,filter_path FROM dbo.raw WHERE mjd_obs BETWEEN 56658.0 AND 57023.0 AND dp_cat='SCIENCE' AND dp_tech LIKE 'IMAGE%' AND exposure>=20 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',2.88862,1.61147,3.2752))",
+  "failures": [
+   "400 Client Error: Bad Request for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+dp_id%2Cinstrument%2Cra%",
+   "400 Client Error: Bad Request for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+dp_id%2Cinstrument%2Cra%",
+   "400 Client Error: Bad Request for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+dp_id%2Cinstrument%2Cra%"
+  ]
+ },
+ {
+  "key": "west-2014",
+  "url": "https://astroarchive.noirlab.edu/api/adv_search/find/",
+  "query": {
+   "outfields": [
+    "archive_filename",
+    "md5sum",
+    "dateobs_center",
+    "caldat",
+    "ra_center",
+    "dec_center",
+    "proposal",
+    "exposure",
+    "ifilter",
+    "prod_type",
+    "proc_type",
+    "release_date",
+    "instrument"
+   ],
+   "search": [
+    [
+     "caldat",
+     "2014-01-01",
+     "2014-12-31"
+    ],
+    [
+     "ra_center",
+     359.7782629026507,
+     360
+    ],
+    [
+     "dec_center",
+     -0.4784236402174218,
+     3.4358370968019436
+    ],
+    [
+     "obs_type",
+     "object"
+    ],
+    [
+     "prod_type",
+     "image"
+    ],
+    [
+     "exposure",
+     20,
+     9999
+    ]
+   ]
+  },
+  "failures": [],
+  "count": 73,
+  "bytes": 72103,
+  "sha256": "32be7cfebb0a25abf589bf4363028fd1dd458e2ec9b71221feec4fba7a2f214c"
+ },
+ {
+  "key": "east-2014",
+  "url": "https://astroarchive.noirlab.edu/api/adv_search/find/",
+  "query": {
+   "outfields": [
+    "archive_filename",
+    "md5sum",
+    "dateobs_center",
+    "caldat",
+    "ra_center",
+    "dec_center",
+    "proposal",
+    "exposure",
+    "ifilter",
+    "prod_type",
+    "proc_type",
+    "release_date",
+    "instrument"
+   ],
+   "search": [
+    [
+     "caldat",
+     "2014-01-01",
+     "2014-12-31"
+    ],
+    [
+     "ra_center",
+     0,
+     5.397567746252605
+    ],
+    [
+     "dec_center",
+     -0.4784236402174218,
+     3.4358370968019436
+    ],
+    [
+     "obs_type",
+     "object"
+    ],
+    [
+     "prod_type",
+     "image"
+    ],
+    [
+     "exposure",
+     20,
+     9999
+    ]
+   ]
+  },
+  "failures": [],
+  "count": 470,
+  "bytes": 455630,
+  "sha256": "488ec77d4a1e197cf03b1e0929e12c8ba4782f57f9a909f1728cb98f2fa837b0"
+ },
+ {
+  "key": "cadc-2013",
+  "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/argus/sync",
+  "query": "SELECT o.collection,o.observationID,p.productID,p.calibrationLevel,o.proposal_id,o.instrument_name,\n p.time_bounds_lower,p.time_bounds_upper,p.time_exposure,p.energy_bandpassName,p.position_bounds,\n p.position_resolution,p.metrics_magLimit,p.dataRelease FROM caom2.Observation o JOIN caom2.Plane p ON o.obsID=p.obsID WHERE o.collection IN ('CFHT','SUBARU') AND p.time_exposure>=20 AND ((p.time_bounds_lower BETWEEN 56293.0 AND 56354.0 AND INTERSECTS(POLYGON('ICRS',359.85061,0.24557,0.96513,0.24557,0.96513,0.79224,359.85061,0.79224),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 56354.0 AND 56415.0 AND INTERSECTS(POLYGON('ICRS',0.84513,0.67224,2.34575,0.67224,2.34575,1.39333,0.84513,1.39333),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 56415.0 AND 56476.0 AND INTERSECTS(POLYGON('ICRS',2.22575,1.27333,2.98191,1.27333,2.98191,1.67767,2.22575,1.67767),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 56476.0 AND 56537.0 AND INTERSECTS(POLYGON('ICRS',2.30672,1.32554,2.98210,1.32554,2.98210,1.67802,2.30672,1.67802),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 56537.0 AND 56598.0 AND INTERSECTS(POLYGON('ICRS',1.26593,0.87512,2.42672,0.87512,2.42672,1.44554,1.26593,1.44554),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 56598.0 AND 56658.0 AND INTERSECTS(POLYGON('ICRS',0.95944,0.73813,1.38593,0.73813,1.38593,0.99512,0.95944,0.99512),p.position_bounds)=1))",
+  "failures": [],
+  "count": 0,
+  "bytes": 215,
+  "sha256": "d7ae3bd12ceeea15714334cf9ee75b5606aba2bd3826dfa214a3629f632d79ba"
+ },
+ {
+  "key": "eso-2013",
+  "url": "https://archive.eso.org/tap_obs/sync",
+  "query": "SELECT TOP 30000 dp_id,instrument,ra,dec,mjd_obs,exposure,filter_path FROM dbo.raw WHERE mjd_obs BETWEEN 56293.0 AND 56658.0 AND dp_cat='SCIENCE' AND dp_tech LIKE 'IMAGE%' AND exposure>=20 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',1.71753,1.09493,3.2718))",
+  "failures": [
+   "400 Client Error: Bad Request for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+dp_id%2Cinstrument%2Cra%",
+   "400 Client Error: Bad Request for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+dp_id%2Cinstrument%2Cra%",
+   "400 Client Error: Bad Request for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+dp_id%2Cinstrument%2Cra%"
+  ]
+ },
+ {
+  "key": "west-2013",
+  "url": "https://astroarchive.noirlab.edu/api/adv_search/find/",
+  "query": {
+   "outfields": [
+    "archive_filename",
+    "md5sum",
+    "dateobs_center",
+    "caldat",
+    "ra_center",
+    "dec_center",
+    "proposal",
+    "exposure",
+    "ifilter",
+    "prod_type",
+    "proc_type",
+    "release_date",
+    "instrument"
+   ],
+   "search": [
+    [
+     "caldat",
+     "2013-01-01",
+     "2013-12-31"
+    ],
+    [
+     "ra_center",
+     358.61061178153426,
+     360
+    ],
+    [
+     "dec_center",
+     -0.9944329882877674,
+     2.9180212358197712
+    ],
+    [
+     "obs_type",
+     "object"
+    ],
+    [
+     "prod_type",
+     "image"
+    ],
+    [
+     "exposure",
+     20,
+     9999
+    ]
+   ]
+  },
+  "failures": [],
+  "count": 135,
+  "bytes": 130084,
+  "sha256": "8361efd585671b8d4fa5dfcb71280c9dce9c9f518ead6347edcbcee582bcad68"
+ },
+ {
+  "key": "east-2013",
+  "url": "https://astroarchive.noirlab.edu/api/adv_search/find/",
+  "query": {
+   "outfields": [
+    "archive_filename",
+    "md5sum",
+    "dateobs_center",
+    "caldat",
+    "ra_center",
+    "dec_center",
+    "proposal",
+    "exposure",
+    "ifilter",
+    "prod_type",
+    "proc_type",
+    "release_date",
+    "instrument"
+   ],
+   "search": [
+    [
+     "caldat",
+     "2013-01-01",
+     "2013-12-31"
+    ],
+    [
+     "ra_center",
+     0,
+     4.222115776219596
+    ],
+    [
+     "dec_center",
+     -0.9944329882877674,
+     2.9180212358197712
+    ],
+    [
+     "obs_type",
+     "object"
+    ],
+    [
+     "prod_type",
+     "image"
+    ],
+    [
+     "exposure",
+     20,
+     9999
+    ]
+   ]
+  },
+  "failures": [],
+  "count": 901,
+  "bytes": 828317,
+  "sha256": "5a205df9deb9dd79108b144dd2a40112d2c8b702608d1bb7447b1c4b5ad39ca9"
+ },
+ {
+  "key": "cadc-2012",
+  "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/argus/sync",
+  "query": "SELECT o.collection,o.observationID,p.productID,p.calibrationLevel,o.proposal_id,o.instrument_name,\n p.time_bounds_lower,p.time_bounds_upper,p.time_exposure,p.energy_bandpassName,p.position_bounds,\n p.position_resolution,p.metrics_magLimit,p.dataRelease FROM caom2.Observation o JOIN caom2.Plane p ON o.obsID=p.obsID WHERE o.collection IN ('CFHT','SUBARU') AND p.time_exposure>=20 AND ((p.time_bounds_lower BETWEEN 55927.0 AND 55988.0 AND INTERSECTS(POLYGON('ICRS',358.67266,-0.27495,359.79714,-0.27495,359.79714,0.27626,358.67266,0.27626),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 55988.0 AND 56049.0 AND INTERSECTS(POLYGON('ICRS',359.67714,0.15626,1.17736,0.15626,1.17736,0.87756,359.67714,0.87756),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 56049.0 AND 56110.0 AND INTERSECTS(POLYGON('ICRS',1.05736,0.75756,1.80340,0.75756,1.80340,1.15767,1.05736,1.15767),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 56110.0 AND 56171.0 AND INTERSECTS(POLYGON('ICRS',1.11875,0.80100,1.80344,0.80100,1.80344,1.15786,1.11875,1.15786),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 56171.0 AND 56232.0 AND INTERSECTS(POLYGON('ICRS',0.07993,0.35110,1.23875,0.35110,1.23875,0.92100,0.07993,0.92100),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 56232.0 AND 56293.0 AND INTERSECTS(POLYGON('ICRS',359.78086,0.21748,0.19993,0.21748,0.19993,0.47110,359.78086,0.47110),p.position_bounds)=1))",
+  "failures": [],
+  "count": 134,
+  "bytes": 36362,
+  "sha256": "e28bab2eda8b789666b613a1d704d650231899d00cbd65420f748f0319f1d53a"
+ },
+ {
+  "key": "eso-2012",
+  "url": "https://archive.eso.org/tap_obs/sync",
+  "query": "SELECT TOP 30000 dp_id,instrument,ra,dec,mjd_obs,exposure,filter_path FROM dbo.raw WHERE mjd_obs BETWEEN 55927.0 AND 56293.0 AND dp_cat='SCIENCE' AND dp_tech LIKE 'IMAGE%' AND exposure>=20 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',0.53827,0.57418,3.2705))",
+  "failures": [
+   "400 Client Error: Bad Request for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+dp_id%2Cinstrument%2Cra%",
+   "400 Client Error: Bad Request for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+dp_id%2Cinstrument%2Cra%",
+   "400 Client Error: Bad Request for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+dp_id%2Cinstrument%2Cra%"
+  ]
+ },
+ {
+  "key": "west-2012",
+  "url": "https://astroarchive.noirlab.edu/api/adv_search/find/",
+  "query": {
+   "outfields": [
+    "archive_filename",
+    "md5sum",
+    "dateobs_center",
+    "caldat",
+    "ra_center",
+    "dec_center",
+    "proposal",
+    "exposure",
+    "ifilter",
+    "prod_type",
+    "proc_type",
+    "release_date",
+    "instrument"
+   ],
+   "search": [
+    [
+     "caldat",
+     "2012-01-01",
+     "2012-12-31"
+    ],
+    [
+     "ra_center",
+     357.4326603952471,
+     360
+    ],
+    [
+     "dec_center",
+     -1.5149516609072422,
+     2.39784870998909
+    ],
+    [
+     "obs_type",
+     "object"
+    ],
+    [
+     "prod_type",
+     "image"
+    ],
+    [
+     "exposure",
+     20,
+     9999
+    ]
+   ]
+  },
+  "failures": [],
+  "count": 107,
+  "bytes": 100703,
+  "sha256": "4b2ad3c71e5ca64872612290188232ecec5c0cecd451847d497281986e763cf8"
+ },
+ {
+  "key": "east-2012",
+  "url": "https://astroarchive.noirlab.edu/api/adv_search/find/",
+  "query": {
+   "outfields": [
+    "archive_filename",
+    "md5sum",
+    "dateobs_center",
+    "caldat",
+    "ra_center",
+    "dec_center",
+    "proposal",
+    "exposure",
+    "ifilter",
+    "prod_type",
+    "proc_type",
+    "release_date",
+    "instrument"
+   ],
+   "search": [
+    [
+     "caldat",
+     "2012-01-01",
+     "2012-12-31"
+    ],
+    [
+     "ra_center",
+     0,
+     3.0434066734795238
+    ],
+    [
+     "dec_center",
+     -1.5149516609072422,
+     2.39784870998909
+    ],
+    [
+     "obs_type",
+     "object"
+    ],
+    [
+     "prod_type",
+     "image"
+    ],
+    [
+     "exposure",
+     20,
+     9999
+    ]
+   ]
+  },
+  "failures": [],
+  "count": 324,
+  "bytes": 297929,
+  "sha256": "830a31f256ddbe5d23a427430808a1572c6288421fc86d9d7a629b44154e8f70"
+ },
+ {
+  "key": "cadc-2011",
+  "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/argus/sync",
+  "query": "SELECT o.collection,o.observationID,p.productID,p.calibrationLevel,o.proposal_id,o.instrument_name,\n p.time_bounds_lower,p.time_bounds_upper,p.time_exposure,p.energy_bandpassName,p.position_bounds,\n p.position_resolution,p.metrics_magLimit,p.dataRelease FROM caom2.Observation o JOIN caom2.Plane p ON o.obsID=p.obsID WHERE o.collection IN ('CFHT','SUBARU') AND p.time_exposure>=20 AND ((p.time_bounds_lower BETWEEN 55562.0 AND 55623.0 AND INTERSECTS(POLYGON('ICRS',357.49925,-0.79346,358.64896,-0.79346,358.64896,-0.23125,357.49925,-0.23125),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 55623.0 AND 55684.0 AND INTERSECTS(POLYGON('ICRS',358.52896,-0.35125,0.02464,-0.35125,0.02464,0.36825,358.52896,0.36825),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 55684.0 AND 55745.0 AND INTERSECTS(POLYGON('ICRS',359.90464,0.24825,0.62182,0.24825,0.62182,0.63579,359.90464,0.63579),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 55745.0 AND 55806.0 AND INTERSECTS(POLYGON('ICRS',359.91072,0.26733,0.62163,0.26733,0.62163,0.63579,359.91072,0.63579),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 55806.0 AND 55867.0 AND INTERSECTS(POLYGON('ICRS',358.87718,-0.18048,0.03072,-0.18048,0.03072,0.38733,358.87718,0.38733),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 55867.0 AND 55927.0 AND INTERSECTS(POLYGON('ICRS',358.59888,-0.30481,358.99718,-0.30481,358.99718,-0.06048,358.59888,-0.06048),p.position_bounds)=1))",
+  "failures": [],
+  "count": 502,
+  "bytes": 137479,
+  "sha256": "0699ac7f33f26567a730c9293f0d8e51dc120510aab516ada1e6dd0bed6f6c3b"
+ },
+ {
+  "key": "eso-2011",
+  "url": "https://archive.eso.org/tap_obs/sync",
+  "query": "SELECT TOP 30000 dp_id,instrument,ra,dec,mjd_obs,exposure,filter_path FROM dbo.raw WHERE mjd_obs BETWEEN 55562.0 AND 55927.0 AND dp_cat='SCIENCE' AND dp_tech LIKE 'IMAGE%' AND exposure>=20 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',359.36244,0.05461,3.2679))",
+  "failures": [
+   "400 Client Error: Bad Request for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+dp_id%2Cinstrument%2Cra%",
+   "400 Client Error: Bad Request for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+dp_id%2Cinstrument%2Cra%",
+   "400 Client Error: Bad Request for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+dp_id%2Cinstrument%2Cra%"
+  ]
+ },
+ {
+  "key": "west-2011",
+  "url": "https://astroarchive.noirlab.edu/api/adv_search/find/",
+  "query": {
+   "outfields": [
+    "archive_filename",
+    "md5sum",
+    "dateobs_center",
+    "caldat",
+    "ra_center",
+    "dec_center",
+    "proposal",
+    "exposure",
+    "ifilter",
+    "prod_type",
+    "proc_type",
+    "release_date",
+    "instrument"
+   ],
+   "search": [
+    [
+     "caldat",
+     "2011-01-01",
+     "2011-12-31"
+    ],
+    [
+     "ra_center",
+     356.25925401126153,
+     360
+    ],
+    [
+     "dec_center",
+     -2.033463856121934,
+     1.8757873777905905
+    ],
+    [
+     "obs_type",
+     "object"
+    ],
+    [
+     "prod_type",
+     "image"
+    ],
+    [
+     "exposure",
+     20,
+     9999
+    ]
+   ]
+  },
+  "failures": [],
+  "count": 242,
+  "bytes": 212948,
+  "sha256": "e34f5a7d14b45afad57823ac9be929794cf6cc9aceffa0f47b8a0b3cffa6bd04"
+ },
+ {
+  "key": "east-2011",
+  "url": "https://astroarchive.noirlab.edu/api/adv_search/find/",
+  "query": {
+   "outfields": [
+    "archive_filename",
+    "md5sum",
+    "dateobs_center",
+    "caldat",
+    "ra_center",
+    "dec_center",
+    "proposal",
+    "exposure",
+    "ifilter",
+    "prod_type",
+    "proc_type",
+    "release_date",
+    "instrument"
+   ],
+   "search": [
+    [
+     "caldat",
+     "2011-01-01",
+     "2011-12-31"
+    ],
+    [
+     "ra_center",
+     0,
+     1.8618303754721524
+    ],
+    [
+     "dec_center",
+     -2.033463856121934,
+     1.8757873777905905
+    ],
+    [
+     "obs_type",
+     "object"
+    ],
+    [
+     "prod_type",
+     "image"
+    ],
+    [
+     "exposure",
+     20,
+     9999
+    ]
+   ]
+  },
+  "failures": [],
+  "count": 603,
+  "bytes": 500645,
+  "sha256": "1d7e8e647b3c369640437a8907389d6caab687203f3bd94d5310627d48c8c06c"
+ },
+ {
+  "key": "cadc-2010",
+  "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/argus/sync",
+  "query": "SELECT o.collection,o.observationID,p.productID,p.calibrationLevel,o.proposal_id,o.instrument_name,\n p.time_bounds_lower,p.time_bounds_upper,p.time_exposure,p.energy_bandpassName,p.position_bounds,\n p.position_resolution,p.metrics_magLimit,p.dataRelease FROM caom2.Observation o JOIN caom2.Plane p ON o.obsID=p.obsID WHERE o.collection IN ('CFHT','SUBARU') AND p.time_exposure>=20 AND ((p.time_bounds_lower BETWEEN 55197.0 AND 55258.0 AND INTERSECTS(POLYGON('ICRS',356.32412,-1.31225,357.49848,-1.31225,357.49848,-0.73957,356.32412,-0.73957),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 55258.0 AND 55319.0 AND INTERSECTS(POLYGON('ICRS',357.37848,-0.85957,358.86872,-0.85957,358.86872,-0.14261,357.37848,-0.14261),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 55319.0 AND 55380.0 AND INTERSECTS(POLYGON('ICRS',358.74872,-0.26261,359.43741,-0.26261,359.43741,0.11221,358.74872,0.11221),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 55380.0 AND 55441.0 AND INTERSECTS(POLYGON('ICRS',358.69941,-0.26793,359.43624,-0.26793,359.43624,0.11202,358.69941,0.11202),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 55441.0 AND 55502.0 AND INTERSECTS(POLYGON('ICRS',357.67180,-0.71309,358.81941,-0.71309,358.81941,-0.14793,357.67180,-0.14793),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 55502.0 AND 55562.0 AND INTERSECTS(POLYGON('ICRS',357.41339,-0.82843,357.79180,-0.82843,357.79180,-0.59309,357.41339,-0.59309),p.position_bounds)=1))",
+  "failures": [],
+  "count": 16,
+  "bytes": 4803,
+  "sha256": "978791ea4507228f63509ede1df2c66e0f8e3ad204f8cdcfb0b5498b728b8adf"
+ },
+ {
+  "key": "eso-2010",
+  "url": "https://archive.eso.org/tap_obs/sync",
+  "query": "SELECT TOP 30000 dp_id,instrument,ra,dec,mjd_obs,exposure,filter_path FROM dbo.raw WHERE mjd_obs BETWEEN 55197.0 AND 55562.0 AND dp_cat='SCIENCE' AND dp_tech LIKE 'IMAGE%' AND exposure>=20 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',358.18200,-0.46696,3.2619))",
+  "failures": [
+   "400 Client Error: Bad Request for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+dp_id%2Cinstrument%2Cra%",
+   "400 Client Error: Bad Request for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+dp_id%2Cinstrument%2Cra%",
+   "400 Client Error: Bad Request for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+dp_id%2Cinstrument%2Cra%"
+  ]
+ },
+ {
+  "key": "west-2010",
+  "url": "https://astroarchive.noirlab.edu/api/adv_search/find/",
+  "query": {
+   "outfields": [
+    "archive_filename",
+    "md5sum",
+    "dateobs_center",
+    "caldat",
+    "ra_center",
+    "dec_center",
+    "proposal",
+    "exposure",
+    "ifilter",
+    "prod_type",
+    "proc_type",
+    "release_date",
+    "instrument"
+   ],
+   "search": [
+    [
+     "caldat",
+     "2010-01-01",
+     "2010-12-31"
+    ],
+    [
+     "ra_center",
+     355.0841216886688,
+     360
+    ],
+    [
+     "dec_center",
+     -2.5522469834310053,
+     1.3522013913119144
+    ],
+    [
+     "obs_type",
+     "object"
+    ],
+    [
+     "prod_type",
+     "image"
+    ],
+    [
+     "exposure",
+     20,
+     9999
+    ]
+   ]
+  },
+  "failures": [],
+  "count": 157,
+  "bytes": 136613,
+  "sha256": "739baddad2e984717f3f09d77dba0a61209b3acfc578264c514258fb38374839"
+ },
+ {
+  "key": "east-2010",
+  "url": "https://astroarchive.noirlab.edu/api/adv_search/find/",
+  "query": {
+   "outfields": [
+    "archive_filename",
+    "md5sum",
+    "dateobs_center",
+    "caldat",
+    "ra_center",
+    "dec_center",
+    "proposal",
+    "exposure",
+    "ifilter",
+    "prod_type",
+    "proc_type",
+    "release_date",
+    "instrument"
+   ],
+   "search": [
+    [
+     "caldat",
+     "2010-01-01",
+     "2010-12-31"
+    ],
+    [
+     "ra_center",
+     0,
+     0.6773966989123892
+    ],
+    [
+     "dec_center",
+     -2.5522469834310053,
+     1.3522013913119144
+    ],
+    [
+     "obs_type",
+     "object"
+    ],
+    [
+     "prod_type",
+     "image"
+    ],
+    [
+     "exposure",
+     20,
+     9999
+    ]
+   ]
+  },
+  "failures": [],
+  "count": 437,
+  "bytes": 357132,
+  "sha256": "d4e63f86cdf4bffed6830edb52e66a5b795a465b6b2e1873bc37aedeb3e1c94b"
+ },
+ {
+  "key": "cadc-2009",
+  "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/argus/sync",
+  "query": "SELECT o.collection,o.observationID,p.productID,p.calibrationLevel,o.proposal_id,o.instrument_name,\n p.time_bounds_lower,p.time_bounds_upper,p.time_exposure,p.energy_bandpassName,p.position_bounds,\n p.position_resolution,p.metrics_magLimit,p.dataRelease FROM caom2.Observation o JOIN caom2.Plane p ON o.obsID=p.obsID WHERE o.collection IN ('CFHT','SUBARU') AND p.time_exposure>=20 AND ((p.time_bounds_lower BETWEEN 54832.0 AND 54893.0 AND INTERSECTS(POLYGON('ICRS',355.14779,-1.83079,356.34650,-1.83079,356.34650,-1.24805,355.14779,-1.24805),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 54893.0 AND 54954.0 AND INTERSECTS(POLYGON('ICRS',356.22650,-1.36805,357.71064,-1.36805,357.71064,-0.65426,356.22650,-0.65426),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 54954.0 AND 55015.0 AND INTERSECTS(POLYGON('ICRS',357.59064,-0.77426,358.25120,-0.77426,358.25120,-0.41217,357.59064,-0.41217),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 55015.0 AND 55076.0 AND INTERSECTS(POLYGON('ICRS',357.48544,-0.80418,358.24809,-0.80418,358.24809,-0.41296,357.48544,-0.41296),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 55076.0 AND 55137.0 AND INTERSECTS(POLYGON('ICRS',356.46446,-1.24609,357.60544,-1.24609,357.60544,-0.68418,356.46446,-0.68418),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 55137.0 AND 55197.0 AND INTERSECTS(POLYGON('ICRS',356.22532,-1.35271,356.58446,-1.35271,356.58446,-1.12609,356.22532,-1.12609),p.position_bounds)=1))",
+  "failures": [],
+  "count": 0,
+  "bytes": 215,
+  "sha256": "d7ae3bd12ceeea15714334cf9ee75b5606aba2bd3826dfa214a3629f632d79ba"
+ },
+ {
+  "key": "eso-2009",
+  "url": "https://archive.eso.org/tap_obs/sync",
+  "query": "SELECT TOP 30000 dp_id,instrument,ra,dec,mjd_obs,exposure,filter_path FROM dbo.raw WHERE mjd_obs BETWEEN 54832.0 AND 55197.0 AND dp_cat='SCIENCE' AND dp_tech LIKE 'IMAGE%' AND exposure>=20 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',356.99948,-0.98913,3.2548))",
+  "failures": [
+   "400 Client Error: Bad Request for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+dp_id%2Cinstrument%2Cra%",
+   "400 Client Error: Bad Request for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+dp_id%2Cinstrument%2Cra%",
+   "400 Client Error: Bad Request for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+dp_id%2Cinstrument%2Cra%"
+  ]
+ },
+ {
+  "key": "west-2009",
+  "url": "https://astroarchive.noirlab.edu/api/adv_search/find/",
+  "query": {
+   "outfields": [
+    "archive_filename",
+    "md5sum",
+    "dateobs_center",
+    "caldat",
+    "ra_center",
+    "dec_center",
+    "proposal",
+    "exposure",
+    "ifilter",
+    "prod_type",
+    "proc_type",
+    "release_date",
+    "instrument"
+   ],
+   "search": [
+    [
+     "caldat",
+     "2009-01-01",
+     "2009-12-31"
+    ],
+    [
+     "ra_center",
+     353.90779172905235,
+     359.4912155652154
+    ],
+    [
+     "dec_center",
+     -3.0707876637935536,
+     0.8278299683102004
+    ],
+    [
+     "obs_type",
+     "object"
+    ],
+    [
+     "prod_type",
+     "image"
+    ],
+    [
+     "exposure",
+     20,
+     9999
+    ]
+   ]
+  },
+  "failures": [],
+  "count": 520,
+  "bytes": 451179,
+  "sha256": "dd6c77c01ace3aef95c090e058073e2d743a77793cfeeb618033c6d44f1cbeb7"
+ },
+ {
+  "key": "cadc-2008",
+  "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/argus/sync",
+  "query": "SELECT o.collection,o.observationID,p.productID,p.calibrationLevel,o.proposal_id,o.instrument_name,\n p.time_bounds_lower,p.time_bounds_upper,p.time_exposure,p.energy_bandpassName,p.position_bounds,\n p.position_resolution,p.metrics_magLimit,p.dataRelease FROM caom2.Observation o JOIN caom2.Plane p ON o.obsID=p.obsID WHERE o.collection IN ('CFHT','SUBARU') AND p.time_exposure>=20 AND ((p.time_bounds_lower BETWEEN 54466.0 AND 54527.0 AND INTERSECTS(POLYGON('ICRS',353.96130,-2.35258,355.16967,-2.35258,355.16967,-1.76654,353.96130,-1.76654),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 54527.0 AND 54588.0 AND INTERSECTS(POLYGON('ICRS',355.04967,-1.88654,356.53291,-1.88654,356.53291,-1.17413,355.04967,-1.17413),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 54588.0 AND 54649.0 AND INTERSECTS(POLYGON('ICRS',356.41291,-1.29413,357.06371,-1.29413,357.06371,-0.93679,356.41291,-0.93679),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 54649.0 AND 54710.0 AND INTERSECTS(POLYGON('ICRS',356.28712,-1.33326,357.05970,-1.33326,357.05970,-0.93790,356.28712,-0.93790),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 54710.0 AND 54771.0 AND INTERSECTS(POLYGON('ICRS',355.26785,-1.77366,356.40712,-1.77366,356.40712,-1.21326,355.26785,-1.21326),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 54771.0 AND 54832.0 AND INTERSECTS(POLYGON('ICRS',355.03524,-1.87705,355.38785,-1.87705,355.38785,-1.65366,355.03524,-1.65366),p.position_bounds)=1))",
+  "failures": [],
+  "count": 0,
+  "bytes": 215,
+  "sha256": "d7ae3bd12ceeea15714334cf9ee75b5606aba2bd3826dfa214a3629f632d79ba"
+ },
+ {
+  "key": "eso-2008",
+  "url": "https://archive.eso.org/tap_obs/sync",
+  "query": "SELECT TOP 30000 dp_id,instrument,ra,dec,mjd_obs,exposure,filter_path FROM dbo.raw WHERE mjd_obs BETWEEN 54466.0 AND 54832.0 AND dp_cat='SCIENCE' AND dp_tech LIKE 'IMAGE%' AND exposure>=20 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',355.81053,-1.51350,3.2515))",
+  "failures": [
+   "400 Client Error: Bad Request for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+dp_id%2Cinstrument%2Cra%",
+   "400 Client Error: Bad Request for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+dp_id%2Cinstrument%2Cra%",
+   "400 Client Error: Bad Request for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+dp_id%2Cinstrument%2Cra%"
+  ]
+ },
+ {
+  "key": "west-2008",
+  "url": "https://astroarchive.noirlab.edu/api/adv_search/find/",
+  "query": {
+   "outfields": [
+    "archive_filename",
+    "md5sum",
+    "dateobs_center",
+    "caldat",
+    "ra_center",
+    "dec_center",
+    "proposal",
+    "exposure",
+    "ifilter",
+    "prod_type",
+    "proc_type",
+    "release_date",
+    "instrument"
+   ],
+   "search": [
+    [
+     "caldat",
+     "2008-01-01",
+     "2008-12-31"
+    ],
+    [
+     "ra_center",
+     352.7213034418125,
+     358.30370762411695
+    ],
+    [
+     "dec_center",
+     -3.5925776062299075,
+     0.3032052011274098
+    ],
+    [
+     "obs_type",
+     "object"
+    ],
+    [
+     "prod_type",
+     "image"
+    ],
+    [
+     "exposure",
+     20,
+     9999
+    ]
+   ]
+  },
+  "failures": [],
+  "count": 525,
+  "bytes": 451152,
+  "sha256": "b9e2de45aa1304f75e03edf3db14c0deda8ba545eb6a7a75c401ce1e361351a1"
+ },
+ {
+  "key": "cadc-2007",
+  "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/argus/sync",
+  "query": "SELECT o.collection,o.observationID,p.productID,p.calibrationLevel,o.proposal_id,o.instrument_name,\n p.time_bounds_lower,p.time_bounds_upper,p.time_exposure,p.energy_bandpassName,p.position_bounds,\n p.position_resolution,p.metrics_magLimit,p.dataRelease FROM caom2.Observation o JOIN caom2.Plane p ON o.obsID=p.obsID WHERE o.collection IN ('CFHT','SUBARU') AND p.time_exposure>=20 AND ((p.time_bounds_lower BETWEEN 54101.0 AND 54162.0 AND INTERSECTS(POLYGON('ICRS',352.78300,-2.86960,354.01511,-2.86960,354.01511,-2.27439,352.78300,-2.27439),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 54162.0 AND 54223.0 AND INTERSECTS(POLYGON('ICRS',353.89511,-2.39439,355.37147,-2.39439,355.37147,-1.68617,353.89511,-1.68617),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 54223.0 AND 54284.0 AND INTERSECTS(POLYGON('ICRS',355.25147,-1.80617,355.87494,-1.80617,355.87494,-1.46142,355.25147,-1.46142),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 54284.0 AND 54345.0 AND INTERSECTS(POLYGON('ICRS',355.06982,-1.86971,355.86780,-1.86971,355.86780,-1.46366,355.06982,-1.46366),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 54345.0 AND 54406.0 AND INTERSECTS(POLYGON('ICRS',354.05791,-2.30598,355.18982,-2.30598,355.18982,-1.74971,354.05791,-1.74971),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 54406.0 AND 54466.0 AND INTERSECTS(POLYGON('ICRS',353.84347,-2.40104,354.17791,-2.40104,354.17791,-2.18598,353.84347,-2.18598),p.position_bounds)=1))",
+  "failures": [],
+  "count": 0,
+  "bytes": 215,
+  "sha256": "d7ae3bd12ceeea15714334cf9ee75b5606aba2bd3826dfa214a3629f632d79ba"
+ },
+ {
+  "key": "eso-2007",
+  "url": "https://archive.eso.org/tap_obs/sync",
+  "query": "SELECT TOP 30000 dp_id,instrument,ra,dec,mjd_obs,exposure,filter_path FROM dbo.raw WHERE mjd_obs BETWEEN 54101.0 AND 54466.0 AND dp_cat='SCIENCE' AND dp_tech LIKE 'IMAGE%' AND exposure>=20 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',354.62671,-2.03477,3.2447))",
+  "failures": [
+   "400 Client Error: Bad Request for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+dp_id%2Cinstrument%2Cra%",
+   "400 Client Error: Bad Request for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+dp_id%2Cinstrument%2Cra%",
+   "400 Client Error: Bad Request for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+dp_id%2Cinstrument%2Cra%"
+  ]
+ },
+ {
+  "key": "west-2007",
+  "url": "https://astroarchive.noirlab.edu/api/adv_search/find/",
+  "query": {
+   "outfields": [
+    "archive_filename",
+    "md5sum",
+    "dateobs_center",
+    "caldat",
+    "ra_center",
+    "dec_center",
+    "proposal",
+    "exposure",
+    "ifilter",
+    "prod_type",
+    "proc_type",
+    "release_date",
+    "instrument"
+   ],
+   "search": [
+    [
+     "caldat",
+     "2007-01-01",
+     "2007-12-31"
+    ],
+    [
+     "ra_center",
+     351.5429959279045,
+     357.11492097131577
+    ],
+    [
+     "dec_center",
+     -4.109604334504226,
+     -0.22143356531923808
+    ],
+    [
+     "obs_type",
+     "object"
+    ],
+    [
+     "prod_type",
+     "image"
+    ],
+    [
+     "exposure",
+     20,
+     9999
+    ]
+   ]
+  },
+  "failures": [],
+  "count": 382,
+  "bytes": 333584,
+  "sha256": "3f42df22f9cee98c6c719da9cb5f54a6d4113d703e16ee60da1ca5f3cda1e2e3"
+ },
+ {
+  "key": "cadc-2006",
+  "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/argus/sync",
+  "query": "SELECT o.collection,o.observationID,p.productID,p.calibrationLevel,o.proposal_id,o.instrument_name,\n p.time_bounds_lower,p.time_bounds_upper,p.time_exposure,p.energy_bandpassName,p.position_bounds,\n p.position_resolution,p.metrics_magLimit,p.dataRelease FROM caom2.Observation o JOIN caom2.Plane p ON o.obsID=p.obsID WHERE o.collection IN ('CFHT','SUBARU') AND p.time_exposure>=20 AND ((p.time_bounds_lower BETWEEN 53736.0 AND 53797.0 AND INTERSECTS(POLYGON('ICRS',351.60358,-3.38553,352.85918,-3.38553,352.85918,-2.78159,351.60358,-2.78159),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 53797.0 AND 53858.0 AND INTERSECTS(POLYGON('ICRS',352.73918,-2.90159,354.20817,-2.90159,354.20817,-2.19806,352.73918,-2.19806),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 53858.0 AND 53919.0 AND INTERSECTS(POLYGON('ICRS',354.08817,-2.31806,354.68495,-2.31806,354.68495,-1.98569,354.08817,-1.98569),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 53919.0 AND 53980.0 AND INTERSECTS(POLYGON('ICRS',353.85065,-2.40588,354.67375,-2.40588,354.67375,-1.98949,353.85065,-1.98949),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 53980.0 AND 54041.0 AND INTERSECTS(POLYGON('ICRS',352.84687,-2.83743,353.97065,-2.83743,353.97065,-2.28588,352.84687,-2.28588),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 54041.0 AND 54101.0 AND INTERSECTS(POLYGON('ICRS',352.65015,-2.92433,352.96687,-2.92433,352.96687,-2.71743,352.65015,-2.71743),p.position_bounds)=1))",
+  "failures": [],
+  "count": 12,
+  "bytes": 3690,
+  "sha256": "1e45af68c8b3e18a2ab4a11dd0fc297c7c67ff5ce29e5df2a94d3cc86d2a5820"
+ },
+ {
+  "key": "eso-2006",
+  "url": "https://archive.eso.org/tap_obs/sync",
+  "query": "SELECT TOP 30000 dp_id,instrument,ra,dec,mjd_obs,exposure,filter_path FROM dbo.raw WHERE mjd_obs BETWEEN 53736.0 AND 54101.0 AND dp_cat='SCIENCE' AND dp_tech LIKE 'IMAGE%' AND exposure>=20 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',353.43967,-2.55627,3.2355))",
+  "failures": [
+   "400 Client Error: Bad Request for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+dp_id%2Cinstrument%2Cra%",
+   "400 Client Error: Bad Request for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+dp_id%2Cinstrument%2Cra%",
+   "400 Client Error: Bad Request for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+dp_id%2Cinstrument%2Cra%"
+  ]
+ },
+ {
+  "key": "west-2006",
+  "url": "https://astroarchive.noirlab.edu/api/adv_search/find/",
+  "query": {
+   "outfields": [
+    "archive_filename",
+    "md5sum",
+    "dateobs_center",
+    "caldat",
+    "ra_center",
+    "dec_center",
+    "proposal",
+    "exposure",
+    "ifilter",
+    "prod_type",
+    "proc_type",
+    "release_date",
+    "instrument"
+   ],
+   "search": [
+    [
+     "caldat",
+     "2006-01-01",
+     "2006-12-31"
+    ],
+    [
+     "ra_center",
+     350.36358280134897,
+     355.9249682045408
+    ],
+    [
+     "dec_center",
+     -4.62552618569531,
+     -0.7456894126533251
+    ],
+    [
+     "obs_type",
+     "object"
+    ],
+    [
+     "prod_type",
+     "image"
+    ],
+    [
+     "exposure",
+     20,
+     9999
+    ]
+   ]
+  },
+  "failures": [],
+  "count": 133,
+  "bytes": 119719,
+  "sha256": "e1f3feab455280055fc591983c9085395f0ed8b41b70362b366d6385cdff0067"
+ },
+ {
+  "key": "cadc-2005",
+  "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/argus/sync",
+  "query": "SELECT o.collection,o.observationID,p.productID,p.calibrationLevel,o.proposal_id,o.instrument_name,\n p.time_bounds_lower,p.time_bounds_upper,p.time_exposure,p.energy_bandpassName,p.position_bounds,\n p.position_resolution,p.metrics_magLimit,p.dataRelease FROM caom2.Observation o JOIN caom2.Plane p ON o.obsID=p.obsID WHERE o.collection IN ('CFHT','SUBARU') AND p.time_exposure>=20 AND ((p.time_bounds_lower BETWEEN 53371.0 AND 53432.0 AND INTERSECTS(POLYGON('ICRS',350.42264,-3.90021,351.70124,-3.90021,351.70124,-3.28812,350.42264,-3.28812),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 53432.0 AND 53493.0 AND INTERSECTS(POLYGON('ICRS',351.58124,-3.40812,353.04223,-3.40812,353.04223,-2.70990,351.58124,-2.70990),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 53493.0 AND 53554.0 AND INTERSECTS(POLYGON('ICRS',352.92223,-2.82990,353.49299,-2.82990,353.49299,-2.50967,352.92223,-2.50967),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 53554.0 AND 53615.0 AND INTERSECTS(POLYGON('ICRS',352.62947,-2.94151,353.47702,-2.94151,353.47702,-2.51531,352.62947,-2.51531),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 53615.0 AND 53676.0 AND INTERSECTS(POLYGON('ICRS',351.63453,-3.36778,352.74947,-3.36778,352.74947,-2.82151,351.63453,-2.82151),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 53676.0 AND 53736.0 AND INTERSECTS(POLYGON('ICRS',351.45474,-3.44688,351.75453,-3.44688,351.75453,-3.24778,351.45474,-3.24778),p.position_bounds)=1))",
+  "failures": [],
+  "count": 12,
+  "bytes": 3610,
+  "sha256": "bb87cc7a2c94288df2e34f0fcf7a51f849e1630ee445b6868fd1c223908526c1"
+ },
+ {
+  "key": "eso-2005",
+  "url": "https://archive.eso.org/tap_obs/sync",
+  "query": "SELECT TOP 30000 dp_id,instrument,ra,dec,mjd_obs,exposure,filter_path FROM dbo.raw WHERE mjd_obs BETWEEN 53371.0 AND 53736.0 AND dp_cat='SCIENCE' AND dp_tech LIKE 'IMAGE%' AND exposure>=20 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',352.25065,-3.07717,3.2256))",
+  "failures": [
+   "400 Client Error: Bad Request for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+dp_id%2Cinstrument%2Cra%",
+   "400 Client Error: Bad Request for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+dp_id%2Cinstrument%2Cra%",
+   "400 Client Error: Bad Request for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+dp_id%2Cinstrument%2Cra%"
+  ]
+ },
+ {
+  "key": "west-2005",
+  "url": "https://astroarchive.noirlab.edu/api/adv_search/find/",
+  "query": {
+   "outfields": [
+    "archive_filename",
+    "md5sum",
+    "dateobs_center",
+    "caldat",
+    "ra_center",
+    "dec_center",
+    "proposal",
+    "exposure",
+    "ifilter",
+    "prod_type",
+    "proc_type",
+    "release_date",
+    "instrument"
+   ],
+   "search": [
+    [
+     "caldat",
+     "2005-01-01",
+     "2005-12-31"
+    ],
+    [
+     "ra_center",
+     349.18263525483457,
+     354.73297963257477
+    ],
+    [
+     "dec_center",
+     -5.140208005971196,
+     -1.2696758828250247
+    ],
+    [
+     "obs_type",
+     "object"
+    ],
+    [
+     "prod_type",
+     "image"
+    ],
+    [
+     "exposure",
+     20,
+     9999
+    ]
+   ]
+  },
+  "failures": [],
+  "count": 54,
+  "bytes": 49430,
+  "sha256": "f5272d322b0d07972bfa7a305cf9f632d26391184f0ceb740998f1a807873d58"
+ },
+ {
+  "key": "cadc-2004",
+  "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/argus/sync",
+  "query": "SELECT o.collection,o.observationID,p.productID,p.calibrationLevel,o.proposal_id,o.instrument_name,\n p.time_bounds_lower,p.time_bounds_upper,p.time_exposure,p.energy_bandpassName,p.position_bounds,\n p.position_resolution,p.metrics_magLimit,p.dataRelease FROM caom2.Observation o JOIN caom2.Plane p ON o.obsID=p.obsID WHERE o.collection IN ('CFHT','SUBARU') AND p.time_exposure>=20 AND ((p.time_bounds_lower BETWEEN 53005.0 AND 53066.0 AND INTERSECTS(POLYGON('ICRS',349.22787,-4.41852,350.51658,-4.41852,350.51658,-3.80421,349.22787,-3.80421),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 53066.0 AND 53127.0 AND INTERSECTS(POLYGON('ICRS',350.39658,-3.92421,351.85653,-3.92421,351.85653,-3.22878,350.39658,-3.22878),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 53127.0 AND 53188.0 AND INTERSECTS(POLYGON('ICRS',351.73653,-3.34878,352.29851,-3.34878,352.29851,-3.03327,351.73653,-3.03327),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 53188.0 AND 53249.0 AND INTERSECTS(POLYGON('ICRS',351.42314,-3.46912,352.28034,-3.46912,352.28034,-3.03978,351.42314,-3.03978),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 53249.0 AND 53310.0 AND INTERSECTS(POLYGON('ICRS',350.43081,-3.89242,351.54314,-3.89242,351.54314,-3.34912,350.43081,-3.34912),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 53310.0 AND 53371.0 AND INTERSECTS(POLYGON('ICRS',350.25684,-3.96854,350.55081,-3.96854,350.55081,-3.77242,350.25684,-3.77242),p.position_bounds)=1))",
+  "failures": [],
+  "count": 38,
+  "bytes": 10947,
+  "sha256": "0fc81681b30f3be097f8c0fafa2758c43321aee6347eaf963a2f5a667940171b"
+ },
+ {
+  "key": "eso-2004",
+  "url": "https://archive.eso.org/tap_obs/sync",
+  "query": "SELECT TOP 30000 dp_id,instrument,ra,dec,mjd_obs,exposure,filter_path FROM dbo.raw WHERE mjd_obs BETWEEN 53005.0 AND 53371.0 AND dp_cat='SCIENCE' AND dp_tech LIKE 'IMAGE%' AND exposure>=20 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',351.05399,-3.59959,3.2223))",
+  "failures": [
+   "400 Client Error: Bad Request for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+dp_id%2Cinstrument%2Cra%",
+   "400 Client Error: Bad Request for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+dp_id%2Cinstrument%2Cra%",
+   "400 Client Error: Bad Request for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+dp_id%2Cinstrument%2Cra%"
+  ]
+ },
+ {
+  "key": "west-2004",
+  "url": "https://astroarchive.noirlab.edu/api/adv_search/find/",
+  "query": {
+   "outfields": [
+    "archive_filename",
+    "md5sum",
+    "dateobs_center",
+    "caldat",
+    "ra_center",
+    "dec_center",
+    "proposal",
+    "exposure",
+    "ifilter",
+    "prod_type",
+    "proc_type",
+    "release_date",
+    "instrument"
+   ],
+   "search": [
+    [
+     "caldat",
+     "2004-01-01",
+     "2004-12-31"
+    ],
+    [
+     "ra_center",
+     347.9878652169526,
+     353.5385084944531
+    ],
+    [
+     "dec_center",
+     -5.658517282689995,
+     -1.7932745365016232
+    ],
+    [
+     "obs_type",
+     "object"
+    ],
+    [
+     "prod_type",
+     "image"
+    ],
+    [
+     "exposure",
+     20,
+     9999
+    ]
+   ]
+  },
+  "failures": [],
+  "count": 283,
+  "bytes": 253367,
+  "sha256": "abb45ea06062c08cae2dea9533a648ffaba7f2f26b7111ec7e778730ab8f9cdf"
+ },
+ {
+  "key": "cadc-2003",
+  "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/argus/sync",
+  "query": "SELECT o.collection,o.observationID,p.productID,p.calibrationLevel,o.proposal_id,o.instrument_name,\n p.time_bounds_lower,p.time_bounds_upper,p.time_exposure,p.energy_bandpassName,p.position_bounds,\n p.position_resolution,p.metrics_magLimit,p.dataRelease FROM caom2.Observation o JOIN caom2.Plane p ON o.obsID=p.obsID WHERE o.collection IN ('CFHT','SUBARU') AND p.time_exposure>=20 AND ((p.time_bounds_lower BETWEEN 52640.0 AND 52701.0 AND INTERSECTS(POLYGON('ICRS',348.04056,-4.93121,349.35221,-4.93121,349.35221,-4.30952,348.04056,-4.30952),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 52701.0 AND 52762.0 AND INTERSECTS(POLYGON('ICRS',349.23221,-4.42952,350.68363,-4.42952,350.68363,-3.74025,349.23221,-3.74025),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 52762.0 AND 52823.0 AND INTERSECTS(POLYGON('ICRS',350.56363,-3.86025,351.10044,-3.86025,351.10044,-3.55662,350.56363,-3.55662),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 52823.0 AND 52884.0 AND INTERSECTS(POLYGON('ICRS',350.19518,-4.00387,351.07623,-4.00387,351.07623,-3.56550,350.19518,-3.56550),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 52884.0 AND 52945.0 AND INTERSECTS(POLYGON('ICRS',349.21315,-4.42078,350.31518,-4.42078,350.31518,-3.88387,349.21315,-3.88387),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 52945.0 AND 53005.0 AND INTERSECTS(POLYGON('ICRS',349.05540,-4.48941,349.34787,-4.48941,349.34787,-4.29852,349.05540,-4.29852),p.position_bounds)=1))",
+  "failures": [],
+  "count": 38,
+  "bytes": 10890,
+  "sha256": "58792de26406595cf3e824e841f729c1324cd83826c2f67127e59c04c2ae569d"
+ },
+ {
+  "key": "eso-2003",
+  "url": "https://archive.eso.org/tap_obs/sync",
+  "query": "SELECT TOP 30000 dp_id,instrument,ra,dec,mjd_obs,exposure,filter_path FROM dbo.raw WHERE mjd_obs BETWEEN 52640.0 AND 53005.0 AND dp_cat='SCIENCE' AND dp_tech LIKE 'IMAGE%' AND exposure>=20 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',349.86017,-4.11872,3.2138))",
+  "failures": [
+   "400 Client Error: Bad Request for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+dp_id%2Cinstrument%2Cra%",
+   "400 Client Error: Bad Request for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+dp_id%2Cinstrument%2Cra%",
+   "400 Client Error: Bad Request for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+dp_id%2Cinstrument%2Cra%"
+  ]
+ },
+ {
+  "key": "west-2003",
+  "url": "https://astroarchive.noirlab.edu/api/adv_search/find/",
+  "query": {
+   "outfields": [
+    "archive_filename",
+    "md5sum",
+    "dateobs_center",
+    "caldat",
+    "ra_center",
+    "dec_center",
+    "proposal",
+    "exposure",
+    "ifilter",
+    "prod_type",
+    "proc_type",
+    "release_date",
+    "instrument"
+   ],
+   "search": [
+    [
+     "caldat",
+     "2003-01-01",
+     "2003-12-31"
+    ],
+    [
+     "ra_center",
+     346.80056243008073,
+     352.3404306124317
+    ],
+    [
+     "dec_center",
+     -6.171207609534807,
+     -2.3166180148212367
+    ],
+    [
+     "obs_type",
+     "object"
+    ],
+    [
+     "prod_type",
+     "image"
+    ],
+    [
+     "exposure",
+     20,
+     9999
+    ]
+   ]
+  },
+  "failures": [],
+  "count": 5,
+  "bytes": 5930,
+  "sha256": "8b17b59529ad120885e8a81aaecc82306375320327a7737271dc4d9d19687b83"
+ },
+ {
+  "key": "cadc-2002",
+  "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/argus/sync",
+  "query": "SELECT o.collection,o.observationID,p.productID,p.calibrationLevel,o.proposal_id,o.instrument_name,\n p.time_bounds_lower,p.time_bounds_upper,p.time_exposure,p.energy_bandpassName,p.position_bounds,\n p.position_resolution,p.metrics_magLimit,p.dataRelease FROM caom2.Observation o JOIN caom2.Plane p ON o.obsID=p.obsID WHERE o.collection IN ('CFHT','SUBARU') AND p.time_exposure>=20 AND ((p.time_bounds_lower BETWEEN 52275.0 AND 52336.0 AND INTERSECTS(POLYGON('ICRS',346.84920,-5.44278,348.18326,-5.44278,348.18326,-4.81433,346.84920,-4.81433),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 52336.0 AND 52397.0 AND INTERSECTS(POLYGON('ICRS',348.06326,-4.93433,349.50547,-4.93433,349.50547,-4.25184,348.06326,-4.25184),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 52397.0 AND 52458.0 AND INTERSECTS(POLYGON('ICRS',349.38547,-4.37184,349.89795,-4.37184,349.89795,-4.07973,349.38547,-4.07973),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 52458.0 AND 52519.0 AND INTERSECTS(POLYGON('ICRS',348.96265,-4.53814,349.86681,-4.53814,349.86681,-4.09137,348.96265,-4.09137),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 52519.0 AND 52580.0 AND INTERSECTS(POLYGON('ICRS',347.99182,-4.94803,349.08265,-4.94803,349.08265,-4.41814,347.99182,-4.41814),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 52580.0 AND 52640.0 AND INTERSECTS(POLYGON('ICRS',347.84966,-5.00950,348.16056,-5.00950,348.16056,-4.81121,347.84966,-4.81121),p.position_bounds)=1))",
+  "failures": [],
+  "count": 0,
+  "bytes": 215,
+  "sha256": "d7ae3bd12ceeea15714334cf9ee75b5606aba2bd3826dfa214a3629f632d79ba"
+ },
+ {
+  "key": "eso-2002",
+  "url": "https://archive.eso.org/tap_obs/sync",
+  "query": "SELECT TOP 30000 dp_id,instrument,ra,dec,mjd_obs,exposure,filter_path FROM dbo.raw WHERE mjd_obs BETWEEN 52275.0 AND 52640.0 AND dp_cat='SCIENCE' AND dp_tech LIKE 'IMAGE%' AND exposure>=20 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',348.66022,-4.63805,3.2028))",
+  "failures": [
+   "400 Client Error: Bad Request for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+dp_id%2Cinstrument%2Cra%",
+   "400 Client Error: Bad Request for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+dp_id%2Cinstrument%2Cra%",
+   "400 Client Error: Bad Request for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+dp_id%2Cinstrument%2Cra%"
+  ]
+ },
+ {
+  "key": "west-2002",
+  "url": "https://astroarchive.noirlab.edu/api/adv_search/find/",
+  "query": {
+   "outfields": [
+    "archive_filename",
+    "md5sum",
+    "dateobs_center",
+    "caldat",
+    "ra_center",
+    "dec_center",
+    "proposal",
+    "exposure",
+    "ifilter",
+    "prod_type",
+    "proc_type",
+    "release_date",
+    "instrument"
+   ],
+   "search": [
+    [
+     "caldat",
+     "2002-01-01",
+     "2002-12-31"
+    ],
+    [
+     "ra_center",
+     345.6092041629708,
+     351.13793712972017
+    ],
+    [
+     "dec_center",
+     -6.682784549814159,
+     -2.8397376491726014
+    ],
+    [
+     "obs_type",
+     "object"
+    ],
+    [
+     "prod_type",
+     "image"
+    ],
+    [
+     "exposure",
+     20,
+     9999
+    ]
+   ]
+  },
+  "failures": [],
+  "count": 16,
+  "bytes": 15645,
+  "sha256": "ebae61e306acdfe63d2e6c86e6e940200f1cee85628208921733982bca2e5bc0"
+ },
+ {
+  "key": "cadc-2001",
+  "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/argus/sync",
+  "query": "SELECT o.collection,o.observationID,p.productID,p.calibrationLevel,o.proposal_id,o.instrument_name,\n p.time_bounds_lower,p.time_bounds_upper,p.time_exposure,p.energy_bandpassName,p.position_bounds,\n p.position_resolution,p.metrics_magLimit,p.dataRelease FROM caom2.Observation o JOIN caom2.Plane p ON o.obsID=p.obsID WHERE o.collection IN ('CFHT','SUBARU') AND p.time_exposure>=20 AND ((p.time_bounds_lower BETWEEN 51910.0 AND 51971.0 AND INTERSECTS(POLYGON('ICRS',345.65292,-5.95327,347.00928,-5.95327,347.00928,-5.31853,345.65292,-5.31853),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 51971.0 AND 52032.0 AND INTERSECTS(POLYGON('ICRS',346.88928,-5.43853,348.32167,-5.43853,348.32167,-4.76335,346.88928,-4.76335),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 52032.0 AND 52093.0 AND INTERSECTS(POLYGON('ICRS',348.20167,-4.88335,348.69038,-4.88335,348.69038,-4.60253,348.20167,-4.60253),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 52093.0 AND 52154.0 AND INTERSECTS(POLYGON('ICRS',347.72453,-5.07198,348.65128,-5.07198,348.65128,-4.61732,347.72453,-4.61732),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 52154.0 AND 52215.0 AND INTERSECTS(POLYGON('ICRS',346.76600,-5.47418,347.84453,-5.47418,347.84453,-4.95198,346.76600,-4.95198),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 52215.0 AND 52275.0 AND INTERSECTS(POLYGON('ICRS',346.63878,-5.52882,346.96920,-5.52882,346.96920,-5.32278,346.63878,-5.32278),p.position_bounds)=1))",
+  "failures": [],
+  "count": 0,
+  "bytes": 215,
+  "sha256": "d7ae3bd12ceeea15714334cf9ee75b5606aba2bd3826dfa214a3629f632d79ba"
+ },
+ {
+  "key": "eso-2001",
+  "url": "https://archive.eso.org/tap_obs/sync",
+  "query": "SELECT TOP 30000 dp_id,instrument,ra,dec,mjd_obs,exposure,filter_path FROM dbo.raw WHERE mjd_obs BETWEEN 51910.0 AND 52275.0 AND dp_cat='SCIENCE' AND dp_tech LIKE 'IMAGE%' AND exposure>=20 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',347.45504,-5.15683,3.1914))",
+  "failures": [
+   "400 Client Error: Bad Request for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+dp_id%2Cinstrument%2Cra%",
+   "400 Client Error: Bad Request for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+dp_id%2Cinstrument%2Cra%",
+   "400 Client Error: Bad Request for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+dp_id%2Cinstrument%2Cra%"
+  ]
+ },
+ {
+  "key": "west-2001",
+  "url": "https://astroarchive.noirlab.edu/api/adv_search/find/",
+  "query": {
+   "outfields": [
+    "archive_filename",
+    "md5sum",
+    "dateobs_center",
+    "caldat",
+    "ra_center",
+    "dec_center",
+    "proposal",
+    "exposure",
+    "ifilter",
+    "prod_type",
+    "proc_type",
+    "release_date",
+    "instrument"
+   ],
+   "search": [
+    [
+     "caldat",
+     "2001-01-01",
+     "2001-12-31"
+    ],
+    [
+     "ra_center",
+     344.412919779838,
+     349.9303900423722
+    ],
+    [
+     "dec_center",
+     -7.193273850896801,
+     -3.3625255331665667
+    ],
+    [
+     "obs_type",
+     "object"
+    ],
+    [
+     "prod_type",
+     "image"
+    ],
+    [
+     "exposure",
+     20,
+     9999
+    ]
+   ]
+  },
+  "failures": [],
+  "count": 8,
+  "bytes": 8493,
+  "sha256": "f7394990e3be9a9f783a96d4913ab82582e45209e87ff7c0ff0f5a45ad75b0a6"
+ },
+ {
+  "key": "cadc-2000",
+  "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/argus/sync",
+  "query": "SELECT o.collection,o.observationID,p.productID,p.calibrationLevel,o.proposal_id,o.instrument_name,\n p.time_bounds_lower,p.time_bounds_upper,p.time_exposure,p.energy_bandpassName,p.position_bounds,\n p.position_resolution,p.metrics_magLimit,p.dataRelease FROM caom2.Observation o JOIN caom2.Plane p ON o.obsID=p.obsID WHERE o.collection IN ('CFHT','SUBARU') AND p.time_exposure>=20 AND ((p.time_bounds_lower BETWEEN 51544.0 AND 51605.0 AND INTERSECTS(POLYGON('ICRS',344.43801,-6.46790,345.80495,-6.46790,345.80495,-5.83229,344.43801,-5.83229),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 51605.0 AND 51666.0 AND INTERSECTS(POLYGON('ICRS',345.68495,-5.95229,347.11631,-5.95229,347.11631,-5.28121,345.68495,-5.28121),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 51666.0 AND 51727.0 AND INTERSECTS(POLYGON('ICRS',346.99631,-5.40121,347.47694,-5.40121,347.47694,-5.12497,346.99631,-5.12497),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 51727.0 AND 51788.0 AND INTERSECTS(POLYGON('ICRS',346.49875,-5.59752,347.43478,-5.59752,347.43478,-5.14094,346.49875,-5.14094),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 51788.0 AND 51849.0 AND INTERSECTS(POLYGON('ICRS',345.54387,-5.99539,346.61875,-5.99539,346.61875,-5.47752,345.54387,-5.47752),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 51849.0 AND 51910.0 AND INTERSECTS(POLYGON('ICRS',345.42190,-6.04734,345.77292,-6.04734,345.77292,-5.83327,345.42190,-5.83327),p.position_bounds)=1))",
+  "failures": [],
+  "count": 0,
+  "bytes": 215,
+  "sha256": "d7ae3bd12ceeea15714334cf9ee75b5606aba2bd3826dfa214a3629f632d79ba"
+ },
+ {
+  "key": "eso-2000",
+  "url": "https://archive.eso.org/tap_obs/sync",
+  "query": "SELECT TOP 30000 dp_id,instrument,ra,dec,mjd_obs,exposure,filter_path FROM dbo.raw WHERE mjd_obs BETWEEN 51544.0 AND 51910.0 AND dp_cat='SCIENCE' AND dp_tech LIKE 'IMAGE%' AND exposure>=20 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',346.23923,-5.67697,3.1884))",
+  "failures": [
+   "400 Client Error: Bad Request for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+dp_id%2Cinstrument%2Cra%",
+   "400 Client Error: Bad Request for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+dp_id%2Cinstrument%2Cra%",
+   "400 Client Error: Bad Request for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+dp_id%2Cinstrument%2Cra%"
+  ]
+ },
+ {
+  "key": "west-2000",
+  "url": "https://astroarchive.noirlab.edu/api/adv_search/find/",
+  "query": {
+   "outfields": [
+    "archive_filename",
+    "md5sum",
+    "dateobs_center",
+    "caldat",
+    "ra_center",
+    "dec_center",
+    "proposal",
+    "exposure",
+    "ifilter",
+    "prod_type",
+    "proc_type",
+    "release_date",
+    "instrument"
+   ],
+   "search": [
+    [
+     "caldat",
+     "2000-01-01",
+     "2000-12-31"
+    ],
+    [
+     "ra_center",
+     343.19800845442734,
+     348.7168962472188
+    ],
+    [
+     "dec_center",
+     -7.707899655895417,
+     -3.8849712711965587
+    ],
+    [
+     "obs_type",
+     "object"
+    ],
+    [
+     "prod_type",
+     "image"
+    ],
+    [
+     "exposure",
+     20,
+     9999
+    ]
+   ]
+  },
+  "failures": [],
+  "count": 6,
+  "bytes": 6517,
+  "sha256": "5bf3cc4a010d0debcc88b73f378d4f3b19461f0df84b21bcb1da6e159f546189"
+ },
+ {
+  "key": "cadc-1999",
+  "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/argus/sync",
+  "query": "SELECT o.collection,o.observationID,p.productID,p.calibrationLevel,o.proposal_id,o.instrument_name,\n p.time_bounds_lower,p.time_bounds_upper,p.time_exposure,p.energy_bandpassName,p.position_bounds,\n p.position_resolution,p.metrics_magLimit,p.dataRelease FROM caom2.Observation o JOIN caom2.Plane p ON o.obsID=p.obsID WHERE o.collection IN ('CFHT','SUBARU') AND p.time_exposure>=20 AND ((p.time_bounds_lower BETWEEN 51179.0 AND 51240.0 AND INTERSECTS(POLYGON('ICRS',343.23064,-6.97559,344.61932,-6.97559,344.61932,-6.33477,343.23064,-6.33477),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 51240.0 AND 51301.0 AND INTERSECTS(POLYGON('ICRS',344.49932,-6.45477,345.91997,-6.45477,345.91997,-5.79198,344.49932,-5.79198),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 51301.0 AND 51362.0 AND INTERSECTS(POLYGON('ICRS',345.79997,-5.91198,346.25764,-5.91198,346.25764,-5.64667,345.79997,-5.64667),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 51362.0 AND 51423.0 AND INTERSECTS(POLYGON('ICRS',345.24815,-6.12988,346.20622,-6.12988,346.20622,-5.66628,345.24815,-5.66628),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 51423.0 AND 51484.0 AND INTERSECTS(POLYGON('ICRS',344.30665,-6.51920,345.36815,-6.51920,345.36815,-6.00988,344.30665,-6.00988),p.position_bounds)=1) OR (p.time_bounds_lower BETWEEN 51484.0 AND 51544.0 AND INTERSECTS(POLYGON('ICRS',344.19870,-6.56478,344.55801,-6.56478,344.55801,-6.34790,344.19870,-6.34790),p.position_bounds)=1))",
+  "failures": [],
+  "count": 0,
+  "bytes": 215,
+  "sha256": "d7ae3bd12ceeea15714334cf9ee75b5606aba2bd3826dfa214a3629f632d79ba"
+ },
+ {
+  "key": "eso-1999",
+  "url": "https://archive.eso.org/tap_obs/sync",
+  "query": "SELECT TOP 30000 dp_id,instrument,ra,dec,mjd_obs,exposure,filter_path FROM dbo.raw WHERE mjd_obs BETWEEN 51179.0 AND 51544.0 AND dp_cat='SCIENCE' AND dp_tech LIKE 'IMAGE%' AND exposure>=20 AND 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',345.02351,-6.19359,3.1773))",
+  "failures": [
+   "400 Client Error: Bad Request for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+dp_id%2Cinstrument%2Cra%",
+   "400 Client Error: Bad Request for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+dp_id%2Cinstrument%2Cra%",
+   "400 Client Error: Bad Request for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30000+dp_id%2Cinstrument%2Cra%"
+  ]
+ },
+ {
+  "key": "west-1999",
+  "url": "https://astroarchive.noirlab.edu/api/adv_search/find/",
+  "query": {
+   "outfields": [
+    "archive_filename",
+    "md5sum",
+    "dateobs_center",
+    "caldat",
+    "ra_center",
+    "dec_center",
+    "proposal",
+    "exposure",
+    "ifilter",
+    "prod_type",
+    "proc_type",
+    "release_date",
+    "instrument"
+   ],
+   "search": [
+    [
+     "caldat",
+     "1999-01-01",
+     "1999-12-31"
+    ],
+    [
+     "ra_center",
+     341.9906397332026,
+     347.49764224326464
+    ],
+    [
+     "dec_center",
+     -8.215592725109156,
+     -4.406680734266351
+    ],
+    [
+     "obs_type",
+     "object"
+    ],
+    [
+     "prod_type",
+     "image"
+    ],
+    [
+     "exposure",
+     20,
+     9999
+    ]
+   ]
+  },
+  "failures": [],
+  "count": 0,
+  "bytes": 1276,
+  "sha256": "dfb4e3d5ddf049a58c3ddcff59850b55dc05d3b7e44df91b4577ee60da632abd"
+ }
+]

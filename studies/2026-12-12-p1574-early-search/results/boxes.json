@@ -1,0 +1,155 @@
+[
+ {
+  "key": "box-1999",
+  "url": "https://archive.eso.org/tap_obs/sync",
+  "query": "SELECT TOP 30000 dp_id,instrument,ra,dec,mjd_obs,exposure,filter_path FROM dbo.raw WHERE mjd_obs BETWEEN 51179.0 AND 51544.0 AND dp_cat='SCIENCE' AND dp_tech LIKE 'IMAGE%' AND exposure>=20 AND dec BETWEEN -8.21559 AND -4.40668 AND (ra>=341.99064 AND ra<=347.49764)",
+  "failures": [],
+  "count": 0,
+  "bytes": 53,
+  "sha256": "a023303dc88c351e3bd7c1318f8c9b921f19d250c8ff500d1a07d6e43151f10d"
+ },
+ {
+  "key": "box-2000",
+  "url": "https://archive.eso.org/tap_obs/sync",
+  "query": "SELECT TOP 30000 dp_id,instrument,ra,dec,mjd_obs,exposure,filter_path FROM dbo.raw WHERE mjd_obs BETWEEN 51544.0 AND 51910.0 AND dp_cat='SCIENCE' AND dp_tech LIKE 'IMAGE%' AND exposure>=20 AND dec BETWEEN -7.70790 AND -3.88497 AND (ra>=343.19801 AND ra<=348.71690)",
+  "failures": [],
+  "count": 0,
+  "bytes": 53,
+  "sha256": "a023303dc88c351e3bd7c1318f8c9b921f19d250c8ff500d1a07d6e43151f10d"
+ },
+ {
+  "key": "box-2001",
+  "url": "https://archive.eso.org/tap_obs/sync",
+  "query": "SELECT TOP 30000 dp_id,instrument,ra,dec,mjd_obs,exposure,filter_path FROM dbo.raw WHERE mjd_obs BETWEEN 51910.0 AND 52275.0 AND dp_cat='SCIENCE' AND dp_tech LIKE 'IMAGE%' AND exposure>=20 AND dec BETWEEN -7.19327 AND -3.36253 AND (ra>=344.41292 AND ra<=349.93039)",
+  "failures": [],
+  "count": 6,
+  "bytes": 597,
+  "sha256": "1a0b0e71212901a69c52972b6886b33703ffc5b2dfaeede0a6e79fc14e20168e"
+ },
+ {
+  "key": "box-2002",
+  "url": "https://archive.eso.org/tap_obs/sync",
+  "query": "SELECT TOP 30000 dp_id,instrument,ra,dec,mjd_obs,exposure,filter_path FROM dbo.raw WHERE mjd_obs BETWEEN 52275.0 AND 52640.0 AND dp_cat='SCIENCE' AND dp_tech LIKE 'IMAGE%' AND exposure>=20 AND dec BETWEEN -6.68278 AND -2.83974 AND (ra>=345.60920 AND ra<=351.13794)",
+  "failures": [],
+  "count": 96,
+  "bytes": 8494,
+  "sha256": "2b632fcb8f0fea4caff308632354c6cc6adf8e05e1eca40d6ec959b25a4d9b72"
+ },
+ {
+  "key": "box-2003",
+  "url": "https://archive.eso.org/tap_obs/sync",
+  "query": "SELECT TOP 30000 dp_id,instrument,ra,dec,mjd_obs,exposure,filter_path FROM dbo.raw WHERE mjd_obs BETWEEN 52640.0 AND 53005.0 AND dp_cat='SCIENCE' AND dp_tech LIKE 'IMAGE%' AND exposure>=20 AND dec BETWEEN -6.17121 AND -2.31662 AND (ra>=346.80056 AND ra<=352.34043)",
+  "failures": [],
+  "count": 9,
+  "bytes": 844,
+  "sha256": "9652d29bfdb3c7715163bc26dabb063415e5192e324651e5ed6b7f1479dc5a84"
+ },
+ {
+  "key": "box-2004",
+  "url": "https://archive.eso.org/tap_obs/sync",
+  "query": "SELECT TOP 30000 dp_id,instrument,ra,dec,mjd_obs,exposure,filter_path FROM dbo.raw WHERE mjd_obs BETWEEN 53005.0 AND 53371.0 AND dp_cat='SCIENCE' AND dp_tech LIKE 'IMAGE%' AND exposure>=20 AND dec BETWEEN -5.65852 AND -1.79327 AND (ra>=347.98787 AND ra<=353.53851)",
+  "failures": [],
+  "count": 150,
+  "bytes": 12936,
+  "sha256": "2105ecc5bf0ddb09dad762bfe527e5dd21051f7d7fe51b2b0c713b4d367b4c90"
+ },
+ {
+  "key": "box-2005",
+  "url": "https://archive.eso.org/tap_obs/sync",
+  "query": "SELECT TOP 30000 dp_id,instrument,ra,dec,mjd_obs,exposure,filter_path FROM dbo.raw WHERE mjd_obs BETWEEN 53371.0 AND 53736.0 AND dp_cat='SCIENCE' AND dp_tech LIKE 'IMAGE%' AND exposure>=20 AND dec BETWEEN -5.14021 AND -1.26968 AND (ra>=349.18264 AND ra<=354.73298)",
+  "failures": [],
+  "count": 173,
+  "bytes": 15475,
+  "sha256": "c3ee5fa4173e07a304359b9b08680a3d9cfa0fc4df151366152d7c6ccca1053f"
+ },
+ {
+  "key": "box-2006",
+  "url": "https://archive.eso.org/tap_obs/sync",
+  "query": "SELECT TOP 30000 dp_id,instrument,ra,dec,mjd_obs,exposure,filter_path FROM dbo.raw WHERE mjd_obs BETWEEN 53736.0 AND 54101.0 AND dp_cat='SCIENCE' AND dp_tech LIKE 'IMAGE%' AND exposure>=20 AND dec BETWEEN -4.62553 AND -0.74569 AND (ra>=350.36358 AND ra<=355.92497)",
+  "failures": [],
+  "count": 204,
+  "bytes": 17038,
+  "sha256": "a7ad0e35825b98338e3a8a5a2f1214a2a27862e7148540829ca8c7964320d4ee"
+ },
+ {
+  "key": "box-2007",
+  "url": "https://archive.eso.org/tap_obs/sync",
+  "query": "SELECT TOP 30000 dp_id,instrument,ra,dec,mjd_obs,exposure,filter_path FROM dbo.raw WHERE mjd_obs BETWEEN 54101.0 AND 54466.0 AND dp_cat='SCIENCE' AND dp_tech LIKE 'IMAGE%' AND exposure>=20 AND dec BETWEEN -4.10960 AND -0.22143 AND (ra>=351.54300 AND ra<=357.11492)",
+  "failures": [],
+  "count": 132,
+  "bytes": 10946,
+  "sha256": "b73b14d85c8ff214068cbe0c76b80aa4aa380d5b3f12c28d9574e0a35c29fcc1"
+ },
+ {
+  "key": "box-2008",
+  "url": "https://archive.eso.org/tap_obs/sync",
+  "query": "SELECT TOP 30000 dp_id,instrument,ra,dec,mjd_obs,exposure,filter_path FROM dbo.raw WHERE mjd_obs BETWEEN 54466.0 AND 54832.0 AND dp_cat='SCIENCE' AND dp_tech LIKE 'IMAGE%' AND exposure>=20 AND dec BETWEEN -3.59258 AND 0.30321 AND (ra>=352.72130 AND ra<=358.30371)",
+  "failures": [],
+  "count": 47,
+  "bytes": 3942,
+  "sha256": "38e6d460b4a213b108e8c06927af190382116d9b014d3b942c01905a958a0070"
+ },
+ {
+  "key": "box-2009",
+  "url": "https://archive.eso.org/tap_obs/sync",
+  "query": "SELECT TOP 30000 dp_id,instrument,ra,dec,mjd_obs,exposure,filter_path FROM dbo.raw WHERE mjd_obs BETWEEN 54832.0 AND 55197.0 AND dp_cat='SCIENCE' AND dp_tech LIKE 'IMAGE%' AND exposure>=20 AND dec BETWEEN -3.07079 AND 0.82783 AND (ra>=353.90779 AND ra<=359.49122)",
+  "failures": [],
+  "count": 294,
+  "bytes": 24821,
+  "sha256": "1db355c608d601cb2a3eafe654cbc83de097dde64ab4b7186119242d769d7785"
+ },
+ {
+  "key": "box-2010",
+  "url": "https://archive.eso.org/tap_obs/sync",
+  "query": "SELECT TOP 30000 dp_id,instrument,ra,dec,mjd_obs,exposure,filter_path FROM dbo.raw WHERE mjd_obs BETWEEN 55197.0 AND 55562.0 AND dp_cat='SCIENCE' AND dp_tech LIKE 'IMAGE%' AND exposure>=20 AND dec BETWEEN -2.55225 AND 1.35220 AND (ra>=355.08412 OR ra<=0.67740)",
+  "failures": [],
+  "count": 610,
+  "bytes": 48209,
+  "sha256": "a74ba878468d2959944f634d34d38ace301042ff5f80db0979e1670cb4dc941e"
+ },
+ {
+  "key": "box-2011",
+  "url": "https://archive.eso.org/tap_obs/sync",
+  "query": "SELECT TOP 30000 dp_id,instrument,ra,dec,mjd_obs,exposure,filter_path FROM dbo.raw WHERE mjd_obs BETWEEN 55562.0 AND 55927.0 AND dp_cat='SCIENCE' AND dp_tech LIKE 'IMAGE%' AND exposure>=20 AND dec BETWEEN -2.03346 AND 1.87579 AND (ra>=356.25925 OR ra<=1.86183)",
+  "failures": [],
+  "count": 142,
+  "bytes": 11672,
+  "sha256": "4fc5547de71f1a8bf7ad8185069777ead7b99b8866868758abe979cbfa08cff9"
+ },
+ {
+  "key": "box-2012",
+  "url": "https://archive.eso.org/tap_obs/sync",
+  "query": "SELECT TOP 30000 dp_id,instrument,ra,dec,mjd_obs,exposure,filter_path FROM dbo.raw WHERE mjd_obs BETWEEN 55927.0 AND 56293.0 AND dp_cat='SCIENCE' AND dp_tech LIKE 'IMAGE%' AND exposure>=20 AND dec BETWEEN -1.51495 AND 2.39785 AND (ra>=357.43266 OR ra<=3.04341)",
+  "failures": [],
+  "count": 165,
+  "bytes": 14505,
+  "sha256": "0cc7301ddb2b8f2bf6d053824ffc1bb29fefb353d99a07eb8ef430cb503531f6"
+ },
+ {
+  "key": "box-2013",
+  "url": "https://archive.eso.org/tap_obs/sync",
+  "query": "SELECT TOP 30000 dp_id,instrument,ra,dec,mjd_obs,exposure,filter_path FROM dbo.raw WHERE mjd_obs BETWEEN 56293.0 AND 56658.0 AND dp_cat='SCIENCE' AND dp_tech LIKE 'IMAGE%' AND exposure>=20 AND dec BETWEEN -0.99443 AND 2.91802 AND (ra>=358.61061 OR ra<=4.22212)",
+  "failures": [],
+  "count": 226,
+  "bytes": 19239,
+  "sha256": "a311e520aed8bb5b4e7204b868e8a33dfd41443c38897b79332f0308ae591921"
+ },
+ {
+  "key": "box-2014",
+  "url": "https://archive.eso.org/tap_obs/sync",
+  "query": "SELECT TOP 30000 dp_id,instrument,ra,dec,mjd_obs,exposure,filter_path FROM dbo.raw WHERE mjd_obs BETWEEN 56658.0 AND 57023.0 AND dp_cat='SCIENCE' AND dp_tech LIKE 'IMAGE%' AND exposure>=20 AND dec BETWEEN -0.47842 AND 3.43584 AND (ra>=359.77826 OR ra<=5.39757)",
+  "failures": [],
+  "count": 129,
+  "bytes": 10280,
+  "sha256": "a315ba8ded45c9d1ae42abd95bdd74a3ba1c573c94c2eb5b3762aa7cb70a6eb6"
+ },
+ {
+  "key": "box-2015",
+  "url": "https://archive.eso.org/tap_obs/sync",
+  "query": "SELECT TOP 30000 dp_id,instrument,ra,dec,mjd_obs,exposure,filter_path FROM dbo.raw WHERE mjd_obs BETWEEN 57023.0 AND 57388.0 AND dp_cat='SCIENCE' AND dp_tech LIKE 'IMAGE%' AND exposure>=20 AND dec BETWEEN 0.03612 AND 3.95129 AND (ra>=0.94369 AND ra<=6.57052)",
+  "failures": [],
+  "count": 39,
+  "bytes": 3167,
+  "sha256": "e7c0ebe26431b2879572ca94a5b9692febc51d0b83f3a0f4b5e54a60bfc4731d"
+ }
+]

@@ -1,0 +1,36 @@
+c4d_121020_014450_ooi_g_ls11 55 0.074 edge 342 cal 16 S/N CABD [-0.33 -0.44 -0.52 -0.31] deep -0.84 exp 0.72
+local c4d_121020_014450_ooi_g_ls11 offset [1.053 0.308] width ratio 0.4 sky in sigma [-0.01  0.01 -0.  ] rms 0.6 static-masked controls 1889 1264 ZP 28.58 mag undefined
+c4d_121020_014549_ooi_g_ls11 49 0.084 edge 283 cal 12 S/N CABD [1.17 1.06 0.93 1.19] deep -0.84 exp 0.67
+local c4d_121020_014549_ooi_g_ls11 offset [ 0.76 -0.4 ] width ratio 0.4 sky in sigma [-0.   -0.    0.01] rms 0.55 static-masked controls 1890 294 ZP 28.63 mag 24.41
+c4d_121020_015051_ooi_g_ls11 ['only 2 unique stars']
+c4d_121020_042019_ooi_g_ls11 59 0.033 edge 567 cal 19 S/N CABD [0.28 0.2  0.08 0.3 ] deep -0.16 exp 1.15
+local c4d_121020_042019_ooi_g_ls11 offset [ 0.187 -0.006] width ratio 0.4 sky in sigma [0.04 0.   0.01] rms 0.52 static-masked controls 1898 608 ZP 28.72 mag 26.56
+c4d_121020_042236_ooi_r_ls11 68 0.023 edge 568 cal 24 S/N CABD [1.32 1.39 1.47 1.3 ] deep 0.76 exp 1.44
+local c4d_121020_042236_ooi_r_ls11 offset [-0.851  1.054] width ratio 0.82 sky in sigma [ 0.04  0.01 -0.  ] rms 0.54 static-masked controls 1881 146 ZP 28.87 mag 24.46
+c4d_121020_042440_ooi_z_v1 68 0.023 edge 570 cal 23 S/N CABD [0.62 0.58 0.47 0.65] deep -1.46 exp 0.75
+local c4d_121020_042440_ooi_z_v1 offset [-0.054 -0.083] width ratio 0.4 sky in sigma [ 0. -0.  0.] rms 0.43 static-masked controls 1916 473 ZP 28.62 mag 24.16
+c4d_121103_000836_ooi_r_v1 103 0.023 edge 976 cal 31 S/N CABD [1.95 2.   2.   1.97] deep 0.81 exp 1.01
+local c4d_121103_000836_ooi_r_v1 offset [-0.236 -0.393] width ratio 0.8 sky in sigma [ 0.05 -0.01  0.  ] rms 0.64 static-masked controls 1878 43 ZP 28.74 mag 23.65
+c4d_121103_001050_ooi_r_v1 89 0.029 edge 854 cal 31 S/N CABD [3.18 3.23 3.17 3.19] deep 0.98 exp 1.06
+local c4d_121103_001050_ooi_r_v1 offset [-0.389 -0.553] width ratio 0.75 sky in sigma [0.04 0.   0.  ] rms 0.6 static-masked controls 1875 0 ZP 28.74 mag 23.17
+c4d_121105_001157_ooi_r_ls11 96 0.143 edge 648 cal 29 S/N CABD [1.42 1.29 1.23 1.46] deep -1.24 exp 0.88
+local c4d_121105_001157_ooi_r_ls11 offset [ 0.872 -0.29 ] width ratio 1.64 sky in sigma [-0.02 -0.   -0.  ] rms 0.71 static-masked controls 1869 103 ZP 28.61 mag 23.84
+c4d_121105_001325_ooi_r_ls11 98 0.147 edge 645 cal 29 S/N CABD [1.25 1.47 1.6  1.19] deep -1.22 exp 0.89
+local c4d_121105_001325_ooi_r_ls11 offset [-0.458  0.221] width ratio 0.8 sky in sigma [-0.  0.  0.] rms 0.7 static-masked controls 1867 164 ZP 28.56 mag 23.99
+c4d_121106_000422_ooi_r_v1 ['only 2 unique stars']
+c4d_121116_002548_ooi_z_ls11 51 0.032 edge 305 cal 13 S/N CABD [2.6  2.73 2.69 2.6 ] deep 6.22 exp 0.54
+local c4d_121116_002548_ooi_z_ls11 offset [-0.288 -0.636] width ratio 0.4 sky in sigma [0.28 0.04 0.03] rms 0.64 static-masked controls 1853 2 ZP 28.46 mag 22.25
+c4d_130902_061246_ooi_g_v1 69 0.027 edge 41 cal 9 S/N CABD [1.95 1.98 2.16 1.97] deep 1.61 exp 1.69
+local c4d_130902_061246_ooi_g_v1 offset [-0.792 -0.597] width ratio 1.06 sky in sigma [0.03 0.   0.  ] rms 0.47 static-masked controls 1008 37 ZP 30.08 mag 24.85
+c4d_130928_020845_ooi_g_v1 47 0.045 edge 447 cal 16 S/N CABD [1.34 1.4  1.43 1.36] deep 0.03 exp 1.17
+local c4d_130928_020845_ooi_g_v1 offset [-0.169 -0.321] width ratio 0.4 sky in sigma [ 0.11 -0.01  0.02] rms 0.87 static-masked controls 1868 130 ZP 29.57 mag 24.87
+c4d_131123_020844_ooi_r_v1 97 0.039 edge 910 cal 32 S/N CABD [1.8  1.63 1.61 1.84] deep -0.13 exp 3.39
+local c4d_131123_020844_ooi_r_v1 offset [0.089 0.149] width ratio 0.43 sky in sigma [ 0.12 -0.02 -0.02] rms 0.81 static-masked controls 1827 30 ZP 30.19 mag 25.05
+c4d_131123_021044_ooi_i_v1 97 0.045 edge 928 cal 31 S/N CABD [0.84 0.57 0.63 0.83] deep -0.1 exp 2.62
+local c4d_131123_021044_ooi_i_v1 offset [0.076 0.238] width ratio 0.58 sky in sigma [-0.01 -0.01 -0.01] rms 0.9 static-masked controls 1843 281 ZP 30.13 mag 25.35
+c4d_141114_021647_ooi_z_v1 70 0.023 edge 754 cal 26 S/N CABD [2.13 1.93 1.93 2.21] deep 1.89 exp 1.29
+local c4d_141114_021647_ooi_z_v1 offset [ 0.281 -0.838] width ratio 1.08 sky in sigma [ 0.02 -0.01 -0.  ] rms 0.48 static-masked controls 1885 16 ZP 29.74 mag 23.42
+c4d_151107_014656_ooi_r_v1 45 0.031 edge 44 cal 10 S/N CABD [3.69 3.63 3.61 3.73] deep 3.22 exp 3.21
+local c4d_151107_014656_ooi_r_v1 offset [ 0.355 -0.047] width ratio 0.87 sky in sigma [ 0.07  0.   -0.  ] rms 0.44 static-masked controls 1076 2 ZP 30.15 mag 24.21
+c4d_151107_014849_ooi_i_v1 46 0.025 edge 40 cal 11 S/N CABD [4.35 4.12 4.18 4.38] deep 2.42 exp 2.62
+local c4d_151107_014849_ooi_i_v1 offset [0.276 0.295] width ratio 0.89 sky in sigma [0.05 0.01 0.01] rms 0.65 static-masked controls 1084 0 ZP 30.18 mag 23.56

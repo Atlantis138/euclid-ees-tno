@@ -1,0 +1,38 @@
+719112p n 8 width 0.88 native/deep/diff nmgy 0.085 -0.019 0.102 z 1.63 expected 1.57
+719143p n 8 width 0.88 native/deep/diff nmgy -0.015 0.01 -0.029 z -0.44 expected 1.5
+719147p n 7 width 0.88 native/deep/diff nmgy -0.024 0.025 -0.052 z -0.85 expected 1.6
+719183p n 8 width 0.91 native/deep/diff nmgy 0.007 0.032 -0.03 z -0.39 expected 1.27
+719492p failed ValueError('edge')
+719523p failed ValueError('local noise ratio 0.00')
+727764p n 25 width 0.74 native/deep/diff nmgy 0.226 -0.079 0.301 z 2.06 expected 1.54
+727779p n 28 width 0.72 native/deep/diff nmgy 0.186 -0.074 0.253 z 1.94 expected 1.71
+727793p n 24 width 0.76 native/deep/diff nmgy 0.163 -0.079 0.231 z 1.58 expected 1.53
+862954p n 31 width 0.7 native/deep/diff nmgy 0.273 -0.085 0.342 z 2.78 expected 1.78
+863083p n 27 width 0.65 native/deep/diff nmgy 9.896 -0.094 9.989 z 40.28 expected 0.9
+1741736p n 30 width 0.82 native/deep/diff nmgy 0.434 0.023 0.406 z 1.55 expected 0.68
+1741737p n 30 width 0.77 native/deep/diff nmgy 0.492 0.038 0.44 z 1.83 expected 0.74
+1741738p n 25 width 0.76 native/deep/diff nmgy 0.577 0.059 0.499 z 1.96 expected 0.7
+year cfht 2003 valid 1133 joint 2.206 split [0.02 3.22] rank 0.10141093474426807 gate pass null/faint/bright [  0  50 225]
+year cfht 2006 valid 1067 joint 20.674 split [ 2.78 40.28] rank 0.017790262172284643 gate pass null/faint/bright [ 0  3 13]
+year cfht 2014 valid 1952 joint 3.085 split [1.55 2.67] rank 0.16641065028161803 gate pass null/faint/bright [ 89  94 101]
+c4d_121020_014450_ooi_g_ls11 n 12 width 0.92 native/deep/diff nmgy -0.064 -0.032 -0.03 z -0.21 expected 0.68
+c4d_121020_014549_ooi_g_ls11 n 11 width 0.93 native/deep/diff nmgy 0.076 -0.031 0.113 z 0.69 expected 0.6
+c4d_121020_042019_ooi_g_ls11 n 15 width 0.88 native/deep/diff nmgy -0.089 -0.011 -0.073 z -0.71 expected 0.95
+c4d_121020_042236_ooi_r_ls11 n 38 width 0.8 native/deep/diff nmgy 0.071 -0.007 0.082 z 0.57 expected 1.23
+c4d_121020_042440_ooi_z_v1 n 47 width 0.77 native/deep/diff nmgy -0.001 -0.195 0.185 z 0.46 expected 0.63
+c4d_121103_000836_ooi_r_v1 n 47 width 0.78 native/deep/diff nmgy 0.277 0.015 0.255 z 1.22 expected 0.85
+c4d_121103_001050_ooi_r_v1 n 47 width 0.79 native/deep/diff nmgy 0.485 0.019 0.474 z 2.52 expected 0.95
+c4d_121105_001157_ooi_r_ls11 n 39 width 0.8 native/deep/diff nmgy 0.363 -0.024 0.397 z 1.69 expected 0.76
+c4d_121105_001325_ooi_r_ls11 n 39 width 0.8 native/deep/diff nmgy 0.246 -0.022 0.266 z 1.16 expected 0.78
+c4d_121116_002548_ooi_z_ls11 n 17 width 0.8 native/deep/diff nmgy -0.193 -0.416 0.225 z 0.42 expected 0.48
+c4d_130902_061246_ooi_g_v1 n 14 width 1.0 native/deep/diff nmgy 0.158 0.06 0.102 z 1.41 expected 1.35
+c4d_130928_020845_ooi_g_v1 n 13 width 0.91 native/deep/diff nmgy 0.081 -0.032 0.117 z 1.46 expected 1.22
+c4d_131123_020844_ooi_r_v1 n 46 width 0.73 native/deep/diff nmgy -0.092 -0.066 -0.024 z -0.36 expected 2.62
+c4d_131123_021044_ooi_i_v1 n 81 width 0.69 native/deep/diff nmgy 0.029 -0.117 0.147 z 1.17 expected 1.77
+c4d_141114_021647_ooi_z_v1 n 96 width 0.68 native/deep/diff nmgy 0.584 0.136 0.463 z 1.64 expected 0.9
+c4d_151107_014656_ooi_r_v1 n 24 width 0.78 native/deep/diff nmgy 0.216 0.126 0.095 z 1.03 expected 1.93
+c4d_151107_014849_ooi_i_v1 n 38 width 0.7 native/deep/diff nmgy 0.498 0.116 0.385 z 3.19 expected 1.83
+year decam 2012 valid 2000 joint 2.481 split [0.31 2.69 2.01 0.42] rank 0.02348825587206397 gate pass null/faint/bright [ 0  5 13]
+year decam 2013 valid 1144 joint 1.319 split [1.41 1.46 0.36] rank 0.11965065502183406 gate pass null/faint/bright [ 1 10 45]
+year decam 2014 valid 2000 joint 1.64 split [1.64] rank 0.047476261869065464 gate pass null/faint/bright [0 0 0]
+year decam 2015 valid 1126 joint 2.944 split [1.03 3.19] rank 0.022182786157941437 gate pass null/faint/bright [ 8 15 19]

@@ -1,0 +1,16 @@
+decam 2012 N 10 joint CABD [4.127 4.158 4.059 4.145] groups C [1.458 3.644 1.889 2.595] controls 2000 rank 0.03398300849575212
+None pass, joint losses, split losses 4 1956 40
+24.36 pass, joint losses, split losses 26 1931 43
+23.95 pass, joint losses, split losses 74 1891 35
+decam 2013 N 4 joint CABD [2.773 2.523 2.619 2.806] groups C [1.947 1.341 1.941] controls 1165 rank 0.1260720411663808
+None pass, joint losses, split losses 6 1092 67
+24.36 pass, joint losses, split losses 113 996 56
+23.95 pass, joint losses, split losses 421 519 225
+decam 2014 N 1 joint CABD [2.132 1.933 1.926 2.208] groups C [2.132] controls 2000 rank 0.03498250874562719
+None pass, joint losses, split losses 0 1983 17
+24.36 pass, joint losses, split losses 0 1982 18
+23.95 pass, joint losses, split losses 0 1980 20
+decam 2015 N 2 joint CABD [5.612 5.42  5.439 5.658] groups C [3.689 4.355] controls 1166 rank 0.032562125107112254
+None pass, joint losses, split losses 28 1136 2
+24.36 pass, joint losses, split losses 62 1103 1
+23.95 pass, joint losses, split losses 252 913 1

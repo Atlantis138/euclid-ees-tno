@@ -1,0 +1,12 @@
+cfht 2003 N 9 joint CABD [50.292 49.662 47.466 50.517] groups C [  0.319 -45.686 133.436] controls 61 rank 0.7903225806451613
+None pass, joint losses, split losses 5 0 56
+24.36 pass, joint losses, split losses 61 0 0
+23.95 pass, joint losses, split losses 61 0 0
+cfht 2006 N 2 joint CABD [8.692 8.498   nan 9.473] groups C [9.033 0.529] controls 981 rank 0.048879837067209775
+None pass, joint losses, split losses 3 928 50
+24.36 pass, joint losses, split losses 87 720 174
+23.95 pass, joint losses, split losses 483 17 481
+cfht 2014 N 3 joint CABD [4.875 4.964 5.042 4.879] groups C [1.843 4.593] controls 1735 rank 0.07430875576036866
+None pass, joint losses, split losses 104 1627 4
+24.36 pass, joint losses, split losses 129 1601 5
+23.95 pass, joint losses, split losses 151 1575 9

@@ -1,0 +1,34 @@
+719112p 24 0.056 edge 672 cal 11 S/N CABD [1.89 1.96 3.13 2.09] deep 0.61 exp 2.82
+local 719112p offset [-0.464 -0.253] width ratio 1.46 sky in sigma [0.01 0.01 0.  ] rms 0.56 static-masked controls 1903 49 ZP 31.07 mag 25.44
+719143p 23 0.054 edge 627 cal 11 S/N CABD [-0.43 -0.41  1.96 -0.32] deep 0.46 exp 2.56
+local 719143p offset [0.369 0.472] width ratio 0.4 sky in sigma [ 0.02  0.   -0.  ] rms 0.71 static-masked controls 1887 1364 ZP 31.02 mag undefined
+719147p 23 0.051 edge 619 cal 10 S/N CABD [-0.07 -0.05  0.28  0.1 ] deep 0.2 exp 2.55
+local 719147p offset [-0.173 -0.228] width ratio 0.4 sky in sigma [ 0.04  0.   -0.  ] rms 0.61 static-masked controls 1894 1166 ZP 31.01 mag undefined
+719183p 21 0.066 edge 620 cal 11 S/N CABD [-1.39 -1.36  0.61 -1.28] deep 0.33 exp 1.78
+local 719183p offset [-0.039  0.004] width ratio 0.4 sky in sigma [ 0.01 -0.01 -0.01] rms 0.65 static-masked controls 1880 1805 ZP 30.88 mag undefined
+719492p 16 0.059 edge 14 cal 7 S/N CABD [-31.18 -30.95 -24.88 -30.64] deep 0.48 exp 2.34
+local 719492p offset [-0.742 -0.75 ] width ratio 0.4 sky in sigma [-4.89  0.23  0.  ] rms 0.04 static-masked controls 939 896 ZP 30.91 mag undefined
+719523p 14 0.048 edge 25 cal 7 S/N CABD [-33.46 -33.24 -26.99 -32.93] deep -0.8 exp 2.28
+local 719523p offset [-0.742 -0.745] width ratio 0.4 sky in sigma [-2.17 -0.24  0.  ] rms 3.52 static-masked controls 992 983 ZP 30.96 mag undefined
+719552p ['Gaia edge 8.6 pix', 'Gaia edge -13.8 pix']
+719555p ['Gaia edge 0.1 pix', 'Gaia edge -5.5 pix']
+727764p 16 0.07 edge 55 cal 13 S/N CABD [147.23 145.09 128.28 146.24] deep 0.35 exp 1.68
+local 727764p offset [-0.722 -0.439] width ratio 0.53 sky in sigma [ 1.783e+01 -5.800e-01  1.000e-02] rms 0.36 static-masked controls 1103 62 ZP 31.33 mag 19.25
+727779p 17 0.078 edge 53 cal 14 S/N CABD [2.55 2.98 3.34 2.89] deep -0.05 exp 2.86
+local 727779p offset [-0.474 -0.193] width ratio 0.93 sky in sigma [-0.02 -0.    0.  ] rms 0.67 static-masked controls 1003 5 ZP 31.34 mag 24.23
+727793p 16 0.069 edge 56 cal 13 S/N CABD [141.21 139.24 121.73 140.25] deep -0.48 exp 1.73
+local 727793p offset [-0.32  -0.279] width ratio 0.67 sky in sigma [15.75 -0.52 -0.  ] rms 0.36 static-masked controls 1090 60 ZP 31.34 mag 19.33
+862816p ['Gaia edge -157.7 pix', 'outside header by >45 arcsec']
+862954p 23 0.062 edge 422 cal 15 S/N CABD [9.03 8.86 8.27 9.71] deep -1.09 exp 5.79
+local 862954p offset [-0.466 -0.384] width ratio 0.84 sky in sigma [ 0.03  0.01 -0.01] rms 0.71 static-masked controls 1859 4 ZP 32.48 mag 23.65
+863083p 17 0.044 edge 37 cal 11 S/N CABD [0.53 0.45  nan 0.96] deep -0.9 exp 2.05
+local 863083p offset [-0.196 -0.585] width ratio 2.4 sky in sigma [-7.64  0.89 -0.08] rms 4.28 static-masked controls 917 238 ZP 29.85 mag 25.58
+1257742p ['only 5 unique stars']
+1257743p ['Gaia edge -77.1 pix']
+1257745p ['Gaia edge -158.7 pix']
+1741736p 16 0.056 edge 397 cal 13 S/N CABD [1.84 1.82 1.83 1.83] deep 0.76 exp 1.28
+local 1741736p offset [-0.048  0.247] width ratio 2.22 sky in sigma [-0.13  0.    0.01] rms 0.53 static-masked controls 1661 44 ZP 30.05 mag 23.97
+1741737p 16 0.051 edge 367 cal 13 S/N CABD [3.23 3.26 3.29 3.24] deep 1.07 exp 1.5
+local 1741737p offset [-0.275 -0.163] width ratio 1.64 sky in sigma [ 0.03  0.   -0.01] rms 0.51 static-masked controls 1666 10 ZP 30.08 mag 23.53
+1741738p 16 0.065 edge 306 cal 13 S/N CABD [3.27 3.41 3.51 3.27] deep 1.39 exp 1.43
+local 1741738p offset [-0.262 -0.014] width ratio 1.21 sky in sigma [-0.02  0.01  0.  ] rms 0.49 static-masked controls 1588 16 ZP 30.01 mag 23.46

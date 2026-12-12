@@ -31,6 +31,10 @@ Assessment as of 12 December 2026. See the [survey results](RESULTS.md), [P1-574
 | Chance alignment [STAT] | The estimated probability of an unrelated tracklet matching position and motion that night is ≈3 × 10⁻⁴. This estimate applies to that comparison alone. |
 | [Refit](../studies/2026-12-11-p1574-refit-2019/REPORT.md) [CALC] | The original solution reproduced exactly. Adding the five positions gives Δχ² = 3.4 for ten coordinates, maximum residual 1.2σ and shifts ≤0.56σ. The comparison solution gives a = 43.0799 ± 0.0046 AU, e = 0.03775 ± 0.00006 and i = 0.5064°. |
 
+### Conditional orbit comparisons and early search
+
+[CALC] [Four fits and 1999–2015 archive search](../studies/2026-12-12-p1574-early-search/REPORT.md) reproduce the adopted fit. Adding H200024 and the provisional 2010 normal point narrows the September 2004 major-axis uncertainty from 1.68″ to 0.40″. [STAT] No additional epoch passes the fixed criteria. A single 2006 image contains a pixel spike and a nearby residual. The 2015 signal weakens after template subtraction. Incomplete Suprime-Cam coverage and low recovery limit the search. The adopted orbit remains unchanged.
+
 ## Coverage and non-detections
 
 [CALC] [CFHT 2010 audit](../studies/2026-12-12-p1574-cfht2010/REPORT.md) found 16–26″ header errors. Four corrected frames give joint S/N 9.84 (post hoc). The original null cannot constrain brightness. R-08 is resolved. The [Gaia and injection checks](../studies/2026-12-12-p1574-cfht2010-validation/REPORT.md) reproduce the signal (S/N 10.39). Later imaging disfavors a constant source as bright as i=23.66. Motion is favored in a post-hoc comparison. The single night stays outside the orbit.

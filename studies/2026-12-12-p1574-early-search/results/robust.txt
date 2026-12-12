@@ -1,0 +1,15 @@
+719112p ccd19 N 1904 local sky noise/median 1.02 unclipped/clipped SN [2.02 2.02] clipped 0 rank 0.01995798319327731
+719143p ccd19 N 1888 local sky noise/median 1.04 unclipped/clipped SN [-0.75 -0.75] clipped 0 rank 0.7658898305084746
+719147p ccd19 N 1895 local sky noise/median 1.03 unclipped/clipped SN [-0.38 -0.38] clipped 0 rank 0.6453825857519789
+719183p ccd19 N 1881 local sky noise/median 1.03 unclipped/clipped SN [-2.14 -2.14] clipped 0 rank 0.9808612440191388
+719492p ccd19 N 841 local sky noise/median 0.0 unclipped/clipped SN [0. 0.] clipped 625 rank 0.47205707491082044
+719523p ccd19 N 883 local sky noise/median 5.13 unclipped/clipped SN [-24.24 -24.24] clipped 0 rank 1.0
+727764p ccd35 N 1000 local sky noise/median 0.94 unclipped/clipped SN [1.59 1.59] clipped 0 rank 0.051
+727779p ccd35 N 989 local sky noise/median 1.0 unclipped/clipped SN [2.91 2.91] clipped 0 rank 0.003033367037411527
+727793p ccd35 N 989 local sky noise/median 0.97 unclipped/clipped SN [2.99 2.99] clipped 0 rank 0.0020222446916076846
+862954p ccd02 N 1860 local sky noise/median 1.05 unclipped/clipped SN [9.76 4.77] clipped 1 rank 0.002688172043010753
+2006 fit [-2.95076417  1.67438143  0.78180701  3.14263046 -0.02474458] offset [-0.48128176 -0.38964375] pixel spike 32.095406897068 largest removed [[1 1]] model width pix 2.3366506454511264
+863083p ccd02 N 900 local sky noise/median 5.91 unclipped/clipped SN [34.81 34.81] clipped 0 rank 0.0
+1741736p ccd09 N 1621 local sky noise/median 0.95 unclipped/clipped SN [2.44 2.44] clipped 0 rank 0.007402837754472548
+1741737p ccd09 N 1621 local sky noise/median 1.07 unclipped/clipped SN [3.11 3.11] clipped 0 rank 0.003701418877236274
+1741738p ccd09 N 1538 local sky noise/median 1.0 unclipped/clipped SN [3.77 3.77] clipped 0 rank 0.003250975292587776
