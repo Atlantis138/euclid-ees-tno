@@ -33,6 +33,9 @@ Assessment as of 11 December 2026. See the [survey results](RESULTS.md), [P1-574
 
 ## Coverage and non-detections
 
+[CALC] [CFHT 2010 audit](../studies/2026-12-12-p1574-cfht2010/REPORT.md) found 16–26″ header errors. Four corrected frames give joint S/N 9.84 (post hoc). The original null cannot constrain brightness. Independent validation remains open (R-08).
+
+
 No designated or numbered object matched at the checked epochs in 2016–2026. The CFHT 2004 JPL query timed out.
 The [Rubin search](../studies/2026-12-11-p1574-rubin-check/REPORT.md) found no public counterpart under the revised test. The first two Fink control checks were inconclusive. A post-hoc check found no alerts in the region, so this search had no sensitivity there.
 DP1 and DP2 fields were ≥22° away. Seven July 2025 LSSTCam visits were too shallow (best r depth 23.8 at 5σ versus r ≈ 24.3). No X05 tracklet lay within 1°. The SkyBoT match 2025 MA127 is a main-belt asteroid.

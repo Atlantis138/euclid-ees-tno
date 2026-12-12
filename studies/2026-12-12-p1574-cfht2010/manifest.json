@@ -1,0 +1,32 @@
+[
+  [
+    "1257738p",
+    "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc%3ACFHT%2F1257738p.fits.fz&CIRCLE=357.6922569533815+-0.6704169764901916+0.03888888888888889",
+    4590720,
+    "802c77c452173ee4f7032ca011bbf2fac0adf416b9843cd03e61fe17b6d7c99b"
+  ],
+  [
+    "1257739p",
+    "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc%3ACFHT%2F1257739p.fits.fz&CIRCLE=357.6921920128196+-0.6704447743786905+0.03888888888888889",
+    4590720,
+    "707b798ead37852db4c57cde5e825521732196993aec9b9ef9605a4eeabf37c2"
+  ],
+  [
+    "1257740p",
+    "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc%3ACFHT%2F1257740p.fits.fz&CIRCLE=357.69212697513655+-0.6704726009855847+0.03888888888888889",
+    4593600,
+    "b1a6ca5be699f978b054ce93a518f3aa42aaabec78840ee541431adb39dcd20a"
+  ],
+  [
+    "1257741p",
+    "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc%3ACFHT%2F1257741p.fits.fz&CIRCLE=357.69206258520705+-0.6705001385706623+0.03888888888888889",
+    4590720,
+    "8a93a58f7a501b95cc07482bcd643ee2ccc0f78ee3e501d5f0ad8cc0dd825c41"
+  ],
+  [
+    "1257744p",
+    "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc%3ACFHT%2F1257744p.fits.fz&CIRCLE=357.6918682962936+-0.6705831664434904+0.03888888888888889",
+    2505600,
+    "8e2ed0f91491788475c366fd6475bb8119fd9bff7830d8762c85d43bd425d13a"
+  ]
+]
