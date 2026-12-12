@@ -1,5 +1,5 @@
 // Interactive SVG charts for the project site. No dependencies.
-// Data: site/data/viz.json (built by tools/build_site_data.py from archived results).
+// Data: site/data/viz.json (built by tools/build_site_data.py from archived results and the adopted orbit).
 "use strict";
 const C = { c1: "#338ced", c2: "#e76624", c3: "#00a888", ink: "#efefef", ink2: "#9c9c9c", grid: "#303030", axis: "#474747", surface: "#191919",
   good: "#0aac23", warn: "#fbb315", crit: "#dc3c3d", none: "#8a8a8a" };
@@ -153,7 +153,7 @@ function chartOrbit(id, o) {
   el("circle", { cx: cx1, cy: cy1, r: 4, fill: C.warn }, svg); txt(svg, cx1 + 8, cy1 + 4, tr("Sun", "太阳"));
   const d = o.orbit.map((p, i) => (i ? "L" : "M") + P(p).join(",")).join("");
   el("path", { d, fill: "none", stroke: C.c1, "stroke-width": 1.5, "stroke-dasharray": "5 4" }, svg);
-  const arc = o.epochs.map((p, i) => (i ? "L" : "M") + P([p.x, p.y]).join(",")).join("");
+  const arc = o.epochs.filter(p => +p.label >= 2016 && +p.label <= 2023).map((p, i) => (i ? "L" : "M") + P([p.x, p.y]).join(",")).join("");
   el("path", { d: arc, fill: "none", stroke: C.c2, "stroke-width": 4, "stroke-linecap": "round" }, svg);
   txt(svg, 22, 32, tr("Full orbit (two-body), ecliptic plane, top-down", "完整轨道（二体），黄道面俯视"), { class: "lbl" });
   txt(svg, 22, 50, tr("x toward the vernal equinox; units AU", "x 轴指向春分点；单位 AU"));
@@ -170,24 +170,23 @@ function chartOrbit(id, o) {
   const Z = (x, y) => [635 + (x - (zx0 + zx1) / 2) * zs, 290 - (y - (zy0 + zy1) / 2) * zs];
   const seg = (f) => o.arc.filter(f).map((p, i) => (i ? "L" : "M") + Z(p[1], p[2]).join(",")).join("");
   el("path", { d: seg(p => p[0] <= 2016.5), fill: "none", stroke: C.c2, "stroke-width": 2, "stroke-dasharray": "5 5" }, svg);
-  el("path", { d: seg(p => p[0] >= 2016.5), fill: "none", stroke: C.c2, "stroke-width": 2 }, svg);
-  const mid = o.arc.find(p => p[0] === 2010.0); const [mx, my] = Z(mid[1], mid[2]);
-  txt(svg, mx + 12, my - 6, tr("before 2016:", "2016 年以前："), { class: "lbl" });
-  txt(svg, mx + 12, my + 10, tr("outside the adopted arc", "在采用的观测弧之外"));
-  const top = o.arc.find(p => p[0] === 2021.0); const [tx, ty] = Z(top[1], top[2]);
-  txt(svg, tx - 12, ty + 4, tr("adopted arc 2016–2023", "采用的观测弧 2016–2023"), { "text-anchor": "end", class: "lbl" });
+  el("path", { d: seg(p => p[0] >= 2016.5 && p[0] <= 2024), fill: "none", stroke: C.c2, "stroke-width": 2 }, svg);
+  el("path", { d: seg(p => p[0] >= 2024), fill: "none", stroke: C.c2, "stroke-width": 2, "stroke-dasharray": "5 5" }, svg);
   const verdict = ZH ? { "2003": "Codex 留作检验；复核不支持", "2004": "在 Codex 的扩展拟合中；复核：证据不足（p ≈ 0.08）；未纳入采用的轨道",
-    "2016": "DES：用于采用的轨道；复核：事后统计支持", "2017": "CFHT：两项独立分析均检出", "2018": "DES：用于采用的轨道；复核：事后统计支持",
-    "2019": "Subaru：10 月无约束，11 月短弧 H200024 与轨道吻合", "2020": "Subaru HSC：三夜联合 S/N 27.8；冻结轨道对留出一夜的预报误差 0.023″", "2023": "Euclid 发现历元",
+    "2006": "CFHT 单张图像有异常像素", "2010": "CFHT 单夜信号，未用于 B",
+    "2016": "DES：用于采用的轨道；复核：事后统计支持", "2017": "CFHT 两项分析均检出，未用于 B", "2018": "DES：用于采用的轨道；复核：事后统计支持",
+    "2019": "Subaru 11 月 H200024 的五个位置已用于 B", "2020": "Subaru HSC：三夜联合 S/N 27.8；冻结轨道对留出一夜的预报误差 0.023″", "2023": "Euclid 发现历元",
     "2024": "DECam：留作检验，信号弱", "2025": "DECam：无约束（深度不足）" } :
     { "2003": "Held out by Codex; not supported by the review", "2004": "In Codex's extended fit; review: insufficient evidence (p ≈ 0.08); not in the adopted orbit",
-    "2016": "DES: in the adopted orbit; review: support (post hoc)", "2017": "CFHT: detected in both analyses", "2018": "DES: in the adopted orbit; review: support (post hoc)",
-    "2019": "Subaru: October inconclusive, November tracklet H200024 consistent with orbit", "2020": "Subaru HSC: joint S/N 27.8 over three nights; frozen orbit predicted the held-out night to 0.023″", "2023": "Euclid discovery epoch",
+    "2006": "CFHT single frame with a pixel spike", "2010": "CFHT single night, excluded from B",
+    "2016": "DES: in the adopted orbit; review: support (post hoc)", "2017": "CFHT detected in both analyses, excluded from B", "2018": "DES: in the adopted orbit; review: support (post hoc)",
+    "2019": "Subaru H200024, five November positions used in B", "2020": "Subaru HSC: joint S/N 27.8 over three nights; frozen orbit predicted the held-out night to 0.023″", "2023": "Euclid discovery epoch",
     "2024": "DECam: held out, weak signal", "2025": "DECam: no constraint (too shallow)" };
   o.epochs.forEach((p, i) => {
     const [x, y] = Z(p.x, p.y);
-    el("circle", { cx: x, cy: y, r: 5, fill: C.c2, stroke: C.surface, "stroke-width": 2 }, svg);
-    if (["2003", "2004", "2016", "2018", "2020", "2023", "2025"].includes(p.label)) txt(svg, x + 10, y + 4, p.label, { class: "lbl" });
+    el("circle", { cx: x, cy: y, r: 5, fill: ["2016","2018","2019","2020","2023"].includes(p.label) ? C.c2 : C.surface, stroke: C.c2, "stroke-width": 1.5 }, svg);
+    const left = ["2017", "2024"].includes(p.label);
+    txt(svg, x + (left ? -10 : 10), y + 4, p.label, { class: "lbl", "text-anchor": left ? "end" : "start" });
     hover(el("circle", { cx: x, cy: y, r: 12, fill: "transparent" }, svg), `<b>${p.label}</b> · r = ${p.r} AU (${tr("model", "模型")})<br>${verdict[p.label] || ""}`);
     const [fx, fy] = P([p.x, p.y]);
     hover(el("circle", { cx: fx, cy: fy, r: 8, fill: "transparent" }, svg), `<b>${p.label}</b> · r = ${p.r} AU (${tr("model", "模型")})<br>${verdict[p.label] || ""}`);
@@ -316,5 +315,5 @@ document.addEventListener("DOMContentLoaded", () => {
   document.querySelectorAll("figure img").forEach(img => img.addEventListener("click", () => { li.src = img.src; li.alt = img.alt; lb.style.display = "flex"; }));
 });
 
-async function loadViz() { const r = await fetch(ROOT + "data/viz.json"); return r.json(); }
+async function loadViz() { const r = await fetch(ROOT + "data/viz.json?v=20261212b"); return r.json(); }
 async function loadStamps() { const r = await fetch(ROOT + "data/p1574_euclid.json"); return r.json(); }

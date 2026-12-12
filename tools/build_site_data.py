@@ -1,10 +1,8 @@
 #!/usr/bin/env python3
 """Build the JSON data files used by the GitHub Pages site (site/data/).
 
-Reads only archived result files under archive/euclid-ees/ and writes derived,
-display-ready summaries. It performs no new scientific analysis: every number
-is copied from an archived result, except the orbit drawing, which is a plain
-two-body propagation of the archived final state vector (illustration only).
+Builds survey summaries from the read-only archive and draws the current
+P1-574 solution using its heliocentric elements. The drawing is illustrative.
 
 Usage:  python3 tools/build_site_data.py
 """
@@ -78,71 +76,45 @@ def candidates():
 
 
 def kepler_orbit():
-    """Two-body propagation of the 2016-2023 fit state (illustration only).
-
-    The project quotes only the 2016-2023 arc (owner decision R-02, rule O-09), so the
-    drawing uses that fit, not Codex's 2004-2023 fit.
-    """
-    st = load("subaru/des/results/joint/refit_state_source.json")
+    """Project the adopted J2000 ecliptic elements into the ecliptic plane."""
+    source = ROOT / "orbits" / "p1574.json"
+    st = json.loads(source.read_text())
+    (OUT / "p1574_orbit.json").write_bytes(source.read_bytes())
     t0 = st["t0_tdb"]
-    x = st.get("state") or st.get("state_au_au_per_day") or st.get("x")
-    if x is None:
-        x = next(v for v in st.values() if isinstance(v, list) and len(v) == 6)
-    k2 = 0.01720209895 ** 2
-    eps = math.radians(23.4392911)
-    # equatorial -> ecliptic
-    def ecl(v):
-        return [v[0], math.cos(eps) * v[1] + math.sin(eps) * v[2], -math.sin(eps) * v[1] + math.cos(eps) * v[2]]
-    rv, vv = ecl(x[:3]), ecl(x[3:])
-    rn = math.sqrt(sum(c * c for c in rv))
-    v2 = sum(c * c for c in vv)
-    a = 1.0 / (2.0 / rn - v2 / k2)
-    n = math.sqrt(k2 / a ** 3)
+    a, e, *angles = st["elements"]
+    inc, node, peri, mean = map(math.radians, angles)
+    n = 0.01720209895 / a**1.5
 
-    def step(dt, rv, vv, h=5.0):
-        # RK4 two-body integration in days (adequate for an illustration)
-        def acc(p):
-            d = math.sqrt(sum(c * c for c in p)) ** 3
-            return [-k2 * c / d for c in p]
-        steps = max(1, int(abs(dt) / h))
-        hh = dt / steps
-        p, q = list(rv), list(vv)
-        for _ in range(steps):
-            a1 = acc(p); k1p = q
-            p2 = [p[i] + 0.5 * hh * k1p[i] for i in range(3)]; q2 = [q[i] + 0.5 * hh * a1[i] for i in range(3)]
-            a2 = acc(p2)
-            p3 = [p[i] + 0.5 * hh * q2[i] for i in range(3)]; q3 = [q[i] + 0.5 * hh * a2[i] for i in range(3)]
-            a3 = acc(p3)
-            p4 = [p[i] + hh * q3[i] for i in range(3)]; q4 = [q[i] + hh * a3[i] for i in range(3)]
-            a4 = acc(p4)
-            p = [p[i] + hh / 6 * (k1p[i] + 2 * q2[i] + 2 * q3[i] + q4[i]) for i in range(3)]
-            q = [q[i] + hh / 6 * (a1[i] + 2 * a2[i] + 2 * a3[i] + a4[i]) for i in range(3)]
-        return p, q
+    def step(dt):
+        m = mean + n * dt
+        E = m
+        for _ in range(6):
+            E -= (E - e * math.sin(E) - m) / (1 - e * math.cos(E))
+        x = a * (math.cos(E) - e)
+        y = a * math.sqrt(1 - e**2) * math.sin(E)
+        u = x * math.cos(peri) - y * math.sin(peri)
+        v = x * math.sin(peri) + y * math.cos(peri)
+        return (u * math.cos(node) - v * math.cos(inc) * math.sin(node),
+                u * math.sin(node) + v * math.cos(inc) * math.cos(node),
+                v * math.sin(inc))
 
     period = 2 * math.pi / n
-    full = []
-    p, q = rv, vv
-    m = 180
-    for i in range(m + 1):
-        full.append([r(p[0], 3), r(p[1], 3)])
-        p, q = step(period / m, p, q, h=20.0)
+    full = [[r(x, 3) for x in step(i * period / 180)[:2]] for i in range(181)]
     jd = lambda y: 2451545.0 + (y - 2000.0) * 365.25
-    epochs = [(2003.89, "2003"), (2004.62, "2004"), (2016.8, "2016"), (2017.8, "2017"), (2018.8, "2018"),
-              (2019.75, "2019"), (2020.79, "2020"), (2023.99, "2023"), (2024.85, "2024"), (2025.3, "2025")]
+    epochs = [(2003.89, "2003"), (2004.62, "2004"), (2006.63, "2006"), (2010.84, "2010"), (2016.8, "2016"), (2017.8, "2017"), (2018.8, "2018"),
+              (2019.835, "2019"), (2020.79, "2020"), (2023.99, "2023"), (2024.85, "2024"), (2025.3, "2025")]
     pts = []
     for y, lab in epochs:
-        p, _ = step(jd(y) - t0, rv, vv)
+        p = step(jd(y) - t0)
         pts.append({"label": lab, "x": r(p[0], 3), "y": r(p[1], 3), "r": r(math.sqrt(sum(c * c for c in p)), 2)})
     arc = []
     for k in range(0, 46):
         y = 2003.5 + 0.5 * k
-        p, _ = step(jd(y) - t0, rv, vv, h=20.0)
+        p = step(jd(y) - t0)
         arc.append([round(y, 1), r(p[0], 3), r(p[1], 3)])
     return {"arc": arc, "osculating_a_au": r(a, 3), "period_yr": r(period / 365.25, 1), "t0_tdb": t0, "orbit": full, "epochs": pts,
-            "note": "Two-body propagation of the archived 2016-2023 fit state "
-                    "(subaru/des/results/joint/refit_state_source.json), ecliptic projection. "
-                    "The osculating heliocentric a differs from the fitted a = 43.077 AU because of the frame; use the fit. "
-                    "Illustration only. Positions before 2016 are extrapolations; the project does not claim them (R-02, O-09)."}
+            "solution": st["solution"],
+            "note": "Illustrative two-body projection from orbits/p1574.json. Only 2016, 2018, 2019, 2020 and 2023 enter B."}
 
 
 def controls():
@@ -196,7 +168,7 @@ def main():
     cands = candidates()
     (OUT / "candidates.json").write_text(json.dumps(cands, separators=(",", ":"), allow_nan=False))
     viz = {"orbit": kepler_orbit(), "controls": controls(), "survey": survey(),
-           "source": "Generated by tools/build_site_data.py from archive/euclid-ees/ (read-only)."}
+           "source": "Generated by tools/build_site_data.py from the archive and orbits/p1574.json."}
     (OUT / "viz.json").write_text(json.dumps(viz, indent=1, allow_nan=False))
     print(f"candidates: {len(cands)} rows; viz.json written; osculating a = {viz['orbit']['osculating_a_au']} AU")
 

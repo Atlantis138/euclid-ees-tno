@@ -105,3 +105,15 @@ main > p:not(.small) { max-width: 82ch; line-height: 1.75; }
 html[lang^="zh"] main > p:not(.small) { max-width: 48em; }
 @media (max-width: 600px) { html { scroll-padding-top: 10rem; } }
 main code { overflow-wrap: anywhere; }
+
+/* P1-574 magnitude intervals, all on the same 7.3–8.3 scale. */
+#latest { border-left: 3px solid var(--c3); }
+#latest .resources { margin: 0; padding: 0; border: 0; }
+.magrow { display: grid; grid-template-columns: 7.1em 1fr 6.6em; align-items: center; gap: .6em; font-size: 14px; font-variant-numeric: tabular-nums; margin: 12px 0; }
+.magrow .range { position: relative; height: 2px; background: var(--axis); }
+.magrow i { position: absolute; top: -1px; height: 4px; background: var(--link); }
+.magrow i::after { content: ""; position: absolute; left: 50%; top: -3px; margin-left: -5px; width: 10px; height: 10px; background: var(--link); border-radius: 50%; }
+@media (max-width: 410px) {
+  .grid2 { grid-template-columns: minmax(0, 1fr); }
+  .magrow { font-size: 12px; }
+}

@@ -156,7 +156,7 @@ P1-574 follow-up), `W-` (withdrawn claims and corrections).
 | O-06 | R3-A2 (post hoc): M = max_s min(S/N per season, 2016–2018). Capped at "weak support". | CLOSED (post hoc) | R3 A2 |
 | O-07 | R3-Subaru: frozen H1 (global peak, blank p < 0.01) and H2 (≥ 3 nights S/N ≥ 3). Result: H1 failed (p = 0.11), H2 passed, so **weak support**. | CLOSED (result) | R3, `4c487ff` / `a5babd3` |
 | O-08 | R3 H-A2 (post hoc): M_H = max over s_H of min(S/N per night). The first run was invalid: 19 of 200 blanks had shifts almost parallel to the LOV and still crossed the object. The rerun excludes blanks with a perpendicular offset < 3″ (cut set post hoc; 1–3″ gives the same result) and finds M = 20.9 against ≤ 1.8 for 181 clean blanks. Verdict capped at **"support (post hoc)"**. | CLOSED (post hoc) | R3; `aafc8a4`, `529a87d` |
-| O-09 | Do not quote orbital-element precision from the 2004-inclusive fit as reliable until the 2004 detection is independently supported. The project quotes only the **2016–2023 arc** and its fit (`subaru/des/results/joint/refit.json`). The 2004–2023 fit stays on record as Codex's result. | ACTIVE (owner decision 2026-12-11, R-02) | ZERO_TRUST_REVIEW; owner |
+| O-09 | Do not quote orbital-element precision from the 2004-inclusive fit as reliable until the 2004 detection is independently supported. The project quotes only the **2016–2023 arc** and [solution B](../orbits/p1574.json) including the five H200024 positions. The 2004–2023 fit stays on record as Codex's result. | ACTIVE (owner decision 2026-12-11, R-02 and 2026-12-12, R-11) | ZERO_TRUST_REVIEW; owner |
 
 ## W. Withdrawn claims and corrections (stay visible)
 
@@ -177,3 +177,4 @@ P1-574 follow-up), `W-` (withdrawn claims and corrections).
 | 2026-12-11 | Re-imported after `my-pages` `main` advanced to `529a87d` (final review commit, H-A2 recalculated). O-08 updated. |
 | 2026-12-11 | Owner decision on R-02: the project claims only the 2016–2023 arc for P1-574. O-09 changed from PROPOSED to ACTIVE. No archived result was changed. |
 | 2026-12-12 | Revised G-01, G-03–05, G-08–10 and G-13 at the project lead’s request. Separate exploration, technical verification, registered tests and release decisions. No prior protocol, study grade or adopted result changed. |
+| 2026-12-12 | Owner adopted B (the F1 inputs) under O-09. A is the prior baseline. C and D remain comparisons. No CFHT epoch entered B. |

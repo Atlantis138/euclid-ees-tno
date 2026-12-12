@@ -32,8 +32,8 @@ and the [machine-readable catalogue](site/data/candidates.json).
 A VIS 24.2 source moved at 0.198″/h over 12.5 hours in December 2023.
 An orbit fitted with three nights of Subaru imaging predicted the position on
 a fourth night in October 2020 to **0.023″**. The adopted 2016–2023 solution
-includes DES, Subaru, Euclid and an exploratory DECam position from 2023.
-It gives **a = 43.077 ± 0.006 AU**, conditional on the linkage and error model.
+includes DES, Subaru (2019 H200024 and 2020), Euclid and an exploratory DECam position from 2023.
+It gives **a = 43.0799 ± 0.0046 AU**, conditional on the linkage and error model.
 On a [common calibration](studies/2026-12-12-p1574-photometry/REPORT.md) the DES photometry agrees with DECam 2023; the earlier discrepancy came from a sign error in the review code.
 The evidence for extending the arc to 2004 is insufficient.
 
@@ -41,12 +41,12 @@ The evidence for extending the arc to 2004 is insufficient.
 P1-574 with [H200024](brief/supplement/itf_H200024.txt), a third-party tracklet in the
 Minor Planet Center (MPC) Isolated Tracklet File. [Subaru images](site/img/p1574/hsc_ssp_2019-11-01.png)
 show the moving source in all six visits, including one absent from the tracklet.
-A [separate fit](studies/2026-12-11-p1574-refit-2019/REPORT.md) adds the five reported positions.
+The [2019 refit](studies/2026-12-11-p1574-refit-2019/REPORT.md) is now [adopted as solution B](orbits/p1574.json). The sixth visit remains an image check.
 All candidates remain unconfirmed. This project has made no MPC submission.
 
 ## Data and reproducibility
 
-- **Measurements** · [Astrometry (CSV)](brief/supplement/astrometry.csv) · [Exposure index](brief/supplement/observation_index.csv) · [Orbit solutions](brief/supplement/orbits.json) · [Missing products](brief/supplement/MISSING.md)
+- **Measurements** · [Astrometry (CSV)](brief/supplement/astrometry.csv) · [Exposure index](brief/supplement/observation_index.csv) · [Adopted orbit B](orbits/p1574.json) · [Original brief solutions](brief/supplement/orbits.json) · [Missing products](brief/supplement/MISSING.md)
 - **Reproduction** · [Data sources and storage](docs/DATA.md) · [Environment and instructions](docs/REPRODUCIBILITY.md). The original source catalogues require re-extraction.
 - **Research record** · [Scientific assessment](docs/STATUS.md) · [History and identifiers](docs/HISTORY.md) · [Selection rules and corrections](docs/CONSTRAINTS.md) · [Unresolved questions](docs/OPEN_ISSUES.md)
 

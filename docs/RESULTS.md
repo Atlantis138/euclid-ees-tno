@@ -78,7 +78,7 @@ diffraction spikes. Tier 2 is unusable at this data volume.
 See `docs/P1-574.md`. In short: Codex claims a 19.3-year arc (2004–2023), a = 43.081 AU,
 e = 0.0377, i = 0.506°. The completed independent review supports Subaru 2020 (formally weak /
 post-hoc support, substantively strong), DES 2016–2018 (weak, post hoc) and CFHT 2017. It finds
-2004 insufficient and 2003 not supported. It recommends 2016–2023 as the reliable arc. The adopted solution gives a = 43.077 ± 0.006 AU, e = 0.0377 ± 0.0001, i = 0.506°.
+2004 insufficient and 2003 not supported. It recommends 2016–2023 as the reliable arc. The [adopted solution B](../orbits/p1574.json) includes the five H200024 positions and gives a = 43.0799 ± 0.0046 AU, e = 0.037746 ± 0.000056, i = 0.50638°.
 
 The later [targeted orbit search](../studies/2026-12-11-p1574-identity-precheck/REPORT.md) linked P1-574 to H200024 with strong support from [six Subaru exposures](../studies/2026-12-11-p1574-h200024/REPORT.md). The initial survey search above used a different prediction.
 
