@@ -22,7 +22,10 @@
 - **[CALC] T3 (Subaru 2020 alone, 4 nights over 3 days): no constraint.**
   - Across the 658 bound radial-velocity nodes, the predicted mean position lies 1.5–2.9° from Euclid, with 1σ of 5.2–6.5°.
   - The grid's 171 "passing" nodes reflect the huge uncertainty, not agreement. The linear covariance is not valid at these scales.
-- **[CALC] T4 (2019 alone):** see below.
+- **[CALC] T4 (2019 alone, 5 positions over 4.3 h): no constraint.**
+  - Only 169 of 801 nodes are bound; one node failed to fit.
+  - The predicted mean position lies 1–9° from Euclid, with nominal 1σ of 190–560°.
+  - The covariance is numerically degenerate, so even χ²_pred is negative. The 20 "passing" nodes are meaningless.
 
 ## What this answers
 

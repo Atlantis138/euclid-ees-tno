@@ -31,6 +31,10 @@ Assessment as of 12 December 2026. See the [survey results](RESULTS.md), [P1-574
 | Chance alignment [STAT] | The estimated probability of an unrelated tracklet matching position and motion that night is ≈3 × 10⁻⁴. This estimate applies to that comparison alone. |
 | [Refit](../studies/2026-12-11-p1574-refit-2019/REPORT.md) [CALC] | The original solution reproduced exactly. Adding the five positions gives Δχ² = 3.4 for ten coordinates, maximum residual 1.2σ and shifts ≤0.56σ. The now adopted solution B gives a = 43.0799 ± 0.0046 AU, e = 0.03775 ± 0.00006 and i = 0.5064°. |
 
+### Prediction of the 2023 Euclid positions without Euclid
+
+[CALC] An [exploratory check](../studies/2026-12-12-p1574-backcast-2023/REPORT.md) leaves out the 2023 data. DES 2016/2018, the 2019 tracklet and Subaru 2020 predict the mean Euclid position within 0.34″ (0.66σ of a 0.54″ × 0.11″ ellipse) and its rate within about 1%. The 2019 and 2020 data alone confine 2023 to a line 0.31″ wide, which Euclid lies 0.18″ from. A single opposition (2019 or 2020 alone) does not constrain 2023. Because the earlier epochs were found near orbits that used Euclid, this tests consistency rather than independence.
+
 ### Conditional orbit comparisons and early search
 
 [CALC] [Four fits and 1999–2015 archive search](../studies/2026-12-12-p1574-early-search/REPORT.md) reproduce the original A fit. Adding H200024 and the provisional 2010 normal point to A narrows the September 2004 major-axis uncertainty from 1.68″ to 0.40″. [STAT] No additional epoch passes the fixed criteria. A single 2006 image contains a pixel spike and a nearby residual. The 2015 signal weakens after template subtraction. Incomplete Suprime-Cam coverage and low recovery limit the search. The 2010 extension remains exploratory.
