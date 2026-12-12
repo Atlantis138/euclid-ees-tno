@@ -25,3 +25,6 @@ Four P5 bands positive, neither new band passes individually. Original VIS veto 
 
 ## A7, git UTC
 After A5 null results, before pixel injections. Sensitivity only, central tile pair36. Inject Gaussian sigma 2.35 px at nominal profile 36 with independent common sky offsets spaced 8 arcsec, r=24.5 and illustrative z=24.0, time-specific shifts before template subtraction. Exclude central cell. Compare with unmodified apertures. Record coverage and fraction attaining same score gates at true positions. Not calibrated completeness.
+
+## A8 (git UTC)
+After no passing A5 tracks and central positive injection test. At both A2 positions test r=24.5 and 25.0, and 80 surrounding offsets per A7; fixed-coordinate detection, same A2 split gates. Test sensitivity only. Exploratory standalone Oct 2 R scan across all seven cutouts aligned by nominal local motion, independent of Z coverage. Flag combined median/MAD normalized clipped sum >=8 with >=4 each in interleaved halves and time halves, require 60% of frames valid. Compare reverse velocity, inspect static contamination, do not promote single nights.
