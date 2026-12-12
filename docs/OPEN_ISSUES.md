@@ -1,15 +1,29 @@
-# Open issues
+# Open questions and decisions
 
-Two kinds of item:
+Start with the scientific consequence. The groups below help locate related
+questions. They do not authorise new analyses or external contact.
 
-- **R-nn: needs the owner's review.** These are conflicts or ambiguities found while
-  reorganising the record. The migration did **not** resolve them. Each one lists the
-  options; none has been chosen.
-- **Q-nn: open scientific or operational questions.** Future work.
+| Question | Progress and next useful check | Decision boundary |
+|---|---|---|
+| Which measurements constrain the adopted orbit? | R-02 settled the quoted arc. R-10 and R-11 concern element conventions and alternative fits. Check frames, epochs and inputs before comparing numbers. | Technical reconciliation can proceed within scope. A change to the adopted solution needs project approval. |
+| How robust are the earlier detections? | R-03, R-04, R-06–08 and Q-02–04 cover photometry, prior access, variance calibration, coverage and the disputed 2004 epoch. | Diagnose existing reductions directly. Register a fresh independent test before accessing its evaluation data. |
+| How reliable are the catalogue and counts? | R-05 and Q-05–11 cover P1-195, recovery, completeness, colours and data availability. | Document discrepancies. Preserve catalogue membership, identifiers and published counts pending an explicit revision. |
+| What can be attributed or reported? | R-09, R-12–14, Q-01 and Q-12 cover provenance, H200024, observing programmes and Rubin coverage. The six-visit image check is complete. Submitter identity remains open. | Check public records within scope. Contact, publication and submission require explicit authorisation. |
 
-## R. Items for owner review
+## Updating an item
 
-| ID | Issue | Evidence | Options (no choice made) |
+Use the next available R number for a discrepancy or decision and Q for a
+research question. Keep stable IDs. For material updates append the date,
+evidence link, remaining uncertainty and next step. Mark a technical issue
+resolved once the evidence settles it. Record the impact and retain earlier
+interpretations. For a project decision, state the options and consequences,
+then record the decision when made. Routine fixes can stay in the commit or report.
+
+<a id="r-items-for-owner-review"></a>
+
+## R. Review items and recorded decisions
+
+| ID | Issue | Evidence | Options and updates |
 |---|---|---|---|
 | R-01 | *Resolved during migration, kept for the record.* A shallow clone made Phase 1 look like it had no git history before 10:16 UTC. The full history confirms the stated pre-registration times (`edbe97a` 01:52 UTC). | `archive/README.md` | No action. |
 | **R-02** | *Decided by the owner on 2026-12-11.* **How long is P1-574's reliable arc?** Codex's DES/CFHT report calls 2004–2023 (19.3 yr) the "final reliable arc" (最终可靠观测弧). The review finds the 2004 CFHT detection insufficient (blank p ≈ 0.08) and recommends 2016–2023 (about 7 yr). | `P1-574.md §2–4`; `ZERO_TRUST_REVIEW.md` | **Decision: (a).** The project claims only the 2016–2023 arc and quotes its fit (a = 43.077 ± 0.006 AU, e = 0.0377 ± 0.0001, i = 0.506°). The 2004–2023 fit stays on record as Codex's result, not as a project claim. Testing 2004 again remains open as Q-03. Recorded as O-09. |

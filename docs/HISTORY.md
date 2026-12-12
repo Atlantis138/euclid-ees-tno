@@ -98,5 +98,5 @@ Phase 1 (full survey: 633 tracks, 565 kept) ◄─────┘
 | P1–P5 | DECam fields of proposal 2022B-926258 (P5 = `P5_color`, the deepest) |
 | D1–D17 | `DECISIONS.md`. **X-D7–X-D12**: `DECISIONS_EXT.md` (a separate series with clashing numbers) |
 | G-/T-/S-/K-/N-/E-/O-/W- | New register IDs in `docs/CONSTRAINTS.md` |
-| R-nn | Items awaiting owner review in `docs/OPEN_ISSUES.md` |
+| R-nn | Review items, including resolved questions and project decisions, in `docs/OPEN_ISSUES.md` |
 | s, s_H | Position along the line of variations (in σ) in the review574 scans |

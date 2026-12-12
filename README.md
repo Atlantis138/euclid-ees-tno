@@ -56,7 +56,7 @@ README.md            this file
 AGENTS.md            operating rules for AI agents (Codex, Claude Code, others)
 CLAUDE.md            Claude Code entry point (defers to AGENTS.md)
 docs/                formal, current documentation (English)
-studies/             new pre-registered studies: PROTOCOL → code/config → results → REPORT
+studies/             exploration, technical comparisons and pre-registered tests
 archive/             READ-ONLY original record, with full git history
   euclid-ees/          original Chinese plans, reports, decisions, code, data, figures, web pages
   provenance/          commit map (original ↔ migrated SHAs), source refs, cache anchors

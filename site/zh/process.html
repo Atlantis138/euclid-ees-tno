@@ -73,19 +73,19 @@
 <p class="small muted">完整列表：<a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/docs/RESULTS.md">docs/RESULTS.md</a>（各阶段的阴性结果）以及约束登记表 W 节。</p>
 
 <details><summary>研究协议与决策记录</summary>
-<h2>治理规则（全部有效）</h2>
+<h2>研究规范</h2>
 <div class="card tablewrap"><table>
 <thead><tr><th>编号</th><th>规则</th></tr></thead><tbody>
-<tr><td>G-01</td><td><b>先预注册再看数据。</b>判据在下载或查看它要评判的数据之前提交；提交时间就是证据。</td></tr>
+<tr><td>G-01</td><td>正式验证须在获取或查看检验数据前预注册。探索性分析和技术核查只需记录关键选择与依据。</td></tr>
 <tr><td>G-02</td><td><b>每次改动都记录。</b>预注册后的改动要记录，并仍然报告原规则下的结果。</td></tr>
-<tr><td>G-03</td><td><b>限制事后统计量。</b>始终标为"事后"，最多把结论提高一级。</td></tr>
-<tr><td>G-04</td><td><b>先冻结再揭晓。</b>查看任何候选图像之前提交候选名单。</td></tr>
+<tr><td>G-03</td><td>单独报告事后分析，评估选择效应和证据独立性。原复核仍遵循最多提高一级的约定。</td></tr>
+<tr><td>G-04</td><td>盲搜须在查看候选体影像前提交候选名单。</td></tr>
 <tr><td>G-05</td><td><b>审核规则先在真实天体上测试。</b></td></tr>
 <tr><td>G-06</td><td><b>每次丢失都要追查原因</b>（已知天体或注入源）。</td></tr>
-<tr><td>G-08</td><td><b>每个数字都标明</b>是测得的还是估计的；失败的步骤不能用模拟数据填补。</td></tr>
+<tr><td>G-08</td><td>区分测量值与估计值，保留失败记录与阴性结果。</td></tr>
 <tr><td>G-09</td><td><b>未经负责人明确决定，不向 MPC 提交。</b></td></tr>
-<tr><td>G-10</td><td><b>候选始终是候选</b>，包括 P1-574；证据标注 OBS / CALC / STAT / HYP。</td></tr>
-<tr><td>G-13</td><td><b>存档只读。</b>新分析放在 <code>studies/</code>，带自己的冻结协议。</td></tr>
+<tr><td>G-10</td><td>分别评估源的检出、跨历元关联、轨道质量和正式编号状态。</td></tr>
+<tr><td>G-13</td><td>原始存档保持只读，后续研究记录在 <code>studies/</code>。</td></tr>
 </tbody></table>
 <p class="small muted">完整登记表把每条历史决定（D1–D17、X-D7–X-D12、协议规则与修订）归类为有效、已结束、已替代或已撤回：
 <a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/docs/CONSTRAINTS.md">docs/CONSTRAINTS.md</a>。</p></div>
@@ -105,7 +105,7 @@
 
 <h2>仓库结构</h2>
 <div class="card"><pre class="small" style="margin:0;white-space:pre-wrap">docs/       正式文档：STATUS、HISTORY、METHODS、RESULTS、P1-574、CONSTRAINTS、OPEN_ISSUES、DATA、REPRODUCIBILITY
-studies/    新的预注册研究（模板在 studies/_template）
+studies/    探索与验证研究（模板在 studies/_template）
 archive/    原始研究记录，只读，含完整 git 历史和校验和
   euclid-ees/      原始报告、方案、决定、代码、数据和图（中文）
   translations/    Codex 协议的英文译本

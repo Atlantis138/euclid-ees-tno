@@ -73,19 +73,19 @@ repository, and one private cache of Subaru HSC cut-outs (17 archives, about 3 G
 <p class="small muted">Full list: <a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/docs/RESULTS.md">docs/RESULTS.md</a> (negative results per phase) and section W of the constraint register.</p>
 
 <details><summary>Study protocols and decision history</summary>
-<h2>Governance rules (all active)</h2>
+<h2>Research practices</h2>
 <div class="card tablewrap"><table>
 <thead><tr><th>ID</th><th>Rule</th></tr></thead><tbody>
-<tr><td>G-01</td><td><b>Pre-register before looking.</b> Criteria are committed before the data they judge are downloaded or inspected; the commit time is the evidence.</td></tr>
+<tr><td>G-01</td><td>Pre-register confirmatory tests before retrieving or inspecting the evaluation data. Document exploratory choices and technical checks.</td></tr>
 <tr><td>G-02</td><td><b>Log every change</b> made after pre-registration, and still report the result under the original rule.</td></tr>
-<tr><td>G-03</td><td><b>Cap post-hoc statistics.</b> They stay labelled "post hoc" and can raise a verdict by at most one grade.</td></tr>
-<tr><td>G-04</td><td><b>Freeze before reveal.</b> The candidate list is committed before any candidate image is viewed.</td></tr>
+<tr><td>G-03</td><td>Report post-hoc analyses separately and assess selection effects and independence. The original review retained its one-grade limit.</td></tr>
+<tr><td>G-04</td><td>For blind searches, commit the candidate list before inspecting candidate images.</td></tr>
 <tr><td>G-05</td><td><b>Test vetting on real objects first.</b></td></tr>
 <tr><td>G-06</td><td><b>Trace every loss</b> of a known or injected object.</td></tr>
-<tr><td>G-08</td><td><b>Label every number</b> as measured or estimated; never fill a failed step with simulated data.</td></tr>
+<tr><td>G-08</td><td>Distinguish measurements and estimates. Report failures and null results.</td></tr>
 <tr><td>G-09</td><td><b>No MPC submission</b> without an explicit decision by the owner.</td></tr>
-<tr><td>G-10</td><td><b>Candidates stay candidates</b>, P1-574 included; evidence is labelled OBS / CALC / STAT / HYP.</td></tr>
-<tr><td>G-13</td><td><b>The archive is read-only.</b> New analyses go in <code>studies/</code> with their own frozen protocol.</td></tr>
+<tr><td>G-10</td><td>Assess detection, linkage, orbit quality and formal designation separately.</td></tr>
+<tr><td>G-13</td><td>Preserve the original archive. Document follow-up studies in <code>studies/</code>.</td></tr>
 </tbody></table>
 <p class="small muted">The full register classifies every historical decision (D1–D17, X-D7–X-D12, protocol rules and amendments) as active, closed,
 superseded or withdrawn: <a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/docs/CONSTRAINTS.md">docs/CONSTRAINTS.md</a>.</p></div>
@@ -105,7 +105,7 @@ superseded or withdrawn: <a href="https://github.com/Atlantis138/euclid-ees-tno/
 
 <h2>Repository layout</h2>
 <div class="card"><pre class="small" style="margin:0;white-space:pre-wrap">docs/       formal documents: STATUS, HISTORY, METHODS, RESULTS, P1-574, CONSTRAINTS, OPEN_ISSUES, DATA, REPRODUCIBILITY
-studies/    new pre-registered studies (template in studies/_template)
+studies/    exploratory and confirmatory studies (template in studies/_template)
 archive/    the original research record, read-only, with full git history and checksums
   euclid-ees/      original reports, plans, decisions, code, data and figures (Chinese)
   translations/    English translations of the Codex protocols
