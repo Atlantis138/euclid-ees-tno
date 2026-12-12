@@ -86,6 +86,7 @@
   "draw_seed": 574,
   "envelope": "per-night positions of conditional draws at each bound node",
   "pos_tol_arcsec": "distance to the nearest draw at that node, at most 1.0 arcsec, on every detected night",
-  "rate_tol_arcsec_per_h": 0.3
+  "rate_tol_arcsec_per_h": 0.3,
+  "pos_tol_arcsec_max": 1.0
  }
 }
