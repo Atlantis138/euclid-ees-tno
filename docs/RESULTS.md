@@ -82,6 +82,8 @@ post-hoc support, substantively strong), DES 2016–2018 (weak, post hoc) and CF
 
 The later [targeted orbit search](../studies/2026-12-11-p1574-identity-precheck/REPORT.md) linked P1-574 to H200024 with strong support from [six Subaru exposures](../studies/2026-12-11-p1574-h200024/REPORT.md). The initial survey search above used a different prediction.
 
+A [forced-photometry study](../studies/2026-12-12-p1574-photometry/REPORT.md) put DES and DECam 2023/2024 on one Legacy Surveys calibration at fixed DES-free positions: DES H_r = 7.49 ± 0.09 agrees with DECam 2023 (7.62 ± 0.14). The review's fainter DES estimate came from inverted colour signs in its code (R-03 resolved).
+
 ## 6. Negative results worth remembering
 
 - DECam single nights at r+i 3σ ≈ 25.0 cannot test candidates fainter than about VIS 24.9. To be useful, parallax ranging needs data about 1 mag deeper (PX conclusion).

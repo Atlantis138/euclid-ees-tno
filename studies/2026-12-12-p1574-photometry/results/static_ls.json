@@ -1,0 +1,126 @@
+{
+ "c4d_160910_075017": {
+  "band": "r",
+  "static_flux_nmgy": 0.04085992544735889,
+  "sigma_nmgy": 0.022889836854666435,
+  "snr": 1.7850684435537594,
+  "gauss_sigma_px": 1.7000000000000004,
+  "calib_ratio": 0.7735006434379261,
+  "n_calib_stars": 4,
+  "x_sign": -1
+ },
+ "c4d_160910_075216": {
+  "band": "i",
+  "static_flux_nmgy": -0.04416516280062195,
+  "sigma_nmgy": 0.03984009735008716,
+  "snr": -1.1085606145117848,
+  "gauss_sigma_px": 1.4000000000000001,
+  "calib_ratio": 0.7032164428530471,
+  "n_calib_stars": 5,
+  "x_sign": -1
+ },
+ "c4d_160922_025848": {
+  "status": "no calibration stars"
+ },
+ "c4d_161118_023626": {
+  "band": "i",
+  "static_flux_nmgy": 0.06991390056921125,
+  "sigma_nmgy": 0.057746254593750504,
+  "snr": 1.2107088340371355,
+  "gauss_sigma_px": 3.1000000000000014,
+  "calib_ratio": 2.0672059581572024,
+  "n_calib_stars": 5,
+  "x_sign": -1
+ },
+ "c4d_161118_023827": {
+  "band": "r",
+  "static_flux_nmgy": 0.029534928441070387,
+  "sigma_nmgy": 0.023822834977449577,
+  "snr": 1.2397738753186938,
+  "gauss_sigma_px": 1.8000000000000005,
+  "calib_ratio": 0.9322893824905801,
+  "n_calib_stars": 3,
+  "x_sign": -1
+ },
+ "c4d_161124_015757": {
+  "status": "no calibration stars"
+ },
+ "c4d_161205_020939": {
+  "band": "r",
+  "static_flux_nmgy": 0.06268384126297276,
+  "sigma_nmgy": 0.029500799077257795,
+  "snr": 2.124818419284643,
+  "gauss_sigma_px": 3.1000000000000014,
+  "calib_ratio": 1.9127128554605544,
+  "n_calib_stars": 7,
+  "x_sign": -1
+ },
+ "c4d_170822_073446": {
+  "band": "i",
+  "static_flux_nmgy": 0.0332621146104016,
+  "sigma_nmgy": 0.039744480583097416,
+  "snr": 0.8368989636399313,
+  "gauss_sigma_px": 3.1000000000000014,
+  "calib_ratio": 1.9914255530226739,
+  "n_calib_stars": 3,
+  "x_sign": -1
+ },
+ "c4d_170828_062628": {
+  "status": "no calibration stars"
+ },
+ "c4d_170828_062826": {
+  "status": "no calibration stars"
+ },
+ "c4d_171012_023619": {
+  "status": "no calibration stars"
+ },
+ "c4d_171022_040449": {
+  "band": "r",
+  "static_flux_nmgy": 0.1304033489957934,
+  "sigma_nmgy": 0.040039519762578954,
+  "snr": 3.256865960656919,
+  "gauss_sigma_px": 2.4000000000000012,
+  "calib_ratio": 1.0897720092509184,
+  "n_calib_stars": 3,
+  "x_sign": -1
+ },
+ "c4d_171022_040649": {
+  "band": "i",
+  "static_flux_nmgy": 0.06922446836669374,
+  "sigma_nmgy": 0.07660938730255464,
+  "snr": 0.9036029500314953,
+  "gauss_sigma_px": 3.1000000000000014,
+  "calib_ratio": 2.0658105593774367,
+  "n_calib_stars": 3,
+  "x_sign": -1
+ },
+ "c4d_171022_040849": {
+  "status": "no calibration stars"
+ },
+ "c4d_180909_075025": {
+  "band": "i",
+  "static_flux_nmgy": 0.056677088088362526,
+  "sigma_nmgy": 0.05148727636949906,
+  "snr": 1.1007979463046116,
+  "gauss_sigma_px": 1.5000000000000002,
+  "calib_ratio": 0.7793788902999114,
+  "n_calib_stars": 3,
+  "x_sign": -1
+ },
+ "c4d_181018_043536": {
+  "band": "i",
+  "static_flux_nmgy": -0.0026940660724948493,
+  "sigma_nmgy": 0.03869348971335188,
+  "snr": -0.069625823166971,
+  "gauss_sigma_px": 1.7000000000000004,
+  "calib_ratio": 0.8776273150701679,
+  "n_calib_stars": 9,
+  "x_sign": -1
+ },
+ "c4d_181107_030711": {
+  "status": "no calibration stars"
+ },
+ "c4d_181108_031708": {
+  "status": "no calibration stars"
+ }
+}

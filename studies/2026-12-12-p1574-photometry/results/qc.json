@@ -1,0 +1,717 @@
+{
+ "c4d_160910_075017": {
+  "season": "2016",
+  "band": "r",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": null,
+  "zp_minus_epoch_median": -0.011076570539565012,
+  "star_check_dmag": 0.02006878858829331,
+  "exclude": false
+ },
+ "c4d_160910_075216": {
+  "season": "2016",
+  "band": "i",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": null,
+  "zp_minus_epoch_median": 0.01587948991871002,
+  "star_check_dmag": 0.00884559694100635,
+  "exclude": false
+ },
+ "c4d_160922_025848": {
+  "season": "2016",
+  "band": "g",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": {
+   "sep": 5.117291759363976,
+   "mag": 23.369613647460938
+  },
+  "zp_minus_epoch_median": 0.0010727289610237278,
+  "star_check_dmag": 0.014255947621668753,
+  "exclude": false
+ },
+ "c4d_161118_023626": {
+  "season": "2016",
+  "band": "i",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": {
+   "sep": 4.535094746884163,
+   "mag": 22.37051010131836
+  },
+  "zp_minus_epoch_median": -0.01587948991871002,
+  "star_check_dmag": 0.03346958128328236,
+  "exclude": false
+ },
+ "c4d_161118_023827": {
+  "season": "2016",
+  "band": "r",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": {
+   "sep": 4.501329246308795,
+   "mag": 23.156007766723633
+  },
+  "zp_minus_epoch_median": 0.011076570539568564,
+  "star_check_dmag": -0.010421887277957174,
+  "exclude": false
+ },
+ "c4d_161124_015757": {
+  "season": "2016",
+  "band": "g",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": {
+   "sep": 2.3486871937549956,
+   "mag": 24.45798110961914
+  },
+  "zp_minus_epoch_median": -0.0010727289610237278,
+  "star_check_dmag": -0.06303040644356632,
+  "exclude": false
+ },
+ "c4d_170822_073446": {
+  "season": "2017",
+  "band": "i",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": null,
+  "zp_minus_epoch_median": 0.006929447305068948,
+  "star_check_dmag": 0.005824073168520613,
+  "exclude": false
+ },
+ "c4d_170828_062628": {
+  "season": "2017",
+  "band": "r",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": {
+   "sep": 5.319213130059934,
+   "mag": 24.039701461791992
+  },
+  "zp_minus_epoch_median": 0.06826562743634668,
+  "star_check_dmag": -0.0031539844077333665,
+  "exclude": false
+ },
+ "c4d_170828_062826": {
+  "season": "2017",
+  "band": "g",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": {
+   "sep": 4.381546711080983,
+   "mag": 25.210477828979492
+  },
+  "zp_minus_epoch_median": 0.013846075420534731,
+  "star_check_dmag": 0.012775076732440417,
+  "exclude": false
+ },
+ "c4d_171022_040449": {
+  "season": "2017",
+  "band": "r",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": null,
+  "zp_minus_epoch_median": -0.06826562743634668,
+  "star_check_dmag": 0.0006259696866442604,
+  "exclude": false
+ },
+ "c4d_171022_040649": {
+  "season": "2017",
+  "band": "i",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": null,
+  "zp_minus_epoch_median": -0.006929447305065395,
+  "star_check_dmag": 0.010040568762703832,
+  "exclude": false
+ },
+ "c4d_171022_040849": {
+  "season": "2017",
+  "band": "g",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": null,
+  "zp_minus_epoch_median": -0.013846075420534731,
+  "star_check_dmag": -0.02699370759040852,
+  "exclude": false
+ },
+ "c4d_180909_075025": {
+  "season": "2018",
+  "band": "i",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": {
+   "sep": 5.357078913977885,
+   "mag": 20.887283325195312
+  },
+  "zp_minus_epoch_median": 0.00041308181585364423,
+  "star_check_dmag": 0.0016107775004751146,
+  "exclude": false
+ },
+ "c4d_181018_043536": {
+  "season": "2018",
+  "band": "i",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": {
+   "sep": 2.948939594619478,
+   "mag": 24.155712127685547
+  },
+  "zp_minus_epoch_median": -0.00041308181585364423,
+  "star_check_dmag": 0.006354547846547825,
+  "exclude": false
+ },
+ "c4d_181107_030711": {
+  "season": "2018",
+  "band": "r",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": {
+   "sep": 5.495336987370353,
+   "mag": 22.56090545654297
+  },
+  "zp_minus_epoch_median": 0.0,
+  "star_check_dmag": 0.0016854872957034436,
+  "exclude": false
+ },
+ "c4d_181108_031708": {
+  "season": "2018",
+  "band": "g",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": null,
+  "zp_minus_epoch_median": 0.0,
+  "star_check_dmag": 0.009556590003266275,
+  "exclude": false
+ },
+ "c4d_231231_011931": {
+  "season": "2023",
+  "band": "r",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": null,
+  "zp_minus_epoch_median": 0.0035497537335089646,
+  "star_check_dmag": 0.03113923617944882,
+  "exclude": false
+ },
+ "c4d_231231_012203": {
+  "season": "2023",
+  "band": "r",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": null,
+  "zp_minus_epoch_median": 0.004940673910279969,
+  "star_check_dmag": 0.02488756044049861,
+  "exclude": false
+ },
+ "c4d_231231_012435": {
+  "season": "2023",
+  "band": "g",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": null,
+  "zp_minus_epoch_median": 0.0049552493287272625,
+  "star_check_dmag": 0.014657345967409542,
+  "exclude": false
+ },
+ "c4d_231231_012608": {
+  "season": "2023",
+  "band": "g",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": null,
+  "zp_minus_epoch_median": 0.0024112552901378592,
+  "star_check_dmag": -0.024086545594124365,
+  "exclude": false
+ },
+ "c4d_231231_012741": {
+  "season": "2023",
+  "band": "i",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": null,
+  "zp_minus_epoch_median": 0.0037364961863559643,
+  "star_check_dmag": 0.042191068487855636,
+  "exclude": false
+ },
+ "c4d_231231_013012": {
+  "season": "2023",
+  "band": "i",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": null,
+  "zp_minus_epoch_median": -0.006132705878677314,
+  "star_check_dmag": 0.046641244822636936,
+  "exclude": false
+ },
+ "c4d_231231_013242": {
+  "season": "2023",
+  "band": "i",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": null,
+  "zp_minus_epoch_median": -0.0009804176806511578,
+  "star_check_dmag": 0.023919269302721542,
+  "exclude": false
+ },
+ "c4d_231231_013514": {
+  "season": "2023",
+  "band": "i",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": null,
+  "zp_minus_epoch_median": 0.0009804176806511578,
+  "star_check_dmag": 0.027257036116599777,
+  "exclude": false
+ },
+ "c4d_231231_013745": {
+  "season": "2023",
+  "band": "g",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": null,
+  "zp_minus_epoch_median": -0.018478786577038164,
+  "star_check_dmag": -0.025501734532990525,
+  "exclude": false
+ },
+ "c4d_231231_013918": {
+  "season": "2023",
+  "band": "g",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": null,
+  "zp_minus_epoch_median": -0.0024112552901378592,
+  "star_check_dmag": 0.02406687456157619,
+  "exclude": false
+ },
+ "c4d_231231_014051": {
+  "season": "2023",
+  "band": "r",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": null,
+  "zp_minus_epoch_median": -0.013655112454699747,
+  "star_check_dmag": 0.03356809649412469,
+  "exclude": false
+ },
+ "c4d_231231_014323": {
+  "season": "2023",
+  "band": "r",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": null,
+  "zp_minus_epoch_median": -0.0035497537335089646,
+  "star_check_dmag": 0.0065878326610041915,
+  "exclude": false
+ },
+ "c4d_241024_044441": {
+  "season": "2024",
+  "band": "g",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": {
+   "sep": 3.1994486882289745,
+   "mag": 24.5467529296875
+  },
+  "zp_minus_epoch_median": 0.05299266055161311,
+  "star_check_dmag": -0.0418640250159356,
+  "exclude": false
+ },
+ "c4d_241024_045331": {
+  "season": "2024",
+  "band": "r",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": {
+   "sep": 2.8416299751502767,
+   "mag": 23.858964920043945
+  },
+  "zp_minus_epoch_median": 0.0,
+  "star_check_dmag": 0.050524845871959934,
+  "exclude": false
+ },
+ "c4d_241027_032922": {
+  "season": "2024",
+  "band": "i",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": {
+   "sep": 5.431705230107939,
+   "mag": 22.975284576416016
+  },
+  "zp_minus_epoch_median": 0.06150984595946696,
+  "star_check_dmag": 0.06843817489998577,
+  "exclude": false
+ },
+ "c4d_241030_045229": {
+  "season": "2024",
+  "band": "g",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": {
+   "sep": 2.8559476943914945,
+   "mag": 24.512306213378906
+  },
+  "zp_minus_epoch_median": 0.05980504730954905,
+  "star_check_dmag": -0.025343508595969517,
+  "exclude": false
+ },
+ "c4d_241030_050139": {
+  "season": "2024",
+  "band": "r",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": {
+   "sep": 2.4451622051179074,
+   "mag": 23.554874420166016
+  },
+  "zp_minus_epoch_median": 0.021959347777940508,
+  "star_check_dmag": 0.011505557084515552,
+  "exclude": false
+ },
+ "c4d_241108_043621": {
+  "season": "2024",
+  "band": "r",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": null,
+  "zp_minus_epoch_median": -0.01028128468438183,
+  "star_check_dmag": -0.014424122290555359,
+  "exclude": false
+ },
+ "c4d_241111_012446": {
+  "season": "2024",
+  "band": "i",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": {
+   "sep": 1.7413208424602786,
+   "mag": 21.649354934692383
+  },
+  "zp_minus_epoch_median": 0.05786701523779314,
+  "star_check_dmag": 0.025566400116681327,
+  "exclude": false
+ },
+ "c4d_241120_023904": {
+  "season": "2024",
+  "band": "g",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": null,
+  "zp_minus_epoch_median": 0.01784344131105442,
+  "star_check_dmag": 0.04832799057532088,
+  "exclude": false
+ },
+ "c4d_241120_024750": {
+  "season": "2024",
+  "band": "r",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": null,
+  "zp_minus_epoch_median": 0.0018133429295090764,
+  "star_check_dmag": -0.024906006528035256,
+  "exclude": false
+ },
+ "c4d_241126_025756": {
+  "season": "2024",
+  "band": "g",
+  "q1_bright_neighbour": true,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": {
+   "sep": 3.7505401829900045,
+   "mag": 14.61479663848877
+  },
+  "zp_minus_epoch_median": 0.07205165980150952,
+  "star_check_dmag": 0.024909986104339164,
+  "exclude": true
+ },
+ "c4d_241126_030649": {
+  "season": "2024",
+  "band": "r",
+  "q1_bright_neighbour": true,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": {
+   "sep": 3.836427422886956,
+   "mag": 13.94676399230957
+  },
+  "zp_minus_epoch_median": 0.03178662502000407,
+  "star_check_dmag": 0.018932011853591772,
+  "exclude": true
+ },
+ "c4d_241129_032041": {
+  "season": "2024",
+  "band": "g",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": {
+   "sep": 0.45335335802563337,
+   "mag": 24.498493194580078
+  },
+  "zp_minus_epoch_median": 0.05596958082333359,
+  "star_check_dmag": 0.002229941433824842,
+  "exclude": false
+ },
+ "c4d_241129_032936": {
+  "season": "2024",
+  "band": "i",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": {
+   "sep": 0.3605682170103032,
+   "mag": 23.291545867919922
+  },
+  "zp_minus_epoch_median": 0.026247055838531708,
+  "star_check_dmag": 0.04506698064843091,
+  "exclude": false
+ },
+ "c4d_241202_022414": {
+  "season": "2024",
+  "band": "g",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": {
+   "sep": 0.9982488492201527,
+   "mag": 23.865724563598633
+  },
+  "zp_minus_epoch_median": 0.07262269797888266,
+  "star_check_dmag": -0.036591981456675735,
+  "exclude": false
+ },
+ "c4d_241202_023309": {
+  "season": "2024",
+  "band": "r",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": {
+   "sep": 0.9204999609647162,
+   "mag": 23.095081329345703
+  },
+  "zp_minus_epoch_median": 0.0211205758697659,
+  "star_check_dmag": 0.017190363603992936,
+  "exclude": false
+ },
+ "c4d_241217_021022": {
+  "season": "2024",
+  "band": "r",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": null,
+  "zp_minus_epoch_median": 0.006729547086006704,
+  "star_check_dmag": 0.08987231095508866,
+  "exclude": false
+ },
+ "c4d_241217_021925": {
+  "season": "2024",
+  "band": "i",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": null,
+  "zp_minus_epoch_median": 0.012871289239100747,
+  "star_check_dmag": 0.05729545003958349,
+  "exclude": false
+ },
+ "c4d_241220_022918": {
+  "season": "2024",
+  "band": "g",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": {
+   "sep": 2.1089231706328184,
+   "mag": 24.510957717895508
+  },
+  "zp_minus_epoch_median": -0.01784344131105442,
+  "star_check_dmag": 0.08752836970647404,
+  "exclude": false
+ },
+ "c4d_241220_023810": {
+  "season": "2024",
+  "band": "i",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": {
+   "sep": 2.034237177010591,
+   "mag": 22.913169860839844
+  },
+  "zp_minus_epoch_median": 0.004441699356991791,
+  "star_check_dmag": 0.038665273726150265,
+  "exclude": false
+ },
+ "c4d_241223_022317": {
+  "season": "2024",
+  "band": "g",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": {
+   "sep": 4.536367185703594,
+   "mag": 22.357824325561523
+  },
+  "zp_minus_epoch_median": -0.028317846938268332,
+  "star_check_dmag": 0.006954547272225626,
+  "exclude": false
+ },
+ "c4d_241223_023213": {
+  "season": "2024",
+  "band": "r",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": {
+   "sep": 4.567456633622977,
+   "mag": 21.467451095581055
+  },
+  "zp_minus_epoch_median": -0.05430171243894932,
+  "star_check_dmag": 0.029235278146972403,
+  "exclude": false
+ },
+ "c4d_241229_022513": {
+  "season": "2024",
+  "band": "g",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": {
+   "sep": 3.53584203332642,
+   "mag": 25.311363220214844
+  },
+  "zp_minus_epoch_median": -0.06982615811847737,
+  "star_check_dmag": 0.01145387511671139,
+  "exclude": false
+ },
+ "c4d_241229_023410": {
+  "season": "2024",
+  "band": "i",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": {
+   "sep": 3.53930797779709,
+   "mag": 22.55360221862793
+  },
+  "zp_minus_epoch_median": -0.0421849380188597,
+  "star_check_dmag": 0.06622361729954186,
+  "exclude": false
+ },
+ "c4d_250101_021421": {
+  "season": "2024",
+  "band": "g",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": {
+   "sep": 4.5520296190309715,
+   "mag": 23.495033264160156
+  },
+  "zp_minus_epoch_median": -0.03195849795661232,
+  "star_check_dmag": -0.013922903987239565,
+  "exclude": false
+ },
+ "c4d_250101_022320": {
+  "season": "2024",
+  "band": "r",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": {
+   "sep": 4.521230569349819,
+   "mag": 22.0197811126709
+  },
+  "zp_minus_epoch_median": -0.04683419312436854,
+  "star_check_dmag": 0.04413170590230833,
+  "exclude": false
+ },
+ "c4d_250104_011127": {
+  "season": "2024",
+  "band": "i",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": {
+   "sep": 0.36429119732667015,
+   "mag": 23.347566604614258
+  },
+  "zp_minus_epoch_median": -0.018542157279675564,
+  "star_check_dmag": 0.021770881589271828,
+  "exclude": false
+ },
+ "c4d_250110_012250": {
+  "season": "2024",
+  "band": "r",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": null,
+  "zp_minus_epoch_median": -0.018959818007338924,
+  "star_check_dmag": 0.0029616715243981264,
+  "exclude": false
+ },
+ "c4d_250110_013309": {
+  "season": "2024",
+  "band": "i",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": null,
+  "zp_minus_epoch_median": -0.004441699356991791,
+  "star_check_dmag": 0.04651729081807439,
+  "exclude": false
+ },
+ "c4d_250112_011626": {
+  "season": "2024",
+  "band": "r",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": {
+   "sep": 5.881980424958131,
+   "mag": 21.96359634399414
+  },
+  "zp_minus_epoch_median": -0.06928865055540001,
+  "star_check_dmag": -0.058205768274050725,
+  "exclude": false
+ },
+ "c4d_250112_012513": {
+  "season": "2024",
+  "band": "i",
+  "q1_bright_neighbour": false,
+  "q2_calibration": false,
+  "brightest_within_6arcsec": {
+   "sep": 5.826817851913273,
+   "mag": 21.693622589111328
+  },
+  "zp_minus_epoch_median": -0.022743001870463075,
+  "star_check_dmag": 0.036439165530249534,
+  "exclude": false
+ },
+ "c4d_250113_011600": {
+  "season": "2024",
+  "band": "g",
+  "q1_bright_neighbour": false,
+  "q2_calibration": true,
+  "brightest_within_6arcsec": {
+   "sep": 3.5610412825551467,
+   "mag": 23.89409828186035
+  },
+  "zp_minus_epoch_median": -0.7625720466414769,
+  "star_check_dmag": -0.29342603023286473,
+  "exclude": true
+ },
+ "c4d_250113_012454": {
+  "season": "2024",
+  "band": "i",
+  "q1_bright_neighbour": false,
+  "q2_calibration": true,
+  "brightest_within_6arcsec": {
+   "sep": 3.6488608435503087,
+   "mag": 22.701906204223633
+  },
+  "zp_minus_epoch_median": -2.3428447918626922,
+  "star_check_dmag": 0.599537752079684,
+  "exclude": true
+ },
+ "c4d_250114_015158": {
+  "season": "2024",
+  "band": "g",
+  "q1_bright_neighbour": false,
+  "q2_calibration": true,
+  "brightest_within_6arcsec": {
+   "sep": 4.721776171950339,
+   "mag": 23.53360366821289
+  },
+  "zp_minus_epoch_median": -0.3828880081202293,
+  "star_check_dmag": -0.16330841008752034,
+  "exclude": true
+ }
+}
