@@ -21,27 +21,29 @@
 <main>
 <h1>Euclid moving-object catalogue</h1>
 <p class="lede">All 633 tracks from the full survey: 21 known TNOs, 565 candidates kept after vetting and 47 tracks rejected by vetting.
-Search, filter and sort by brightness, motion, distance, grade and follow-up outcome.</p>
-<div class="resources"><a href="data/candidates.json">Full catalogue · JSON</a><a href="survey.html#cat">Selection</a><a href="survey.html#decam">DECam sensitivity</a><a href="p1574.html">P1-574 follow-up</a></div>
-<p><b>Grade B (195)</b> indicates NISP support in a magnitude range where the population test is sensitive. <b>Grade C (370)</b> means the survey checks were inconclusive. DECam recovered only two of six controls, so no track received grade A. These grades exclude later archival work.</p>
+Search, filter and sort by brightness, motion, distance, NISP and DECam results.</p>
+<div class="resources"><a href="data/candidates.json">Full catalogue · JSON</a><a href="survey.html#cat">Selection</a><a href="survey.html#decam">DECam sensitivity</a><a href="survey.html#nisp">NISP controls</a></div>
+<p>Read the two checks separately. NISP measures near-infrared light at the predicted position. DECam searches for a counterpart from Earth. Neither check confirmed an individual candidate.</p>
+<details><summary>How to interpret the results and historical grades</summary>
+<p><b>NISP.</b> The original rule passed 41 of 160 blank tracks (26%). After rejecting outlying exposures and requiring two bands at S/N ≥ 4, 62 of 1,186 passed (5.2%). Only VIS 24.5–25 and 25.5–26 passed the blank-rate test (below 5%). A signal can come from a background source. NISP alone cannot establish motion.</p>
+<p><b>DECam.</b> The search used 31 December 2023, with 30 December as a shallow cross-check. Of 565 candidates, 402 entered the test and 386 of those were too faint. The remaining 163 candidates were outside the test. Only 2 of 6 eligible known objects were recovered, so even possible matches remain doubtful.</p>
+<p><b>Phase 2.</b> No A grades were awarded. B marks 195 signals in eligible bins. C combines 49 below threshold in those bins and 321 in other bins, including 166 with signals. These labels describe survey tests only. They do not rank individual reliability.</p>
+<a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/archive/euclid-ees/PHASE2_REPORT.md">Phase 2 report (Chinese)</a></details>
 <p class="small muted">The original count includes P1-195, flagged as an artefact in a later visual inspection.</p>
 <div class="controls">
   <input id="q" type="search" placeholder="Search name, known designation…" aria-label="Search">
   <select id="fs" aria-label="Status"><option value="">All statuses</option><option value="kept">Kept candidates</option><option value="known">Known TNOs</option><option value="rejected">Rejected</option></select>
-  <select id="fg" aria-label="Grade"><option value="">All grades</option><option value="B">Grade B</option><option value="C">Grade C</option></select>
+  <select id="fn" aria-label="NISP"><option value="">NISP · all</option><option value="yes">Met · eligible</option><option value="no">Below · eligible</option><option value="yes-out">Met · excluded bin</option><option value="no-out">Below · excluded bin</option></select>
+  <select id="fg" aria-label="Grade"><option value="">Phase 2 grades</option><option value="B">Grade B</option><option value="C">Grade C</option></select>
   <select id="fd" aria-label="DECam"><option value="">Any DECam outcome</option></select>
   <label class="small"><input id="fdist" type="checkbox"> distance ≥ 3σ only</label>
   <span id="count" class="small muted"></span>
   <a id="dl" class="small" href="data/candidates.json" download>Download JSON</a>
 </div>
 <div class="card tablewrap" style="padding:0"><table id="ctable"><thead><tr>
-<th data-k="name">Name</th><th data-k="status">Status</th><th data-k="vis">VIS</th><th data-k="rate">Rate ″/h</th><th data-k="pa">PA °</th>
-<th data-k="d_single">Distance AU</th><th data-k="k_sig">Curv. σ</th><th data-k="grade">Grade</th><th data-k="nisp">NISP</th><th data-k="decam">DECam</th>
-<th data-k="ra">RA °</th><th data-k="dec">Dec °</th><th data-k="tile">Tile</th>
-</tr></thead><tbody></tbody></table></div>
-<p class="small muted">Columns: VIS is the median epoch magnitude; distance is the single-exposure curvature distance (with 1σ range) where the
-curvature is ≥ 3σ, otherwise blank — such distances are ±25 % and biased low by selection. "NISP" is shown only for the graded
-candidates; "(bin not valid)" means the result does not count. Positions are at the first epoch (JD ≈ 2460302–2460310).
+<th data-k="name">Name</th><th data-k="status">Status</th><th data-k="vis_phase2">Mean VIS</th><th data-k="nisp">NISP</th><th data-k="decam">DECam</th><th data-k="rate">Rate ″/h</th><th data-k="pa">PA °</th><th data-k="d_single">Distance AU</th><th data-k="k_sig">Curv. σ</th><th data-k="ra">RA °</th><th data-k="dec">Dec °</th><th data-k="tile">Tile</th><th data-k="grade">Phase 2</th></tr></thead><tbody></tbody></table></div>
+<p class="small muted">Columns: mean VIS is the value used for binning in page1.json (vis_phase2 in the download). The original vis field retains the earlier display value; distance is the single-exposure curvature distance (with 1σ range) where the
+curvature is ≥ 3σ, otherwise blank — such distances are ±25 % and biased low by selection. Both checks are shown only for kept candidates. An excluded bin failed the blank-track test. Positions are at the first epoch (JD ≈ 2460302–2460310).
 Sources: <code>data/phase1_tracks.json</code>, <code>phase1_vet.json</code>, <code>single_phase1.json</code>, <code>phase2.json</code>,
 combined by <code>tools/build_site_data.py</code>.</p>
 </main>

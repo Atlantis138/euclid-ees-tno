@@ -22,26 +22,29 @@
 <main>
 <h1>Euclid 移动天体轨迹目录</h1>
 <p class="lede">全巡天共 633 条轨迹：21 个已知 TNO、565 个经审查保留的候选，以及 47 条经审查剔除的轨迹。
-可按亮度、运动、距离、评级和后续结果搜索、筛选和排序。</p>
-<div class="resources"><a href="../data/candidates.json">完整目录 · JSON</a><a href="survey.html#cat">样本筛选</a><a href="survey.html#decam">DECam 灵敏度</a><a href="p1574.html">P1-574 后续观测</a></div>
-<p><b>B 级（195 个）</b>表示在群体检验有区分力的星等区间内获得了 NISP 支持。<b>C 级（370 个）</b>表示巡天检验无法得出结论。DECam 只找回 6 个对照天体中的 2 个，因此没有 A 级。评级不包含后续的跨历元研究。</p>
+可按亮度、运动、距离、NISP 和 DECam 结果搜索、筛选和排序。</p>
+<div class="resources"><a href="../data/candidates.json">完整目录 · JSON</a><a href="survey.html#cat">样本筛选</a><a href="survey.html#decam">DECam 灵敏度</a><a href="survey.html#nisp">NISP 对照检验</a></div>
+<p>两列结果可以分开看。NISP 检查预报位置有没有近红外光，DECam 从地球上寻找对应天体。两项检验都未能单独确认候选。</p>
+<details><summary>如何读懂两项检验和历史分级？</summary>
+<p><b>NISP</b>　原规则下，41/160（26%）的空白轨迹也能通过。剔除异常曝光并要求至少两个波段信噪比达到 4 后，空白通过率降至 62/1,186（5.2%）。只有 VIS 24.5–25 和 25.5–26 两档低于预设的 5%。即便达标，光也可能来自背景源，无法单靠它证明天体在移动。</p>
+<p><b>DECam</b>　主要使用 2023 年 12 月 31 日的影像，30 日的浅图用于交叉检查。565 个候选中，402 个进入检验，其中 386 个太暗。另有 163 个未纳入。符合条件的 6 个已知天体只找回 2 个，因此可能的匹配仍存疑。</p>
+<p><b>阶段 2 历史分级</b>　没有 A 级。B 级为有效档内达标的 195 个。C 级包括有效档内未达标的 49 个，以及其他档的 321 个，后者中有 166 个信号达标。字母只记录当时的检验结果，不能用来给单个候选的可信度排序。</p>
+<a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/archive/euclid-ees/PHASE2_REPORT.md">阶段 2 原始报告</a></details>
 <p class="small muted">目录沿用原始统计口径，包含后续目视检查中被标为伪迹的 P1-195。</p>
 <div class="controls">
   <input id="q" type="search" placeholder="搜索名称或已知天体编号…" aria-label="搜索">
   <select id="fs" aria-label="状态"><option value="">全部状态</option><option value="kept">保留的候选</option><option value="known">已知 TNO</option><option value="rejected">剔除</option></select>
-  <select id="fg" aria-label="分级"><option value="">全部分级</option><option value="B">B 级</option><option value="C">C 级</option></select>
+  <select id="fn" aria-label="NISP"><option value="">全部 NISP 结果</option><option value="yes">达标 · 有效档</option><option value="no">未达标 · 有效档</option><option value="yes-out">达标 · 该档不计</option><option value="no-out">未达标 · 该档不计</option></select>
+  <select id="fg" aria-label="分级"><option value="">阶段 2 原分级</option><option value="B">B 级</option><option value="C">C 级</option></select>
   <select id="fd" aria-label="DECam"><option value="">任意 DECam 结果</option></select>
   <label class="small"><input id="fdist" type="checkbox"> 只看距离 ≥ 3σ</label>
   <span id="count" class="small muted"></span>
   <a id="dl" class="small" href="../data/candidates.json" download>下载 JSON</a>
 </div>
 <div class="card tablewrap" style="padding:0"><table id="ctable"><thead><tr>
-<th data-k="name">名称</th><th data-k="status">状态</th><th data-k="vis">VIS</th><th data-k="rate">速度 ″/h</th><th data-k="pa">方向角 °</th>
-<th data-k="d_single">距离 AU</th><th data-k="k_sig">弯曲 σ</th><th data-k="grade">分级</th><th data-k="nisp">NISP</th><th data-k="decam">DECam</th>
-<th data-k="ra">赤经 °</th><th data-k="dec">赤纬 °</th><th data-k="tile">分块</th>
-</tr></thead><tbody></tbody></table></div>
-<p class="small muted">说明：VIS 为各历元星等的中位数；距离为单次曝光弯曲距离（括号内为 1σ 范围），仅在弯曲 ≥ 3σ 时给出，否则留空——这些距离精度 ±25%，且因选择效应偏低。
-"NISP"只对已分级的候选显示；"（该档不计入）"表示该结果不算数。位置为第一个历元（JD ≈ 2460302–2460310）。点击表头可排序。
+<th data-k="name">名称</th><th data-k="status">状态</th><th data-k="vis_phase2">VIS 均值</th><th data-k="nisp">NISP</th><th data-k="decam">DECam</th><th data-k="rate">速度 ″/h</th><th data-k="pa">方向角 °</th><th data-k="d_single">距离 AU</th><th data-k="k_sig">弯曲 σ</th><th data-k="ra">赤经 °</th><th data-k="dec">赤纬 °</th><th data-k="tile">分块</th><th data-k="grade">原分级</th></tr></thead><tbody></tbody></table></div>
+<p class="small muted">说明：VIS 均值取自阶段 2 分档使用的 page1.json（下载表中的 vis_phase2），原 vis 字段保留旧展示值；距离为单次曝光弯曲距离（括号内为 1σ 范围），仅在弯曲 ≥ 3σ 时给出，否则留空——这些距离精度 ±25%，且因选择效应偏低。
+两项结果仅列出保留候选的检验记录。“该档不计”指该亮度档未通过空白对照检验。位置为第一个历元（JD ≈ 2460302–2460310）。点击表头可排序。
 来源：<code>data/phase1_tracks.json</code>、<code>phase1_vet.json</code>、<code>single_phase1.json</code>、<code>phase2.json</code>，由 <code>tools/build_site_data.py</code> 合并。</p>
 </main>
 <footer>由 <a href="https://github.com/Atlantis138/euclid-ees-tno">Atlantis138/euclid-ees-tno</a> 生成。所有候选均未确认，本项目尚未向 MPC 提交观测。</footer>

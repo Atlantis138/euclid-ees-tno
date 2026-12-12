@@ -36,6 +36,8 @@ def candidates():
     tracks = load("data/phase1_tracks.json")["tracks"]
     vet = load("data/phase1_vet.json")["tracks"]
     vet = {v["name"]: v for v in vet} if isinstance(vet, list) else vet
+    # Use the same rounded mean as 27_nisp.py for Phase 2 bin membership.
+    mean_vis = {t["name"]: t["vis"] for t in load("data/page1.json")["tracks"]}
     p2 = load("data/phase2.json")["tracks"]
     single = {t["name"]: t.get("fit") or {} for t in load("data/single_phase1.json")["tracks"]}
     rows = []
@@ -59,6 +61,7 @@ def candidates():
             "tier": t["tier"],
             "tile": t.get("tile"),
             "ra": r(t["ra0"], 4), "dec": r(t["dec0"], 4),
+            "vis_phase2": mean_vis[name],
             "vis": r(sorted(mags)[len(mags) // 2], 2) if mags else None,
             "rate": r(t["rate"], 3), "pa": r(t["pa"], 1),
             "n_ep": len(t.get("dets") or []),

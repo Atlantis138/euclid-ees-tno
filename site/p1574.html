@@ -18,14 +18,17 @@
   <a class="nl" href="process.html">Methods &amp; records</a>
   <a class="nl lang" data-lang="zh" href="zh/p1574.html" lang="zh-CN">中文</a>
 </nav></header>
-<main>
+<main class="research">
 <h1>P1-574 from Euclid to the Subaru archives</h1>
 <p class="lede">A moving source in six Euclid images links to earlier observations spanning 2016–2023. Two tests anchor the association: a Subaru night withheld from the initial fit and a third-party tracklet, H200024, from 2019 images.</p>
 <p>P1-574 is an unconfirmed candidate with a local identifier. The project has made no MPC submission. The evidence for extending the orbit to 2004 remains inconclusive.</p>
-<section class="card" id="latest"><b>12 December 2026 · Latest results</b><p>The project now uses <b>orbit B</b>. Five positions from 2019 fill a gap inside the 2016–2023 arc. A possible counterpart in the 2010 images remains outside the fit.</p><div class="resources"><a href="#orbit">Four fits</a> <a href="#brightness">Brightness</a> <a href="#cfht2010">2010 correction</a> <a href="#cfht2004">2004 test</a> <a href="#early">Archive search</a></div></section>
-<div class="resources"><a href="data/p1574_orbit.json" download>Adopted B · JSON</a><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/brief/Peng_2026_Euclid-EES_slow-movers_P1-574.pdf">Illustrated brief · PDF</a><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/brief/supplement/astrometry.csv">Astrometry · CSV</a><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/brief/supplement/observation_index.csv">Exposure index</a><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/brief/supplement/orbits.json">Original brief orbits · JSON</a><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/brief/supplement/MISSING.md">Data limitations</a></div>
-<p class="small muted">Sections: <a href="#euclid">Euclid</a> · <a href="#hsc2019">H200024</a> · <a href="#record">Observation record</a> · <a href="#prediction">Out-of-sample prediction</a> · <a href="#orbit">Orbit</a> · <a href="#images">Archival images</a> · <a href="#review">Independent re-analysis</a> · <a href="#survey">Relation to the survey tests</a> · <a href="#open">Open questions</a> · <a href="#originals">Original pages</a></p>
-
+<section class="card" id="latest"><b>12 December 2026 · Latest results</b><p>The project now uses <b>orbit B</b>. Five positions from 2019 fill a gap inside the 2016–2023 arc. A possible counterpart in the 2010 images remains outside the fit.</p></section>
+<nav class="research-index" aria-label="On this page">
+<div><b>Overview</b><a href="#record">Timeline</a><a href="#orbit">Adopted orbit</a><a href="#open">Open questions</a></div>
+<div><b>How the observations fit</b><a href="#euclid">Euclid motion</a><a href="#prediction">Prediction test</a><a href="#hsc2019">H200024</a><a href="#brightness">Brightness</a></div>
+<div><b>Earlier searches</b><a href="#cfht2010">2010</a><a href="#cfht2004">2004</a><a href="#early">Other leads</a></div>
+<div><b>Reference</b><a href="#images">Gallery</a><a href="#review">Review</a><a href="#survey">Survey tests</a><a href="#downloads">Downloads</a><a href="#originals">Archive</a></div>
+</nav>
 <div class="tiles">
   <div class="tile"><div class="v">2016–2023</div><div class="k">adopted observation arc: Euclid, DECam, Subaru, DES</div></div>
   <div class="tile"><div class="v">0.023″</div><div class="k">out-of-sample prediction error on a held-out Subaru night <span class="label">CALC+OBS</span></div></div>
@@ -33,31 +36,7 @@
   <div class="tile"><div class="v">VIS 24.2</div><div class="k">Euclid brightness; 0.198″/h <span class="label">OBS</span></div></div>
 </div>
 
-<h2 id="euclid">Euclid VIS observations</h2>
-<div class="feature">
-  <div><div id="blink"></div></div>
-  <div>
-  <p>P1-574 appears as a point source in all six Euclid VIS stacks of its field, taken over 12.5 hours on 30–31 December 2023, and moves
-  steadily by about 2.5″. The stamps are 9.1″ square with north and east marked; the dots mark the measured position at each epoch.</p>
-  <dl class="kv">
-    <dt>Euclid track</dt><dd>tile 24, Tier 1, six stack epochs, 11 single exposures <span class="label">OBS</span></dd>
-    <dt>Position (first epoch)</dt><dd>RA 12.7246°, Dec +5.8898°, JD 2460309.29</dd>
-    <dt>Brightness</dt><dd>VIS 24.21 (24.10–24.37 by epoch); S/N 34–46 per stack</dd>
-    <dt>Motion</dt><dd>0.198″/h, position angle 76°</dd>
-    <dt>Distance from Euclid alone</dt><dd>37.3 AU (31.5–45.8), curvature detected at 5.4σ <span class="label">CALC</span></dd>
-    <dt>Near-infrared</dt><dd>detected in NISP Y/J/H, S/N 21/23/15 <span class="label">OBS</span></dd>
-    <dt>Known objects</dt><dd>none matches; all 9 551 MPC distant orbits stay more than 600″ away at the 2004, 2016, 2018, 2020 and 2023 epochs <span class="label">CALC</span>. One unlinked MPC tracklet, H200024 (Subaru, 2019-11-01), is strongly associated with P1-574 (<a href="#hsc2019">below</a>)</dd>
-  </dl>
-  <p class="small muted">Stamps: Euclid DR1 VIS stacks, made with the original page's settings by <code>tools/make_p1574_stamps.py</code> (display only).
-  Values: <code>docs/P1-574.md</code> §1.</p>
-  </div>
-</div>
 
-<h2 id="hsc2019">H200024 · Subaru HSC-SSP, 1 November 2019</h2>
-<p><b>The observations strongly support a common identity.</b> A third party reported five g-band positions from Subaru (T09) to the MPC Isolated Tracklet File. The initial 2020–2023 orbit predicted the tracklet within 9″ along track. The original 2016–2023 fit A, computed without these positions, gave a 0.10″ offset in a post-hoc comparison.</p>
-<figure><img src="img/p1574/hsc_ssp_2019-11-01.png" alt="Six HSC-SSP g visits on 2019-11-01" loading="lazy"><figcaption>HSC-SSP PDR3 g warps from 2019-11-01, 16″ boxes, same sky area. The red circle marks the expected position in each visit; the first frame is the visit missing from the tracklet.<span class="src">Source: <code>studies/2026-12-11-p1574-h200024/REPORT.md</code></span></figcaption></figure>
-<p>All six 150 s exposures show a moving source within 0.28″ of the prediction (S/N 4.2–6.1, g ≈ 25.0–25.4), including visit 190194 at 06:09 UTC, absent from the tracklet. Images from 2 October show no stationary counterpart to r ≈ 26. The estimated chance of an unrelated tracklet matching both position and motion that night is ≈3 × 10⁻⁴. The submitter is unknown.</p>
-<div class="resources"><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/brief/supplement/itf_H200024.txt">Five MPC positions</a><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/studies/2026-12-11-p1574-identity-precheck/REPORT.md">Prediction</a><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/studies/2026-12-11-p1574-h200024/REPORT.md">Image measurements</a><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/studies/2026-12-11-p1574-refit-2019/REPORT.md">2019 refit</a></div>
 <h2 id="record">Observation record</h2>
 <p>Each archival epoch was searched at a position predicted from the orbit fitted to the later data. The table gives the follow-up
 measurements and how each epoch is used; the independent re-analysis of the same epochs is summarised <a href="#review">below</a>.</p>
@@ -82,16 +61,6 @@ measurements and how each epoch is used; the independent re-analysis of the same
 <p class="small muted">Source: <code>docs/P1-574.md</code> §2, which cites every report and result file.</p>
 </div>
 
-<h2 id="prediction">The out-of-sample prediction</h2>
-<p>After the 15–17 October 2020 recovery, the orbit and the test protocol were committed (<code>a71e53f</code>) before the images of
-14 October 2020 were opened. P1-574 was found <b>0.023″</b> from the predicted position, with S/N 26.1 in two independent groups of
-exposures, and its measured motion (−2.730, −1.155″/h) matched the prediction (−2.725, −1.148″/h). A position predicted in advance and then
-found to a few hundredths of an arcsecond is the strongest single link between the 2020 and 2023 detections.</p>
-<div class="grid2">
-<figure><img src="archive/euclid-ees/subaru/validation/results/hsc/hsc_holdout_stamps.png" alt="Held-out night stamps" loading="lazy"><figcaption>Held-out night: two groups of Subaru science images, static reference and difference stacks.<span class="src">Source: <code>subaru/validation/REPORT.md</code></span></figcaption></figure>
-<figure><img src="archive/euclid-ees/subaru/validation/results/hsc/hsc_motion.png" alt="Per-exposure positions against the precomputed orbit" loading="lazy"><figcaption>Per-exposure positions against the precomputed orbit; residuals scatter about zero in both axes.</figcaption></figure>
-</div>
-
 <h2 id="orbit">Orbit</h2>
 <p>Fit B combines DES 2016 and 2018, five positions from H200024 in 2019, four Subaru nights in 2020, and Euclid and DECam in 2023 <span class="label">CALC</span>:
 <b>a = 43.07987 ± 0.00463 AU, e = 0.037746 ± 0.000056, i = 0.506379°</b> (χ² 19.91 for 44 degrees of freedom). A low-inclination,
@@ -102,6 +71,7 @@ has not been formally determined. The drawing propagates the adopted fit as a tw
 <div id="orbitchart" class="chart"></div>
 <p class="small muted">Illustration from the heliocentric elements in <code>orbits/p1574.json</code>, drawn by <code>tools/build_site_data.py</code>.</p>
 </div>
+<details class="card"><summary>Compare fits A–D and earlier estimates</summary>
 <div class="card tablewrap"><table>
 <thead><tr><th>Fit</th><th>Data</th><th>a (AU)</th><th>e</th><th>i (°)</th><th>χ²/dof</th></tr></thead>
 <tbody>
@@ -117,15 +87,67 @@ has not been formally determined. The drawing propagates the adopted fit as a tw
 <p class="small muted">B adds five positions to A, increasing χ² by 3.42. All fits include the exploratory DECam 2023 position. The older extended fit in the last row depends on the disputed 2004 epoch. Uncertainties assume a correct linkage and error model.</p></div>
 <p>For each of 13 groups, the team refitted D without that group. With 2010 withheld, the prediction missed the measured position by 0.18″. The agreement checks consistency but cannot establish the source’s identity.</p>
 <figure><img loading="lazy" src="img/p1574/fit-comparison.png" alt="Lower curves on the left mean tighter predictions. At right the cross marks the position selected after inspecting the 2004 images. The original study labelled A as adopted. B is current."><figcaption>Lower curves on the left mean tighter predictions. At right the cross marks the position selected after inspecting the 2004 images. The original study labelled A as adopted. B is current.</figcaption></figure><div class="resources"><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/studies/2026-12-12-p1574-early-search/REPORT.md">Fits and archive report</a> <a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/studies/2026-12-12-p1574-early-search/results/holdout.csv">13 holdouts · CSV</a> <a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/studies/2026-12-12-p1574-early-search/results/fits.json">All fits · JSON</a></div>
+</details>
+
+<h2 id="open">Open questions</h2>
+<ul>
+<li><a href="#brightness">Brightness over four nights</a> may reflect rotation. No period has been measured.</li>
+<li>The project adopted B. Including CFHT 2017 remains an open question.</li>
+<li><b>CFHT 2004.</b> A new independent test could help establish whether the arc extends to 2004.</li>
+<li><b>Calibrated Subaru S/N.</b> Rebuilding the HSC cache with variance planes.</li>
+<li><b>Provenance.</b> The first Subaru search protocol shares a commit with its results; the later protocols were committed first.</li>
+<li><b>Rubin.</b> No public Rubin record of P1-574 as of December 2026. At r ≈ 24.3 it is at Rubin's single-visit limit and inside the survey footprint, so an independent Rubin detection is possible.</li>
+</ul>
+
+<h2 id="euclid">Euclid VIS observations</h2>
+<div class="feature">
+  <div><div id="blink"></div></div>
+  <div>
+  <p>P1-574 appears as a point source in all six Euclid VIS stacks of its field, taken over 12.5 hours on 30–31 December 2023, and moves
+  steadily by about 2.5″. The stamps are 9.1″ square with north and east marked; the dots mark the measured position at each epoch.</p>
+  <dl class="kv">
+    <dt>Euclid track</dt><dd>tile 24, Tier 1, six stack epochs, 11 single exposures <span class="label">OBS</span></dd>
+    <dt>Position (first epoch)</dt><dd>RA 12.7246°, Dec +5.8898°, JD 2460309.29</dd>
+    <dt>Brightness</dt><dd>VIS 24.21 (24.10–24.37 by epoch); S/N 34–46 per stack</dd>
+    <dt>Motion</dt><dd>0.198″/h, position angle 76°</dd>
+    <dt>Distance from Euclid alone</dt><dd>37.3 AU (31.5–45.8), curvature detected at 5.4σ <span class="label">CALC</span></dd>
+    <dt>Near-infrared</dt><dd>detected in NISP Y/J/H, S/N 21/23/15 <span class="label">OBS</span></dd>
+    <dt>Known objects</dt><dd>none matches; all 9 551 MPC distant orbits stay more than 600″ away at the 2004, 2016, 2018, 2020 and 2023 epochs <span class="label">CALC</span>. One unlinked MPC tracklet, H200024 (Subaru, 2019-11-01), is strongly associated with P1-574 (<a href="#hsc2019">below</a>)</dd>
+  </dl>
+  <p class="small muted">Stamps: Euclid DR1 VIS stacks, made with the original page's settings by <code>tools/make_p1574_stamps.py</code> (display only).
+  Values: <code>docs/P1-574.md</code> §1.</p>
+  </div>
+</div>
+
+<h2 id="prediction">The out-of-sample prediction</h2>
+<p>After the 15–17 October 2020 recovery, the orbit and the test protocol were committed (<code>a71e53f</code>) before the images of
+14 October 2020 were opened. P1-574 was found <b>0.023″</b> from the predicted position, with S/N 26.1 in two independent groups of
+exposures, and its measured motion (−2.730, −1.155″/h) matched the prediction (−2.725, −1.148″/h). A position predicted in advance and then
+found to a few hundredths of an arcsecond is the strongest single link between the 2020 and 2023 detections.</p>
+<div class="grid2">
+<figure><img src="archive/euclid-ees/subaru/validation/results/hsc/hsc_holdout_stamps.png" alt="Held-out night stamps" loading="lazy"><figcaption>Held-out night: two groups of Subaru science images, static reference and difference stacks.<span class="src">Source: <code>subaru/validation/REPORT.md</code></span></figcaption></figure>
+<figure><img src="archive/euclid-ees/subaru/validation/results/hsc/hsc_motion.png" alt="Per-exposure positions against the precomputed orbit" loading="lazy"><figcaption>Per-exposure positions against the precomputed orbit; residuals scatter about zero in both axes.</figcaption></figure>
+</div>
+
+<h2 id="hsc2019">H200024 · Subaru HSC-SSP, 1 November 2019</h2>
+<p><b>The observations strongly support a common identity.</b> A third party reported five g-band positions from Subaru (T09) to the MPC Isolated Tracklet File. The initial 2020–2023 orbit predicted the tracklet within 9″ along track. The original 2016–2023 fit A, computed without these positions, gave a 0.10″ offset in a post-hoc comparison.</p>
+<figure><img src="img/p1574/hsc_ssp_2019-11-01.png" alt="Six HSC-SSP g visits on 2019-11-01" loading="lazy"><figcaption>HSC-SSP PDR3 g warps from 2019-11-01, 16″ boxes, same sky area. The red circle marks the expected position in each visit; the first frame is the visit missing from the tracklet.<span class="src">Source: <code>studies/2026-12-11-p1574-h200024/REPORT.md</code></span></figcaption></figure>
+<p>All six 150 s exposures show a moving source within 0.28″ of the prediction (S/N 4.2–6.1, g ≈ 25.0–25.4), including visit 190194 at 06:09 UTC, absent from the tracklet. Images from 2 October show no stationary counterpart to r ≈ 26. The estimated chance of an unrelated tracklet matching both position and motion that night is ≈3 × 10⁻⁴. The submitter is unknown.</p>
+<div class="resources"><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/brief/supplement/itf_H200024.txt">Five MPC positions</a><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/studies/2026-12-11-p1574-identity-precheck/REPORT.md">Prediction</a><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/studies/2026-12-11-p1574-h200024/REPORT.md">Image measurements</a><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/studies/2026-12-11-p1574-refit-2019/REPORT.md">2019 refit</a></div>
+
 <h2 id="brightness">Why did brightness estimates differ?</h2><p>A reversed sign in the DES colour correction and lost flux and filter differences in the old Subaru reduction affected the estimates. After a common stellar calibration and corrections for distance and viewing angle, the measurements pass the studies’ consistency tests.</p><div class="grid2"><div class="card"><b>Reduced magnitude Hᵣ by survey</b><div class="magrow"><span>DES 2016–18</span><span class="range" aria-hidden="true"><i style="left:10.0%;width:18.0%"></i></span><span>7.49 ± 0.09</span></div><div class="magrow"><span>Subaru 2020</span><span class="range" aria-hidden="true"><i style="left:52.0%;width:4.0%"></i></span><span>7.84 ± 0.02</span></div><div class="magrow"><span>DECam 2023</span><span class="range" aria-hidden="true"><i style="left:18.0%;width:28.0%"></i></span><span>7.62 ± 0.14</span></div><div class="small muted">← Brighter · 7.3 to 8.3 mag · Fainter →</div></div><div class="card"><b>Subaru · 63 visits in October 2020</b><div class="magrow"><span>Oct 14</span><span class="range" aria-hidden="true"><i style="left:40.0%;width:4.0%"></i></span><span>7.72 ± 0.02</span></div><div class="magrow"><span>Oct 15</span><span class="range" aria-hidden="true"><i style="left:72.0%;width:8.0%"></i></span><span>8.06 ± 0.04</span></div><div class="magrow"><span>Oct 16</span><span class="range" aria-hidden="true"><i style="left:42.0%;width:10.0%"></i></span><span>7.77 ± 0.05</span></div><div class="magrow"><span>Oct 17</span><span class="range" aria-hidden="true"><i style="left:35.0%;width:14.0%"></i></span><span>7.72 ± 0.07</span></div><div class="small muted">← Brighter · 7.3 to 8.3 mag · Fainter →</div></div></div><p>Smaller magnitudes mean brighter sources. Bars show measurement uncertainties. The source was 0.34 mag fainter on 15 October than on the 14th. Rotation is possible, but four nights do not establish a period.</p><div class="resources"><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/studies/2026-12-12-p1574-photometry/REPORT.md">DES calibration</a> <a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/studies/2026-12-12-p1574-subaru-photometry/REPORT.md">Subaru remeasurement</a></div>
+
 <h2 id="cfht2010">2010 · Correcting the search position</h2><p>Header positions were off by about 16–26″. After alignment to Gaia stars, four frames show a source at the prediction with combined S/N 10.39. The fifth position is only four pixels from the detector edge and was excluded.</p>
 <figure><img loading="lazy" src="img/p1574/cfht2010.png" alt="Top row, original search. Bottom row, first correction with Legacy stars. Circles mark predictions. Gaia independently checked the alignment."><figcaption>Top row, original search. Bottom row, first correction with Legacy stars. Circles mark predictions. Gaia independently checked the alignment.</figcaption></figure><figure><img loading="lazy" src="img/p1574/cfht2010-checks.png" alt="Later deep images disfavor a persistent source as bright as the candidate. At right, recovery of injected sources at different magnitudes."><figcaption>Later deep images disfavor a persistent source as bright as the candidate. At right, recovery of injected sources at different magnitudes.</figcaption></figure>
 <p>At i = 23.66, 954 of 1,000 injection sites passed the signal cuts. At i = 24.11 only 252 passed. These fractions measure sensitivity. The motion comparison was exploratory and a faint blend remains possible.</p><div class="resources"><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/studies/2026-12-12-p1574-cfht2010/REPORT.md">Coordinate audit</a> <a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/studies/2026-12-12-p1574-cfht2010-validation/REPORT.md">Gaia, templates and injections</a></div>
+
 <h2 id="cfht2004">2004 · Why keep three promising nights out of the fit?</h2><p>At the B predictions the three nights give S/N 5.31, 7.91 and 4.82, or 10.59 combined. Of 2,000 nearby translated tracks, 56 had signals at least as strong. The corrected upper rank of 2.85% misses the required threshold below 1%.</p>
 <figure><img loading="lazy" src="img/p1574/cfht2004-offset.png" alt="Exploratory test chosen after viewing the images. The 12 September offset was applied to all nights. CFHT above, later images below."><figcaption>Exploratory test chosen after viewing the images. The 12 September offset was applied to all nights. CFHT above, later images below.</figcaption></figure><details><summary>Compare the two fixed-position tests</summary><figure><img loading="lazy" src="img/p1574/cfht2004-original.png" alt="Initial comparison, top to bottom, A, A plus 2010 and later images."><figcaption>Initial comparison, top to bottom, A, A plus 2010 and later images.</figcaption></figure><figure><img loading="lazy" src="img/p1574/cfht2004-AC.png" alt="Second comparison, A, C and later images. Adopted in both images refers to A at the time."><figcaption>Second comparison, A, C and later images. Adopted in both images refers to A at the time.</figcaption></figure></details><div class="resources"><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/studies/2026-12-12-p1574-cfht2004/REPORT.md">Offset test and July g, z visits</a> <a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/studies/2026-12-12-p1574-early-search/results/measure04.txt">Nightly measurements</a></div>
+
 <h2 id="early">1999–2015 · Other leads</h2><p>Checks of 20 CFHT and 19 DECam images yielded no additional qualifying epoch. Masking one anomalous pixel in 2006 reduced local S/N from 9.76 to 4.77. The 2014 CFHT frames span just three minutes. Template subtraction reduced 2015 DECam S/N from 5.61 to 2.94.</p>
 <figure><img loading="lazy" src="img/p1574/early-diagnostics.png" alt="Top, the 2006 detector image, masked image and later deep image. Bottom, the three short exposures from 2014."><figcaption>Top, the 2006 detector image, masked image and later deep image. Bottom, the three short exposures from 2014.</figcaption></figure>
 <p>Many frames were too shallow to recover even injected sources reliably. The SMOKA connection failed, leaving Suprime-Cam coverage incomplete.</p><div class="resources"><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/studies/2026-12-12-p1574-early-search/REPORT.md">Search and limitations</a> <a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/studies/2026-12-12-p1574-early-search/results/ephemeris.csv">Ephemerides · CSV</a></div>
+
 <h2 id="images">Archival images</h2>
 <h3>Subaru HSC, October 2020</h3>
 <p>Starting from the 2023 arc, the HSC Legacy Archive images of 15–17 October 2020 were searched along the predicted path.
@@ -192,15 +214,9 @@ brightness bin (VIS 23.0–24.5) is one where blank positions pass too often for
 line (S/N 6.95, 42.98 ± 0.06 AU in the survey analysis) is recorded as doubtful, because DECam recovered only two of six controls and because
 P1-574 was the pilot target. These survey-stage ratings are separate from the archival follow-up on this page.</p>
 
-<h2 id="open">Open questions</h2>
-<ul>
-<li><a href="#brightness">Brightness over four nights</a> may reflect rotation. No period has been measured.</li>
-<li>The project adopted B. Including CFHT 2017 remains an open question.</li>
-<li><b>CFHT 2004.</b> A new pre-registered test could decide whether the arc extends to 2004.</li>
-<li><b>Calibrated Subaru S/N.</b> Rebuilding the HSC cache with variance planes.</li>
-<li><b>Provenance.</b> The first Subaru search protocol shares a commit with its results; the later protocols were committed first.</li>
-<li><b>Rubin.</b> No public Rubin record of P1-574 as of December 2026. At r ≈ 24.3 it is at Rubin's single-visit limit and inside the survey footprint, so an independent Rubin detection is possible.</li>
-</ul>
+<h2 id="downloads">Data and earlier brief</h2>
+<p>The first link gives the current orbit. The PDF and its supplements preserve the earlier analysis.</p>
+<div class="resources"><a href="data/p1574_orbit.json" download>Adopted B · JSON</a><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/brief/Peng_2026_Euclid-EES_slow-movers_P1-574.pdf">Illustrated brief · PDF</a><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/brief/supplement/astrometry.csv">Astrometry · CSV</a><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/brief/supplement/observation_index.csv">Exposure index</a><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/brief/supplement/orbits.json">Original brief orbits · JSON</a><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/brief/supplement/MISSING.md">Data limitations</a></div>
 
 <h2 id="originals">Original follow-up pages (Chinese, archived unchanged)</h2>
 <div class="grid3">

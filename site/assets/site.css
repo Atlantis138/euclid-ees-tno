@@ -76,7 +76,6 @@ summary { cursor: pointer; color: var(--ink); font-weight: 600; }
 .controls input, .controls select { background: var(--surface); color: var(--ink); border: 1px solid var(--axis); border-radius: 6px; padding: 6px 8px; font: inherit; font-size: 14px; }
 #ctable th { cursor: pointer; user-select: none; white-space: nowrap; }
 #ctable td { font-variant-numeric: tabular-nums; white-space: nowrap; }
-#ctable tr.hl td { background: rgba(51,140,237,.12); }
 .lightbox { position: fixed; inset: 0; background: rgba(0,0,0,.9); display: none; align-items: center; justify-content: center; z-index: 100; cursor: zoom-out; padding: 20px; }
 .lightbox img { max-width: 100%; max-height: 100%; background: #fff; }
 footer { max-width: 1120px; margin: 0 auto; padding: 20px; color: var(--ink2); font-size: 13px; border-top: 1px solid var(--grid); }
@@ -116,4 +115,18 @@ main code { overflow-wrap: anywhere; }
 @media (max-width: 410px) {
   .grid2 { grid-template-columns: minmax(0, 1fr); }
   .magrow { font-size: 12px; }
+}
+
+/* Keep section links clear of the wrapping site header. */
+.research [id] { scroll-margin-top: 7rem; }
+.research-index { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin: 1.5rem 0; }
+.research-index div { display: flex; flex-direction: column; gap: .3rem; border-top: 2px solid var(--axis); padding-top: .65rem; }
+.research-index a { text-decoration: none; }
+.research-index a:hover { text-decoration: underline; }
+.research details[open] summary { margin-bottom: 1rem; }
+#ctable :is(th, td):first-child { position: sticky; left: 0; background: var(--surface); border-right: 1px solid var(--grid); }
+@media (max-width: 740px) {
+  .research-index { grid-template-columns: repeat(2, 1fr); }
+  .research [id] { scroll-margin-top: 9rem; }
+  .controls :is(input, select) { max-width: 100%; }
 }
