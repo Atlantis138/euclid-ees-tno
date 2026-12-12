@@ -148,14 +148,14 @@ function chartOrbit(id, o) {
   el("path", { d: seg(p => p[0] <= 2016.5), fill: "none", stroke: C.c2, "stroke-width": 2, "stroke-dasharray": "5 5" }, svg);
   el("path", { d: seg(p => p[0] >= 2016.5 && p[0] <= 2024), fill: "none", stroke: C.c2, "stroke-width": 2 }, svg);
   el("path", { d: seg(p => p[0] >= 2024), fill: "none", stroke: C.c2, "stroke-width": 2, "stroke-dasharray": "5 5" }, svg);
-  const verdict = ZH ? { "2003": "Codex 留作检验；复核不支持", "2004": "在 Codex 的扩展拟合中；复核：证据不足（p ≈ 0.08）；未纳入采用的轨道",
+  const verdict = ZH ? { "2003": "CFHT 未能重现", "2004": "CFHT 对照检验未通过，未用于 B",
     "2006": "CFHT 单张图像有异常像素", "2010": "CFHT 单夜信号，未用于 B",
-    "2016": "DES：用于采用的轨道；复核：事后统计支持", "2017": "CFHT 两项分析均检出，未用于 B", "2018": "DES：用于采用的轨道；复核：事后统计支持",
+    "2016": "DES 用于轨道 B", "2017": "CFHT 两项分析均检出，未用于 B", "2018": "DES 用于轨道 B",
     "2019": "Subaru 11 月 H200024 的五个位置已用于 B", "2020": "Subaru HSC：三夜联合 S/N 27.8；冻结轨道对留出一夜的预报误差 0.023″", "2023": "Euclid 发现历元",
     "2024": "DECam：留作检验，信号弱", "2025": "DECam：无约束（深度不足）" } :
-    { "2003": "Held out by Codex; not supported by the review", "2004": "In Codex's extended fit; review: insufficient evidence (p ≈ 0.08); not in the adopted orbit",
+    { "2003": "CFHT signal could not be reproduced", "2004": "CFHT failed the control test, excluded from B",
     "2006": "CFHT single frame with a pixel spike", "2010": "CFHT single night, excluded from B",
-    "2016": "DES: in the adopted orbit; review: support (post hoc)", "2017": "CFHT detected in both analyses, excluded from B", "2018": "DES: in the adopted orbit; review: support (post hoc)",
+    "2016": "DES used in orbit B", "2017": "CFHT detected in both analyses, excluded from B", "2018": "DES used in orbit B",
     "2019": "Subaru H200024, five November positions used in B", "2020": "Subaru HSC: joint S/N 27.8 over three nights; frozen orbit predicted the held-out night to 0.023″", "2023": "Euclid discovery epoch",
     "2024": "DECam: held out, weak signal", "2025": "DECam: no constraint (too shallow)" };
   o.epochs.forEach((p, i) => {
@@ -167,7 +167,7 @@ function chartOrbit(id, o) {
     const [fx, fy] = P([p.x, p.y]);
     hover(el("circle", { cx: fx, cy: fy, r: 8, fill: "transparent" }, svg), `<b>${p.label}</b> · r = ${p.r} AU (${tr("model", "模型")})<br>${verdict[p.label] || ""}`);
   });
-  txt(svg, 532, 536, tr(`Period ≈ ${Math.round(o.period_yr)} yr; 2016–2023 ≈ 2.6 % of it`, `周期约 ${Math.round(o.period_yr)} 年；2016–2023 约占 2.6%`));
+  txt(svg, 532, 536, tr(`2016–2023 ≈ 2.6% of orbit`, `2016–2023 约占周期的 2.6%`));
 }
 
 // ---- 5. Review controls: small multiples, each on its own axis ----
@@ -287,7 +287,11 @@ function euclidBlink(id, m) {
 // ---- image lightbox ----
 document.addEventListener("DOMContentLoaded", () => {
   const lb = document.createElement("div"); lb.className = "lightbox"; const li = document.createElement("img"); lb.appendChild(li); document.body.appendChild(lb);
-  lb.addEventListener("click", () => lb.style.display = "none");
+  const close = () => { lb.style.display = "none"; };
+  lb.addEventListener("click", close);
+  document.addEventListener("keydown", e => {
+    if (e.key === "Escape" && lb.style.display === "flex") close();
+  });
   document.querySelectorAll("figure img").forEach(img => img.addEventListener("click", () => { li.src = img.src; li.alt = img.alt; lb.style.display = "flex"; }));
 });
 

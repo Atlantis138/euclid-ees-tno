@@ -179,3 +179,87 @@ h1, h2, .metrics .k { text-wrap: balance; }
 .metrics a .k { color: #b8cfeb; }
 .rates small { display: block; font-size: .88em; color: #bcbcbc; }
 #sky-map { max-width: 790px; margin-inline: auto; aspect-ratio: 840 / 530; }
+
+/* Observation timeline */
+.epoch { position: relative; margin-left: 7px; padding: 0 0 28px 26px; border-left: 2px solid var(--grid); display: flow-root; }
+.epoch::before { content: ""; position: absolute; left: -8px; top: .63rem; width: 10px; height: 10px; border: 2px solid #aaa; background:var(--page); border-radius:50%; }
+.epoch.used::before { background: #5dd4ae; border-color:#5dd4ae; }
+.epoch header { display:flex; gap: 6px 16px; flex-wrap:wrap; align-items:center; }
+.epoch header h3 { font-size:20px; margin:0; }
+.epoch header span { font-size:13px; color:#c2c7d0; padding:2px 10px; border:1px solid var(--axis); border-radius:15px; }
+.epoch.used header span { color:#81e1c4; border-color:#2b6956; }
+.epoch h4 { font-size:17px; margin:20px 0 8px; }
+.epoch p { max-width:82ch; line-height:1.75; }
+html[lang^="zh"] .epoch p { max-width:48em; }
+.epoch > figure img, .epoch details figure img { max-height:440px; }
+.epoch details .card { max-width:560px; }
+.epoch summary { color:var(--link); }
+.epoch .resources { margin-bottom:8px; }
+.back-years { display:block; text-align:right; font-size:14px; }
+.research [id] { scroll-margin-top: 1rem; }
+@media (max-width:760px) {
+  .epoch { padding-left:14px; }
+  .epoch header h3 { font-size:18px; }
+  .epoch::before { top:7px; }
+  .epoch .feature, .epoch .grid2 { grid-template-columns:minmax(0,1fr); }
+  .epoch .kv { grid-template-columns: minmax(0,1fr); }
+  .epoch figure { padding:8px; }
+  .epoch header span { padding:1px 7px; }
+  .epoch .card { padding:10px; }
+  .research [id] { scroll-margin-top: 2rem; }
+}
+
+.track-jumps, .film-head, .film-actions { display:flex; flex-wrap:wrap; align-items:center; gap:8px 16px; }
+.track-jumps { margin:18px 0; }
+.track-jumps + h2 { margin-top:18px; }
+.epoch-table td { white-space:nowrap; font-variant-numeric:tabular-nums; }
+.epoch-table tr td:first-child { position:sticky; left:0; background:var(--page); }
+.trajectory h3 { margin-top:0; }
+.trajectory .card { min-width:0; }
+.trajectory .card p { font-size:14px; line-height:1.65; }
+#skytrack svg, .parallax-pair svg { width:100%; display:block; }
+#skytrack text, .parallax-pair text { fill:#c9d3df; font-size:17px; }
+#skytrack text.yeartext { fill:#ffc078; font-weight:650; }
+.parallax-pair { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+.parallax-pair > div { border:1px solid var(--grid); border-radius:10px; background:var(--surface); padding:6px; }
+.film { padding:12px; background:#14191f; border:1px solid #2d353e; border-radius:10px; margin:12px 0; }
+.film-head { justify-content:space-between; }
+.film-row { display:flex; overflow-x:auto; gap:7px; margin:10px 0; scroll-snap-type:x proximity; }
+.film button { border:1px solid #455464; background:#202833; border-radius:6px; cursor:pointer; padding:6px 10px; color:var(--ink); font:inherit; font-size:13px; }
+.film-row button { min-width:0; padding:0 0 4px; border:0; flex:1 0 105px; max-width:205px; font-variant-numeric:tabular-nums; scroll-snap-align:start; }
+.film button:hover { background:#2c4767; }
+.film button:focus-visible { outline:2px solid var(--link); outline-offset:-2px; }
+.film-actions { gap:6px 10px; }
+.film-actions small { color:#c5ccd6; }
+.plate { display:block; position:relative; aspect-ratio:1; margin-bottom:5px; background:#363a40; }
+.plate img { display:block; width:100%; height:100%; }
+.plate i { position:absolute; transform:translate(-50%,-50%); width:17%; aspect-ratio:1; border-radius:50%; border:1.5px solid #fc6c11; box-shadow:0 0 1px #421c08; }
+.unmarked .plate i { display:none; }
+.frame-dialog { width:min(92vw,560px,76vh); max-height:95dvh; background:#131a23; color:var(--ink); border:1px solid #526173; border-radius:12px; padding:14px; }
+.frame-dialog::backdrop { background:#000c; }
+.frame-dialog .plate, .frame-dialog .film-actions { margin-top:10px; }
+.frame-dialog p { margin:6px 0 0; }
+.frame-dialog .small { overflow-wrap:anywhere; }
+.epoch > details { margin-block:15px; }
+@media(max-width:760px) {
+  .trajectory, .parallax-pair { grid-template-columns:minmax(0,1fr); }
+  .film { padding:8px; }
+  .film-row button { flex-basis:110px; }
+  .film-head { gap:2px 10px; }
+  .film-head b { font-size:14px; }
+  .epoch-table td { font-size:13px; }
+  #skytrack text { font-size:23px; }
+  .trajectory .card { margin:0; padding:10px; }
+}
+
+#orbitchart { overflow-x:auto; }
+#orbitchart text { font-size:16px; }
+#orbitchart text.lbl { font-size:15px; }
+.stack-view { display:grid; grid-template-columns:minmax(145px,210px) 1fr; gap:18px; align-items:center; }
+.stack-view .plate { margin:0; }
+.stack-view i { top:50%; left:50%; pointer-events:none; }
+@media (max-width:560px) {
+  .stack-view { grid-template-columns:1fr; gap:6px; }
+  .stack-view .plate { width:192px; margin:auto; }
+}
+@media(max-width:520px) { #orbitchart svg { min-width:485px; } }
