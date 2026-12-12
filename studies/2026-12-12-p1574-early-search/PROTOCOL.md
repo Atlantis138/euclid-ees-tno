@@ -10,3 +10,6 @@ After metadata and orbit fits, before new pixels. See config/cfht.json for all 2
 ### A2 2026-12-12T09:59:44+00:00 DECam and local diagnostics
 Before new DECam pixels, after header checks. Use all unique instcal griz exposures ≥30 s within 1.18° with predicted center on a chip via coarse C track and FITS WCS. Use exact C topocentric prediction and same gates, calibration and season statistic as A1. Duplicate versions preferentially v1. Inspect flags from image values, no external DQ in primary.
 Post hoc CFHT diagnostics after edge extremes in 2003, S/N 9.03 in 862954p and 4.88 jointly in 2014. Refit local Gaussian with planar sky, check nearby detector structure, PSF width and centroid consistency. Repeat translated controls with deep static mask. No upgrades.
+
+### A3 2026-12-12T10:02:12+00:00 • exploratory template sensitivity
+After all A1/A2 results, including 2006 one-pixel spike, 2015 r deep S/N 3.22 and unusable 2003 edge backgrounds. Compare at fixed C, homogeneous Gaussian resolution in sky units using matched-filter widths, stellar scaling and aligned controls, primary results unchanged. Use local medians for sky, exclude gross noise anomalies and clip isolated positive outliers. Pixel-inject empirical trailed sources at a subset of valid positions to check linear response. Legacy coadds may include the same DECam data. No independent upgrade.
