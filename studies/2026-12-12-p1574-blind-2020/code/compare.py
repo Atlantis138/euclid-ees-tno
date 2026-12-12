@@ -60,13 +60,18 @@ def cmd_run(a):
         per_node = []
         for k in range(len(records)):
             sel = node == k
-            worst, rates = 0., []
+            worst, rates, chi2 = 0., [], 0.
             for t in l["tracklets"]:
                 i = idx[t["t_jd"]]
                 cosd = np.cos(np.deg2rad(t["dec"]))
                 dE = (pos[sel, i, 0] - t["ra"]) * 3600 * cosd
                 dN = (pos[sel, i, 1] - t["dec"]) * 3600
                 worst = max(worst, float(np.hypot(dE, dN).min()))
+                if a.posthoc:  # post hoc: Mahalanobis about the draw mean, draw covariance + measurement 0.15" per axis
+                    X = np.c_[dE[1:], dN[1:]]
+                    mu = X.mean(0)
+                    C = np.cov(X.T) + np.eye(2) * 0.15 ** 2
+                    chi2 += float(mu @ np.linalg.solve(C, mu))
             # rate: positional velocity between the outer linked nights vs the family nominal over the same interval
             a_, b_ = l["tracklets"][0], l["tracklets"][-1]
             dt = (b_["t_jd"] - a_["t_jd"]) * 24
@@ -75,11 +80,19 @@ def cmd_run(a):
             nom = np.flatnonzero(sel)[0]
             pa, pb = pos[nom, idx[a_["t_jd"]]], pos[nom, idx[b_["t_jd"]]]
             v_fam = np.array([(pb[0] - pa[0]) * 3600 * cosd, (pb[1] - pa[1]) * 3600]) / dt
-            per_node.append((worst, float(np.hypot(*(v_obs - v_fam))), float(records[k][0])))
+            per_node.append((worst, float(np.hypot(*(v_obs - v_fam))), float(records[k][0]), chi2))
         per_node = np.array(per_node)
         okk = (per_node[:, 0] <= E["pos_tol_arcsec_max"]) & (per_node[:, 1] <= E["rate_tol_arcsec_per_h"])
         best = int(np.argmin(per_node[:, 0]))
-        out.append(dict(nights=l["nights"], joint_snr=l["joint_snr"], ref_radec=l["ref_radec"],
+        ph = {}
+        if a.posthoc:
+            from scipy.stats import chi2 as C2
+            lim = float(C2.ppf(0.997, 2 * len(l["tracklets"])))
+            okp = (per_node[:, 3] <= lim) & (per_node[:, 1] <= E["rate_tol_arcsec_per_h"])
+            bp = int(np.argmin(per_node[:, 3] + 1e6 * (per_node[:, 1] > E["rate_tol_arcsec_per_h"])))
+            ph = dict(posthoc_compatible=bool(okp.any()), posthoc_chi2_limit=lim, posthoc_best_chi2=float(per_node[bp, 3]),
+                      posthoc_best_rv=float(per_node[bp, 2]), posthoc_best_rate_diff=float(per_node[bp, 1]))
+        out.append(dict(ph, nights=l["nights"], joint_snr=l["joint_snr"], ref_radec=l["ref_radec"],
                         mags=[t["mag"] for t in l["tracklets"]],
                         compatible=bool(okk.any()), n_compatible_nodes=int(okk.sum()),
                         best_node_rv=per_node[best, 2], best_max_offset_arcsec=per_node[best, 0],
@@ -89,10 +102,13 @@ def cmd_run(a):
                n_compatible=sum(o["compatible"] for o in out),
                outcome={0: "not recovered", 1: "unique"}.get(sum(o["compatible"] for o in out), "ambiguous"),
                movers=out)
-    (OUT / ("euclid_comparison.json" if a.mode == "real" else f"euclid_comparison_{a.mode}.json")).write_text(json.dumps(res, indent=1) + "\n")
+    if a.posthoc:
+        res["n_posthoc_compatible"] = sum(o["posthoc_compatible"] for o in out)
+    name = "euclid_comparison" + ("" if a.mode == "real" else f"_{a.mode}") + ("_posthoc" if a.posthoc else "")
+    (OUT / f"{name}.json").write_text(json.dumps(res, indent=1) + "\n")
     print(json.dumps({k: v for k, v in res.items() if k != "movers"}, indent=1))
     for o in out:
-        if o["compatible"] or o["best_max_offset_arcsec"] < 5:
+        if o["compatible"] or o.get("posthoc_compatible"):
             print(json.dumps(o))
 
 
@@ -100,6 +116,7 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("step", choices=["setup", "run"])
     p.add_argument("--kernel", type=Path, default=Path("/tmp/euclid-ees-tno-work/kernels/de440s.bsp"))
+    p.add_argument("--posthoc", action="store_true", help="add the post-hoc Mahalanobis criterion")
     p.add_argument("--mode", default="real", choices=["real", "scramble"], help="scramble: post-hoc control")
     p.add_argument("--work", type=Path, default=Path("/tmp/euclid-ees-tno-work/blind2020-compare"))
     a = p.parse_args()
