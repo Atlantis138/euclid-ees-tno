@@ -1,7 +1,8 @@
 # Methods
 
-A coherent description of the methods as they stand at the end of the archived work.
-Rule IDs refer to `docs/CONSTRAINTS.md`. Code paths are under `archive/euclid-ees/`.
+Near quadrature, Euclid’s acceleration produces measurable curvature in the apparent motion of distant objects. The survey uses that curvature to estimate distances. Ground-based images provide a second line of sight and, for P1-574, a longer time baseline.
+
+[Survey results](RESULTS.md) · [Calibration and selection rules](CONSTRAINTS.md) · [Reproduction guide](REPRODUCIBILITY.md). Code paths below are relative to [the original analysis](../archive/euclid-ees/).
 
 ## 1. Data
 
@@ -44,7 +45,7 @@ where a ground station sees the object (E-01). Images are shift-stacked along th
 motion. A matched filter is sampled along the locus. Peaks that coincide with static
 sources in Euclid VIS or LS DR10 are vetoed (E-02), and the flux must agree with VIS. The off-line
 offset and the projected Δ follow. Blank windows (shifted loci) give the false-alarm rate.
-A method gate on known objects must pass before candidate verdicts are allowed (E-03, E-07).
+Known TNOs test the recovery efficiency. Only two of six eligible controls were recovered in the full survey, so candidate matches remain doubtful.
 
 ## 5. Archival precovery and orbit fitting (`subaru/code`, `subaru/validation/code`, `subaru/des/code`)
 
@@ -53,7 +54,7 @@ A method gate on known objects must pass before candidate verdicts are allowed (
 - **Image search:** PSF-matched filtering of background-subtracted images. Static templates come from other nights or from Legacy Surveys. Shifted and rotated control tracks are used. Pixel and template injections measure sensitivity.
 - **Acceptance:** joint and per-group S/N thresholds; a point-source shape; no static counterpart; consistent flux; then a held-out prediction test before an epoch enters the fit.
 
-## 6. Zero-trust review (`review574/code`)
+## 6. Independent image and orbit analysis (`review574/code`)
 
 Independent implementation: REBOUND IAS15 orbit with Horizons station vectors, checked
 against Horizons for 2013 SE106 to within 0.004″ (R2). A line of variations (LOV) is built from the 2020
@@ -66,5 +67,5 @@ Protocols are frozen in `R3_PROTOCOL.md`, with the amendments disclosed (O-04 to
 - Track arcs within the EES last only 4–18 h, so EES cannot give orbits (`RESULTS.md §6`).
 - Distances from curvature are biased low when selected on significance (P0 report §3.6).
 - Static vetoes based on catalogues leave heavy-tailed residuals (`RESULTS.md §6`).
-- The DECam gate denominators included blended objects (E-09). The gate's pass criteria did not account for VIS→r colour.
+- The DECam control samples included blended objects (E-09). The recovery criteria did not account for VIS→r colour.
 - Fake-object efficiencies omit losses to diffraction spikes (`RESULTS.md §3`).

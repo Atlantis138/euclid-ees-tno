@@ -19,12 +19,12 @@
   <a class="nl lang" data-lang="zh" href="zh/candidates.html" lang="zh-CN">中文</a>
 </nav></header>
 <main>
-<h1>Phase 1 track catalogue</h1>
+<h1>Euclid moving-object catalogue</h1>
 <p class="lede">All 633 tracks from the full survey: 21 known TNOs, 565 candidates kept after vetting and 47 tracks rejected by vetting.
 Search, filter and sort by brightness, motion, distance, grade and follow-up outcome.</p>
-<p class="note">Candidates are unconfirmed detections. Grade B: NISP support in a brightness bin where the NISP test discriminates.
-Grade C: the Phase 2 tests gave no usable evidence for that track, which says nothing against it. DECam outcomes carry the qualifier
-"doubtful", because the survey-wide DECam method gate was not met (<a href="survey.html#decam">details</a>).</p>
+<div class="resources"><a href="data/candidates.json">Full catalogue · JSON</a><a href="survey.html#cat">Selection</a><a href="survey.html#decam">DECam sensitivity</a><a href="p1574.html">P1-574 follow-up</a></div>
+<p><b>Grade B (195)</b> indicates NISP support in a magnitude range where the population test is sensitive. <b>Grade C (370)</b> means the survey checks were inconclusive. DECam recovered only two of six controls, so no track received grade A. These grades exclude later archival work.</p>
+<p class="small muted">The original count includes P1-195, flagged as an artefact in a later visual inspection.</p>
 <div class="controls">
   <input id="q" type="search" placeholder="Search name, known designation…" aria-label="Search">
   <select id="fs" aria-label="Status"><option value="">All statuses</option><option value="kept">Kept candidates</option><option value="known">Known TNOs</option><option value="rejected">Rejected</option></select>
@@ -45,7 +45,7 @@ candidates; "(bin not valid)" means the result does not count. Positions are at 
 Sources: <code>data/phase1_tracks.json</code>, <code>phase1_vet.json</code>, <code>single_phase1.json</code>, <code>phase2.json</code>,
 combined by <code>tools/build_site_data.py</code>.</p>
 </main>
-<footer>Built from <a href="https://github.com/Atlantis138/euclid-ees-tno">Atlantis138/euclid-ees-tno</a>. All candidates are unconfirmed and none has been reported to the MPC.</footer>
+<footer>Built from <a href="https://github.com/Atlantis138/euclid-ees-tno">Atlantis138/euclid-ees-tno</a>. All candidates are unconfirmed and this project has made no MPC submission.</footer>
 <script src="assets/candidates.js"></script>
 </body>
 </html>

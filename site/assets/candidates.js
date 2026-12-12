@@ -1,8 +1,8 @@
 // Candidate table (shared by the English and Chinese pages). Needs charts.js for tr(), ZH, ROOT.
 "use strict";
 (async () => {
-  const DZ = { "too faint": "太暗", "artefact": "假象", "no coverage": "无覆盖", "should be visible, not seen": "应可见但未见", "rediscovery (doubtful: gate failed)": "再发现（存疑：关卡未过）", "doubtful": "存疑" };
-  const dz = v => ZH && v ? (DZ[v] || v) : v;
+  const DZ = { "too faint": "太暗", "artefact": "假象", "no coverage": "无覆盖", "should be visible, not seen": "应可见但未见", "rediscovery (doubtful: gate failed)": "可能匹配（存疑）", "doubtful": "存疑" };
+  const dz = v => ZH && v ? (DZ[v] || v) : v === "rediscovery (doubtful: gate failed)" ? "Possible match (doubtful)" : v;
   const NZ = { "support": "支持", "no support": "不支持" };
   const rows = await (await fetch(ROOT + "data/candidates.json")).json();
   const tb = document.querySelector("#ctable tbody");

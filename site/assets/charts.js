@@ -66,13 +66,13 @@ function vgrid(svg, x, ticks, y0, y1) { for (const t of ticks) el("line", { x1: 
 // ---- 1. Survey funnel (horizontal bars; magnitude job) ----
 function chartFunnel(id) {
   const rows = [
-    [tr("Linked tracks (Phase 1)", "关联出的轨迹（阶段 1）"), 633, tr("All tracks linked over 16.01 deg² of EES VIS stacks", "在 16.01 平方度 EES VIS 叠加图上关联出的全部轨迹")],
+    [tr("Linked tracks", "关联轨迹"), 633, tr("All tracks linked over 16.01 deg² of EES VIS stacks", "在 16.01 平方度 EES VIS 叠加图上关联出的全部轨迹")],
     [tr("Unidentified tracks", "未识别轨迹"), 612, tr("Not matched to any known object (21 known TNOs were recovered)", "与任何已知天体都不匹配（另找回 21 个已知 TNO）")],
     [tr("Kept after visual vetting", "目视审核后保留"), 565, tr("Passed frozen vetting rules 1–4; 47 rejected", "通过冻结的审核规则 1–4；剔除 47 条")],
     [tr("Single-exposure distance fit", "单次曝光距离拟合"), 177, tr("Kept candidates with a single-exposure fit; method validated on 21 known TNOs (p = 0.64)", "有单次曝光拟合的保留候选；方法用 21 个已知 TNO 验证（p = 0.64）")],
     [tr("Distance with ≥ 3σ curvature", "弯曲 ≥ 3σ 的距离"), 86, tr("24–59 AU (±25 %); biased low by selection", "24–59 AU（±25%）；因选择效应偏低")],
-    [tr("Grade B (NISP support in a valid bin)", "B 级（有效档内有 NISP 支持）"), 195, tr("Phase 2: NISP support in a bin where the test is valid (population-level evidence)", "阶段 2：在检验有效的亮度档内有 NISP 支持（群体层面的证据）")],
-    [tr("Grade A (requires a passed DECam gate)", "A 级（需 DECam 关卡通过）"), 0, tr("The DECam method gate was not met (2/6), so grade A was not available in Phase 2", "DECam 方法关卡未达到（2/6），阶段 2 未设 A 级")],
+    [tr("Grade B (NISP support in a valid bin)", "B 级（有效档内有 NISP 支持）"), 195, tr("NISP support in a bin where the test is valid (population-level evidence)", "在检验有效的亮度档内有 NISP 支持（群体层面的证据）")],
+    [tr("Grade A (requires reliable DECam recovery)", "A 级（需可靠的 DECam 检出）"), 0, tr("DECam recovered only 2 of 6 known objects, so no candidate received grade A", "DECam 仅找回 6 个已知天体中的 2 个，因此没有 A 级候选体")],
   ];
   const W = 760, rowH = 34, L = ZH ? 230 : 280, R = 60, H = rows.length * rowH + 30;
   const svg = svgIn(id, W, H); if (!svg) return;
@@ -123,8 +123,8 @@ function chartNisp(id, bins) {
 // ---- 3. Phase 2 DECam outcomes (bars, sorted) ----
 function chartDecam(id, counts) {
   const zh = { "too faint": "太暗", "artefact": "假象", "no coverage": "无覆盖", "should be visible, not seen": "应可见但未见",
-    "rediscovery (doubtful: gate failed)": "再发现（存疑：关卡未过）", "doubtful": "存疑" };
-  const rows = Object.entries(counts).sort((a, b) => b[1] - a[1]).map(([k, v]) => [ZH ? (zh[k] || k) : k, v]);
+    "rediscovery (doubtful: gate failed)": "可能匹配（存疑）", "doubtful": "存疑" };
+  const rows = Object.entries(counts).sort((a, b) => b[1] - a[1]).map(([k, v]) => [ZH ? (zh[k] || k) : k === "rediscovery (doubtful: gate failed)" ? "Possible match (doubtful)" : k, v]);
   const W = 760, rowH = 30, L = 270, R = 60, H = rows.length * rowH + 30;
   const svg = svgIn(id, W, H); if (!svg) return;
   const x = scale(0, 400, L, W - R);
@@ -178,11 +178,11 @@ function chartOrbit(id, o) {
   txt(svg, tx - 12, ty + 4, tr("adopted arc 2016–2023", "采用的观测弧 2016–2023"), { "text-anchor": "end", class: "lbl" });
   const verdict = ZH ? { "2003": "Codex 留作检验；复核不支持", "2004": "在 Codex 的扩展拟合中；复核：证据不足（p ≈ 0.08）；未纳入采用的轨道",
     "2016": "DES：用于采用的轨道；复核：事后统计支持", "2017": "CFHT：两项独立分析均检出", "2018": "DES：用于采用的轨道；复核：事后统计支持",
-    "2019": "Subaru：无约束", "2020": "Subaru HSC：三夜联合 S/N 27.8；冻结轨道对留出一夜的预报误差 0.023″", "2023": "Euclid 发现历元",
+    "2019": "Subaru：10 月无约束，11 月短弧 H200024 与轨道吻合", "2020": "Subaru HSC：三夜联合 S/N 27.8；冻结轨道对留出一夜的预报误差 0.023″", "2023": "Euclid 发现历元",
     "2024": "DECam：留作检验，信号弱", "2025": "DECam：无约束（深度不足）" } :
     { "2003": "Held out by Codex; not supported by the review", "2004": "In Codex's extended fit; review: insufficient evidence (p ≈ 0.08); not in the adopted orbit",
     "2016": "DES: in the adopted orbit; review: support (post hoc)", "2017": "CFHT: detected in both analyses", "2018": "DES: in the adopted orbit; review: support (post hoc)",
-    "2019": "Subaru: no constraint", "2020": "Subaru HSC: joint S/N 27.8 over three nights; frozen orbit predicted the held-out night to 0.023″", "2023": "Euclid discovery epoch",
+    "2019": "Subaru: October inconclusive, November tracklet H200024 consistent with orbit", "2020": "Subaru HSC: joint S/N 27.8 over three nights; frozen orbit predicted the held-out night to 0.023″", "2023": "Euclid discovery epoch",
     "2024": "DECam: held out, weak signal", "2025": "DECam: no constraint (too shallow)" };
   o.epochs.forEach((p, i) => {
     const [x, y] = Z(p.x, p.y);

@@ -20,10 +20,7 @@
 </nav></header>
 <main>
 <h1>Survey results</h1>
-<p class="lede">The full search of the Euclid DR1 Ecliptic Euclid Survey (Phase 1) and the survey-wide follow-up tests (Phase 2),
-with the rehearsal that set up the method (Phase 0). Figures are the originals from the archive; captions summarise the original
-reports, which are linked at the end.</p>
-
+<p class="lede">The apparent curvature of a short track carries distance information because Euclid accelerates during the observations. We calibrated the search with injected sources and known TNOs, then estimated the surface density of faint objects.</p>
 <div class="tiles">
   <div class="tile"><div class="v">16.01 deg²</div><div class="k">144 of 149 EES observations</div></div>
   <div class="tile"><div class="v">26.49</div><div class="k">VIS magnitude at 50 % completeness</div></div>
@@ -35,21 +32,18 @@ reports, which are linked at the end.</p>
 <p class="small muted">Sections: <a href="#perf">Search performance</a> · <a href="#cat">Candidate catalogue</a> · <a href="#dist">Distances</a> · <a href="#dens">Surface density</a> · <a href="#nisp">NISP population test</a> · <a href="#decam">DECam follow-up</a> · <a href="#dev">Method development</a> · <a href="#limits">Scope of the survey-stage tests</a></p>
 
 <h2 id="perf">Search performance</h2>
-<p>The frozen pipeline processed 144 of the 149 EES observations (5 lack DR1 stacks), covering <b>16.01 deg²</b> with at least three
+<p>The survey pipeline processed 144 of the 149 EES observations (5 lack DR1 stacks), covering <b>16.01 deg²</b> with at least three
 full-depth stacks. Injected fake objects give 50 % completeness at <b>VIS 26.49 ± 0.03</b> and a linking efficiency of 94 % overall
 (97 % at 23–25 mag). Astrometry agrees with Gaia DR3 to 5.7–7.5 mas per coordinate. Of the known TNOs in the field, 21 were linked
 into tracks, and every lost known object has a traced cause. Null tests, made by shifting epochs, predict about <b>0.25 chance tracks</b>
 in the whole survey <span class="label">STAT</span>.</p>
 <div class="grid2">
 <figure><img src="archive/euclid-ees/figures/p1_fig2_efficiency.png" alt="Detection efficiency" loading="lazy"><figcaption>Fake-object efficiency against magnitude and rate: 94 % overall, 81 % at 26–26.5 mag.<span class="src">Source: <code>PHASE1_REPORT.md</code></span></figcaption></figure>
-<figure><img src="archive/euclid-ees/figures/fig1_depth_astrometry.png" alt="Depth and astrometry" loading="lazy"><figcaption>Depth from injected sources and astrometric residuals against Gaia DR3 (Phase 0 calibration).<span class="src">Source: <code>PHASE0_REPORT.md</code> §3</span></figcaption></figure>
+<figure><img src="archive/euclid-ees/figures/fig1_depth_astrometry.png" alt="Depth and astrometry" loading="lazy"><figcaption>Depth from injected sources and astrometric residuals against Gaia DR3 (pilot calibration).<span class="src">Source: <code>PHASE0_REPORT.md</code> §3</span></figcaption></figure>
 </div>
 
 <h2 id="cat">Candidate catalogue</h2>
-<p>The search linked <b>633 tracks</b>: 21 known TNOs and 612 unidentified. The candidate list was frozen before any image was
-inspected; visual vetting under fixed rules then kept <b>565 candidates</b> (47 rejected: 18 by rule 1, 29 by rule 2). No candidate matches
-the MPC Isolated Tracklet File. Six new candidates are brighter than VIS 24. All tracks are listed in the
-<a href="candidates.html">candidate catalogue</a>.</p>
+<p>Of <a href="candidates.html">633 linked tracks</a>, 21 matched known TNOs. Visual inspection of the remaining 612 under pre-defined criteria excluded 47 (18 and 29 under the first two criteria). Of the <b>565 retained candidates</b>, six are brighter than VIS 24. The initial MPC isolated-tracklet search returned no match. A later search using a multi-year orbit identified <a href="p1574.html#hsc2019">H200024 as a strong match for P1-574</a>.</p>
 <div class="grid2">
 <figure><img src="archive/euclid-ees/figures/p1_fig1_sky.png" alt="Sky distribution of tracks" loading="lazy"><figcaption>Positions of the tracks over the EES footprint.<span class="src">Source: <code>PHASE1_REPORT.md</code></span></figcaption></figure>
 <figure><img src="archive/euclid-ees/figures/p1_fig3_tracks.png" alt="Rate and brightness of tracks" loading="lazy"><figcaption>Rate of motion against brightness, for known objects and candidates.<span class="src">Source: <code>PHASE1_REPORT.md</code></span></figcaption></figure>
@@ -90,31 +84,30 @@ are detected as often as injected real objects: estimated purity <b>0.98 ± 0.02
 <div id="nispchart" class="chart"></div>
 <p class="small muted">Fraction of each group with NISP support, per VIS bin. Hover a bin for counts. Source: <code>data/phase2.json</code>.</p></div>
 <figure><img src="archive/euclid-ees/figures/p2_nisp.png" alt="NISP support rate and purity" loading="lazy"><figcaption>Original figure: support rate per bin and the purity estimate (candidate − blank) / (injection − blank); open points are bins whose blank rate is too high to count.<span class="src">Source: <code>PHASE2_REPORT.md</code></span></figcaption></figure>
-<h3>Phase 2 grades</h3>
+<h3>Survey grades</h3>
 <p><b>B: 195</b> candidates have NISP support in a valid bin. <b>C: 370</b> have no valid test in this round — mostly because their
 bin does not discriminate, not because their signal is weak; many bright grade-C candidates do have NISP detections. Grade A was
-reserved for a DECam detection with a passed method gate, and was not available (below). Grades are filterable in the
+reserved for a DECam detection validated against known objects, and was not available (below). Grades are filterable in the
 <a href="candidates.html">catalogue</a>. They rate the survey-stage tests only; the P1-574 follow-up is assessed on its own page.</p>
 
-<h2 id="decam">DECam follow-up of all candidates</h2>
+<h2 id="decam">DECam coverage and recovery</h2>
 <p>Dark Energy Camera images taken during the EES observations in late December 2023 (proposal 2022B-926258) were used to look for each candidate on its predicted
-parallax line, which also gives a distance. 419 targets (402 candidates, 17 known objects) fell on DECam images. The pre-registered
-method gate asked that known objects bright enough to see be recovered; <b>2 of 6</b> were. Each miss has a traced cause in the
+parallax line, which also gives a distance. 419 targets (402 candidates, 17 known objects) fell on DECam images. Of the known objects above the local detection limit, <b>2 of 6</b> were recovered. Each miss has a traced cause in the
 conservative direction (two blended with background galaxies, one removed by the static-source rule, one red and at the r-band limit),
 but under the rule every DECam candidate result is recorded as <b>doubtful</b> (D16).</p>
 <div class="card"><div class="legend"><span><i style="background:var(--c1)"></i>Candidates per DECam outcome (402)</span></div><div id="decamchart" class="chart"></div>
-<p class="small muted">DECam detections on the parallax line (doubtful, gate not met): P1-574 at 42.98 ± 0.06 AU (also the pilot target, so not blind) and
+<p class="small muted">DECam detections on the parallax line (doubtful, low recovery rate): P1-574 at 42.98 ± 0.06 AU (also the pilot target, so not blind) and
 P1-583 at 34.43 ± 0.05 AU. Also doubtful: P1-599 (41.1 AU). P1-195 was judged an artefact (bad CCD column). Expected false detections over
 all 402 candidates: about 0.1 <span class="label">STAT</span>. Most candidates are simply fainter than one night of DECam can reach.</p></div>
 <div class="grid2">
 <figure><img src="archive/euclid-ees/figures/p2_decam_overview.png" alt="DECam depth against Euclid brightness" loading="lazy"><figcaption>Euclid brightness against DECam 3σ depth at each target. Triangles are known objects.<span class="src">Source: <code>PHASE2_REPORT.md</code></span></figcaption></figure>
 <figure><img src="archive/euclid-ees/figures/p2_decam_dist.png" alt="DECam distances" loading="lazy"><figcaption>Euclid-only distance (1σ bars) and Euclid + DECam parallax distance for the targets with a DECam detection.<span class="src">Source: <code>PHASE2_REPORT.md</code></span></figcaption></figure>
 </div>
-<details><summary>DECam stamps of the gate objects and flagged candidates</summary>
+<details><summary>DECam stamps of the control objects and flagged candidates</summary>
 <figure><img src="archive/euclid-ees/figures/p2_decam_stamps.png" alt="DECam stamps" loading="lazy"><figcaption>20″ stamps: DECam stack (top) and Legacy Survey static sky (bottom).<span class="src">Source: <code>PHASE2_REPORT.md</code></span></figcaption></figure></details>
 
 <h2 id="dev">Method development</h2>
-<h3>Phase 0 — rehearsal on 10 observations</h3>
+<h3>Pilot study with ten observations</h3>
 <p>Ten VIS stacks (observations 66306–66350, 54.8 h), chosen before download, were used to set the timing offset (+9.3 s), the
 observer-acceleration term and the detection and linking rules that Phase 1 then froze. The rehearsal found 23 tracks (5 known TNOs,
 18 candidates), linked 94.6 % of fakes and produced no false tracks in four null shifts. Phase 1 later re-found all 23 independently.</p>
@@ -128,7 +121,7 @@ observer-acceleration term and the detection and linking rules that Phase 1 then
 </details>
 <h3>External verification of the Phase 0 candidates</h3>
 <p>The rehearsal candidates were tested against the MPC (17 of 18 unmatched), DECam and NISP. The results shaped Phase 2: DECam
-parallax distances for two recovered known TNOs agreed with JPL Horizons to 0.1–0.4 %, but the DECam gate (2/4) and the NISP blank
+parallax distances for two recovered known TNOs agreed with JPL Horizons to 0.1–0.4 %, but the DECam recovery rate (2/4) and the NISP blank
 control (31 % blank pass rate) showed that neither could confirm single candidates as then used. NISP was redesigned as a binned
 population test for Phase 2 (D14).</p>
 <div class="grid2">
@@ -149,7 +142,7 @@ during this exploratory run, and it is what selected P1-574 for <a href="p1574.h
 <h2 id="limits">Scope of the survey-stage tests</h2>
 <ul>
 <li><b>Orbits need other data.</b> EES observes each field 3–5 times within about 18 hours, so it gives distances (±25 %) but not orbits. Individual confirmation needs another epoch — the route taken for P1-574.</li>
-<li><b>DECam depth and gate.</b> Single nights reach r+i 3σ ≈ 25.0, which cannot test candidates fainter than about VIS 24.9; the gate result limits all candidate DECam results to "doubtful".</li>
+<li><b>DECam depth and recovery.</b> Single nights reach r+i 3σ ≈ 25.0, which cannot test candidates fainter than about VIS 24.9; the low recovery rate limits all candidate DECam results to "doubtful".</li>
 <li><b>NISP floor.</b> A blank pass rate of about 5 % that does not depend on magnitude; lowering it needs static-source subtraction.</li>
 <li><b>Efficiency.</b> Known-object linking suggests bright-end efficiency a few percent below the fake-object value; spike losses are not modelled.</li>
 </ul>

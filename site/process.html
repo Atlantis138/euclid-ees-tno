@@ -19,10 +19,8 @@
   <a class="nl lang" data-lang="zh" href="zh/process.html" lang="zh-CN">中文</a>
 </nav></header>
 <main>
-<h1>How the research is done and recorded</h1>
-<p class="lede">The method in brief, the rules that govern the work, the scope of the results, the negative results and corrections
-along the way, the open questions, and where every original record lives. The binding versions are the documents in the repository; this page summarises them.</p>
-
+<h1>Methods, limitations and reproducibility</h1>
+<div class="resources"><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/docs/METHODS.md">Methods</a><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/docs/DATA.md">Data sources</a><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/docs/REPRODUCIBILITY.md">Reproduction guide</a><a href="#corrections">Corrections</a><a href="#archived-pages">Original pages</a></div>
 <h2>Method in brief</h2>
 <div class="grid2">
 <div class="card"><h3 style="margin-top:0">Euclid search</h3>
@@ -30,19 +28,51 @@ along the way, the open questions, and where every original record lives. The bi
 <li>VIS stacks of the EES; Horizons observer <code>500@-680</code> (Euclid at L2); exposure mid-time offset +9.3 s.</li>
 <li>Detection at S/N ≥ 5, point-like, linked into constant-rate tracks over 3–5 epochs in about 18 h.</li>
 <li>Distance from the curvature of the track: Euclid's acceleration produces a 1/Δ term (k = C/Δ).</li>
-<li>Frozen candidate list before any image is viewed, then visual vetting by fixed rules.</li>
+<li>Candidate selection completed before visual inspection, then visual vetting by fixed rules.</li>
 <li>Efficiency from injected fakes; null tests by shifting epochs; known TNOs as end-to-end controls.</li>
 </ul></div>
 <div class="card"><h3 style="margin-top:0">Independent checks</h3>
 <ul class="small">
-<li><b>DECam parallax line:</b> a source on the predicted line at trial distance Δ gives Δ; valid only if a method gate on known objects passes.</li>
+<li><b>DECam parallax line:</b> a source on the predicted line at trial distance Δ gives Δ; known objects test the reliability of these matches.</li>
 <li><b>NISP:</b> forced Y/J/H photometry at the track positions, judged against blank and injected tracks per brightness bin.</li>
-<li><b>Archival precovery (P1-574):</b> orbit-guided stacking in Subaru HSC, DES and CFHT, with frozen predictions and blank windows.</li>
-<li><b>Independent re-analysis:</b> a second agent re-tested the P1-574 follow-up with its own downloads and code.</li>
+<li><b>Archival precovery (P1-574):</b> orbit-guided stacking in Subaru HSC, DES and CFHT, with predictions made in advance and blank windows.</li>
+<li><b>Independent re-analysis:</b> a separate reduction used independently downloaded images and different code.</li>
 </ul></div>
 </div>
 <p class="small muted">Full description: <a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/docs/METHODS.md">docs/METHODS.md</a>.</p>
+<p class="small muted">Figure labels distinguish observations (OBS), model calculations (CALC), statistical inference (STAT) and interpretations (HYP).</p>
+<h2 id="scope">Scope of the results</h2>
+<p>NISP photometry constrains sample purity within specific magnitude intervals. It cannot establish motion. DECam associations remain doubtful given the low recovery of known objects. For P1-574, the 2016–2023 solution depends on the cross-epoch linkage. Heavy-tailed background residuals preclude converting peak S/N directly to a global false-alarm probability.</p>
+<h2>Data and reproducibility</h2>
+<p>Pixels are not stored in git. The project keeps manifests and checksums of what was downloaded, small derived results in the
+repository, and one private cache of Subaru HSC cut-outs (17 archives, about 3 GiB) with SHA-256 sums. Phase 1 source catalogues
+(about 11 GB) were never kept; re-analysis would need the extraction re-run. See
+<a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/docs/DATA.md">docs/DATA.md</a> and
+<a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/docs/REPRODUCIBILITY.md">docs/REPRODUCIBILITY.md</a>.</p>
 
+<div class="resources"><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/brief/Peng_2026_Euclid-EES_slow-movers_P1-574.pdf">Illustrated brief · PDF</a><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/brief/supplement/astrometry.csv">Astrometry · CSV</a><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/brief/supplement/observation_index.csv">Exposure index</a><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/brief/supplement/orbits.json">Orbit solutions · JSON</a><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/brief/supplement/MISSING.md">Data limitations</a></div>
+<h2>Open questions</h2>
+<ul>
+<li>P1-574 photometric tension between DES (r ≈ 23.4–23.8) and other epochs (24.2–24.4) and the review's estimate (24.7–25.0).</li>
+<li>The review's stored orbital elements use an undocumented convention; and whether the quoted 2016–2023 fit should include CFHT 2017.</li>
+<li>A calibrated re-test: HSC variance planes, and an independent pre-registered test of CFHT 2004.</li>
+<li>Deeper DECam or Rubin data for grade-B candidates and P1-583.</li>
+<li>Pipeline rerun improvements; spike-loss correction for the surface density.</li>
+</ul>
+<h2 id="corrections">Negative results and corrections</h2>
+<ul>
+<li><span class="chip crit">not met</span> Known-object recovery with DECam (2/4 in the external verification, 2/6 in Phase 2). No candidate can be graded A.</li>
+<li><span class="chip crit">not met</span> NISP blank control in the external verification (31 % blank pass rate); NISP was withdrawn as individual confirmation (D14).</li>
+<li><span class="chip warn">corrected</span> D11: a tile-row index bug removed real objects; the first reveal was discarded unseen and the list re-frozen.</li>
+<li><span class="chip warn">corrected</span> D12: vetting rule 3 removed real objects at random and was dropped.</li>
+<li><span class="chip warn">corrected</span> Phase 0 said 2015 VS207 was missing; it was there, hidden by a diffraction spike.</li>
+<li><span class="chip warn">withdrawn</span> "A one-day arc cannot constrain distance" (W-01): the observer's acceleration makes it possible.</li>
+<li><span class="chip serious">caveat</span> The Codex Subaru 2020 protocol shares a commit with its results (R-04).</li>
+<li><span class="chip serious">caveat</span> The review's first Subaru H-A2 run used contaminated blank windows; it was recomputed on 181 clean blanks.</li>
+</ul>
+<p class="small muted">Full list: <a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/docs/RESULTS.md">docs/RESULTS.md</a> (negative results per phase) and section W of the constraint register.</p>
+
+<details><summary>Study protocols and decision history</summary>
 <h2>Governance rules (all active)</h2>
 <div class="card tablewrap"><table>
 <thead><tr><th>ID</th><th>Rule</th></tr></thead><tbody>
@@ -60,32 +90,9 @@ along the way, the open questions, and where every original record lives. The bi
 <p class="small muted">The full register classifies every historical decision (D1–D17, X-D7–X-D12, protocol rules and amendments) as active, closed,
 superseded or withdrawn: <a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/docs/CONSTRAINTS.md">docs/CONSTRAINTS.md</a>.</p></div>
 
-<h2 id="scope">Scope of the results</h2>
-<p>The results are stated at the strength the evidence supports. In particular, the project does not state:</p>
-<ul>
-<li>that any candidate, P1-574 included, is confirmed or a designated new object; nothing has been submitted to the MPC (G-09, Q-01);</li>
-<li>that NISP detections confirm individual candidates or show motion (NISP is a population test, D14);</li>
-<li>a DECam "rediscovery" without the qualifier "doubtful", because the method gate was not met (E-07);</li>
-<li>a 19.3-year arc for P1-574 or orbital elements at the 10⁻⁵ level; the adopted arc is 2016–2023 (R-02, O-09);</li>
-<li>a global false-alarm probability converted from a peak S/N.</li>
-</ul>
-
-<h2 id="corrections">Negative results and corrections</h2>
-<ul>
-<li><span class="chip crit">not met</span> DECam method gate, twice (2/4 in the external verification, 2/6 in Phase 2). No candidate can be graded A.</li>
-<li><span class="chip crit">not met</span> NISP blank control in the external verification (31 % blank pass rate); NISP was withdrawn as individual confirmation (D14).</li>
-<li><span class="chip warn">corrected</span> D11: a tile-row index bug removed real objects; the first reveal was discarded unseen and the list re-frozen.</li>
-<li><span class="chip warn">corrected</span> D12: vetting rule 3 removed real objects at random and was dropped.</li>
-<li><span class="chip warn">corrected</span> Phase 0 said 2015 VS207 was missing; it was there, hidden by a diffraction spike.</li>
-<li><span class="chip warn">withdrawn</span> "A one-day arc cannot constrain distance" (W-01): the observer's acceleration makes it possible.</li>
-<li><span class="chip serious">caveat</span> The Codex Subaru 2020 protocol shares a commit with its results (R-04).</li>
-<li><span class="chip serious">caveat</span> The review's first Subaru H-A2 run used contaminated blank windows; it was recomputed on 181 clean blanks.</li>
-</ul>
-<p class="small muted">Full list: <a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/docs/RESULTS.md">docs/RESULTS.md</a> (negative results per phase) and section W of the constraint register.</p>
-
 <h2>Open questions</h2>
 <div class="card tablewrap"><table><thead><tr><th>ID</th><th>Question</th></tr></thead><tbody>
-<tr><td>R-02</td><td><span class="chip good">decided</span> The project adopts the 2016–2023 arc of P1-574 (owner, 2026-12-11; rule O-09).</td></tr>
+<tr><td>R-02</td><td><span class="chip good">decided</span> The adopted arc is 2016–2023.</td></tr>
 <tr><td>R-10/R-11</td><td>The review's stored orbital elements use an undocumented convention; and whether the quoted 2016–2023 fit should include CFHT 2017.</td></tr>
 <tr><td>R-03</td><td>P1-574 photometric tension between DES (r ≈ 23.4–23.8) and other epochs (24.2–24.4) and the review's estimate (24.7–25.0).</td></tr>
 <tr><td>R-06</td><td>How the review verdicts enter the project status. <i>Owner decision.</i></td></tr>
@@ -95,13 +102,6 @@ superseded or withdrawn: <a href="https://github.com/Atlantis138/euclid-ees-tno/
 <tr><td>Q-07/Q-08</td><td>Pipeline rerun improvements; spike-loss correction for the surface density.</td></tr>
 </tbody></table>
 <p class="small muted">All items: <a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/docs/OPEN_ISSUES.md">docs/OPEN_ISSUES.md</a>.</p></div>
-
-<h2>Data and reproducibility</h2>
-<p>Pixels are not stored in git. The project keeps manifests and checksums of what was downloaded, small derived results in the
-repository, and one private cache of Subaru HSC cut-outs (17 archives, about 3 GiB) with SHA-256 sums. Phase 1 source catalogues
-(about 11 GB) were never kept; re-analysis would need the extraction re-run. See
-<a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/docs/DATA.md">docs/DATA.md</a> and
-<a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/docs/REPRODUCIBILITY.md">docs/REPRODUCIBILITY.md</a>.</p>
 
 <h2>Repository layout</h2>
 <div class="card"><pre class="small" style="margin:0;white-space:pre-wrap">docs/       formal documents: STATUS, HISTORY, METHODS, RESULTS, P1-574, CONSTRAINTS, OPEN_ISSUES, DATA, REPRODUCIBILITY
@@ -114,6 +114,7 @@ site/       this website (presentation only; reads the archive, never changes it
 tools/      verify_archive.py, build_site_data.py
 env/        Python requirements</pre></div>
 
+</details>
 <h2 id="archived-pages">Archived original pages (Chinese, unchanged)</h2>
 <div class="grid2">
 <a class="card" href="archive/euclid-ees/index.html" style="text-decoration:none;color:inherit"><h3 style="margin-top:0">Claude: survey page (Phases 0–2) →</h3><p class="muted small">The original single long page with sections A–J and 1–10, the interactive stamps and the full candidate table. Its stamps load live from the public Euclid bucket.</p></a>

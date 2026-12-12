@@ -20,39 +20,44 @@
   <a class="nl lang" data-lang="en" href="../p1574.html" lang="en">English</a>
 </nav></header>
 <main>
-<h1>P1-574：Euclid 中的发现与跨年度存档找回</h1>
-<p class="lede">P1-574 是在 Euclid 黄道巡天中发现的海王星外天体候选。以 Euclid 观测弧为起点，它在 Subaru HSC、DES 和 CFHT 的存档影像中被找回，
-随后各历元位置又经过一项独立复核重新测量。采用的轨道基于 2016–2023 年的观测。</p>
-<p class="note">P1-574 为项目内部编号，本项目尚未向小行星中心提交。不过，他人在 2019 年用 Subaru 拍到的一组观测已经存在于 MPC 的未关联短轨迹文件中（见<a href="#hsc2019">下文</a>）。采用的观测弧与轨道依据项目负责人的决定 R-02；2016 年以前的 CFHT 历元及其结果在下文中一并列出。</p>
-<p class="small muted">章节：<a href="#euclid">发现</a> · <a href="#record">观测记录</a> · <a href="#prediction">样本外预测</a> · <a href="#orbit">轨道</a> · <a href="#images">存档影像</a> · <a href="#review">独立复核</a> · <a href="#survey">与巡天检验的关系</a> · <a href="#open">未决问题</a> · <a href="#originals">原始页面</a></p>
+<h1>P1-574 的跨历元观测与轨道</h1>
+<p class="lede">从六幅 Euclid 影像中的移动源出发，我们追溯了 2016–2023 年的观测。两项独立检验尤其关键。一项是预测未参与初始拟合的 Subaru 观测夜的位置，另一项是与第三方报告的 2019 年短弧 H200024 比对。</p>
+<p>P1-574 是尚未确认的候选体，编号由本项目使用。项目尚未向 MPC 提交观测。现有证据不足以将观测弧延伸至 2004 年。</p>
+<div class="resources"><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/brief/Peng_2026_Euclid-EES_slow-movers_P1-574_zh.pdf">图文简报 · PDF</a><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/brief/supplement/astrometry.csv">天体测量 · CSV</a><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/brief/supplement/observation_index.csv">曝光索引</a><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/brief/supplement/orbits.json">轨道解 · JSON</a><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/brief/supplement/MISSING.md">缺失数据说明</a></div>
+<p class="small muted">章节：<a href="#euclid">Euclid</a> · <a href="#hsc2019">H200024</a> · <a href="#record">观测记录</a> · <a href="#prediction">样本外预测</a> · <a href="#orbit">轨道</a> · <a href="#images">存档影像</a> · <a href="#review">独立复核</a> · <a href="#survey">与巡天检验的关系</a> · <a href="#open">未决问题</a> · <a href="#originals">原始页面</a></p>
 
 <div class="tiles">
-  <div class="tile"><div class="v">2016–2023</div><div class="k">采用的观测弧：Euclid、Subaru、DES</div></div>
-  <div class="tile"><div class="v">0.023″</div><div class="k">冻结轨道对留出的一晚 Subaru 数据的预测误差 <span class="label">CALC+OBS</span></div></div>
+  <div class="tile"><div class="v">2016–2023</div><div class="k">采用的观测弧：Euclid、DECam、Subaru、DES</div></div>
+  <div class="tile"><div class="v">0.023″</div><div class="k">事先拟合的轨道对留出的一晚 Subaru 数据的预测误差 <span class="label">CALC+OBS</span></div></div>
   <div class="tile"><div class="v">a = 43.077 AU</div><div class="k">± 0.006 AU；e = 0.0377，i = 0.506° <span class="label">CALC</span></div></div>
   <div class="tile"><div class="v">VIS 24.2</div><div class="k">Euclid 亮度；0.198″/h <span class="label">OBS</span></div></div>
 </div>
 
-<h2 id="euclid">在 Euclid 中的发现</h2>
+<h2 id="euclid">Euclid VIS 观测</h2>
 <div class="feature">
   <div><div id="blink"></div></div>
   <div>
   <p>P1-574 在其视场全部六个 Euclid VIS 叠加历元中都表现为点源，这些历元于 2023 年 12 月 30–31 日在 12.5 小时内拍摄，期间它稳定移动约
   2.5″。截图 9.1″ 见方，标有北和东；圆点为各历元的测量位置。</p>
   <dl class="kv">
-    <dt>阶段 1 轨迹</dt><dd>天区块 24，Tier 1，六个叠加历元，11 次单曝光 <span class="label">OBS</span></dd>
+    <dt>Euclid 轨迹</dt><dd>天区块 24，Tier 1，六个叠加历元，11 次单曝光 <span class="label">OBS</span></dd>
     <dt>位置（第一历元）</dt><dd>RA 12.7246°，Dec +5.8898°，JD 2460309.29</dd>
     <dt>亮度</dt><dd>VIS 24.21（各历元 24.10–24.37）；每张叠加 S/N 34–46</dd>
     <dt>运动</dt><dd>0.198″/h，位置角 76°</dd>
     <dt>仅凭 Euclid 的距离</dt><dd>37.3 AU（31.5–45.8），弯曲检测 5.4σ <span class="label">CALC</span></dd>
     <dt>近红外</dt><dd>NISP Y/J/H 检出，S/N 21/23/15 <span class="label">OBS</span></dd>
-    <dt>已知天体</dt><dd>无匹配；全部 9 551 条 MPC 远距天体轨道在 2004、2016、2018、2020 与 2023 历元均距其 600″ 以上 <span class="label">CALC</span>。MPC 中有一条未关联短轨迹 H200024（Subaru，2019-11-01）就是 P1-574 本身（见<a href="#hsc2019">下文</a>）</dd>
+    <dt>已知天体</dt><dd>无匹配；全部 9 551 条 MPC 远距天体轨道在 2004、2016、2018、2020 与 2023 历元均距其 600″ 以上 <span class="label">CALC</span>。MPC 中有一条未关联短轨迹 H200024（Subaru，2019-11-01）与 P1-574 的关联得到有力支持（见<a href="#hsc2019">下文</a>）</dd>
   </dl>
   <p class="small muted">截图：Euclid DR1 VIS 叠加图，由 <code>tools/make_p1574_stamps.py</code> 按原页面设置生成（仅用于展示）。
   数值：<code>docs/P1-574.md</code> §1。</p>
   </div>
 </div>
 
+<h2 id="hsc2019">H200024 · Subaru HSC-SSP，2019 年 11 月 1 日</h2>
+<p><b>观测证据强烈支持 H200024 与 P1-574 为同一天体。</b>第三方向 MPC 报告的这条未关联短弧包含 Subaru（T09）的五个 g 波段位置。2020–2023 年轨道的沿轨预测偏差为 9″。事后用未纳入这五个位置的 2016–2023 年采用轨道比对，偏差为 0.10″。</p>
+<figure><img src="../img/p1574/hsc_ssp_2019-11-01.png" alt="2019-11-01 HSC-SSP g 波段六次曝光" loading="lazy"><figcaption>HSC-SSP PDR3 2019-11-01 的 g 波段 warp，16″ 方框，天区相同。红圈为每次曝光时的预期位置；第一格是短轨迹中缺少的那次曝光。<span class="src">来源：<code>studies/2026-12-11-p1574-h200024/REPORT.md</code></span></figcaption></figure>
+<p>六次 150 秒曝光均在预测位置 0.28″ 以内显示移动源（S/N 4.2–6.1，g ≈ 25.0–25.4），包括未列入短弧的 06:09 UTC 曝光（190194）。10 月 2 日的影像深至 r ≈ 26，未见静止对应源。估计当晚无关短弧的位置与运动同时吻合的概率约为 3 × 10⁻⁴。提交者身份尚不明确。</p>
+<div class="resources"><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/brief/supplement/itf_H200024.txt">MPC 五个位置</a><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/studies/2026-12-11-p1574-identity-precheck/REPORT.md">位置预报</a><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/studies/2026-12-11-p1574-h200024/REPORT.md">影像测量</a><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/studies/2026-12-11-p1574-refit-2019/REPORT.md">加入 2019 年数据的拟合</a></div>
 <h2 id="record">观测记录</h2>
 <p>每个存档历元都在由后期数据拟合的轨道所预测的位置上搜寻。下表给出后续研究的测量结果及各历元的用途；同一批历元的独立复核结果汇总于<a href="#review">下文</a>。</p>
 <div class="card tablewrap">
@@ -61,16 +66,16 @@
 <tbody>
 <tr><td>2003-11-22</td><td>CFHT MegaPrime i</td><td>差分 S/N 3.15 与 2.85，距外推轨道 0.15–0.20″；仅一晚</td><td>留出</td></tr>
 <tr><td>2004-07/09</td><td>CFHT MegaPrime</td><td>三晚联合 S/N 10.9；夜内运动与轨道一致</td><td>扩展拟合</td></tr>
-<tr><td>2016-09/11</td><td>DES（DECam）</td><td>按冻结的 DES 协议得到三个测量</td><td><b>采用的轨道</b></td></tr>
+<tr><td>2016-09/11</td><td>DES（DECam）</td><td>按预先制定的 DES 方案得到三个测量</td><td><b>采用的轨道</b></td></tr>
 <tr><td>2017-09/11</td><td>CFHT MegaPrime</td><td>联合 S/N 17.1；距一条使用 2004 但未用 2017 的试验轨道 0.13″ 和 0.23″</td><td>扩展拟合</td></tr>
 <tr><td>2018-10-18</td><td>DES（DECam）</td><td>距由 2016 年预测的位置 0.067″；S/N 5.2</td><td><b>采用的轨道</b></td></tr>
 <tr><td>2020-10-15/16/17</td><td>Subaru HSC</td><td>联合 S/N 27.8（各晚 21.5 / 11.7 / 10.6），每晚在两组独立曝光中均可见；r ≈ 24.2</td><td><b>采用的轨道</b></td></tr>
-<tr><td>2019-11-01</td><td>Subaru HSC-SSP g（PDR3）</td><td>MPC 孤立短轨迹 H200024，由他人报告；像素显示 6 次曝光中都有该移动源（S/N 4.2–6.1，偏差 ≤ 0.28″），其中包括一次未列入该短轨迹的曝光；2019-10-02 同一天区没有静止源</td><td>独立支持（未用于任何拟合）</td></tr>
-<tr><td>2020-10-14</td><td>Subaru HSC</td><td>冻结预测误差 0.023″；两组独立曝光 S/N 26.1</td><td><b>采用的轨道</b>（检验之后）</td></tr>
+<tr><td>2019-11-01</td><td>Subaru HSC-SSP g（PDR3）</td><td>MPC 孤立短轨迹 H200024，由他人报告；像素显示 6 次曝光中都有该移动源（S/N 4.2–6.1，偏差 ≤ 0.28″），其中包括一次未列入该短轨迹的曝光；2019-10-02 同一天区没有静止源</td><td>独立支持（仅用于对照拟合）</td></tr>
+<tr><td>2020-10-14</td><td>Subaru HSC</td><td>事先预测误差 0.023″；两组独立曝光 S/N 26.1</td><td><b>采用的轨道</b>（检验之后）</td></tr>
 <tr><td>2023-12-30/31</td><td>Euclid VIS</td><td>发现：六张叠加，11 次单曝光</td><td><b>采用的轨道</b></td></tr>
-<tr><td>2023-12-31</td><td>DECam（试点）</td><td>视差线上 43.09 ± 0.06 AU 处的源，S/N 7.0</td><td>距离核对（探索性）</td></tr>
+<tr><td>2023-12-31</td><td>DECam（试点）</td><td>视差线上 43.09 ± 0.06 AU 处的源，S/N 7.0</td><td>探索性位置，参与采用轨道拟合</td></tr>
 <tr><td>2024-10/12</td><td>DECam</td><td>预测位置 S/N 5.58；残差呈延展状</td><td>留出</td></tr>
-<tr><td>2006、2010、2015、2019-10-02、2025</td><td>CFHT、Subaru、DECam</td><td>没有可用位置（深度、定标或残差所限）；2010 年存在亮度张力（R-08）</td><td>—</td></tr>
+<tr><td>2006、2010、2015、2019-10-02、2025</td><td>CFHT、Subaru、DECam</td><td>没有可用位置（深度、定标或残差所限）；2010 年存在亮度张力</td><td>—</td></tr>
 <tr><td>2021</td><td>Subaru</td><td>没有可用的科学影像（HSCLA2020 截止于 2020 年；SMOKA 无法访问）</td><td>—</td></tr>
 </tbody></table>
 <p class="small muted">来源：<code>docs/P1-574.md</code> §2，其中引用了每份报告和结果文件。</p>
@@ -82,11 +87,11 @@
 这是 2020 年与 2023 年两次检测之间最有力的单项关联。</p>
 <div class="grid2">
 <figure><img src="../archive/euclid-ees/subaru/validation/results/hsc/hsc_holdout_stamps.png" alt="留出夜截图" loading="lazy"><figcaption>留出夜：两组 Subaru 科学影像、静止参考与差分叠加。<span class="src">来源：<code>subaru/validation/REPORT.md</code></span></figcaption></figure>
-<figure><img src="../archive/euclid-ees/subaru/validation/results/hsc/hsc_motion.png" alt="逐曝光位置与冻结轨道" loading="lazy"><figcaption>逐曝光位置与冻结轨道比较；两个方向的残差都围绕零分布。</figcaption></figure>
+<figure><img src="../archive/euclid-ees/subaru/validation/results/hsc/hsc_motion.png" alt="逐曝光位置与事先拟合的轨道" loading="lazy"><figcaption>逐曝光位置与事先拟合的轨道比较；两个方向的残差都围绕零分布。</figcaption></figure>
 </div>
 
 <h2 id="orbit">轨道</h2>
-<p>采用的拟合结合了 Euclid 2023、2020 年四晚 Subaru 以及 DES 2016 和 2018 <span class="label">CALC</span>：
+<p>采用的拟合结合了 2023 年 Euclid 与 DECam、2020 年四晚 Subaru 以及 DES 2016 和 2018 <span class="label">CALC</span>：
 <b>a = 43.07665 ± 0.00627 AU，e = 0.037704 ± 0.000078，i = 0.506407°</b>（χ² 16.48，自由度 34）。a ≈ 43 AU 的低倾角、低偏心率轨道是冷经典柯伊伯带的典型特征
 <span class="label">HYP</span>；动力学分类尚未正式确定。图中按二体轨道传播采用的拟合；悬停在历元上可查看其记录。</p>
 <div class="card">
@@ -101,11 +106,10 @@
 <tr><td>2020–2023</td><td>+ Subaru 10 月 15–17 日</td><td>42.95 ± 0.13</td><td>0.014 ± 0.017</td><td>0.506</td><td>14.81/24</td></tr>
 <tr><td>2020–2023</td><td>+ Subaru 10 月 14 日</td><td>42.96 ± 0.11</td><td>—</td><td>—</td><td>14.84/26</td></tr>
 <tr><td><b>2016–2023（采用）</b></td><td>+ DES 2016、2018</td><td><b>43.07665 ± 0.00627</b></td><td><b>0.037704 ± 0.000078</b></td><td><b>0.506407</b></td><td>16.48/34</td></tr>
-<tr><td>2004–2023（扩展）</td><td>+ CFHT 2004、2017</td><td>43.08125 ± 0.00424</td><td>0.03774685 ± 0.0000187</td><td>0.50649538</td><td>22.73/44</td></tr>
+<tr><td>2016–2023 对照</td><td>采用轨道 + H200024</td><td>43.0799 ± 0.0046</td><td>0.037746 ± 0.000056</td><td>0.50638</td><td>19.91/44</td></tr>
+<tr><td>2004–2023（扩展）</td><td>采用轨道 + CFHT 2004、2017</td><td>43.08125 ± 0.00424</td><td>0.03774685 ± 0.0000187</td><td>0.50649538</td><td>22.73/44</td></tr>
 </tbody></table>
-<p class="small muted">形式误差取决于天体测量误差模型。扩展拟合是 Codex 的最终拟合，与采用的拟合一致，其更小的误差主要来自 CFHT 2004（见<a href="#review">复核</a>）。
-采用的拟合不含 CFHT 2017；是否改用包含它的 2016–2023 拟合尚待决定（R-11）。</p></div>
-
+<p class="small muted">各拟合均含 2023 年 DECam 的探索性测量。对照拟合在采用轨道基础上加入 H200024 的五个位置，十个坐标的 Δχ² 为 3.4，最大残差为 1.2σ。扩展拟合则加入 CFHT 2017 年及存疑的 2004 年观测，误差缩小主要依赖后者。形式误差以关联成立和所用天体测量误差模型为前提。</p></div>
 <h2 id="images">存档影像</h2>
 <h3>Subaru HSC，2020 年 10 月</h3>
 <p>以 2023 年观测弧为起点，沿预测路径搜寻了 HSC Legacy Archive 中 2020 年 10 月 15–17 日的影像。P1-574 在三晚中都出现，且每晚在两组独立曝光中均可见
@@ -115,15 +119,8 @@
 <figure><img src="../archive/euclid-ees/subaru/results/search.png" alt="搜寻覆盖与匹配滤波得分" loading="lazy"><figcaption>沿轨道网格覆盖的夜晚（上）与匹配滤波得分（下）。</figcaption></figure>
 <figure><img src="../archive/euclid-ees/subaru/results/linked_orbit.png" alt="关联轨道残差" loading="lazy"><figcaption>逐夜残差（左）与 2020–2023 年 a、e 的抽样（右）。</figcaption></figure>
 </div>
-<h3 id="hsc2019">Subaru HSC-SSP，2019 年 11 月 1 日：已在 MPC 中的短轨迹</h3>
-<p>MPC 的孤立短轨迹文件中有一条 <b>H200024</b>：2019 年 11 月 1 日 Subaru（代码 T09）的 5 个 g 波段位置，由第三方根据本项目从未使用过的影像报告。
-采用的 2016–2023 轨道在拟合时并未用到这些位置，却能把它们预测到 0.10″ 以内 <span class="label">CALC</span>。这些影像属于 HSC-SSP 巡天（第三次公开数据发布）。
-在一项预注册研究中，该晚全部 6 次 g 波段曝光都在预期位置检测到了 P1-574（S/N 4.2–6.1，质心偏差 ≤ 0.28″，g ≈ 25.0–25.4）<span class="label">OBS</span>。
-其中 06:09 UTC 那次曝光不在报告的短轨迹里，那里同样能看到 P1-574。同一天区 2019-10-02 的影像中没有静止源，深度约 r 26。
-那一晚任何无关短轨迹的位置与运动恰好吻合 P1-574 的概率约为 3 × 10⁻⁴ <span class="label">STAT</span>。因此 H200024 很可能就是 P1-574 <span class="label">HYP</span>。提交者尚未查明。</p>
-<figure><img src="../img/p1574/hsc_ssp_2019-11-01.png" alt="2019-11-01 HSC-SSP g 波段六次曝光" loading="lazy"><figcaption>HSC-SSP PDR3 2019-11-01 的 g 波段 warp，16″ 方框，天区相同。红圈为每次曝光时的预期位置；第一格是短轨迹中缺少的那次曝光。<span class="src">来源：<code>studies/2026-12-11-p1574-h200024/REPORT.md</code></span></figcaption></figure>
 <h3>DES 2016–2018 与 CFHT</h3>
-<p>按冻结的 DES 协议（<code>db917a1</code>），在 DES 2016 中测得 P1-574，并据此预测 2018 年位置，误差 0.067″。随后在预测位置测量了 CFHT MegaPrime
+<p>按预先制定的 DES 方案（<code>db917a1</code>），在 DES 2016 中测得 P1-574，并据此预测 2018 年位置，误差 0.067″。随后在预测位置测量了 CFHT MegaPrime
 2017 和 2004 年的影像；2003 年与 DECam 2024 年作为检验留出。</p>
 <div class="grid2">
 <figure><img src="../archive/euclid-ees/subaru/des/results/forced-2016/stamps.png" alt="DES 2016 截图" loading="lazy"><figcaption>DES 2016：四次曝光的科学影像、静止天空与差分。<span class="src">来源：<code>subaru/des/REPORT.md</code></span></figcaption></figure>
@@ -168,23 +165,22 @@
 <p class="small muted">叠加峰值对比每年 150 个空白叠加。</p></div>
 </div>
 <p class="small muted">复核的 HSC 绝对 S/N 偏高（重采样噪声相关；缓存没有方差平面），因此只使用与空白的比较。
-来源：<code>review574/results/</code>；报告 <a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/archive/euclid-ees/review574/ZERO_TRUST_REVIEW.md">ZERO_TRUST_REVIEW.md</a>。
-采用 2016–2023 观测弧遵循了复核的建议（R-02）。</p>
+来源：<code>review574/results/</code>；报告 <a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/archive/euclid-ees/review574/ZERO_TRUST_REVIEW.md">独立复核报告</a>。
+采用 2016–2023 观测弧遵循了复核的建议。</p>
 
 <h2 id="survey">与巡天检验的关系</h2>
-<p>在巡天中，P1-574 的阶段 2 评级为 C。该评级只反映 NISP 检验：P1-574 在 NISP 中有检出（S/N 21/23/15），但它所在的亮度档（VIS 23.0–24.5）
-空白位置通过率过高，检验不能计入。它在视差线上的 DECam 检出（阶段 2 重跑中 S/N 6.95，42.98 ± 0.06 AU）记为存疑，原因是全巡天的 DECam 门槛未达到，
+<p>P1-574 的巡天评级为 C。该评级只反映 NISP 检验：P1-574 在 NISP 中有检出（S/N 21/23/15），但它所在的亮度档（VIS 23.0–24.5）
+空白位置通过率过高，检验不能计入。它在视差线上的 DECam 检出（巡天复测中 S/N 6.95，42.98 ± 0.06 AU）记为存疑，原因是DECam 对已知天体的找回率偏低，
 且 P1-574 是试点目标。这些巡天阶段的评级与本页的存档后续研究彼此独立。</p>
 
 <h2 id="open">未决问题</h2>
 <ul>
-<li><b>测光（R-03）。</b>DES 测量给出 r ≈ 23.4–23.8；复核在同一轨道上估计 r ≈ 24.7–25.0；其他历元为 24.2–24.4。</li>
-<li><b>采用哪个 2016–2023 拟合（R-11、R-10）。</b>采用的拟合是否应纳入 CFHT 2017；这需要先说明复核拟合所用的根数约定。</li>
-<li><b>CFHT 2004（Q-03）。</b>一项新的预注册检验可以确定观测弧能否延伸到 2004 年。</li>
-<li><b>经定标的 Subaru S/N（Q-02）。</b>用方差平面重建 HSC 缓存。</li>
-<li><b>来源记录（R-04）。</b>第一份 Subaru 搜寻协议与其结果在同一次提交中；之后的协议均先行提交。</li>
-<li><b>报告（Q-01、R-12）。</b>向小行星中心提交有待项目负责人决定。2019 年的短轨迹 H200024 已以他人的观测存在于 MPC；如何报告这一认证，正在向专家咨询。</li>
-<li><b>Rubin（R-14）。</b>截至 2026 年 12 月，没有公开记录显示 Rubin 观测到 P1-574。它的 r ≈ 24.3，处在 Rubin 单次曝光的极限附近，且位于巡天覆盖区内，因此 Rubin 有可能独立检测到它。</li>
+<li><b>测光。</b>DES 测量给出 r ≈ 23.4–23.8；复核在同一轨道上估计 r ≈ 24.7–25.0；其他历元为 24.2–24.4。</li>
+<li><b>采用哪个 2016–2023 拟合。</b>采用的拟合是否应纳入 CFHT 2017；这需要先说明复核拟合所用的根数约定。</li>
+<li><b>CFHT 2004。</b>一项新的预注册检验可以确定观测弧能否延伸到 2004 年。</li>
+<li><b>经定标的 Subaru S/N。</b>用方差平面重建 HSC 缓存。</li>
+<li><b>来源记录。</b>第一份 Subaru 搜寻协议与其结果在同一次提交中；之后的协议均先行提交。</li>
+<li><b>Rubin。</b>截至 2026 年 12 月，没有公开记录显示 Rubin 观测到 P1-574。它的 r ≈ 24.3，处在 Rubin 单次曝光的极限附近，且位于巡天覆盖区内，因此 Rubin 有可能独立检测到它。</li>
 </ul>
 
 <h2 id="originals">原始后续页面（中文，原样存档）</h2>

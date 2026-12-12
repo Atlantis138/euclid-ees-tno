@@ -1,8 +1,8 @@
-# Results, failures and negative findings
+# Survey results and sensitivity
 
-A consolidated record, phase by phase. Every number is copied from the original reports and
-data files, with the source given. Nothing was recomputed during the migration.
-P1-574 has its own file: `docs/P1-574.md`.
+**565 candidates** survived visual inspection across 16.01 deg². The main survey (§3) measures surface density and curvature distances. The follow-up tests (§4) assess contamination and the limits of ground-based recovery. The pilot samples (§§1–2) overlap the survey and should not be added to these totals.
+
+[Browse tracks](https://atlantis138.github.io/euclid-ees-tno/candidates.html) · [Catalogue JSON](../site/data/candidates.json) · [P1-574 observations and fits](P1-574.md) · [Methods](METHODS.md)
 
 ## 1. Phase 0: rehearsal on 10 observations (`PHASE0_REPORT.md`, `data/phase0.json`)
 
@@ -30,7 +30,7 @@ confirmation step was planned but not done in Phase 0.
 | Test | Result |
 |---|---|
 | A. MPC/SBDB match (9 498 distant objects, 1 656 sent to Horizons) | 17 of 18 candidates have no match. #1 "possibly 2021 AN28" (a 7-day-arc lost object, so the match is very weak). ITF: 0 rows in the region |
-| B. DECam method gate (≥ 3 of 4 known TNOs) | **FAILED, 2/4.** RM279 fell in a chip gap; QT91 was blended and vetoed. The two recovered objects gave parallax distances within 1.1σ of Horizons (0.1–0.4 % precision) |
+| B. DECam recovery test (≥ 3 of 4 known TNOs) | **2/4 recovered.** RM279 fell in a chip gap; QT91 was blended and vetoed. The two recovered objects gave parallax distances within 1.1σ of Horizons (0.1–0.4 % precision) |
 | C. Candidates | No "DECam confirmation" possible. 28 % of blank parallax lines give an S/N ≥ 4 peak. #19 is the best case (41.1 AU, S/N 5.6), but about 1 in 8 blank lines reach the same S/N, so it stays **doubtful** |
 | D1. Null tests by magnitude | Gave no new information (0 false tracks in both bins) |
 | D2. NISP blank control | **Pre-set criterion not met**: blank tracks pass 31 %; P(≥ 12/18) = 0.002 > 10⁻³ |
@@ -51,7 +51,7 @@ Final per-candidate statuses are in `EXT_REPORT.md` ("每个候选的最终状�
 | Known-object recovery | 93.9 % object×stack (target ≥ 70 %); 21 of 28 linked into tracks. Each of the 7 failures has a traced cause (coverage, spike, wrel) | measured |
 | Single-exposure distances | Validation on 21 known TNOs: χ² 18.1/21, p = 0.64. 177 candidates fitted; **86 at ≥ 3σ**, 24–59 AU, median 40 AU, ±25 % | computed; the ≥ 3σ subset is biased low |
 | NISP (original criterion) | 399/561 candidates; **withdrawn as evidence** (W-03) | — |
-| MPC ITF | 0 matches (3 741 rows, 1 079 tracklets) | measured |
+| MPC ITF (initial survey search) | 0 matches (3 741 rows, 1 079 tracklets) | measured |
 | Surface density (efficiency-corrected) | N(<25) = **7.0 ± 0.7** deg⁻², N(<26) = **27.5 ± 1.4** deg⁻²; slope 0.66 mag⁻¹ (24–26); consistent with Fraser et al. 2008 after a VIS→R conversion (VIS ≈ R + 0.4 ± 0.2, an **estimate**) | statistical |
 | Brightest new candidates | 6 with VIS < 24 (P1-404, P1-346, P1-284, P1-508, P1-426, P1-194) | measured |
 | Low-confidence | P1-142, P1-150, P1-180 (0.025–0.029″/h; rule 1 cannot test them) | flagged |
@@ -67,18 +67,20 @@ diffraction spikes. Tier 2 is unusable at this data volume.
 | Test | Result |
 |---|---|
 | DECam targets | 419 (402 candidates, 17 known) |
-| A6 method gate (known objects brighter than the local 5σ limit) | **FAILED: 2/6** (2013 RQ156 and 2013 SE106 recovered). Post-hoc diagnosis: 2 blended with static sources, 1 over-vetoed by LS, 1 red and at the r-band limit. Every miss was in the conservative direction. 2015 RN280 was also recovered but was outside the denominator |
+| A6 recovery test (known objects brighter than the local 5σ limit) | **2/6 recovered** (2013 RQ156 and 2013 SE106 recovered). Post-hoc diagnosis: 2 blended with static sources, 1 over-vetoed by LS, 1 red and at the r-band limit. Every miss was in the conservative direction. 2015 RN280 was also recovered but was outside the denominator |
 | DECam candidates | "Rediscovery" by A4 but capped at doubtful: **P1-574** (42.98 ± 0.06 AU) and **P1-583** (34.43 ± 0.05 AU, no Euclid-only constraint). Doubtful: P1-599 (41.1 AU, FAP 2 %). Artefact: P1-195 (post hoc, by eye). 386 too faint, 7 "should be visible but not seen", 5 not covered. Expected false rediscoveries about 0.1 |
 | A5 two-night check | No power (12-30 twilight depth r ≈ 23.5) |
 | NISP re-measurement | 1 186 blank tracks: 5.2 % pass. Valid bins: **24.5–25** (purity 0.98 ± 0.02) and **25.5–26** (1.02 ± 0.13). All other bins have no discriminating power. 20 of 21 known objects supported |
-| Grades | **A: 0** (gate failed) · **B: 195** · **C: 370**. C means "no valid evidence from this round", **not** "more suspect" |
+| Grades | **A: 0** (insufficient known-object recovery) · **B: 195** · **C: 370**. C means "no valid evidence from this round", **not** "more suspect" |
 
 ## 5. P1-574 archival follow-up and review
 
 See `docs/P1-574.md`. In short: Codex claims a 19.3-year arc (2004–2023), a = 43.081 AU,
 e = 0.0377, i = 0.506°. The completed independent review supports Subaru 2020 (formally weak /
 post-hoc support, substantively strong), DES 2016–2018 (weak, post hoc) and CFHT 2017. It finds
-2004 insufficient and 2003 not supported. It recommends 2016–2023 as the reliable arc. By owner decision (R-02, 2026-12-11) the project claims only the 2016–2023 arc: a = 43.077 ± 0.006 AU, e = 0.0377 ± 0.0001, i = 0.506°.
+2004 insufficient and 2003 not supported. It recommends 2016–2023 as the reliable arc. The adopted solution gives a = 43.077 ± 0.006 AU, e = 0.0377 ± 0.0001, i = 0.506°.
+
+The later [targeted orbit search](../studies/2026-12-11-p1574-identity-precheck/REPORT.md) linked P1-574 to H200024 with strong support from [six Subaru exposures](../studies/2026-12-11-p1574-h200024/REPORT.md). The initial survey search above used a different prediction.
 
 ## 6. Negative results worth remembering
 

@@ -1,36 +1,53 @@
-# euclid-ees-tno
+# Trans-Neptunian objects in the Ecliptic Euclid Survey
 
-A search for trans-Neptunian objects (TNOs) in the public **Euclid DR1 Ecliptic Euclid
-Survey (EES)**, with archival verification of the candidates. Private research repository.
+[Survey website](https://atlantis138.github.io/euclid-ees-tno/) · [中文](https://atlantis138.github.io/euclid-ees-tno/zh/) · [Track catalogue](https://atlantis138.github.io/euclid-ees-tno/candidates.html) · [Illustrated brief (PDF)](brief/Peng_2026_Euclid-EES_slow-movers_P1-574.pdf)
 
-> Note on the name: the survey is the *Ecliptic Euclid Survey* (EES). The original working
-> directory was `euclid-ees/`.
+How many faint outer Solar System objects can Euclid detect near the ecliptic?
+Can a few hours of apparent motion lead to a multi-year orbit? This search uses
+public Euclid DR1 VIS images to measure the abundance and distances of slow movers.
+For one candidate, **P1-574**, earlier ground-based images test the orbital prediction.
 
-## Status in one paragraph
+## Survey results
 
-The full EES (144 of 149 observations, 16.01 deg², VIS ≲ 26.5) has been searched. The search
-found 21 known TNOs and **565 unidentified candidate tracks**, none individually confirmed.
-At population level, NISP purity is about 1 in the two magnitude bins where the test has
-power. The most-studied candidate, **P1-574**, is linked in archival Subaru, DES and CFHT
-images. It is supported in 2016–2023 by two independent analyses (some of the review statistics are post hoc), while its 2004 epoch is
-disputed. **It remains an unconfirmed candidate.** Nothing has been submitted to the MPC. For details see
-[`docs/STATUS.md`](docs/STATUS.md).
+The search covered **16.01 deg²** in 144 of 149 observations. Five lacked DR1 stacks.
+Of 633 tracks, 21 match known TNOs, 47 were rejected and **565 remain in the candidate catalogue**.
+The identifiers include rejected tracks, so the numeric suffix is not a rank.
 
-## Where to start (new researchers)
+| Measurement | Result | Interpretation |
+|---|---|---|
+| Completeness | VIS 26.49 ± 0.03 at 50% | Source injections in nine observations |
+| Surface density [STAT] | 7.0 ± 0.7 deg⁻² to VIS 25 and 27.5 ± 1.4 deg⁻² to VIS 26 | Corrected for efficiency, with diffraction-spike losses still unmodelled |
+| Distance [CALC] | 24–59 AU for 86 candidates with ≥3σ curvature | Typical uncertainty about 25%. Selection favours nearer objects |
 
-1. [`docs/STATUS.md`](docs/STATUS.md): what we currently believe, and the evidence labels.
-2. [`docs/HISTORY.md`](docs/HISTORY.md): timeline, phase logic, identifier conventions.
-3. [`docs/P1-574.md`](docs/P1-574.md): the candidate dossier, epoch by epoch.
-4. [`docs/CONSTRAINTS.md`](docs/CONSTRAINTS.md): every rule and decision, and whether it still applies.
-5. [`docs/OPEN_ISSUES.md`](docs/OPEN_ISSUES.md): items awaiting the owner's decision, and open questions.
-6. [`docs/METHODS.md`](docs/METHODS.md), [`docs/RESULTS.md`](docs/RESULTS.md): methods and the full results, failures included.
-7. [`docs/DATA.md`](docs/DATA.md), [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md): data provenance, storage, environment.
+NISP photometry supports high purity in two magnitude intervals (VIS 24.5–25 and 25.5–26).
+It cannot establish motion for an individual source. DECam recovered only two of six
+eligible known objects, leaving candidate associations uncertain.
+See [selection and sensitivity](docs/METHODS.md), [full results](docs/RESULTS.md)
+and the [machine-readable catalogue](site/data/candidates.json).
 
-A browsable summary with figures and interactive charts is published at
-<https://atlantis138.github.io/euclid-ees-tno/> (source in `site/`; see below).
+## P1-574 across seven years
 
-You should not need to read the archived reports to continue the work. When you need the
-details, `docs/` cites the exact archived file.
+[Euclid images](https://atlantis138.github.io/euclid-ees-tno/p1574.html#euclid) · [Epoch measurements](docs/P1-574.md) · [Orbit and residuals](https://atlantis138.github.io/euclid-ees-tno/p1574.html#orbit)
+
+A VIS 24.2 source moved at 0.198″/h over 12.5 hours in December 2023.
+An orbit fitted with three nights of Subaru imaging predicted the position on
+a fourth night in October 2020 to **0.023″**. The adopted 2016–2023 solution
+includes DES, Subaru, Euclid and an exploratory DECam position from 2023.
+It gives **a = 43.077 ± 0.006 AU**, conditional on the linkage and error model.
+The DES photometry remains discrepant and the evidence for extending the arc to 2004 is insufficient.
+
+**Independent 2019 observations.** The evidence strongly supports identifying
+P1-574 with [H200024](brief/supplement/itf_H200024.txt), a third-party tracklet in the
+Minor Planet Center (MPC) Isolated Tracklet File. [Subaru images](site/img/p1574/hsc_ssp_2019-11-01.png)
+show the moving source in all six visits, including one absent from the tracklet.
+A [separate fit](studies/2026-12-11-p1574-refit-2019/REPORT.md) adds the five reported positions.
+All candidates remain unconfirmed. This project has made no MPC submission.
+
+## Data and reproducibility
+
+- **Measurements** · [Astrometry (CSV)](brief/supplement/astrometry.csv) · [Exposure index](brief/supplement/observation_index.csv) · [Orbit solutions](brief/supplement/orbits.json) · [Missing products](brief/supplement/MISSING.md)
+- **Reproduction** · [Data sources and storage](docs/DATA.md) · [Environment and instructions](docs/REPRODUCIBILITY.md). The original source catalogues require re-extraction.
+- **Research record** · [Scientific assessment](docs/STATUS.md) · [History and identifiers](docs/HISTORY.md) · [Selection rules and corrections](docs/CONSTRAINTS.md) · [Unresolved questions](docs/OPEN_ISSUES.md)
 
 ## Repository layout
 
@@ -55,7 +72,7 @@ tools/make_p1574_stamps.py display stamps of P1-574 from Euclid DR1 (run by hand
 **Website.** `site/` is presentation only. It never feeds back into the research: the
 workflow copies `site/` and a read-only copy of `archive/euclid-ees/` into a temporary
 directory and publishes that. It adds no new results; the only drawing not in the archive
-is a two-body orbit illustration, labelled as such. The P1-574 discovery stamps in
+is a two-body orbit illustration, labelled as such. The P1-574 VIS cutouts in
 `site/img/p1574/` (about 120 KB, with `site/data/p1574_euclid.json`) are display images cut
 from the public Euclid DR1 VIS stacks on NASA IRSA's S3 bucket by `tools/make_p1574_stamps.py`,
 which reuses the archived `pipeline/common.py` with the original page's stamp settings. They

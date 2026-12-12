@@ -20,9 +20,8 @@
   <a class="nl lang" data-lang="en" href="../process.html" lang="en">English</a>
 </nav></header>
 <main>
-<h1>研究如何进行、如何记录</h1>
-<p class="lede">方法概要、治理研究的规则、成果的适用范围、过程中的阴性结果与更正、尚未解决的问题，以及每份原始记录的位置。具有约束力的是仓库中的英文正式文档；本页只是摘要。</p>
-
+<h1>观测方法、局限性与可复现性</h1>
+<div class="resources"><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/docs/METHODS.md">方法</a><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/docs/DATA.md">数据来源</a><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/docs/REPRODUCIBILITY.md">复现指南</a><a href="#corrections">更正记录</a><a href="#archived-pages">原始页面</a></div>
 <h2>方法概要</h2>
 <div class="grid2">
 <div class="card"><h3 style="margin-top:0">Euclid 搜寻</h3>
@@ -30,19 +29,50 @@
 <li>使用 EES 的 VIS 叠加图；Horizons 观测者 <code>500@-680</code>（Euclid 位于 L2）；曝光中点时间偏移 +9.3 s。</li>
 <li>S/N ≥ 5、点源状的检测，在约 18 小时内的 3–5 个历元上关联成匀速轨迹。</li>
 <li>由轨迹弯曲测距：Euclid 的加速度产生一个 1/Δ 项（k = C/Δ）。</li>
-<li>任何图像被查看之前冻结候选名单，再按固定规则目视审核。</li>
+<li>先确定候选名单，再按固定规则目视审核。</li>
 <li>用注入假源测效率；用历元平移做空检验；已知 TNO 作为端到端对照。</li>
 </ul></div>
 <div class="card"><h3 style="margin-top:0">独立检验</h3>
 <ul class="small">
-<li><b>DECam 视差线：</b>预测视差线上某试探距离 Δ 处出现源即给出 Δ；只有已知天体的方法关卡通过时才有效。</li>
+<li><b>DECam 视差线：</b>预测视差线上某试探距离 Δ 处出现源即给出 Δ；用已知天体检验关联的可靠性。</li>
 <li><b>NISP：</b>在轨迹位置做 Y/J/H 强制测光，按亮度档与空白轨迹和注入轨迹比较。</li>
-<li><b>存档追溯（P1-574）：</b>在 Subaru HSC、DES 和 CFHT 中沿轨道叠加，配合冻结预报和空白窗口。</li>
-<li><b>独立复核：</b>另一个智能体用自己的下载和代码重新检验了 P1-574 的后续研究。</li>
+<li><b>存档追溯（P1-574）：</b>在 Subaru HSC、DES 和 CFHT 中沿轨道叠加，配合事先计算的预报和空白窗口。</li>
+<li><b>独立复核：</b>使用单独下载的影像和独立代码重新测量 P1-574。</li>
 </ul></div>
 </div>
 <p class="small muted">完整说明：<a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/docs/METHODS.md">docs/METHODS.md</a>（英文）。</p>
+<p class="small muted">图注中的 OBS 表示观测，CALC 表示模型计算，STAT 表示统计推断，HYP 表示解释或假说。</p>
+<h2 id="scope">成果的适用范围</h2>
+<p>NISP 测光可在特定星等区间约束样本纯度，无法判断单个源是否运动。已知天体找回率偏低，使 DECam 关联仍存疑。P1-574 的 2016–2023 年轨道解取决于跨历元关联是否成立。背景残差呈重尾分布，不能将峰值信噪比直接换算为全局虚警概率。</p>
+<h2>数据与可复现性</h2>
+<p>像素不存进 git。项目保存下载内容的清单和校验和、仓库内的小型派生结果，以及一个私有的 Subaru HSC 截图缓存（17 个压缩包，约 3 GiB，附 SHA-256）。
+阶段 1 的源星表（约 11 GB）当年没有保留；重新分析需要重跑提取。见
+<a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/docs/DATA.md">docs/DATA.md</a> 和
+<a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/docs/REPRODUCIBILITY.md">docs/REPRODUCIBILITY.md</a>。</p>
 
+<div class="resources"><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/brief/Peng_2026_Euclid-EES_slow-movers_P1-574_zh.pdf">图文简报 · PDF</a><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/brief/supplement/astrometry.csv">天体测量 · CSV</a><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/brief/supplement/observation_index.csv">曝光索引</a><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/brief/supplement/orbits.json">轨道解 · JSON</a><a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/brief/supplement/MISSING.md">缺失数据说明</a></div>
+<h2>未决问题</h2>
+<ul>
+<li>P1-574 测光矛盾：DES（r ≈ 23.4–23.8）、其他历元（24.2–24.4）与复核估计（24.7–25.0）不一致。</li>
+<li>复核存储的轨道根数约定未说明；引用的 2016–2023 拟合是否应包含 CFHT 2017。</li>
+<li>校准过的重新检验：HSC 方差平面，以及对 CFHT 2004 的独立预注册检验。</li>
+<li>用更深的 DECam 或 Rubin 数据检验 B 级候选和 P1-583。</li>
+<li>流水线改进后重跑；面密度的衍射芒损失改正。</li>
+</ul>
+<h2 id="corrections">阴性结果与更正</h2>
+<ul>
+<li><span class="chip crit">未达到</span> DECam 已知天体找回率偏低（外部核实 2/4，阶段 2 2/6）。因此没有候选能评为 A 级。</li>
+<li><span class="chip crit">未达到</span> 外部核实中的 NISP 空白对照（空白通过率 31%）；NISP 不再作为单个候选的确认手段（D14）。</li>
+<li><span class="chip warn">已更正</span> D11：分块行号错误删掉了真实天体；第一次揭晓在未查看的情况下作废，名单重新冻结。</li>
+<li><span class="chip warn">已更正</span> D12：审核规则 3 随机删除真实天体，已弃用。</li>
+<li><span class="chip warn">已更正</span> 阶段 0 说 2015 VS207 不见了；它其实在，被衍射芒遮住。</li>
+<li><span class="chip warn">已撤回</span>"一天的弧段无法约束距离"（W-01）：观测者的加速度使之可行。</li>
+<li><span class="chip serious">保留意见</span> Codex 的 Subaru 2020 协议与其结果在同一次提交中（R-04）。</li>
+<li><span class="chip serious">保留意见</span> 复核第一次 Subaru H-A2 运行用了受污染的空白窗口；已用 181 个干净空白重算。</li>
+</ul>
+<p class="small muted">完整列表：<a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/docs/RESULTS.md">docs/RESULTS.md</a>（各阶段的阴性结果）以及约束登记表 W 节。</p>
+
+<details><summary>研究协议与决策记录</summary>
 <h2>治理规则（全部有效）</h2>
 <div class="card tablewrap"><table>
 <thead><tr><th>编号</th><th>规则</th></tr></thead><tbody>
@@ -60,32 +90,9 @@
 <p class="small muted">完整登记表把每条历史决定（D1–D17、X-D7–X-D12、协议规则与修订）归类为有效、已结束、已替代或已撤回：
 <a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/docs/CONSTRAINTS.md">docs/CONSTRAINTS.md</a>。</p></div>
 
-<h2 id="scope">成果的适用范围</h2>
-<p>各项成果按证据所能支持的强度表述。特别地，本项目不作以下表述：</p>
-<ul>
-<li>任何候选（包括 P1-574）已确认或已获正式编号的新天体；尚未向 MPC 提交任何内容（G-09、Q-01）；</li>
-<li>NISP 检出确认了单个候选或显示了运动（NISP 是群体检验，D14）；</li>
-<li>不带"存疑"限定的 DECam"再发现"，因为方法门槛未达到（E-07）；</li>
-<li>P1-574 有 19.3 年观测弧或 10⁻⁵ 量级的轨道根数；采用的观测弧为 2016–2023（R-02、O-09）；</li>
-<li>由峰值 S/N 换算出的全局虚警概率。</li>
-</ul>
-
-<h2 id="corrections">阴性结果与更正</h2>
-<ul>
-<li><span class="chip crit">未达到</span> DECam 方法门槛两次未达到（外部核实 2/4，阶段 2 2/6）。因此没有候选能评为 A 级。</li>
-<li><span class="chip crit">未达到</span> 外部核实中的 NISP 空白对照（空白通过率 31%）；NISP 不再作为单个候选的确认手段（D14）。</li>
-<li><span class="chip warn">已更正</span> D11：分块行号错误删掉了真实天体；第一次揭晓在未查看的情况下作废，名单重新冻结。</li>
-<li><span class="chip warn">已更正</span> D12：审核规则 3 随机删除真实天体，已弃用。</li>
-<li><span class="chip warn">已更正</span> 阶段 0 说 2015 VS207 不见了；它其实在，被衍射芒遮住。</li>
-<li><span class="chip warn">已撤回</span>"一天的弧段无法约束距离"（W-01）：观测者的加速度使之可行。</li>
-<li><span class="chip serious">保留意见</span> Codex 的 Subaru 2020 协议与其结果在同一次提交中（R-04）。</li>
-<li><span class="chip serious">保留意见</span> 复核第一次 Subaru H-A2 运行用了受污染的空白窗口；已用 181 个干净空白重算。</li>
-</ul>
-<p class="small muted">完整列表：<a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/docs/RESULTS.md">docs/RESULTS.md</a>（各阶段的阴性结果）以及约束登记表 W 节。</p>
-
 <h2>未决问题</h2>
 <div class="card tablewrap"><table><thead><tr><th>编号</th><th>问题</th></tr></thead><tbody>
-<tr><td>R-02</td><td><span class="chip good">已决定</span> 项目采用 P1-574 的 2016–2023 观测弧（负责人，2026-12-11；规则 O-09）。</td></tr>
+<tr><td>R-02</td><td><span class="chip good">已决定</span> 项目采用 P1-574 的 2016–2023 观测弧。</td></tr>
 <tr><td>R-10/R-11</td><td>复核存储的轨道根数约定未说明；引用的 2016–2023 拟合是否应包含 CFHT 2017。</td></tr>
 <tr><td>R-03</td><td>P1-574 测光矛盾：DES（r ≈ 23.4–23.8）、其他历元（24.2–24.4）与复核估计（24.7–25.0）不一致。</td></tr>
 <tr><td>R-06</td><td>复核的结论如何计入项目状态。<i>待负责人决定。</i></td></tr>
@@ -95,12 +102,6 @@
 <tr><td>Q-07/Q-08</td><td>流水线改进后重跑；面密度的衍射芒损失改正。</td></tr>
 </tbody></table>
 <p class="small muted">全部条目：<a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/docs/OPEN_ISSUES.md">docs/OPEN_ISSUES.md</a>。</p></div>
-
-<h2>数据与可复现性</h2>
-<p>像素不存进 git。项目保存下载内容的清单和校验和、仓库内的小型派生结果，以及一个私有的 Subaru HSC 截图缓存（17 个压缩包，约 3 GiB，附 SHA-256）。
-阶段 1 的源星表（约 11 GB）当年没有保留；重新分析需要重跑提取。见
-<a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/docs/DATA.md">docs/DATA.md</a> 和
-<a href="https://github.com/Atlantis138/euclid-ees-tno/blob/main/docs/REPRODUCIBILITY.md">docs/REPRODUCIBILITY.md</a>。</p>
 
 <h2>仓库结构</h2>
 <div class="card"><pre class="small" style="margin:0;white-space:pre-wrap">docs/       正式文档：STATUS、HISTORY、METHODS、RESULTS、P1-574、CONSTRAINTS、OPEN_ISSUES、DATA、REPRODUCIBILITY
@@ -113,6 +114,7 @@ site/       本网站（仅作展示；只读取存档，从不修改它）
 tools/      verify_archive.py、build_site_data.py
 env/        Python 依赖</pre></div>
 
+</details>
 <h2 id="archived-pages">存档的原始页面（中文，原样保留）</h2>
 <div class="grid2">
 <a class="card" href="../archive/euclid-ees/index.html" style="text-decoration:none;color:inherit"><h3 style="margin-top:0">Claude：巡天页面（阶段 0–2）→</h3><p class="muted small">原来的单页长文，含 A–J 和 1–10 各节、交互截图和完整候选表。截图从公开的 Euclid 存储桶实时读取。</p></a>

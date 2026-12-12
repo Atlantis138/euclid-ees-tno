@@ -96,3 +96,12 @@ footer { max-width: 1120px; margin: 0 auto; padding: 20px; color: var(--ink2); f
 @media (max-width: 760px) { .feature { grid-template-columns: 1fr; } }
 .kv { display: grid; grid-template-columns: max-content 1fr; gap: 4px 14px; font-size: 14px; margin: 0; }
 .kv dt { color: var(--ink2); } .kv dd { margin: 0; }
+
+/* Keep linked sections visible below the sticky navigation. */
+html { scroll-padding-top: 6rem; }
+.resources { display: flex; flex-wrap: wrap; gap: .6rem 1.4rem; margin: 1rem 0 1.5rem; padding: .85rem 0; border-block: 1px solid var(--grid); }
+.resources a { font-weight: 550; text-underline-offset: .22em; }
+main > p:not(.small) { max-width: 82ch; line-height: 1.75; }
+html[lang^="zh"] main > p:not(.small) { max-width: 48em; }
+@media (max-width: 600px) { html { scroll-padding-top: 10rem; } }
+main code { overflow-wrap: anywhere; }
