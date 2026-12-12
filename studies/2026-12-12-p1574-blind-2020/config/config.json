@@ -1,0 +1,86 @@
+{
+ "study_id": "2026-12-12-p1574-blind-2020",
+ "reference_utc": "2020-10-16T11:00:00",
+ "footprint": {
+  "end_extension_arcsec": 120,
+  "along_buffer_arcsec": 150,
+  "tile_half_arcsec": 76,
+  "overlap_arcsec": 4,
+  "cross_offsets_arcsec": [
+   -74,
+   74
+  ],
+  "catalogue_region": "reference-time position within 125 arcsec of the corridor centreline and within the along-track range extended by 120 arcsec"
+ },
+ "hscla": {
+  "url": "https://hscla.mtk.nao.ac.jp/das_cutout/la2020/cgi-bin/cutout",
+  "rerun": "la2020",
+  "filter": "HSC-R",
+  "variance": false,
+  "keep_dates": [
+   "2020-10-14",
+   "2020-10-15",
+   "2020-10-16",
+   "2020-10-17",
+   "2020-10-18"
+  ],
+  "concurrency": 1,
+  "retries": 4
+ },
+ "selection": {
+  "filter": "r2",
+  "exposure_s": 150,
+  "max_seeing_arcsec": 1.2,
+  "target_fwhm_arcsec": 1.2,
+  "min_template_visits": 4,
+  "min_visits_per_night": 3,
+  "seeing_source": "archived per-visit seeing in archive/euclid-ees/subaru/results/visits.csv where seeing_estimated is true; otherwise a per-tile SEP estimate; otherwise the median of adopted values"
+ },
+ "search_nights": [
+  "2020-10-15",
+  "2020-10-16",
+  "2020-10-17"
+ ],
+ "velocity_grid_arcsec_per_h": {
+  "east": [
+   -6.0,
+   2.0
+  ],
+  "north": [
+   -3.0,
+   3.0
+  ],
+  "step": 0.2
+ },
+ "tracklet": {
+  "snr_min": 5.0,
+  "nms_radius_arcsec": 2.0,
+  "min_visits": 3
+ },
+ "link": {
+  "max_dv_arcsec_per_h": 0.5,
+  "pos_tol_arcsec": 6.0,
+  "min_nights": 2,
+  "joint_snr_min": 8.0,
+  "min_speed_arcsec_per_h": 0.5
+ },
+ "controls": {
+  "scramble_seed": 2020,
+  "scramble_repeats": 1,
+  "injection_seed": 574,
+  "injections_per_tile": 4,
+  "injection_mags": [
+   24.2,
+   25.0
+  ],
+  "injection_velocity": "uniform over the velocity grid"
+ },
+ "euclid_comparison": {
+  "family": "Euclid DET + DECam bound-orbit profile recomputed with the archived orbit.py model (radial velocity -0.004..0.004 AU/d, step 1e-5)",
+  "draws_per_node": 20,
+  "draw_seed": 574,
+  "envelope": "per-night positions of conditional draws at each bound node",
+  "pos_tol_arcsec": "distance to the nearest draw at that node, at most 1.0 arcsec, on every detected night",
+  "rate_tol_arcsec_per_h": 0.3
+ }
+}
