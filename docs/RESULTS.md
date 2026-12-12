@@ -82,7 +82,7 @@ post-hoc support, substantively strong), DES 2016–2018 (weak, post hoc) and CF
 
 The later [targeted orbit search](../studies/2026-12-11-p1574-identity-precheck/REPORT.md) linked P1-574 to H200024 with strong support from [six Subaru exposures](../studies/2026-12-11-p1574-h200024/REPORT.md). The initial survey search above used a different prediction.
 
-A [forced-photometry study](../studies/2026-12-12-p1574-photometry/REPORT.md) put DES and DECam 2023/2024 on one Legacy Surveys calibration at fixed DES-free positions: DES H_r = 7.49 ± 0.09 agrees with DECam 2023 (7.62 ± 0.14). The review's fainter DES estimate came from inverted colour signs in its code (R-03 resolved).
+A [forced-photometry study](../studies/2026-12-12-p1574-photometry/REPORT.md) put DES and DECam 2023/2024 on one Legacy Surveys calibration at fixed DES-free positions: DES H_r = 7.49 ± 0.09 agrees with DECam 2023 (7.62 ± 0.14). The review's fainter DES estimate came from inverted colour signs in its code (R-03 resolved). A [Subaru 2020 re-measurement](../studies/2026-12-12-p1574-subaru-photometry/REPORT.md) on the same calibration gives H_r = 7.84 ± 0.02; the archived Subaru magnitude was too faint by a filter term and a Gaussian-model flux loss.
 
 ## 6. Negative results worth remembering
 
