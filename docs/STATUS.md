@@ -1,6 +1,6 @@
 # Current scientific status
 
-Assessment as of 11 December 2026. See the [survey results](RESULTS.md), [P1-574 observations](P1-574.md) and [methods](METHODS.md) for the measurements behind this summary.
+Assessment updated 22 December 2026. See the [survey results](RESULTS.md), [P1-574 observations](P1-574.md) and [methods](METHODS.md) for the measurements behind this summary.
 
 ## Survey and follow-up
 
@@ -13,6 +13,14 @@ Assessment as of 11 December 2026. See the [survey results](RESULTS.md), [P1-574
 | Distances | **[CALC]** 86 candidates with ≥ 3σ curvature, 24–59 AU (±25 %). Selection biases them low | `RESULTS.md §3` |
 | P1-574 survey grade | C reflects the limited sensitivity of the survey tests at this brightness. The targeted observations are assessed separately below. | [Epoch record](P1-574.md) |
 | Phase 0 candidates (#1–#22) | Superseded: Phase 1 found all 23 tracks again independently (≤ 0.12″) under P1 names, and 2 of the 18 candidates were then rejected by rule 2 (bright star). Phase 0 statuses stay in `EXT_REPORT.md` | `RESULTS.md §1–2` |
+
+## P1-589
+
+[Four-night Subaru linkage](../studies/2026-12-22-p1589/REPORT.md) · [Nightly and VIS astrometry](../studies/2026-12-22-p1589/results/astrometry.csv)
+
+**[STAT] The targeted search strongly supports a 2020–2023 association. P1-589 remains an unconfirmed candidate, survey grade B.** [OBS] A moving source appears in 61 HSC-r2 exposures on 14–17 October 2020. [CALC] Using only ten Euclid DET positions and the last three nights predicted the withheld night to 0.057″. [STAT] None of 500 evaluable displaced tracks reached the fixed score. This local check does not quantify the global chance of a false linkage.
+
+[CALC] A conditional 3.211-year fit without DECam gives a 2023 line-of-sight range of 50.56 au, a = 56.3 au, e = 0.439 and i = 12.21°. The Δχ² ≤ 1 radial profile spans a = 48.5–74.3 au. [OBS] No additional season or reliable known-object or ITF counterpart passed the checks. DECam remains a lead only. See [Q-13](OPEN_ISSUES.md).
 
 ## P1-583
 

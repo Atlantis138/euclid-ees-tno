@@ -1,0 +1,20 @@
+{
+ "filename": "p1589-records.tar.gz",
+ "sha256": "8ec9257dfd5e9f6d4923f8183120ea61b618f767a23b9f1235a1d53814f08148",
+ "bytes": 132366535,
+ "roots": [
+  "Distant.txt",
+  "ObsCodes.html",
+  "bore",
+  "heads",
+  "hor",
+  "id",
+  "itf.txt.gz",
+  "legacy",
+  "list.html",
+  "list02831.html",
+  "other"
+ ],
+ "n_members": 1997,
+ "index_and_logs": true
+}

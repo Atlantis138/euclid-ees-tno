@@ -1,0 +1,18 @@
+[
+ {
+  "url": "https://smoka.nao.ac.jp/",
+  "error": "503 Server Error: Service Unavailable for url: https://smoka.nao.ac.jp/"
+ },
+ {
+  "url": "https://smoka.nao.ac.jp/status/obslog/HSC/",
+  "error": "503 Server Error: Service Unavailable for url: https://smoka.nao.ac.jp/status/obslog/HSC/"
+ },
+ {
+  "url": "https://smoka.nao.ac.jp/status/obslog/HSC/2021-10.txt",
+  "error": "503 Server Error: Service Unavailable for url: https://smoka.nao.ac.jp/status/obslog/HSC/2021-10.txt"
+ },
+ {
+  "url": "https://smoka.nao.ac.jp/status/obslog/HSC/2020-10.txt",
+  "error": "503 Server Error: Service Unavailable for url: https://smoka.nao.ac.jp/status/obslog/HSC/2020-10.txt"
+ }
+]
