@@ -11,3 +11,7 @@
 5. Save all reports, failures, checksums and manifests here, use the prior study by reference. Document original and amended tests. All new results remain conditional on the archival identification. Check an independently anchored astrometric solution where possible.
 
 ## Amendments
+
+### 2026-12-22 14:26 UTC | Gaia reference test
+
+Prior HSC shifts and residuals are known. The Gaia DR3 service passed an unrelated connectivity probe. No field catalogue inspected. For 308933 then P1-589, use Gaia DR3 sources with proper motion, G 14–21, RUWE <1.4. Propagate proper motion and parallax to 2020. Match within 0.35″ to unsaturated, compact HSC sources using the earlier SEP extraction. Require at least five matches for a frame shift. Use the median Gaia minus WCS per coordinate, then median across each night. Check scatter, including local offsets and control shifts. Refit with these translations at unchanged uncertainties, without replacing the reference measurements. Report dependence on spatial variation and HSC floors. This test reuses prior data. The PS1 warp service has also returned a list for a known control sightline. No PS1 pixels accessed.
