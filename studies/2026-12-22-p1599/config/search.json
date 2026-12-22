@@ -1,0 +1,70 @@
+{
+  "study": "2026-12-22-p1599",
+  "target": "P1-599",
+  "base": "defc15a",
+  "seed": 5991222,
+  "index": "8d8b9a2199358a5fd44b88e6f93feecca6a407b5:studies/2026-12-12-p1574-subaru-photometry/results/hscla_index.json",
+  "training": [
+    15,
+    16,
+    17
+  ],
+  "holdout": 14,
+  "month": "2020-10",
+  "ref": "2020-10-16T11:00:00",
+  "range_au": [
+    15,
+    150
+  ],
+  "radial_kms": [
+    -11,
+    11
+  ],
+  "common_mas": 10,
+  "p5_sigma_arcsec": [
+    0.2,
+    0.5
+  ],
+  "control_angles_deg": [
+    -45,
+    -30,
+    -20,
+    20,
+    30,
+    45
+  ],
+  "hold": {
+    "fixed": 5,
+    "halves": 3,
+    "blanks": 500,
+    "p_max": 0.01,
+    "offset_floor_arcsec": 0.25
+  },
+  "itf": {
+    "years": [
+      1995,
+      2026
+    ],
+    "radius_deg": 1.5,
+    "min_minutes": 8,
+    "max_rate": 12,
+    "rate_tol": 0.5,
+    "rate_floor": 0.15
+  },
+  "lead": {
+    "joint": 7,
+    "second": 4,
+    "third": 3,
+    "halves": 2,
+    "relative_mag": [
+      -1.0,
+      1.5
+    ]
+  },
+  "injection_relative": [
+    0.0,
+    0.5,
+    1.0
+  ],
+  "profile_max": 25
+}
