@@ -3,7 +3,7 @@
 from predict import *
 
 
-def test(name):
+def test(name, minimum=5):
     ctrl = name == "SEG"
     a, w, info = read(name)
     cal(a, info)
@@ -59,7 +59,7 @@ def test(name):
         values = (
             gr.astype("f") @ np.nan_to_num(raw) / np.sqrt(count) - norm[:, 0, None]
         ) / norm[:, 1, None]
-        eligible = (count[0] >= 5) & (count[1] >= 2) & (count[2] >= 2)
+        eligible = (count[0] >= minimum) & (count[1] >= 2) & (count[2] >= 2)
         ok = (
             eligible
             & (values[1:].min(0) >= 3)
@@ -88,11 +88,11 @@ def test(name):
         & (centers + dx.max(0) < np.array(a.shape[:0:-1]) - 1),
         1,
     )
-    centers = centers[inside][:1200]
+    centers = centers[inside][: 1200 if minimum == 5 else 1800]
     s0, ok0, gate0 = stats(b + dx)
     ix = (
         np.argmax(np.where(gate0, s0, -1e6))
-        if gate0.any()
+        if minimum == 5 and gate0.any()
         else np.nanargmax(np.where(ok0, s0, np.nan))
     )
     winner = eval_pt(b + dx[ix])
@@ -148,9 +148,9 @@ def test(name):
         winner["unrestricted"],
         flush=True,
     )
-    dump(O / ("window" + name + ".json"), clean(out))
+    dump(O / (("window" if minimum == 5 else "relaxed") + name + ".json"), clean(out))
 
 
 if __name__ == "__main__":
     for k in cmd:
-        test(k)
+        test(k.replace("4", ""), 4 if "4" in k else 5)
