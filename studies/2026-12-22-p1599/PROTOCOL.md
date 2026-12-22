@@ -10,3 +10,7 @@ Adopt the first seven numbered steps of the [original P1-589 protocol](../2026-1
 4. Apply the original ITF gates, compute known-object ephemerides and compare with the candidate motion. If several distance branches survive include all in the search summary. Save diagnostics, residuals, failures and manifests. No formal fitted orbit from an isolated visit sequence.
 
 ## Amendments
+
+### 2026-12-22 15:08 UTC | Additional VIS frames
+
+The survey reports four visits and ten used DET positions. The Phase 2 peak was 5.8 near 41.106 au and fixed repeat 5.52. The first DET extraction returned control centroids but encountered a non-finite scalar before saving the target measurements. Detector margins indicate at least two long frames in earlier visit 66335. Retain unmeasurable rows as losses. For an independent extension of the VIS arc use long exposures with margin ≥ 10 px, a good T-07 core, SEP flag zero, S/N ≥ 5, and offset ≤0.20″ from the original arc propagated with acceleration. Require at least two acceptable positions in a new visit and internal agreement to 0.1″. Retain the original ten-point result regardless. Compare direct detector positions to reference-corrected ones, inspect predicted stationary sky at P5 and try a local astrometric calibration before attributing distance information to a new visit. No grade change. The 2020 field is apparently south of the P1-589 images. No target HSC ranking yet.
