@@ -28,7 +28,7 @@ if __name__=='__main__':
         v=load(f)[0]
         if 'EXPNUM' in v:ids[v['EXPNUM']]=f.stem
     if 'get' in cmd:
-        sel=load(R/'decam_plan.json')['jobs']
+        sel=load(R/('cohort.json' if 'cohort' in cmd else 'decam_plan.json'))['jobs']
         def dl(r):
             key=r['md5sum']
             try:
