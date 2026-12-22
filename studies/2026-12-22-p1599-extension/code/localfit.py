@@ -53,7 +53,7 @@ def design():
     def shift(p):return residual(np.vstack([f(p) for f in fns]),cc)
     np.testing.assert_allclose(shift(p0),0.,atol=.00001)
     return asta,shift,deriv(asta),deriv(shift)
-def calculate():
+def calculate(method):
     rows=getrows()
     a0,shift,J,K=design()
     z0=a0(p0)
@@ -74,10 +74,16 @@ def calculate():
             dr=A@x
             z=f(dr)
             s=stack(z[mask],w[mask]) if mask.any() else 0
+            if method=='smooth':
+                clip=z-.15*np.logaddexp(0,(z-4)/.15)+.15*np.logaddexp(0,(-4-z)/.15)
+                s=clip[mask]@w[mask]/np.linalg.norm(w[mask])
             # Smooth penalty at the outer boundary. Flag solutions that reach it.
             edge=np.maximum(np.abs(dr[mask])-3.,0.)
             return .5*np.sum((z0[ast]+B[ast]@x)**2)-.5*scale*max(0,s)**2+100*np.sum(edge**2)
-        opt=minimize(obj,np.zeros(6),method='BFGS',options=dict(gtol=1.e-5,maxiter=160))
+        if method=='powell':
+            opt=minimize(obj,np.zeros(6),method='Powell',options=dict(xtol=1.e-6,ftol=1.e-8,maxiter=160))
+        else:
+            opt=minimize(obj,np.zeros(6),method='BFGS',jac='3-point' if method=='smooth' else None,options=dict(gtol=1.e-5,maxiter=160))
         p=p0+starts@opt.x
         dr=shift(p)
         z=f(dr)
@@ -89,14 +95,14 @@ def calculate():
             groups[name]=dict(n=g.sum(),original=stack(raw[g],w[g]),score=stack(z[g],w[g]),max_shift=np.max(np.linalg.norm(dr[g],axis=1)),positive=np.sum(z[g]>0))
         el=full_elements(p)
         print(label,opt.success,np.round([*el[:3],p[4],np.max(abs(extra)),np.max(abs(dr)),groups['all']['score'],groups.get('withheld',{}).get('score',0)],5),flush=True)
-        return dict(p=p,state=physical(p),elements=el,success=bool(opt.success),message=opt.message,gradient=np.linalg.norm(opt.jac),criterion=obj(opt.x),at_frozen=obj(np.zeros(6)),edge=np.max(abs(dr)),max_linear_error=np.max(abs(extra)),vis_chi=obs[:20]@obs[:20],hsc_residuals=obs[20:].reshape(3,2)*.08,astrometry_chi=obs[ast]@obs[ast],groups=groups,score_weight=scale)
+        return dict(p=p,state=physical(p),elements=el,success=bool(opt.success),message=opt.message,gradient=np.linalg.norm(opt.jac) if hasattr(opt,"jac") else None,criterion=obj(opt.x),at_frozen=obj(np.zeros(6)),edge=np.max(abs(dr)),max_linear_error=np.max(abs(extra)),vis_chi=obs[:20]@obs[:20],hsc_residuals=obs[20:].reshape(3,2)*.08,astrometry_chi=obs[ast]@obs[ast],groups=groups,score_weight=scale)
     n=len(w); base=np.ones(n,bool);ast=np.arange(26)
     cases=[('all',base,ast),('noAug',base,np.r_[0:20,22:26]),('noOct',base,ast[:22]),('noHSC',base,ast[:20]),('noVIS',base,ast[20:]),('noOld',~oldobs,ast),('noRecent',oldobs,ast),('no17',group!=2017,np.r_[0:20,22:26]),('noBright',~np.isin(dates,dates[abs(raw)>4]),ast),('noG',np.array([r['band']!='g' for r in rows]),ast),('lower',base,ast,.2),('higher',base,ast,1.)]
     cases += [('omit'+str(y),group!=y,ast) for y in sorted(set(group))]
     out={}
     for spec in cases:
         out[spec[0]]=run(*spec)
-    save('local',clean(dict(frozen=f0['elements'],order=read('offsetfit')['ordering'],epoch=t0,astrometry_only=read('orbits')['2017_None_0.08']['el'],cases=out)))
+    save('local_'+method,clean(dict(frozen=f0['elements'],order=read('offsetfit')['ordering'],epoch=t0,astrometry_only=read('orbits')['2017_None_0.08']['el'],cases=out)))
 if __name__=='__main__':
     controls()
-    calculate()
+    calculate(cmd[0])

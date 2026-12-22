@@ -1,0 +1,14 @@
+{
+  "input":"2019_None_0.08",
+  "radius":3.44,
+  "coarse_nodes":11,
+  "step_goal_arcsec":0.18,
+  "max_n_per_axis":2101,
+  "training":["recent","validation"],
+  "weights":{"r":1.0,"i":1.0,"g":0.45,"z":0.55},
+  "min_per_group":15,
+  "clip":2.0,
+  "random_date_signs":500,
+  "seed":5992019,
+  "index":0
+}
