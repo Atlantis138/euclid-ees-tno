@@ -14,6 +14,12 @@ Assessment updated 22 December 2026. See the [survey results](RESULTS.md), [P1-5
 | P1-574 survey grade | C reflects the limited sensitivity of the survey tests at this brightness. The targeted observations are assessed separately below. | [Epoch record](P1-574.md) |
 | Phase 0 candidates (#1–#22) | Superseded: Phase 1 found all 23 tracks again independently (≤ 0.12″) under P1 names, and 2 of the 18 candidates were then rejected by rule 2 (bright star). Phase 0 statuses stay in `EXT_REPORT.md` | `RESULTS.md §1–2` |
 
+## P1-599
+
+[Archival search](../studies/2026-12-22-p1599/REPORT.md) · [October images](../studies/2026-12-22-p1599/results/T+0_69.png) · [Season stacks](../studies/2026-12-22-p1599/results/seasons.png)
+
+**[STAT] P1-599 remains an unconfirmed grade B candidate.** [OBS] One 2019 October 2 Subaru mover has compatible astrometry. The November g holdout and original DECam seasonal tests failed. [STAT] Adding a retrospectively selected 2017 R2 source leads to a common peak in older and later DECam data. With one processing duplicate removed the later score is 5.85, higher than 500 displaced maxima and below the registered 7. A separate eight-frame Y test was negative. [HYP] The conditional solution near a = 47.67 au, e = 0.134 and i = 1.17° is a pointing hypothesis. A secure 2013–25 arc and the small formal errors are not established. Phase 2 stays doubtful. See R-16.
+
 ## P1-589
 
 [Four-night Subaru linkage](../studies/2026-12-22-p1589/REPORT.md) · [Nightly and VIS astrometry](../studies/2026-12-22-p1589/results/astrometry.csv)

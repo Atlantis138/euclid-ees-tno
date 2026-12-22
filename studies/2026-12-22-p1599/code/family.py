@@ -2,6 +2,7 @@
 
 from base import *
 
+sys.path.insert(0, str(root / "code"))
 sys.path.insert(1, str(P / "code"))
 import orbit
 from orbit import *

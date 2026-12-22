@@ -31,7 +31,7 @@ def run():
     band = np.array([r["ifilter"][0] for r in rows])
     group = np.array([min(2024, int(r["caldat"][:4])) for r in rows])
     usable = np.isfinite(a[:, 0, 939])
-    assert usable.sum() == 98
+    assert usable.sum() == sum(r is not None for r in v["per_frame"])
     cut = date != "2023-09-27"
     limit = (np.abs(a[:, 0, 939]) <= 4) & usable
     out = dict(

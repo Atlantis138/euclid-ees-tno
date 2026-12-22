@@ -1,9 +1,9 @@
 {
- "products": 1358,
- "bytes_including_reuse": 8965309738,
+ "products": 1386,
+ "bytes_including_reuse": 9021148186,
  "counts": {
   "reused": 393,
-  "verified_present": 1304,
+  "verified_present": 1332,
   "eventual_success": 15,
   "unresolved": 47,
   "released": 7

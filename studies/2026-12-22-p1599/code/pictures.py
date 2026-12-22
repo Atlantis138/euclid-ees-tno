@@ -113,7 +113,7 @@ def main():
         u = cutout(q, p)
         if u is None:
             return
-        return q["dateobs_center"][:10], q["ifilter"][0], s, u
+        return q["dateobs_center"][:10], q["ifilter"][0], s, q["md5sum"], u
 
     res = [v for v in Pool(3).map(one, zip(rows, scores)) if v]
     groups = [
@@ -133,7 +133,7 @@ def main():
         )
         panels1.append(img)
         labels.append(name + "  (" + str(len(sel)) + ")")
-        out[name] = dict(n=len(sel), **summarize(img))
+        out[name] = dict(n=len(sel), ids=[r[3] for r in sel], **summarize(img))
         print(name, out[name], flush=True)
     panels(panels1, labels, "seasons")
     rejected = [r for r in res if r[0] == "2023-09-27"]

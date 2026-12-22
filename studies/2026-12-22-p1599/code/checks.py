@@ -24,6 +24,15 @@ def required():
     assert not load(O / "extension_recent.json")["passed"]
     assert load(O / "extension_validation.json")["best_index"] == 860
     assert len(load(O / "post.json")["grid"]) == 1721
+    for label in ["v1", "yse"]:
+        v = load(O / ("retaining_" + label + ".json"))
+        assert v["raw"][0][1] == v["raw"][1][1] == 1107486
+        assert v["joint"]["best"] == 939 and sum(v["joint"]["count"]) == 97
+        assert v["positive"] == 77 and not v["joint"]["passes"]
+        assert max(v["joint"]["maxima"][1:]) < v["joint"]["score"] < 7
+    assert not load(O / "sparetest.json")["passed"]
+    assert len(set(load(O / "season_centers.json")["All retained"]["ids"])) == 115
+    assert all(x["converged"] for x in load(O / "offsetfit.json")["fits"].values())
     for m in load(O / "integration.json"):
         assert np.max(np.abs(m["integrator_arcsec"])) < 0.0001
     for k, v in load(O / "orbits.json").items():

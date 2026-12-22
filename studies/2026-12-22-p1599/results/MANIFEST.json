@@ -341,6 +341,19 @@
    "sha256": "4e5762a26f52a3478eacf84226b255eb0330868f1c680a93d1ca51bb27a264c6"
   },
   {
+   "product": "decam/0d19cc55461e52deb7f5e9445693e9a0.json",
+   "url": "https://astroarchive.noirlab.edu/api/header/0d19cc55461e52deb7f5e9445693e9a0/",
+   "params": {
+    "format": "json"
+   },
+   "headers": {},
+   "post": null,
+   "errors": [],
+   "utc": "2026-12-22T15:47:35.205903+00:00",
+   "size": 168902,
+   "sha256": "f6a18d1cafd08a26924cbfae47fc4984670d74395c56ce6f34f56303233b57a9"
+  },
+  {
    "product": "decam/0d9ddc6ca4442d597d448d67968e85b7-24.fits",
    "url": "https://astroarchive.noirlab.edu/api/retrieve/0d9ddc6ca4442d597d448d67968e85b7/",
    "params": {
@@ -391,6 +404,19 @@
    "utc": "2026-12-22T15:29:20.301009+00:00",
    "size": 177148,
    "sha256": "0eb7bd58d4c662d9297d09c36b4fa4e7a0054001dc4926645266af3d88f9bc66"
+  },
+  {
+   "product": "decam/0dd4bfd03a662fd506e2fdee0817c6b7.json",
+   "url": "https://astroarchive.noirlab.edu/api/header/0dd4bfd03a662fd506e2fdee0817c6b7/",
+   "params": {
+    "format": "json"
+   },
+   "headers": {},
+   "post": null,
+   "errors": [],
+   "utc": "2026-12-22T15:48:12.070106+00:00",
+   "size": 177667,
+   "sha256": "4c755e1821e1f1ba8f82c2eec4539af08584c08cf57f682535a8366771616bb0"
   },
   {
    "product": "decam/0e13cfb86c8962394a904223c299d079-41.fits",
@@ -1414,6 +1440,32 @@
    "reused": true
   },
   {
+   "product": "decam/2d8a7aa6b806fb0104ad2c83db11bdd9-51.fits",
+   "url": "https://astroarchive.noirlab.edu/api/retrieve/2d8a7aa6b806fb0104ad2c83db11bdd9/",
+   "params": {
+    "hdus": "0,51"
+   },
+   "headers": {},
+   "post": null,
+   "errors": [],
+   "utc": "2026-12-22T15:49:18.057470+00:00",
+   "size": 5224320,
+   "sha256": "8dbdb2f6f84c10ee8b436877e34158332e68c5ece77237bc81be3dd8b0d75e02"
+  },
+  {
+   "product": "decam/2d8a7aa6b806fb0104ad2c83db11bdd9.json",
+   "url": "https://astroarchive.noirlab.edu/api/header/2d8a7aa6b806fb0104ad2c83db11bdd9/",
+   "params": {
+    "format": "json"
+   },
+   "headers": {},
+   "post": null,
+   "errors": [],
+   "utc": "2026-12-22T15:48:38.171956+00:00",
+   "size": 196926,
+   "sha256": "6ef54ea1ec0bd8b6379f81147ebe4637dad5602a03d3f21d5fd6533d551a2b74"
+  },
+  {
    "product": "decam/2d991b0786cb47ff6e312526eec597cb-12.fits",
    "url": "https://astroarchive.noirlab.edu/api/retrieve/2d991b0786cb47ff6e312526eec597cb/",
    "params": {
@@ -1963,6 +2015,19 @@
    "sha256": "286fbd2af2e299182731d54b13e10b913feb7f047669f8494589998e5f594c9c"
   },
   {
+   "product": "decam/3f1f95597d28ac35cb12bbde06213ff8.json",
+   "url": "https://astroarchive.noirlab.edu/api/header/3f1f95597d28ac35cb12bbde06213ff8/",
+   "params": {
+    "format": "json"
+   },
+   "headers": {},
+   "post": null,
+   "errors": [],
+   "utc": "2026-12-22T15:50:46.022893+00:00",
+   "size": 193758,
+   "sha256": "e694339d1f33dfe09d114762f5881e57e7bd32404e86c3764f56c76c63326625"
+  },
+  {
    "product": "decam/42f65cd093e8b138be2b91358a90c3eb-40.fits",
    "url": "https://astroarchive.noirlab.edu/api/retrieve/42f65cd093e8b138be2b91358a90c3eb/",
    "params": {
@@ -2272,6 +2337,19 @@
    "sha256": "16c779d4bf1f7d56895e49b34dd6d36665d8c5d48b25f06222c58a6accb22669"
   },
   {
+   "product": "decam/4d886e00707555f5bea625557a2836f9.json",
+   "url": "https://astroarchive.noirlab.edu/api/header/4d886e00707555f5bea625557a2836f9/",
+   "params": {
+    "format": "json"
+   },
+   "headers": {},
+   "post": null,
+   "errors": [],
+   "utc": "2026-12-22T15:50:16.858473+00:00",
+   "size": 197339,
+   "sha256": "d6f75c3b5dbd773b54b882b433838f3c524d07f1c14a5697242798bff9f9f9dd"
+  },
+  {
    "product": "decam/4e3fa94064635867c31e2e4b973e5d1c-24.fits",
    "url": "https://astroarchive.noirlab.edu/api/retrieve/4e3fa94064635867c31e2e4b973e5d1c/",
    "params": {
@@ -2403,6 +2481,19 @@
    "size": 179525,
    "sha256": "b32bca469a56b7c0e1d46dbb8714fb9916fb2a26da445f35b663b8e1f691bc78",
    "reused": true
+  },
+  {
+   "product": "decam/51c531f46b1f1e5176f455ff55807b62.json",
+   "url": "https://astroarchive.noirlab.edu/api/header/51c531f46b1f1e5176f455ff55807b62/",
+   "params": {
+    "format": "json"
+   },
+   "headers": {},
+   "post": null,
+   "errors": [],
+   "utc": "2026-12-22T15:50:17.163731+00:00",
+   "size": 178715,
+   "sha256": "e7d07a0025b76d7e255a80e325c8786d9f873657e023281dbe3c2baf72df84d1"
   },
   {
    "product": "decam/542e357dc146a93015df1baad14c4377.json",
@@ -3433,6 +3524,71 @@
    "reused": true
   },
   {
+   "product": "decam/6935b7bcfabc1ffb1d14d26c59e81abc.json",
+   "url": "https://astroarchive.noirlab.edu/api/header/6935b7bcfabc1ffb1d14d26c59e81abc/",
+   "params": {
+    "format": "json"
+   },
+   "headers": {},
+   "post": null,
+   "errors": [],
+   "utc": "2026-12-22T15:50:38.740445+00:00",
+   "size": 194537,
+   "sha256": "82ca69776a0f9d4c12f6328e24b87a3b52b75452644af591770da96ce16a8d13"
+  },
+  {
+   "product": "decam/69554444248d4f3878ddf1f557aedaff-18.fits",
+   "url": "https://astroarchive.noirlab.edu/api/retrieve/69554444248d4f3878ddf1f557aedaff/",
+   "params": {
+    "hdus": "0,18"
+   },
+   "headers": {},
+   "post": null,
+   "errors": [],
+   "utc": "2026-12-22T15:48:53.035463+00:00",
+   "size": 5273280,
+   "sha256": "4075e2a69aadc34c9ce4533707397dbc9eb5727256e0a8b6db15f4da52d1f2a7"
+  },
+  {
+   "product": "decam/69554444248d4f3878ddf1f557aedaff.json",
+   "url": "https://astroarchive.noirlab.edu/api/header/69554444248d4f3878ddf1f557aedaff/",
+   "params": {
+    "format": "json"
+   },
+   "headers": {},
+   "post": null,
+   "errors": [],
+   "utc": "2026-12-22T15:48:23.862924+00:00",
+   "size": 178603,
+   "sha256": "2d6ee37e6997801c5be29055dc1aa659c5219fc13397247d78b9726859e1a299"
+  },
+  {
+   "product": "decam/6a633b0d19241cb3f4a21d261116e96c-51.fits",
+   "url": "https://astroarchive.noirlab.edu/api/retrieve/6a633b0d19241cb3f4a21d261116e96c/",
+   "params": {
+    "hdus": "0,51"
+   },
+   "headers": {},
+   "post": null,
+   "errors": [],
+   "utc": "2026-12-22T15:48:01.607034+00:00",
+   "size": 5270400,
+   "sha256": "71ee153ce34595d0765a1dbad59884aa5529a9510522e01914532f03c31b6754"
+  },
+  {
+   "product": "decam/6a633b0d19241cb3f4a21d261116e96c.json",
+   "url": "https://astroarchive.noirlab.edu/api/header/6a633b0d19241cb3f4a21d261116e96c/",
+   "params": {
+    "format": "json"
+   },
+   "headers": {},
+   "post": null,
+   "errors": [],
+   "utc": "2026-12-22T15:47:35.210554+00:00",
+   "size": 173674,
+   "sha256": "82d41e985aa0c01dff704817b506aa78bd7e9f9365d08b952582979ffcea6963"
+  },
+  {
    "product": "decam/6c2c5b1a0e9349fb3562f3d0b9a27d1c-35.fits",
    "url": "https://astroarchive.noirlab.edu/api/retrieve/6c2c5b1a0e9349fb3562f3d0b9a27d1c/",
    "params": {
@@ -3828,6 +3984,19 @@
    "utc": "2026-12-22T15:27:30.036460+00:00",
    "size": 184352,
    "sha256": "a4ac9e78a6f5694e1b8f81b157f7bd0b9b348452367b9f410ea86b4106f19400"
+  },
+  {
+   "product": "decam/76d253346c4d2a10a434459c79996302.json",
+   "url": "https://astroarchive.noirlab.edu/api/header/76d253346c4d2a10a434459c79996302/",
+   "params": {
+    "format": "json"
+   },
+   "headers": {},
+   "post": null,
+   "errors": [],
+   "utc": "2026-12-22T15:50:32.645607+00:00",
+   "size": 178879,
+   "sha256": "b3b6ff5d8141f9e7126e3ab9fd0f2f6e411bbad2b78190cf2b9721ea34a73f5b"
   },
   {
    "product": "decam/779fa7e3096c035c347093cd55d7764d-35.fits",
@@ -4585,6 +4754,32 @@
    "sha256": "e22f8ea556da735e62a0415bde8296b5307745ab2304912b14cfc76f698bbde7"
   },
   {
+   "product": "decam/93deb16bc49365948cd5d967b4ad54dd-48.fits",
+   "url": "https://astroarchive.noirlab.edu/api/retrieve/93deb16bc49365948cd5d967b4ad54dd/",
+   "params": {
+    "hdus": "0,48"
+   },
+   "headers": {},
+   "post": null,
+   "errors": [],
+   "utc": "2026-12-22T15:49:40.508163+00:00",
+   "size": 5218560,
+   "sha256": "ecbc9a72e43fa7df6ecc5d18c79f358618202f95278c370a763f490ff01403b2"
+  },
+  {
+   "product": "decam/93deb16bc49365948cd5d967b4ad54dd.json",
+   "url": "https://astroarchive.noirlab.edu/api/header/93deb16bc49365948cd5d967b4ad54dd/",
+   "params": {
+    "format": "json"
+   },
+   "headers": {},
+   "post": null,
+   "errors": [],
+   "utc": "2026-12-22T15:48:54.173458+00:00",
+   "size": 194980,
+   "sha256": "e54fcb249445e485f054b7096665df19ad1d8c4bd8a9dc7feaf001aae6ae4f81"
+  },
+  {
    "product": "decam/973b750ba4c4bcd3f9edaf89c691489f-45.fits",
    "url": "https://astroarchive.noirlab.edu/api/retrieve/973b750ba4c4bcd3f9edaf89c691489f/",
    "params": {
@@ -4623,6 +4818,19 @@
    "size": 178853,
    "sha256": "d36b4c328ff0a387b14b41fb8a5512a4f0c713abd89491f20854f1e23f8effc1",
    "reused": true
+  },
+  {
+   "product": "decam/98954c5bb7b3db405c6ac0caaa98efb0.json",
+   "url": "https://astroarchive.noirlab.edu/api/header/98954c5bb7b3db405c6ac0caaa98efb0/",
+   "params": {
+    "format": "json"
+   },
+   "headers": {},
+   "post": null,
+   "errors": [],
+   "utc": "2026-12-22T15:50:22.652634+00:00",
+   "size": 178654,
+   "sha256": "04a35c2ed060629dfac700ac9a4778316e871ea8ab191e5544f8d8a3ef1d660a"
   },
   {
    "product": "decam/9994ebbba7406656a4690b737bf11ca5.json",
@@ -5781,6 +5989,32 @@
    "reused": true
   },
   {
+   "product": "decam/b68c1fee320128d14ae728bc588fc68e-23.fits",
+   "url": "https://astroarchive.noirlab.edu/api/retrieve/b68c1fee320128d14ae728bc588fc68e/",
+   "params": {
+    "hdus": "0,23"
+   },
+   "headers": {},
+   "post": null,
+   "errors": [],
+   "utc": "2026-12-22T15:47:50.355271+00:00",
+   "size": 5267520,
+   "sha256": "3f6be14a97e9d05357b5de844a8ef2d83771b09d7f4a0d0001eaa4f0404ecd1e"
+  },
+  {
+   "product": "decam/b68c1fee320128d14ae728bc588fc68e.json",
+   "url": "https://astroarchive.noirlab.edu/api/header/b68c1fee320128d14ae728bc588fc68e/",
+   "params": {
+    "format": "json"
+   },
+   "headers": {},
+   "post": null,
+   "errors": [],
+   "utc": "2026-12-22T15:47:35.206794+00:00",
+   "size": 152850,
+   "sha256": "92418861ab8cc64e3042be42141c9117819848d91c86a035ee184e33ce871eca"
+  },
+  {
    "product": "decam/b802f56cdb82be5fa5206bd4b09b3171-18.fits",
    "url": "https://astroarchive.noirlab.edu/api/retrieve/b802f56cdb82be5fa5206bd4b09b3171/",
    "params": {
@@ -6043,6 +6277,32 @@
    "size": 178896,
    "sha256": "a776337ba23dbb84c2af55a1548775e85e5a2638990c526a914e8d2d0aa55238",
    "reused": true
+  },
+  {
+   "product": "decam/bd93381381530b6b2abbbf33a806e3eb-51.fits",
+   "url": "https://astroarchive.noirlab.edu/api/retrieve/bd93381381530b6b2abbbf33a806e3eb/",
+   "params": {
+    "hdus": "0,51"
+   },
+   "headers": {},
+   "post": null,
+   "errors": [],
+   "utc": "2026-12-22T15:49:23.415456+00:00",
+   "size": 5221440,
+   "sha256": "a587e2cf14d42de93b288fcb0d83dca07394695114639e3f96f41e6ed8dbb2f5"
+  },
+  {
+   "product": "decam/bd93381381530b6b2abbbf33a806e3eb.json",
+   "url": "https://astroarchive.noirlab.edu/api/header/bd93381381530b6b2abbbf33a806e3eb/",
+   "params": {
+    "format": "json"
+   },
+   "headers": {},
+   "post": null,
+   "errors": [],
+   "utc": "2026-12-22T15:48:31.891642+00:00",
+   "size": 196490,
+   "sha256": "b05f07092359a96460afc1bdf8df27be97bf0d57ab5544ffc025001bc56db8a5"
   },
   {
    "product": "decam/bed9aa3193da34b680c659e154f0d576-30.fits",
@@ -6682,6 +6942,32 @@
    "sha256": "42f42ba671142ad157229a7a29b69ede9745cf9b6c42ed237da256bc0b663033"
   },
   {
+   "product": "decam/cfb3ad6eebb38844867779e47537e489-46.fits",
+   "url": "https://astroarchive.noirlab.edu/api/retrieve/cfb3ad6eebb38844867779e47537e489/",
+   "params": {
+    "hdus": "0,46"
+   },
+   "headers": {},
+   "post": null,
+   "errors": [],
+   "utc": "2026-12-22T15:50:09.544935+00:00",
+   "size": 5267520,
+   "sha256": "8cb2eacf1bfd9d7a468cc831b6eb9900681f38e366d379781cd853ab3c13a651"
+  },
+  {
+   "product": "decam/cfb3ad6eebb38844867779e47537e489.json",
+   "url": "https://astroarchive.noirlab.edu/api/header/cfb3ad6eebb38844867779e47537e489/",
+   "params": {
+    "format": "json"
+   },
+   "headers": {},
+   "post": null,
+   "errors": [],
+   "utc": "2026-12-22T15:49:34.076625+00:00",
+   "size": 186464,
+   "sha256": "0ea55b5a0bb9d2a2ff1537187c55a0096f917da043bdd5e21f8a25acb710a0d2"
+  },
+  {
    "product": "decam/d67c7dc4aa7921e560c9800aa8d1d9d5-35.fits",
    "url": "https://astroarchive.noirlab.edu/api/retrieve/d67c7dc4aa7921e560c9800aa8d1d9d5/",
    "params": {
@@ -7150,6 +7436,58 @@
    "size": 178828,
    "sha256": "6a4b9a9f59c27a46b1a9a05950842277294d7e9e7939b46c6633bb8de416ab70",
    "reused": true
+  },
+  {
+   "product": "decam/e8e2df3ee60a06c3a5b5f468442df0ff-46.fits",
+   "url": "https://astroarchive.noirlab.edu/api/retrieve/e8e2df3ee60a06c3a5b5f468442df0ff/",
+   "params": {
+    "hdus": "0,46"
+   },
+   "headers": {},
+   "post": null,
+   "errors": [],
+   "utc": "2026-12-22T15:50:20.873023+00:00",
+   "size": 5218560,
+   "sha256": "017bda27a0aad4188e2a55b461891dd4806696c0ce123af0770c09ad6f385bbd"
+  },
+  {
+   "product": "decam/e8e2df3ee60a06c3a5b5f468442df0ff.json",
+   "url": "https://astroarchive.noirlab.edu/api/header/e8e2df3ee60a06c3a5b5f468442df0ff/",
+   "params": {
+    "format": "json"
+   },
+   "headers": {},
+   "post": null,
+   "errors": [],
+   "utc": "2026-12-22T15:49:48.274505+00:00",
+   "size": 199449,
+   "sha256": "c102ba3e9501ed65debc1385833ebd8265a26a80db463edb56470b229ac72962"
+  },
+  {
+   "product": "decam/e9794590049f6da5e97596bb135b5331-57.fits",
+   "url": "https://astroarchive.noirlab.edu/api/retrieve/e9794590049f6da5e97596bb135b5331/",
+   "params": {
+    "hdus": "0,57"
+   },
+   "headers": {},
+   "post": null,
+   "errors": [],
+   "utc": "2026-12-22T15:50:29.349773+00:00",
+   "size": 5299200,
+   "sha256": "30b7867751a8e9fe40f2a48d1162925a8aa772ec058a0f489e37b22a9899ca7c"
+  },
+  {
+   "product": "decam/e9794590049f6da5e97596bb135b5331.json",
+   "url": "https://astroarchive.noirlab.edu/api/header/e9794590049f6da5e97596bb135b5331/",
+   "params": {
+    "format": "json"
+   },
+   "headers": {},
+   "post": null,
+   "errors": [],
+   "utc": "2026-12-22T15:50:10.777215+00:00",
+   "size": 197643,
+   "sha256": "4526072c6aef5c2c5ff717b59d578dcedbd8c98df2603553b4cfd57f6c2f9f08"
   },
   {
    "product": "decam/ed7075d49b58525d51147c69cbc05390-45.fits",
@@ -7657,6 +7995,32 @@
    "size": 178098,
    "sha256": "7161c6ba0cdf5449dee2bfa5f89a17a72b1b065e6eec7e8457f1abcf4d922ffb",
    "reused": true
+  },
+  {
+   "product": "decam/fe980b697d053355afd1ab5c0534ae93-22.fits",
+   "url": "https://astroarchive.noirlab.edu/api/retrieve/fe980b697d053355afd1ab5c0534ae93/",
+   "params": {
+    "hdus": "0,22"
+   },
+   "headers": {},
+   "post": null,
+   "errors": [],
+   "utc": "2026-12-22T15:48:00.383943+00:00",
+   "size": 5276160,
+   "sha256": "09a8ff227f9c478697caf445601c4a5fbadfd8f3848c834923cb84103355473d"
+  },
+  {
+   "product": "decam/fe980b697d053355afd1ab5c0534ae93.json",
+   "url": "https://astroarchive.noirlab.edu/api/header/fe980b697d053355afd1ab5c0534ae93/",
+   "params": {
+    "format": "json"
+   },
+   "headers": {},
+   "post": null,
+   "errors": [],
+   "utc": "2026-12-22T15:47:35.207493+00:00",
+   "size": 155958,
+   "sha256": "1d279329ebd002334e1f16823186b1b5d2946a5fcd10d3ec0916da33c7f2d5c9"
   },
   {
    "product": "decam/fed02807a045fbbacc43875ac4f4030b-30.fits",
