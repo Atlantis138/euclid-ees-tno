@@ -18,9 +18,9 @@ Assessment updated 22 December 2026. See the [survey results](RESULTS.md), [P1-5
 
 [Four-night Subaru linkage](../studies/2026-12-22-p1589/REPORT.md) · [Nightly and VIS astrometry](../studies/2026-12-22-p1589/results/astrometry.csv)
 
-**[STAT] The targeted search strongly supports a 2020–2023 association. P1-589 remains an unconfirmed candidate, survey grade B.** [OBS] A moving source appears in 61 HSC-r2 exposures on 14–17 October 2020. [CALC] Using only ten Euclid DET positions and the last three nights predicted the withheld night to 0.057″. [STAT] None of 500 evaluable displaced tracks reached the fixed score. This local check does not quantify the global chance of a false linkage.
+**[STAT] The 2020 HSC source and 2023 Euclid arc have closely matching motion under a common orbit. P1-589 remains an unconfirmed candidate, survey grade B.** [OBS] A moving source appears in 61 HSC-r2 exposures on 14–17 October 2020. [CALC] Ten Euclid DET positions plus the last three HSC nights predicted the first night to 0.057″. Predicting with the last three HSC nights and local reflex motion alone gives misses of 0.021–0.083″ over the feasible distance grid. [STAT] That holdout chiefly validates the HSC motion. The [cross-arc audit](../studies/2026-12-22-p1589-audit/REPORT.md) finds two-way rate consistency and quantifies sensitivity to unrelated movers under explicit population assumptions. It does not give global identification odds.
 
-[CALC] A conditional 3.211-year fit without DECam gives a 2023 line-of-sight range of 50.56 au, a = 56.3 au, e = 0.439 and i = 12.21°. The Δχ² ≤ 1 radial profile spans a = 48.5–74.3 au. [OBS] No additional season or reliable known-object or ITF counterpart passed the checks. DECam remains a lead only. See [Q-13](OPEN_ISSUES.md).
+[CALC] The conditional 3.211-year fit without DECam gives a 2023 line-of-sight range of 50.56 au, a = 56.3 au, e = 0.439 and i = 12.21°. The Δχ² ≤ 1 radial profile spans a = 48.5–74.3 au. [OBS] A retrospective reanalysis of three DECam seasons found a joint score of 7.16. Removing a date affected by a bright background source lowers it to 6.51. Two of three omitted-season scores fall below 3. [STAT] This remains an exploratory lead. No further astrometry or reliable known-object or ITF match was adopted. See [R-15 and Q-13](OPEN_ISSUES.md).
 
 ## P1-583
 
