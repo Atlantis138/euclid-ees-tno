@@ -141,8 +141,8 @@ def review(name, show=False):
     d = np.array(survey["offsets"])
     leads = survey["trials"]["0"]["leads"]
     out = []
-    for start in range(0, len(leads), 12):
-        rows = leads[start : start + 12]
+    for start in range(0, len(leads), 160):
+        rows = leads[start : start + 160]
         paths = np.array([d * r["rate"] + r["xy"] for r in rows])
         ds, w = collect(name, paths, info)
         for i, (r, path, data) in enumerate(zip(rows, paths, ds), start):
