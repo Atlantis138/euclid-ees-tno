@@ -1,0 +1,15 @@
+{
+ "base": "d9e86af",
+ "prior": "2026-12-22-p1599",
+ "fit": "retained",
+ "rival_indices": [972,973],
+ "seed": 2206599,
+ "filters": "rizgyY",
+ "joint": 7,
+ "per_group": 3,
+ "max_displacement_arcsec": 0.6,
+ "max_blank_fraction": 0.01,
+ "min_blanks": 500,
+ "r": 24.655,
+ "color": {"g":0.8,"r":0,"i":-0.3,"z":-0.5,"y":-0.6}
+}
