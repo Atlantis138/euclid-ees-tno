@@ -1,0 +1,29 @@
+{
+ "products": 1358,
+ "bytes_including_reuse": 8965309738,
+ "counts": {
+  "reused": 393,
+  "verified_present": 1304,
+  "eventual_success": 15,
+  "unresolved": 47,
+  "released": 7
+ },
+ "dependencies": {
+  "studies/2026-12-12-p1583-link/results/noir.json": "e7e028792a1dbaf72e2d55483984e28d032fb85b454d3f8bc9dee868a575c2e9",
+  "studies/2026-12-22-p1589/results/aux_jobs.json": "0da88fc089a69dd007797cafa3f1e5e8fb0039d99683f8f1d7ec276b5bcef17c",
+  "studies/2026-12-22-p1589/results/bores.json": "90a46983c2c7d30e49f5aef41786f148629bd8a9103a39909d95a358a6d94edc",
+  "brief/supplement/itf_H200024.txt": "a94ea3f4d388797a699217c01561119d59adcb89c0c3561300c4921505157494",
+  "studies/2026-12-12-p1583-link/code/orbit.py": "0d070fd6e0954f2ad4045e503e2a0ad901b5dfeb720c1ba6b9a7f00dc742b731",
+  "studies/2026-12-12-p1583-link/code/el.py": "84e33a80dd5d79cb6ce6e5b0ef4694fc153ad31154947054311b99056d81daa3",
+  "studies/2026-12-12-p1583-link/code/chip.py": "82cebabebbeb891f79cd4730ec7c67e41f6cac7005ad015c6d3943853cb3b1cf"
+ },
+ "versions": {
+  "astropy": "8.0.3",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "matplotlib": "3.10.8",
+  "requests": "2.34.2",
+  "jplephem": "2.24",
+  "sep": "1.4.1"
+ }
+}

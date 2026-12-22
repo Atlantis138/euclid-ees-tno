@@ -1,0 +1,12 @@
+{
+ "name": "D58792YSSP",
+ "job": [
+  "D58792YSSP",
+  7.97017591567212,
+  3.53806478164792,
+  4,
+  "Y",
+  true
+ ],
+ "error": "404 Client Error: Not Found for url: https://hsc-release.mtk.nao.ac.jp/das_cutout/pdr3/cgi-bin/cutout?ra=7.9701759deg&dec=3.5380648deg&sw=4a"
+}

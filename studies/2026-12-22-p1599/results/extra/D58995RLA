@@ -1,0 +1,12 @@
+{
+ "name": "D58995RLA",
+ "job": [
+  "D58995RLA",
+  10.461636190110704,
+  4.577823134605024,
+  4,
+  "R",
+  false
+ ],
+ "error": "503 Server Error: Service Unavailable for url: https://hscla.mtk.nao.ac.jp/das_cutout/la2020/cgi-bin/cutout?ra=10.4616362deg&dec=4.5778231de"
+}

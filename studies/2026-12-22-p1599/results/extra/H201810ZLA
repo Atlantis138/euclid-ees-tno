@@ -1,0 +1,12 @@
+{
+ "name": "H201810ZLA",
+ "job": [
+  "H201810ZLA",
+  6.945324513297763,
+  3.1342368629665307,
+  3,
+  "Z",
+  false
+ ],
+ "error": "404 Client Error: Not Found for url: https://hscla.mtk.nao.ac.jp/das_cutout/la2020/cgi-bin/cutout?ra=6.9453245deg&dec=3.1342369deg&sw=3arcse"
+}

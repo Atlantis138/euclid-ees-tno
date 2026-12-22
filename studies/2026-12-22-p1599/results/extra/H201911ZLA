@@ -1,0 +1,12 @@
+{
+ "name": "H201911ZLA",
+ "job": [
+  "H201911ZLA",
+  7.833907988799781,
+  3.478607599103223,
+  3,
+  "Z",
+  false
+ ],
+ "error": "503 Server Error: Service Unavailable for url: https://hscla.mtk.nao.ac.jp/das_cutout/la2020/cgi-bin/cutout?ra=7.8339080deg&dec=3.4786076deg"
+}

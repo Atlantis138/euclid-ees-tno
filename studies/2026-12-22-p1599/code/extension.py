@@ -21,9 +21,9 @@ rng = np.random.default_rng(settings["seed"])
 shifts = np.r_[0.0, rng.uniform(5, 100, 500) * rng.choice([-1.0, 1.0], 500)]
 
 
-def frame(r):
+def frame(r, folder="sample"):
     fns = r.get("files", [])
-    path = W / ("sample/" + r["md5sum"] + ".npz")
+    path = W / (folder + "/" + r["md5sum"] + ".npz")
     path.parent.mkdir(exist_ok=True)
     if path.exists():
         return

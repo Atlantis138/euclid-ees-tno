@@ -85,6 +85,6 @@ if __name__ == "__main__":
     jobs = select(cmd[0])
     print(len(jobs), flush=True)
     out = []
-    for r in Pool(4).map(download, jobs):
+    for r in Pool(6 if cmd[0] == "validation" else 4).map(download, jobs):
         out.append(r)
         dump(O / ("jobs_" + cmd[0] + ".json"), out)

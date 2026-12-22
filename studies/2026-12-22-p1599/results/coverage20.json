@@ -1,0 +1,98 @@
+{
+ "P58995center": {
+  "visits": []
+ },
+ "P58995original": {
+  "visits": []
+ },
+ "P58996center": {
+  "visits": []
+ },
+ "P58996original": {
+  "visits": []
+ },
+ "P58997center": {
+  "visits": []
+ },
+ "P58997original": {
+  "visits": []
+ },
+ "P59139center": {
+  "visits": [
+   {
+    "mjd": 59139.427179600694,
+    "id": "warps-HSC-R-9960-la2020-261222-153532/warp-230796.fits",
+    "fraction": 0.0
+   },
+   {
+    "mjd": 59139.43767034722,
+    "id": "warps-HSC-R-9960-la2020-261222-153532/warp-230806.fits",
+    "fraction": 0.0
+   },
+   {
+    "mjd": 59139.43976368056,
+    "id": "warps-HSC-R-9960-la2020-261222-153532/warp-230808.fits",
+    "fraction": 0.0
+   },
+   {
+    "mjd": 59139.45023259259,
+    "id": "warps-HSC-R-9960-la2020-261222-153532/warp-230818.fits",
+    "fraction": 0.0
+   },
+   {
+    "mjd": 59139.45232563079,
+    "id": "warps-HSC-R-9960-la2020-261222-153532/warp-230820.fits",
+    "fraction": 0.0
+   },
+   {
+    "mjd": 59139.46277837384,
+    "id": "warps-HSC-R-9960-la2020-261222-153532/warp-230830.fits",
+    "fraction": 0.0
+   },
+   {
+    "mjd": 59139.464869560186,
+    "id": "warps-HSC-R-9960-la2020-261222-153532/warp-230832.fits",
+    "fraction": 0.0
+   }
+  ]
+ },
+ "P59139original": {
+  "visits": [
+   {
+    "mjd": 59139.427179600694,
+    "id": "warps-HSC-R-9960-la2020-261222-153532/warp-230796.fits",
+    "fraction": 0.0
+   },
+   {
+    "mjd": 59139.43767034722,
+    "id": "warps-HSC-R-9960-la2020-261222-153532/warp-230806.fits",
+    "fraction": 0.0
+   },
+   {
+    "mjd": 59139.43976368056,
+    "id": "warps-HSC-R-9960-la2020-261222-153532/warp-230808.fits",
+    "fraction": 0.0
+   },
+   {
+    "mjd": 59139.45023259259,
+    "id": "warps-HSC-R-9960-la2020-261222-153532/warp-230818.fits",
+    "fraction": 0.0
+   },
+   {
+    "mjd": 59139.45232563079,
+    "id": "warps-HSC-R-9960-la2020-261222-153532/warp-230820.fits",
+    "fraction": 0.0
+   },
+   {
+    "mjd": 59139.46277837384,
+    "id": "warps-HSC-R-9960-la2020-261222-153532/warp-230830.fits",
+    "fraction": 0.0
+   },
+   {
+    "mjd": 59139.464869560186,
+    "id": "warps-HSC-R-9960-la2020-261222-153532/warp-230832.fits",
+    "fraction": 0.0
+   }
+  ]
+ }
+}
