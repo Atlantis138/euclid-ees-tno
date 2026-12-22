@@ -1,0 +1,7 @@
+{
+ "training_seasons":[2022,2023],"validation":"2024-02-01..2025-01-31",
+ "minExposure":35,"maxSeparationDeg":1.10,"filters":"griz","exclude":"2022B-926258",
+ "grid":[-3.44,3.44,0.004],"weights":{"g":0.45,"r":1,"i":1,"z":0.55},
+ "clip":4,"shifts":500,"seed":5892027,"joint":7,"perSeason":3,"validationFixed":4,
+ "legacyYears":[2014,2015,2016,2017,2018],"subaru2019":"2019-10-02"
+}
