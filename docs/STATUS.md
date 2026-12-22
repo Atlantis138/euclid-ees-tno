@@ -20,6 +20,10 @@ Assessment updated 22 December 2026. See the [survey results](RESULTS.md), [P1-5
 
 **[STAT] P1-599 remains an unconfirmed grade B candidate.** [OBS] One 2019 October 2 Subaru mover has compatible astrometry. The November g holdout and original DECam seasonal tests failed. [STAT] Adding a retrospectively selected 2017 R2 source leads to a common peak in older and later DECam data. With one processing duplicate removed the later score is 5.85, higher than 500 displaced maxima and below the registered 7. A separate eight-frame Y test was negative. [HYP] The conditional solution near a = 47.67 au, e = 0.134 and i = 1.17° is a pointing hypothesis. A secure 2013–25 arc and the small formal errors are not established. Phase 2 stays doubtful. See R-16.
 
+[Follow-up search](../studies/2026-12-22-p1599-extension/REPORT.md) · [Orbit grid](../studies/2026-12-22-p1599-extension/results/grid.png) · [Image stacks](../studies/2026-12-22-p1599-extension/results/seasons.png)
+
+[CALC, post hoc] With all 2017 data excluded from the fit and ranking, the joint VIS + October + archival DECam search predicts the selected August 2017 position to 0.086″. Its score is 7.84 and the withheld DECam score is 4.25. [STAT] The older images and selection history were known. Resampling dates gives 48 misses above 1″ in 300 trials. The recent-only winner fails to predict earlier DECam, and new PS1 and DECam exposures fail the registered tests. [HYP] The 47.67 au branch remains useful for pointing. No new historical epoch is adopted.
+
 ## P1-589
 
 [Four-night Subaru linkage](../studies/2026-12-22-p1589/REPORT.md) · [Nightly and VIS astrometry](../studies/2026-12-22-p1589/results/astrometry.csv)
