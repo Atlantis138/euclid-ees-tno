@@ -1,0 +1,2162 @@
+[
+ {
+  "mjd": 55103.41721,
+  "band": "r",
+  "file": "/rings.v3.skycell/1322/097/rings.v3.skycell.1322.097.wrp.r.55103_41721.fits",
+  "bad": 0,
+  "query": [
+   -1.1249234810516375,
+   3.9291904389206613
+  ],
+  "sky": [
+   358.875044372066,
+   3.929196272515392
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1322.097.wrp.r.55103_41721.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 55103.4176088924,
+   "EXPTIME": 60.0
+  }
+ },
+ {
+  "mjd": 55103.41804,
+  "band": "r",
+  "file": "/rings.v3.skycell/1322/097/rings.v3.skycell.1322.097.wrp.r.55103_41804.fits",
+  "bad": 0,
+  "query": [
+   -1.1249234810516375,
+   3.9291904389206613
+  ],
+  "sky": [
+   358.8750299431847,
+   3.929189353570518
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1322.097.wrp.r.55103_41804.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 55103.4184479277,
+   "EXPTIME": 60.0
+  }
+ },
+ {
+  "mjd": 55103.42712,
+  "band": "r",
+  "file": "/rings.v3.skycell/1322/097/rings.v3.skycell.1322.097.wrp.r.55103_42712.fits",
+  "bad": 0,
+  "query": [
+   -1.1249234810516375,
+   3.9291904389206613
+  ],
+  "sky": [
+   358.87487210432266,
+   3.9291136551870642
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1322.097.wrp.r.55103_42712.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 55103.4275176294,
+   "EXPTIME": 60.0
+  }
+ },
+ {
+  "mjd": 55103.4284,
+  "band": "r",
+  "file": "/rings.v3.skycell/1322/097/rings.v3.skycell.1322.097.wrp.r.55103_42840.fits",
+  "bad": 0,
+  "query": [
+   -1.1249234810516375,
+   3.9291904389206613
+  ],
+  "sky": [
+   358.87484985564856,
+   3.9291029830500133
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1322.097.wrp.r.55103_42840.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 55103.4288074975,
+   "EXPTIME": 60.0
+  }
+ },
+ {
+  "mjd": 55103.4297,
+  "band": "r",
+  "file": "/rings.v3.skycell/1322/097/rings.v3.skycell.1322.097.wrp.r.55103_42970.fits",
+  "bad": 0,
+  "query": [
+   -1.1249234810516375,
+   3.9291904389206613
+  ],
+  "sky": [
+   358.8748272598635,
+   3.9290921439087905
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1322.097.wrp.r.55103_42970.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 55103.4300953453,
+   "EXPTIME": 60.0
+  }
+ },
+ {
+  "mjd": 55104.45606,
+  "band": "r",
+  "file": "/rings.v3.skycell/1322/097/rings.v3.skycell.1322.097.wrp.r.55104_45606.fits",
+  "bad": 0,
+  "query": [
+   -1.1427728823212113,
+   3.920449884533745
+  ],
+  "sky": [
+   358.8573402601897,
+   3.9205337375120095
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1322.097.wrp.r.55104_45606.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 55104.4564601265,
+   "EXPTIME": 60.0
+  }
+ },
+ {
+  "mjd": 55104.45772,
+  "band": "r",
+  "file": "/rings.v3.skycell/1322/097/rings.v3.skycell.1322.097.wrp.r.55104_45772.fits",
+  "bad": 0,
+  "query": [
+   -1.1427728823212113,
+   3.920449884533745
+  ],
+  "sky": [
+   358.8573115219645,
+   3.920519878464904
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1322.097.wrp.r.55104_45772.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 55104.4581201849,
+   "EXPTIME": 60.0
+  }
+ },
+ {
+  "mjd": 55104.46544,
+  "band": "r",
+  "file": "/rings.v3.skycell/1322/097/rings.v3.skycell.1322.097.wrp.r.55104_46544.fits",
+  "bad": 0,
+  "query": [
+   -1.1427728823212113,
+   3.920449884533745
+  ],
+  "sky": [
+   358.85717789907955,
+   3.9204554204757924
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1322.097.wrp.r.55104_46544.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 55104.4658347978,
+   "EXPTIME": 60.0
+  }
+ },
+ {
+  "mjd": 55105.36247,
+  "band": "r",
+  "file": "/rings.v3.skycell/1322/097/rings.v3.skycell.1322.097.wrp.r.55105_36247.fits",
+  "bad": 0,
+  "query": [
+   -1.1579985379096487,
+   3.9129654641250284
+  ],
+  "sky": [
+   358.8419838782901,
+   3.912971093560611
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1322.097.wrp.r.55105_36247.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 55105.3628689553,
+   "EXPTIME": 60.0
+  }
+ },
+ {
+  "mjd": 55105.36413,
+  "band": "r",
+  "file": "/rings.v3.skycell/1322/097/rings.v3.skycell.1322.097.wrp.r.55105_36413.fits",
+  "bad": 0,
+  "query": [
+   -1.1579985379096487,
+   3.9129654641250284
+  ],
+  "sky": [
+   358.84195521761427,
+   3.9129572497817002
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1322.097.wrp.r.55105_36413.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 55105.3645306631,
+   "EXPTIME": 60.0
+  }
+ },
+ {
+  "mjd": 55105.37184,
+  "band": "r",
+  "file": "/rings.v3.skycell/1322/097/rings.v3.skycell.1322.097.wrp.r.55105_37184.fits",
+  "bad": 0,
+  "query": [
+   -1.1579985379096487,
+   3.9129654641250284
+  ],
+  "sky": [
+   358.8418220860467,
+   3.9128929461414326
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1322.097.wrp.r.55105_37184.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 55105.3722373052,
+   "EXPTIME": 60.0
+  }
+ },
+ {
+  "mjd": 55105.3735,
+  "band": "r",
+  "file": "/rings.v3.skycell/1322/097/rings.v3.skycell.1322.097.wrp.r.55105_37350.fits",
+  "bad": 0,
+  "query": [
+   -1.1579985379096487,
+   3.9129654641250284
+  ],
+  "sky": [
+   358.8417934193546,
+   3.912879100149888
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1322.097.wrp.r.55105_37350.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 55105.3738902928,
+   "EXPTIME": 60.0
+  }
+ },
+ {
+  "mjd": 55449.53269,
+  "band": "g",
+  "file": "/rings.v3.skycell/1412/004/rings.v3.skycell.1412.004.wrp.g.55449_53269.fits",
+  "bad": 0,
+  "query": [
+   0.3938620603121508,
+   4.331849825720685
+  ],
+  "sky": [
+   0.3938286087668398,
+   4.331856499117309
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1412.004.wrp.g.55449_53269.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 55449.5330820288,
+   "EXPTIME": 43.0
+  }
+ },
+ {
+  "mjd": 55449.54354,
+  "band": "g",
+  "file": "/rings.v3.skycell/1412/004/rings.v3.skycell.1412.004.wrp.g.55449_54354.fits",
+  "bad": 0,
+  "query": [
+   0.3938620603121508,
+   4.331849825720685
+  ],
+  "sky": [
+   0.39364501141749886,
+   4.331774353203897
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1412.004.wrp.g.55449_54354.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 55449.5439376901,
+   "EXPTIME": 43.0
+  }
+ },
+ {
+  "mjd": 55452.45541,
+  "band": "i",
+  "file": "/rings.v3.skycell/1412/004/rings.v3.skycell.1412.004.wrp.i.55452_45541.fits",
+  "bad": 0,
+  "query": [
+   0.34431425769901597,
+   4.309212269302164
+  ],
+  "sky": [
+   0.344939434605574,
+   4.309512765305241
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1412.004.wrp.i.55452_45541.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 55452.4558063272,
+   "EXPTIME": 45.0
+  }
+ },
+ {
+  "mjd": 55452.46696,
+  "band": "i",
+  "file": "/rings.v3.skycell/1412/004/rings.v3.skycell.1412.004.wrp.i.55452_46696.fits",
+  "bad": 0,
+  "query": [
+   0.34431425769901597,
+   4.309212269302164
+  ],
+  "sky": [
+   0.3447412729853574,
+   4.309423513043776
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1412.004.wrp.i.55452_46696.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 55452.4673531587,
+   "EXPTIME": 45.0
+  }
+ },
+ {
+  "mjd": 55452.48182,
+  "band": "r",
+  "file": "/rings.v3.skycell/1412/004/rings.v3.skycell.1412.004.wrp.r.55452_48182.fits",
+  "bad": 0,
+  "query": [
+   0.34431425769901597,
+   4.309212269302164
+  ],
+  "sky": [
+   0.34448633929135436,
+   4.309308641923218
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1412.004.wrp.r.55452_48182.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 55452.4822143461,
+   "EXPTIME": 40.0
+  }
+ },
+ {
+  "mjd": 55452.4934,
+  "band": "r",
+  "file": "/rings.v3.skycell/1412/004/rings.v3.skycell.1412.004.wrp.r.55452_49340.fits",
+  "bad": 0,
+  "query": [
+   0.34431425769901597,
+   4.309212269302164
+  ],
+  "sky": [
+   0.34428771453538587,
+   4.309219094215869
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1412.004.wrp.r.55452_49340.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 55452.4938003331,
+   "EXPTIME": 40.0
+  }
+ },
+ {
+  "mjd": 55478.28027,
+  "band": "g",
+  "file": "/rings.v3.skycell/1412/005/rings.v3.skycell.1412.005.wrp.g.55478_28027.fits",
+  "bad": 0,
+  "query": [
+   -0.09250045572275553,
+   4.099453917704791
+  ],
+  "sky": [
+   359.90789783226717,
+   4.099661217585865
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1412.005.wrp.g.55478_28027.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 55478.2806626255,
+   "EXPTIME": 43.0
+  }
+ },
+ {
+  "mjd": 55478.29181,
+  "band": "g",
+  "file": "/rings.v3.skycell/1412/005/rings.v3.skycell.1412.005.wrp.g.55478_29181.fits",
+  "bad": 0,
+  "query": [
+   -0.09250045572275553,
+   4.099453917704791
+  ],
+  "sky": [
+   359.9077063062466,
+   4.099566444394284
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1412.005.wrp.g.55478_29181.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 55478.2922061346,
+   "EXPTIME": 43.0
+  }
+ },
+ {
+  "mjd": 55478.30487,
+  "band": "r",
+  "file": "/rings.v3.skycell/1412/005/rings.v3.skycell.1412.005.wrp.r.55478_30487.fits",
+  "bad": 0,
+  "query": [
+   -0.09250045572275553,
+   4.099453917704791
+  ],
+  "sky": [
+   359.9074893890311,
+   4.099459170918641
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1412.005.wrp.r.55478_30487.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 55478.3052690943,
+   "EXPTIME": 40.0
+  }
+ },
+ {
+  "mjd": 55478.31608,
+  "band": "r",
+  "file": "/rings.v3.skycell/1412/005/rings.v3.skycell.1412.005.wrp.r.55478_31608.fits",
+  "bad": 0,
+  "query": [
+   -0.09250045572275553,
+   4.099453917704791
+  ],
+  "sky": [
+   359.90730307788425,
+   4.099367077839702
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1412.005.wrp.r.55478_31608.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 55478.3164754106,
+   "EXPTIME": 40.0
+  }
+ },
+ {
+  "mjd": 55483.34956,
+  "band": "i",
+  "file": "/rings.v3.skycell/1412/005/rings.v3.skycell.1412.005.wrp.i.55483_34956.fits",
+  "bad": 0,
+  "query": [
+   -0.1736312624535088,
+   4.058142937758423
+  ],
+  "sky": [
+   359.8265227615587,
+   4.058243780127732
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1412.005.wrp.i.55483_34956.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 55483.3499570396,
+   "EXPTIME": 45.0
+  }
+ },
+ {
+  "mjd": 55483.36134,
+  "band": "i",
+  "file": "/rings.v3.skycell/1412/005/rings.v3.skycell.1412.005.wrp.i.55483_36134.fits",
+  "bad": 0,
+  "query": [
+   -0.1736312624535088,
+   4.058142937758423
+  ],
+  "sky": [
+   359.8263335885317,
+   4.058148363796724
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1412.005.wrp.i.55483_36134.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 55483.3617398658,
+   "EXPTIME": 45.0
+  }
+ },
+ {
+  "mjd": 55501.22059,
+  "band": "z",
+  "file": "/rings.v3.skycell/1322/096/rings.v3.skycell.1322.096.wrp.z.55501_22059.fits",
+  "bad": 0,
+  "query": [
+   -0.42816278777960753,
+   3.920973447053316
+  ],
+  "sky": [
+   359.5718206131559,
+   3.9209770418278773
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1322.096.wrp.z.55501_22059.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 55501.2209952511,
+   "EXPTIME": 30.0
+  }
+ },
+ {
+  "mjd": 55501.23241,
+  "band": "z",
+  "file": "/rings.v3.skycell/1322/096/rings.v3.skycell.1322.096.wrp.z.55501_23241.fits",
+  "bad": 0,
+  "query": [
+   -0.42816278777960753,
+   3.920973447053316
+  ],
+  "sky": [
+   359.57166984132516,
+   3.920893004600002
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1322.096.wrp.z.55501_23241.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 55501.2328115284,
+   "EXPTIME": 30.0
+  }
+ },
+ {
+  "mjd": 55555.27537,
+  "band": "z",
+  "file": "/rings.v3.skycell/1322/096/rings.v3.skycell.1322.096.wrp.z.55555_27537.fits",
+  "bad": 0,
+  "query": [
+   -0.6701940743226631,
+   3.7034246233643997
+  ],
+  "sky": [
+   359.329731115248,
+   3.7034248935761225
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1322.096.wrp.z.55555_27537.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 55555.2757747661,
+   "EXPTIME": 30.0
+  }
+ },
+ {
+  "mjd": 55555.27691,
+  "band": "z",
+  "file": "/rings.v3.skycell/1322/096/rings.v3.skycell.1322.096.wrp.z.55555_27691.fits",
+  "bad": 0,
+  "query": [
+   -0.6701940743226631,
+   3.7034246233643997
+  ],
+  "sky": [
+   359.32973782863985,
+   3.7034245096498775
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1322.096.wrp.z.55555_27691.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 55555.2773127166,
+   "EXPTIME": 30.0
+  }
+ },
+ {
+  "mjd": 55555.28712,
+  "band": "z",
+  "file": "/rings.v3.skycell/1322/096/rings.v3.skycell.1322.096.wrp.z.55555_28712.fits",
+  "bad": 0,
+  "query": [
+   -0.6701940743226631,
+   3.7034246233643997
+  ],
+  "sky": [
+   359.32978243340693,
+   3.703421967368788
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1322.096.wrp.z.55555_28712.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 55555.287517699,
+   "EXPTIME": 30.0
+  }
+ },
+ {
+  "mjd": 55555.28863,
+  "band": "z",
+  "file": "/rings.v3.skycell/1322/096/rings.v3.skycell.1322.096.wrp.z.55555_28863.fits",
+  "bad": 0,
+  "query": [
+   -0.6701940743226631,
+   3.7034246233643997
+  ],
+  "sky": [
+   359.3297890447139,
+   3.7034215918579254
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1322.096.wrp.z.55555_28863.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 55555.2890375413,
+   "EXPTIME": 30.0
+  }
+ },
+ {
+  "mjd": 55743.61391,
+  "band": "z",
+  "file": "/rings.v3.skycell/1413/029/rings.v3.skycell.1413.029.wrp.z.55743_61391.fits",
+  "bad": 0,
+  "query": [
+   2.223726241327342,
+   4.835705801693851
+  ],
+  "sky": [
+   2.2237852938458027,
+   4.835711366325789
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1413.029.wrp.z.55743_61391.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 55743.6143078455,
+   "EXPTIME": 30.0
+  }
+ },
+ {
+  "mjd": 55803.48968,
+  "band": "g",
+  "file": "/rings.v3.skycell/1412/010/rings.v3.skycell.1412.010.wrp.g.55803_48968.fits",
+  "bad": 0,
+  "query": [
+   1.7413772384516923,
+   4.652865110299974
+  ],
+  "sky": [
+   1.7423730789532803,
+   4.653307496383549
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1412.010.wrp.g.55803_48968.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 55803.4900772408,
+   "EXPTIME": 43.0
+  }
+ },
+ {
+  "mjd": 55803.50144,
+  "band": "g",
+  "file": "/rings.v3.skycell/1412/010/rings.v3.skycell.1412.010.wrp.g.55803_50144.fits",
+  "bad": 0,
+  "query": [
+   1.7413772384516923,
+   4.652865110299974
+  ],
+  "sky": [
+   1.7421919772472982,
+   4.653229927091597
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1412.010.wrp.g.55803_50144.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 55803.5018353438,
+   "EXPTIME": 43.0
+  }
+ },
+ {
+  "mjd": 55803.55556,
+  "band": "r",
+  "file": "/rings.v3.skycell/1412/010/rings.v3.skycell.1412.010.wrp.r.55803_55556.fits",
+  "bad": 0,
+  "query": [
+   1.7413772384516923,
+   4.652865110299974
+  ],
+  "sky": [
+   1.7413586365587066,
+   4.6528724991668
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1412.010.wrp.r.55803_55556.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 55803.5559575986,
+   "EXPTIME": 40.0
+  }
+ },
+ {
+  "mjd": 55810.48734,
+  "band": "i",
+  "file": "/rings.v3.skycell/1412/010/rings.v3.skycell.1412.010.wrp.i.55810_48734.fits",
+  "bad": 0,
+  "query": [
+   1.63334351238066,
+   4.605036854800318
+  ],
+  "sky": [
+   1.6335298166999521,
+   4.60513201344143
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1412.010.wrp.i.55810_48734.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 55810.4877322068,
+   "EXPTIME": 45.0
+  }
+ },
+ {
+  "mjd": 55810.49959,
+  "band": "i",
+  "file": "/rings.v3.skycell/1412/010/rings.v3.skycell.1412.010.wrp.i.55810_49959.fits",
+  "bad": 0,
+  "query": [
+   1.63334351238066,
+   4.605036854800318
+  ],
+  "sky": [
+   1.633330088341632,
+   4.605044346245509
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1412.010.wrp.i.55810_49959.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 55810.4999912419,
+   "EXPTIME": 45.0
+  }
+ },
+ {
+  "mjd": 55850.43436,
+  "band": "i",
+  "file": "/rings.v3.skycell/1412/002/rings.v3.skycell.1412.002.wrp.i.55850_43436.fits",
+  "bad": 0,
+  "query": [
+   0.9707394333920125,
+   4.2884557924949815
+  ],
+  "sky": [
+   0.9706807647035632,
+   4.288461173385864
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1412.002.wrp.i.55850_43436.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 55850.434761548,
+   "EXPTIME": 45.0
+  }
+ },
+ {
+  "mjd": 55852.30816,
+  "band": "g",
+  "file": "/rings.v3.skycell/1412/002/rings.v3.skycell.1412.002.wrp.g.55852_30816.fits",
+  "bad": 0,
+  "query": [
+   0.9411396273584953,
+   4.273195609422055
+  ],
+  "sky": [
+   0.9417999702313048,
+   4.273554139918419
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1412.002.wrp.g.55852_30816.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 55852.3085632565,
+   "EXPTIME": 43.0
+  }
+ },
+ {
+  "mjd": 55852.32042,
+  "band": "g",
+  "file": "/rings.v3.skycell/1412/002/rings.v3.skycell.1412.002.wrp.g.55852_32042.fits",
+  "bad": 0,
+  "query": [
+   0.9411396273584953,
+   4.273195609422055
+  ],
+  "sky": [
+   0.9416086078154566,
+   4.2734571159403565
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1412.002.wrp.g.55852_32042.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 55852.3208205086,
+   "EXPTIME": 43.0
+  }
+ },
+ {
+  "mjd": 55853.33295,
+  "band": "g",
+  "file": "/rings.v3.skycell/1412/002/rings.v3.skycell.1412.002.wrp.g.55853_33295.fits",
+  "bad": 0,
+  "query": [
+   0.9262160642296748,
+   4.265451443619359
+  ],
+  "sky": [
+   0.9261850792970914,
+   4.265456905814101
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1412.002.wrp.g.55853_33295.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 55853.3333547195,
+   "EXPTIME": 43.0
+  }
+ },
+ {
+  "mjd": 55853.34543,
+  "band": "g",
+  "file": "/rings.v3.skycell/1412/002/rings.v3.skycell.1412.002.wrp.g.55853_34543.fits",
+  "bad": 0,
+  "query": [
+   0.9262160642296748,
+   4.265451443619359
+  ],
+  "sky": [
+   0.9259919924932054,
+   4.265358593992736
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1412.002.wrp.g.55853_34543.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 55853.3458267562,
+   "EXPTIME": 43.0
+  }
+ },
+ {
+  "mjd": 55853.35898,
+  "band": "r",
+  "file": "/rings.v3.skycell/1412/002/rings.v3.skycell.1412.002.wrp.r.55853_35898.fits",
+  "bad": 0,
+  "query": [
+   0.9262160642296748,
+   4.265451443619359
+  ],
+  "sky": [
+   0.9257823436331822,
+   4.265251833579722
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1412.002.wrp.r.55853_35898.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 55853.3593756221,
+   "EXPTIME": 40.0
+  }
+ },
+ {
+  "mjd": 55853.37065,
+  "band": "r",
+  "file": "/rings.v3.skycell/1412/002/rings.v3.skycell.1412.002.wrp.r.55853_37065.fits",
+  "bad": 0,
+  "query": [
+   0.9262160642296748,
+   4.265451443619359
+  ],
+  "sky": [
+   0.9256018000583806,
+   4.265159869225115
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1412.002.wrp.r.55853_37065.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 55853.371042536,
+   "EXPTIME": 40.0
+  }
+ },
+ {
+  "mjd": 55895.19595,
+  "band": "z",
+  "file": "/rings.v3.skycell/1412/003/rings.v3.skycell.1412.003.wrp.z.55895_19595.fits",
+  "bad": 0,
+  "query": [
+   0.4864651262752524,
+   4.002678376526688
+  ],
+  "sky": [
+   0.486429684793343,
+   4.002680843059443
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1412.003.wrp.z.55895_19595.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 55895.1963506192,
+   "EXPTIME": 30.0
+  }
+ },
+ {
+  "mjd": 55895.20602,
+  "band": "z",
+  "file": "/rings.v3.skycell/1412/003/rings.v3.skycell.1412.003.wrp.z.55895_20602.fits",
+  "bad": 0,
+  "query": [
+   0.4864651262752524,
+   4.002678376526688
+  ],
+  "sky": [
+   0.48638032357617955,
+   4.002640378842249
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1412.003.wrp.z.55895_20602.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 55895.2064141384,
+   "EXPTIME": 30.0
+  }
+ },
+ {
+  "mjd": 55895.208,
+  "band": "z",
+  "file": "/rings.v3.skycell/1412/003/rings.v3.skycell.1412.003.wrp.z.55895_20800.fits",
+  "bad": 0,
+  "query": [
+   0.4864651262752524,
+   4.002678376526688
+  ],
+  "sky": [
+   0.4863706157501012,
+   4.002632422579956
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1412.003.wrp.z.55895_20800.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 55895.208395213,
+   "EXPTIME": 30.0
+  }
+ },
+ {
+  "mjd": 55895.21804,
+  "band": "z",
+  "file": "/rings.v3.skycell/1412/003/rings.v3.skycell.1412.003.wrp.z.55895_21804.fits",
+  "bad": 0,
+  "query": [
+   0.4864651262752524,
+   4.002678376526688
+  ],
+  "sky": [
+   0.4863213843173566,
+   4.002592078407402
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1412.003.wrp.z.55895_21804.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 55895.2184450651,
+   "EXPTIME": 30.0
+  }
+ },
+ {
+  "mjd": 56141.53383,
+  "band": "z",
+  "file": "/rings.v3.skycell/1413/027/rings.v3.skycell.1413.027.wrp.z.56141_53383.fits",
+  "bad": 0,
+  "query": [
+   3.2174493413878036,
+   5.025076755651022
+  ],
+  "sky": [
+   3.2172758262127257,
+   5.025002478814238
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1413.027.wrp.z.56141_53383.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 56141.5342432266,
+   "EXPTIME": 30.0
+  }
+ },
+ {
+  "mjd": 56204.45789,
+  "band": "i",
+  "file": "/rings.v3.skycell/1413/019/rings.v3.skycell.1413.019.wrp.i.56204_45789.fits",
+  "bad": 0,
+  "query": [
+   2.304299196210718,
+   4.617404404728869
+  ],
+  "sky": [
+   2.3044636743624625,
+   4.617513888044591
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1413.019.wrp.i.56204_45789.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 56204.4583055829,
+   "EXPTIME": 45.0
+  }
+ },
+ {
+  "mjd": 56204.4705815,
+  "band": "i",
+  "file": "/rings.v3.skycell/1413/019/rings.v3.skycell.1413.019.wrp.i.56204_47058.fits",
+  "bad": 0,
+  "query": [
+   2.304299196210718,
+   4.617404404728869
+  ],
+  "sky": [
+   2.3042486309010917,
+   4.617410793304785
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1413.019.wrp.i.56204_47058.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 56204.4705815028,
+   "EXPTIME": 45.0
+  }
+ },
+ {
+  "mjd": 56211.29375,
+  "band": "g",
+  "file": "/rings.v3.skycell/1413/019/rings.v3.skycell.1413.019.wrp.g.56211_29375.fits",
+  "bad": 0,
+  "query": [
+   2.1923277334391567,
+   4.56219250129425
+  ],
+  "sky": [
+   2.192320628939765,
+   4.562198211213607
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1413.019.wrp.g.56211_29375.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 56211.2941569007,
+   "EXPTIME": 43.0
+  }
+ },
+ {
+  "mjd": 56220.32881,
+  "band": "r",
+  "file": "/rings.v3.skycell/1413/019/rings.v3.skycell.1413.019.wrp.r.56220_32881.fits",
+  "bad": 0,
+  "query": [
+   2.0511289085140927,
+   4.490470994566735
+  ],
+  "sky": [
+   2.051357671840056,
+   4.490610812852305
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1413.019.wrp.r.56220_32881.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 56220.3292147219,
+   "EXPTIME": 40.0
+  }
+ },
+ {
+  "mjd": 56220.33993,
+  "band": "r",
+  "file": "/rings.v3.skycell/1413/019/rings.v3.skycell.1413.019.wrp.r.56220_33993.fits",
+  "bad": 0,
+  "query": [
+   2.0511289085140927,
+   4.490470994566735
+  ],
+  "sky": [
+   2.051187537624034,
+   4.4905245842014985
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1413.019.wrp.r.56220_33993.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 56220.3403470949,
+   "EXPTIME": 40.0
+  }
+ },
+ {
+  "mjd": 56222.35418,
+  "band": "i",
+  "file": "/rings.v3.skycell/1412/010/rings.v3.skycell.1412.010.wrp.i.56222_35418.fits",
+  "bad": 0,
+  "query": [
+   2.0213623787312054,
+   4.474987124605666
+  ],
+  "sky": [
+   2.0213211906714417,
+   4.474992742401916
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1412.010.wrp.i.56222_35418.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 56222.3545945561,
+   "EXPTIME": 45.0
+  }
+ },
+ {
+  "mjd": 56222.3659,
+  "band": "i",
+  "file": "/rings.v3.skycell/1412/010/rings.v3.skycell.1412.010.wrp.i.56222_36590.fits",
+  "bad": 0,
+  "query": [
+   2.0213623787312054,
+   4.474987124605666
+  ],
+  "sky": [
+   2.021145635421863,
+   4.474902932369164
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1412.010.wrp.i.56222_36590.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 56222.3663172795,
+   "EXPTIME": 45.0
+  }
+ },
+ {
+  "mjd": 56222.36657,
+  "band": "i",
+  "file": "/rings.v3.skycell/1412/010/rings.v3.skycell.1412.010.wrp.i.56222_36657.fits",
+  "bad": 0,
+  "query": [
+   2.0213623787312054,
+   4.474987124605666
+  ],
+  "sky": [
+   2.0211356005583676,
+   4.474897797727719
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1412.010.wrp.i.56222_36657.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 56222.3669797563,
+   "EXPTIME": 45.0
+  }
+ },
+ {
+  "mjd": 56222.3781,
+  "band": "r",
+  "file": "/rings.v3.skycell/1412/010/rings.v3.skycell.1412.010.wrp.r.56222_37810.fits",
+  "bad": 0,
+  "query": [
+   2.0213623787312054,
+   4.474987124605666
+  ],
+  "sky": [
+   2.0209629375252094,
+   4.474809428333173
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1412.010.wrp.r.56222_37810.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 56222.3785112187,
+   "EXPTIME": 40.0
+  }
+ },
+ {
+  "mjd": 56222.38951,
+  "band": "r",
+  "file": "/rings.v3.skycell/1412/010/rings.v3.skycell.1412.010.wrp.r.56222_38951.fits",
+  "bad": 0,
+  "query": [
+   2.0213623787312054,
+   4.474987124605666
+  ],
+  "sky": [
+   2.0207921337061188,
+   4.474721964693003
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1412.010.wrp.r.56222_38951.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 56222.3899261095,
+   "EXPTIME": 40.0
+  }
+ },
+ {
+  "mjd": 56294.21446,
+  "band": "z",
+  "file": "/rings.v3.skycell/1412/000/rings.v3.skycell.1412.000.wrp.z.56294_21446.fits",
+  "bad": 0,
+  "query": [
+   1.6516102978416363,
+   4.1848968748852995
+  ],
+  "sky": [
+   1.6515516237507422,
+   4.184897431976096
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1412.000.wrp.z.56294_21446.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 56294.214869658,
+   "EXPTIME": 30.0
+  }
+ },
+ {
+  "mjd": 56481.60565,
+  "band": "z",
+  "file": "/rings.v3.skycell/1413/033/rings.v3.skycell.1413.033.wrp.z.56481_60565.fits",
+  "bad": 0,
+  "query": [
+   4.4536880514406985,
+   5.290515025483775
+  ],
+  "sky": [
+   4.453741917599844,
+   5.290521494294043
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1413.033.wrp.z.56481_60565.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 56481.6060632359,
+   "EXPTIME": 30.0
+  }
+ },
+ {
+  "mjd": 56559.47664,
+  "band": "r",
+  "file": "/rings.v3.skycell/1413/026/rings.v3.skycell.1413.026.wrp.r.56559_47664.fits",
+  "bad": 0,
+  "query": [
+   3.606714835857429,
+   4.930368205278158
+  ],
+  "sky": [
+   3.607132532697922,
+   4.930587732046349
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1413.026.wrp.r.56559_47664.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 56559.4770569081,
+   "EXPTIME": 40.0
+  }
+ },
+ {
+  "mjd": 56559.50354,
+  "band": "r",
+  "file": "/rings.v3.skycell/1413/026/rings.v3.skycell.1413.026.wrp.r.56559_50354.fits",
+  "bad": 0,
+  "query": [
+   3.606714835857429,
+   4.930368205278158
+  ],
+  "sky": [
+   3.6066729858199316,
+   4.930375437755291
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1413.026.wrp.r.56559_50354.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 56559.503947522,
+   "EXPTIME": 40.0
+  }
+ },
+ {
+  "mjd": 56559.51521,
+  "band": "r",
+  "file": "/rings.v3.skycell/1413/026/rings.v3.skycell.1413.026.wrp.r.56559_51521.fits",
+  "bad": 0,
+  "query": [
+   3.606714835857429,
+   4.930368205278158
+  ],
+  "sky": [
+   3.6064737922883263,
+   4.9302832958179525
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1413.026.wrp.r.56559_51521.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 56559.5156219652,
+   "EXPTIME": 40.0
+  }
+ },
+ {
+  "mjd": 56559.527602,
+  "band": "i",
+  "file": "/rings.v3.skycell/1413/026/rings.v3.skycell.1413.026.wrp.i.56559_52760.fits",
+  "bad": 0,
+  "query": [
+   3.606714835857429,
+   4.930368205278158
+  ],
+  "sky": [
+   3.6062624172474553,
+   4.930185426279403
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1413.026.wrp.i.56559_52760.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 56559.5276020357,
+   "EXPTIME": 45.0
+  }
+ },
+ {
+  "mjd": 56559.53993,
+  "band": "i",
+  "file": "/rings.v3.skycell/1413/026/rings.v3.skycell.1413.026.wrp.i.56559_53993.fits",
+  "bad": 0,
+  "query": [
+   3.606714835857429,
+   4.930368205278158
+  ],
+  "sky": [
+   3.6060522991276645,
+   4.930088035703368
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1413.026.wrp.i.56559_53993.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 56559.5403388849,
+   "EXPTIME": 45.0
+  }
+ },
+ {
+  "mjd": 56569.5002262,
+  "band": "g",
+  "file": "/rings.v3.skycell/1413/026/rings.v3.skycell.1413.026.wrp.g.56569_50023.fits",
+  "bad": 0,
+  "query": [
+   3.4389525770445557,
+   4.85046134321401
+  ],
+  "sky": [
+   3.4390935855966873,
+   4.85056312255399
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1413.026.wrp.g.56569_50023.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 56569.5002261684,
+   "EXPTIME": 43.0
+  }
+ },
+ {
+  "mjd": 56569.51209,
+  "band": "g",
+  "file": "/rings.v3.skycell/1413/026/rings.v3.skycell.1413.026.wrp.g.56569_51209.fits",
+  "bad": 0,
+  "query": [
+   3.4389525770445557,
+   4.85046134321401
+  ],
+  "sky": [
+   3.4388931843648383,
+   4.850467558987513
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1413.026.wrp.g.56569_51209.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 56569.5125113592,
+   "EXPTIME": 43.0
+  }
+ },
+ {
+  "mjd": 56643.25874,
+  "band": "i",
+  "file": "/rings.v3.skycell/1413/018/rings.v3.skycell.1413.018.wrp.i.56643_25874.fits",
+  "bad": 0,
+  "query": [
+   2.7053665176586645,
+   4.4208020528467955
+  ],
+  "sky": [
+   2.7046413703715912,
+   4.4224474807700345
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1413.018.wrp.i.56643_25874.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 56643.2591548668,
+   "EXPTIME": 45.0
+  }
+ },
+ {
+  "mjd": 56643.27081,
+  "band": "i",
+  "file": "/rings.v3.skycell/1413/018/rings.v3.skycell.1413.018.wrp.i.56643_27081.fits",
+  "bad": 0,
+  "query": [
+   2.7053665176586645,
+   4.4208020528467955
+  ],
+  "sky": [
+   2.704643637075254,
+   4.422427045211871
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1413.018.wrp.i.56643_27081.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 56643.2712179478,
+   "EXPTIME": 45.0
+  }
+ },
+ {
+  "mjd": 56644.27963,
+  "band": "z",
+  "file": "/rings.v3.skycell/1413/018/rings.v3.skycell.1413.018.wrp.z.56644_27963.fits",
+  "bad": 0,
+  "query": [
+   2.7053665176586645,
+   4.4208020528467955
+  ],
+  "sky": [
+   2.70529594439481,
+   4.4208034401490846
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1413.018.wrp.z.56644_27963.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 56644.2800408495,
+   "EXPTIME": 60.0
+  }
+ },
+ {
+  "mjd": 56849.58565,
+  "band": "i",
+  "file": "/rings.v3.skycell/1413/031/rings.v3.skycell.1413.031.wrp.i.56849_58565.fits",
+  "bad": 0,
+  "query": [
+   5.537209747660545,
+   5.506487959133341
+  ],
+  "sky": [
+   5.537266870777153,
+   5.506494617238525
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1413.031.wrp.i.56849_58565.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 56849.5860623815,
+   "EXPTIME": 45.0
+  }
+ },
+ {
+  "mjd": 56849.59132,
+  "band": "i",
+  "file": "/rings.v3.skycell/1413/031/rings.v3.skycell.1413.031.wrp.i.56849_59132.fits",
+  "bad": 0,
+  "query": [
+   5.537209747660545,
+   5.506487959133341
+  ],
+  "sky": [
+   5.537257372240717,
+   5.506493677535723
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1413.031.wrp.i.56849_59132.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 56849.591729389,
+   "EXPTIME": 45.0
+  }
+ },
+ {
+  "mjd": 56849.59697,
+  "band": "i",
+  "file": "/rings.v3.skycell/1413/031/rings.v3.skycell.1413.031.wrp.i.56849_59697.fits",
+  "bad": 0,
+  "query": [
+   5.537209747660545,
+   5.506487959133341
+  ],
+  "sky": [
+   5.537247876070856,
+   5.506492730993124
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1413.031.wrp.i.56849_59697.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 56849.5973810633,
+   "EXPTIME": 45.0
+  }
+ },
+ {
+  "mjd": 56849.60263,
+  "band": "i",
+  "file": "/rings.v3.skycell/1413/031/rings.v3.skycell.1413.031.wrp.i.56849_60263.fits",
+  "bad": 0,
+  "query": [
+   5.537209747660545,
+   5.506487959133341
+  ],
+  "sky": [
+   5.537238334044405,
+   5.506491772543621
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1413.031.wrp.i.56849_60263.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 56849.6030340275,
+   "EXPTIME": 45.0
+  }
+ },
+ {
+  "mjd": 56913.51437,
+  "band": "i",
+  "file": "/rings.v3.skycell/1413/032/rings.v3.skycell.1413.032.wrp.i.56913_51437.fits",
+  "bad": 0,
+  "query": [
+   4.90116708788772,
+   5.239410171573171
+  ],
+  "sky": [
+   4.901142822356793,
+   5.239418384257027
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1413.032.wrp.i.56913_51437.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 56913.5147856711,
+   "EXPTIME": 45.0
+  }
+ },
+ {
+  "mjd": 56913.5154424,
+  "band": "i",
+  "file": "/rings.v3.skycell/1413/032/rings.v3.skycell.1413.032.wrp.i.56913_51544.fits",
+  "bad": 0,
+  "query": [
+   4.90116708788772,
+   5.239410171573171
+  ],
+  "sky": [
+   4.901125297482282,
+   5.239410554107998
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1413.032.wrp.i.56913_51544.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 56913.5154423713,
+   "EXPTIME": 45.0
+  }
+ },
+ {
+  "mjd": 56913.52652,
+  "band": "i",
+  "file": "/rings.v3.skycell/1413/032/rings.v3.skycell.1413.032.wrp.i.56913_52652.fits",
+  "bad": 0,
+  "query": [
+   4.90116708788772,
+   5.239410171573171
+  ],
+  "sky": [
+   4.900944305116882,
+   5.239329655173368
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1413.032.wrp.i.56913_52652.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 56913.5269223839,
+   "EXPTIME": 45.0
+  }
+ },
+ {
+  "mjd": 56913.52718,
+  "band": "i",
+  "file": "/rings.v3.skycell/1413/032/rings.v3.skycell.1413.032.wrp.i.56913_52718.fits",
+  "bad": 0,
+  "query": [
+   4.90116708788772,
+   5.239410171573171
+  ],
+  "sky": [
+   4.900933523846573,
+   5.239324834346298
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1413.032.wrp.i.56913_52718.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 56913.5275833071,
+   "EXPTIME": 45.0
+  }
+ },
+ {
+  "mjd": 56913.53872,
+  "band": "i",
+  "file": "/rings.v3.skycell/1413/032/rings.v3.skycell.1413.032.wrp.i.56913_53872.fits",
+  "bad": 0,
+  "query": [
+   4.90116708788772,
+   5.239410171573171
+  ],
+  "sky": [
+   4.900745061323642,
+   5.239240526906111
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1413.032.wrp.i.56913_53872.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 56913.539131925,
+   "EXPTIME": 45.0
+  }
+ },
+ {
+  "mjd": 56913.5397888,
+  "band": "i",
+  "file": "/rings.v3.skycell/1413/032/rings.v3.skycell.1413.032.wrp.i.56913_53979.fits",
+  "bad": 0,
+  "query": [
+   4.90116708788772,
+   5.239410171573171
+  ],
+  "sky": [
+   4.900727611273272,
+   5.239232717086438
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1413.032.wrp.i.56913_53979.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 56913.5397887625,
+   "EXPTIME": 45.0
+  }
+ },
+ {
+  "mjd": 56913.55101,
+  "band": "i",
+  "file": "/rings.v3.skycell/1413/032/rings.v3.skycell.1413.032.wrp.i.56913_55101.fits",
+  "bad": 0,
+  "query": [
+   4.90116708788772,
+   5.239410171573171
+  ],
+  "sky": [
+   4.900544460432637,
+   5.239150707474994
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1413.032.wrp.i.56913_55101.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 56913.5514216788,
+   "EXPTIME": 45.0
+  }
+ },
+ {
+  "mjd": 56913.55167,
+  "band": "i",
+  "file": "/rings.v3.skycell/1413/032/rings.v3.skycell.1413.032.wrp.i.56913_55167.fits",
+  "bad": 0,
+  "query": [
+   4.90116708788772,
+   5.239410171573171
+  ],
+  "sky": [
+   4.900533691328056,
+   5.23914588303702
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1413.032.wrp.i.56913_55167.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 56913.5520789715,
+   "EXPTIME": 45.0
+  }
+ },
+ {
+  "mjd": 56934.33941,
+  "band": "i",
+  "file": "/rings.v3.skycell/1413/023/rings.v3.skycell.1413.023.wrp.i.56934_33941.fits",
+  "bad": 0,
+  "query": [
+   4.556276377812078,
+   5.07846870457332
+  ],
+  "sky": [
+   4.5567103960104145,
+   5.0786864070903395
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1413.023.wrp.i.56934_33941.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 56934.3398170186,
+   "EXPTIME": 45.0
+  }
+ },
+ {
+  "mjd": 56934.35264,
+  "band": "i",
+  "file": "/rings.v3.skycell/1413/023/rings.v3.skycell.1413.023.wrp.i.56934_35264.fits",
+  "bad": 0,
+  "query": [
+   4.556276377812078,
+   5.07846870457332
+  ],
+  "sky": [
+   4.556487118952899,
+   5.078581347009166
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1413.023.wrp.i.56934_35264.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 56934.3530551656,
+   "EXPTIME": 45.0
+  }
+ },
+ {
+  "mjd": 56934.3659,
+  "band": "i",
+  "file": "/rings.v3.skycell/1413/023/rings.v3.skycell.1413.023.wrp.i.56934_36590.fits",
+  "bad": 0,
+  "query": [
+   4.556276377812078,
+   5.07846870457332
+  ],
+  "sky": [
+   4.556263217204164,
+   5.078476018918606
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1413.023.wrp.i.56934_36590.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 56934.366308569,
+   "EXPTIME": 45.0
+  }
+ },
+ {
+  "mjd": 56934.37918,
+  "band": "i",
+  "file": "/rings.v3.skycell/1413/023/rings.v3.skycell.1413.023.wrp.i.56934_37918.fits",
+  "bad": 0,
+  "query": [
+   4.556276377812078,
+   5.07846870457332
+  ],
+  "sky": [
+   4.556038886571706,
+   5.078370501256856
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1413.023.wrp.i.56934_37918.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 56934.379587546,
+   "EXPTIME": 45.0
+  }
+ },
+ {
+  "mjd": 56942.45454,
+  "band": "i",
+  "file": "/rings.v3.skycell/1413/024/rings.v3.skycell.1413.024.wrp.i.56942_45454.fits",
+  "bad": 0,
+  "query": [
+   4.423344802167785,
+   5.013981790668545
+  ],
+  "sky": [
+   4.423832260303574,
+   5.014253770495445
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1413.024.wrp.i.56942_45454.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 56942.4549431506,
+   "EXPTIME": 45.0
+  }
+ },
+ {
+  "mjd": 56942.46572,
+  "band": "i",
+  "file": "/rings.v3.skycell/1413/024/rings.v3.skycell.1413.024.wrp.i.56942_46572.fits",
+  "bad": 0,
+  "query": [
+   4.423344802167785,
+   5.013981790668545
+  ],
+  "sky": [
+   4.42364923819466,
+   5.014165319014925
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1413.024.wrp.i.56942_46572.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 56942.4661236246,
+   "EXPTIME": 45.0
+  }
+ },
+ {
+  "mjd": 56942.47692,
+  "band": "i",
+  "file": "/rings.v3.skycell/1413/024/rings.v3.skycell.1413.024.wrp.i.56942_47692.fits",
+  "bad": 0,
+  "query": [
+   4.423344802167785,
+   5.013981790668545
+  ],
+  "sky": [
+   4.423466014817574,
+   5.014076692011874
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1413.024.wrp.i.56942_47692.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 56942.4773357283,
+   "EXPTIME": 45.0
+  }
+ },
+ {
+  "mjd": 56942.48813,
+  "band": "i",
+  "file": "/rings.v3.skycell/1413/024/rings.v3.skycell.1413.024.wrp.i.56942_48813.fits",
+  "bad": 0,
+  "query": [
+   4.423344802167785,
+   5.013981790668545
+  ],
+  "sky": [
+   4.423282769509964,
+   5.0139879693265605
+  ],
+  "second": true,
+  "local": "ps_peak/rings.v3.skycell.1413.024.wrp.i.56942_48813.fits",
+  "shape": [
+   240,
+   240
+  ],
+  "meta": {
+   "MJD-OBS": 56942.4885383054,
+   "EXPTIME": 45.0
+  }
+ }
+]

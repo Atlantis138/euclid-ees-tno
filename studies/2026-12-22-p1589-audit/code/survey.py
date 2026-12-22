@@ -149,8 +149,16 @@ def files(q):
         return []
 
 
-def ps():
-    T = paths(55000, 57600)
+def ps(second=False):
+    if second:
+        from peak import peak
+
+        days = np.arange(55000, 57600, 3)
+        z = predict([peak()], Time(days, format="mjd"))[0]
+        z[:, 0] = (z[:, 0] + 180) % 360 - 180
+        T = CubicSpline(days, np.repeat(z[:, None], 44, axis=1))
+    else:
+        T = paths(55000, 57600)
     days = np.arange(55100, 57500, 2)
     coords = T(days)[:, 43]
     jobs = []
@@ -193,11 +201,14 @@ def ps():
                 matched[r["file"]] = dict(r, sky=p)
     final = sorted(matched.values(), key=lambda r: r["mjd"])
     print("final", len(final), Counter(r["band"] for r in final), flush=True)
-    save("panstarrs", dict(initial=len(jobs), unique=len(probes), rows=final))
+    save(
+        "panstarrs_peak" if second else "panstarrs",
+        dict(initial=len(jobs), unique=len(probes), rows=final),
+    )
 
 
 if __name__ == "__main__":
     if "ps" in cmd:
-        ps()
+        ps("peak" in cmd)
     else:
         decam()

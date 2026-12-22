@@ -31,7 +31,11 @@ def test(tag):
     coords = (
         eris(times.mjd, "mid")[:, :2]
         if tag == "control"
-        else predict([read("fit_link")["p"]], times, F51)[0]
+        else predict(
+            [read("fit_link")["p"] if tag != "peak" else load(R / "peak.json")["p"]],
+            times,
+            F51,
+        )[0]
     )
     rng = np.random.default_rng(par["seed"])
     phi = rng.uniform(0, 2 * np.pi, 4000)

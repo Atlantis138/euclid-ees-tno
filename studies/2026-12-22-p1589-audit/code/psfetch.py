@@ -68,17 +68,19 @@ def control():
     return [dict(r, sky=s[:2], unc=s[2:]) for r, s in zip(use, precise)]
 
 
-def targets():
-    oldrows = load(R / "panstarrs.json")["rows"]
+def targets(second=False):
+    oldrows = load(R / ("panstarrs_peak.json" if second else "panstarrs.json"))["rows"]
     visits = [r for r in oldrows if r["band"] != "y"]
     t = Time([r["mjd"] for r in visits], format="mjd")
-    pred = predict([read("fit_link")["p"]], t, F51)[0]
-    return [dict(j, sky=q) for j, q in zip(visits, pred)]
+    pred = predict(
+        [read("fit_link")["p"] if not second else load(R / "peak.json")["p"]], t, F51
+    )[0]
+    return [dict(j, sky=q, second=second) for j, q in zip(visits, pred)]
 
 
 def cut(r):
     x, y = r["sky"]
-    key = "ps/" + Path(r["file"]).name
+    key = ("ps_peak/" if r.get("second") else "ps/") + Path(r["file"]).name
     try:
         f = query(
             key,
@@ -112,7 +114,7 @@ def cut(r):
 
 if __name__ == "__main__":
     tag = cmd[0]
-    jobs = control() if tag == "control" else targets()
+    jobs = control() if tag == "control" else targets(tag == "peak")
     out = []
     for i, r in enumerate(Pool(4).map(cut, jobs)):
         print(i, r.get("error", r.get("meta")), flush=True)

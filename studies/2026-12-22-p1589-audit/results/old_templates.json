@@ -1,0 +1,100 @@
+[
+ {
+  "id": "0d84928a5b9c05fc7fc6aaa1bcc0b553",
+  "key": "templates/0d84928a5b9c05fc7fc6aaa1bcc0b553_r.fits",
+  "size": 736,
+  "band": "r",
+  "errors": []
+ },
+ {
+  "id": "e9d2bbbf8e3e9a084f32252d4b338a65",
+  "key": "templates/e9d2bbbf8e3e9a084f32252d4b338a65_z.fits",
+  "size": 736,
+  "band": "z",
+  "errors": []
+ },
+ {
+  "id": "f86739ee086d00e0a04abc489f6f9116",
+  "key": "templates/f86739ee086d00e0a04abc489f6f9116_z.fits",
+  "size": 736,
+  "band": "z",
+  "errors": []
+ },
+ {
+  "id": "e7ac7d4ede829b1ee342d0ef46ded224",
+  "key": "templates/e7ac7d4ede829b1ee342d0ef46ded224_z.fits",
+  "size": 736,
+  "band": "z",
+  "errors": []
+ },
+ {
+  "id": "e2fdfc9a9f40ddb307b71dd8530ce08b",
+  "key": "templates/e2fdfc9a9f40ddb307b71dd8530ce08b_r.fits",
+  "size": 736,
+  "band": "r",
+  "errors": []
+ },
+ {
+  "id": "43f33b99e9725c580de55badb70d3575",
+  "key": "templates/43f33b99e9725c580de55badb70d3575_z.fits",
+  "size": 736,
+  "band": "z",
+  "errors": []
+ },
+ {
+  "id": "42e5d9b1b280ad641a9f4c530cfeddb4",
+  "key": "templates/42e5d9b1b280ad641a9f4c530cfeddb4_r.fits",
+  "size": 736,
+  "band": "r",
+  "errors": []
+ },
+ {
+  "id": "fa61767350ac3234d79fba525806d691",
+  "key": "templates/fa61767350ac3234d79fba525806d691_z.fits",
+  "size": 736,
+  "band": "z",
+  "errors": []
+ },
+ {
+  "id": "cdf3a8796f3c336d2e29e7314b352fad",
+  "key": "templates/cdf3a8796f3c336d2e29e7314b352fad_z.fits",
+  "size": 736,
+  "band": "z",
+  "errors": []
+ },
+ {
+  "id": "9c3bbdfd8f2e3d977390fcf7571238a3",
+  "key": "templates/9c3bbdfd8f2e3d977390fcf7571238a3_z.fits",
+  "size": 736,
+  "band": "z",
+  "errors": []
+ },
+ {
+  "id": "76917c1112d64dc45a07657de48501ad",
+  "key": "templates/76917c1112d64dc45a07657de48501ad_g.fits",
+  "size": 736,
+  "band": "g",
+  "errors": []
+ },
+ {
+  "id": "c0be57b8ba8acfe640c2885e7029a946",
+  "key": "templates/c0be57b8ba8acfe640c2885e7029a946_r.fits",
+  "size": 736,
+  "band": "r",
+  "errors": []
+ },
+ {
+  "id": "5fd4137de13dbcbcfb7417f0762b6961",
+  "key": "templates/5fd4137de13dbcbcfb7417f0762b6961_g.fits",
+  "size": 736,
+  "band": "g",
+  "errors": []
+ },
+ {
+  "id": "f449ca43d1ebc8adf2b4c97642850e8c",
+  "key": "templates/f449ca43d1ebc8adf2b4c97642850e8c_r.fits",
+  "size": 736,
+  "band": "r",
+  "errors": []
+ }
+]
