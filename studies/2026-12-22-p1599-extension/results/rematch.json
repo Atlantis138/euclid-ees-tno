@@ -1,0 +1,78 @@
+[
+ {
+  "stage": "new",
+  "expnum": 145326,
+  "file": "decam/621c9f0924aec633ceeed6b0648b0220-47.fits",
+  "ccd": "N16",
+  "pixel": [
+   876,
+   2557
+  ],
+  "edge": 875.8583770053283,
+  "name": "tu1875477.fits.fz",
+  "key": "0e6c05547bdb22730b76776150ecf716",
+  "center": 0,
+  "flags": [
+   0
+  ],
+  "nonzero": 0,
+  "passes": true
+ },
+ {
+  "stage": "new",
+  "expnum": 272508,
+  "file": "decam/0ddb29501a928f34da839cdfa2b4ecb1-21.fits",
+  "ccd": "S10",
+  "pixel": [
+   1791,
+   1187
+  ],
+  "edge": 253.89077048981653,
+  "name": "tu2130470.fits.fz",
+  "key": "fc6f5c3dafc694c17e48b00c53f5260c",
+  "center": 0,
+  "flags": [
+   0
+  ],
+  "nonzero": 0,
+  "passes": true
+ },
+ {
+  "stage": "new",
+  "expnum": 272510,
+  "file": "decam/a69092a69f90065f0a16113fbcfa242f-21.fits",
+  "ccd": "S10",
+  "pixel": [
+   1798,
+   1191
+  ],
+  "edge": 247.21417540126004,
+  "name": "tu2131111.fits.fz",
+  "key": "ad16ce948aaefdabb7089f3f8cd8d95e",
+  "center": 0,
+  "flags": [
+   0
+  ],
+  "nonzero": 0,
+  "passes": true
+ },
+ {
+  "stage": "prior",
+  "expnum": 490625,
+  "file": "decam/6c2c5b1a0e9349fb3562f3d0b9a27d1c-36.fits",
+  "ccd": "N6",
+  "pixel": [
+   820,
+   86
+  ],
+  "edge": 85.804953632584,
+  "name": "c4d_151107_014454_ood_r_v1.fits.fz",
+  "key": "625aca1464f424a55492925d970807f1",
+  "center": 0,
+  "flags": [
+   0
+  ],
+  "nonzero": 0,
+  "passes": true
+ }
+]
