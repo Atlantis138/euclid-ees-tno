@@ -3,7 +3,7 @@
 from hold import *
 
 
-def test_injection():
+def test_injection(line=False):
     f = load(O / "windowNOV.json")
     info = f["info"]
     center = np.array(f["center"])
@@ -14,8 +14,10 @@ def test_injection():
     xy = np.array(
         [[u, v] for u in (-13, -8, -3, 2, 7, 12) for v in (-40, -20, 0, 20, 40)]
     )
-    xy += 0
-    xy = xy + np.random.default_rng(cfg["seed"]).uniform(-0.6, 0.6, xy.shape)
+    if line:
+        xy = np.array([[0, x] for x in [-48, -24, 0, 24, 48]])
+    else:
+        xy = xy + np.random.default_rng(cfg["seed"]).uniform(-0.6, 0.6, xy.shape)
     points = center + (xy @ vec.T) * [-1 / pix, 1 / pix]
     obs = np.full((len(info), 901, 901), np.nan, "f")
     x0, y0 = np.rint(center).astype(int) - 450
@@ -81,8 +83,11 @@ def test_injection():
             flush=True,
         )
         out.append(dict(color=color, hits=hits))
-    dump(O / "injectNOV.json", clean(dict(offsets=xy, trials=out)))
+    dump(
+        O / ("lineNOV.json" if line else "injectNOV.json"),
+        clean(dict(offsets=xy, trials=out)),
+    )
 
 
 if __name__ == "__main__":
-    test_injection()
+    test_injection("line" in cmd)
