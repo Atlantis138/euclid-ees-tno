@@ -1,0 +1,7 @@
+{
+  "original":"a54b217","seed":5891222,"floor_hsc":0.08,"floor_vis_common":0.01,
+  "profile":[-3.44,3.44,0.004],"cross_p":0.01,"direction_floor":0.25,
+  "rate_bandwidth":[0.05,0.15,0.30],"density":[7,20,60,150],"association_chi":[1,6,25,60],
+  "null_draws":2000000,"controls":500,"joint":7,"split":3,"tail":0.01,
+  "new_min_exp":30,"new_astro_limit":0.5,"years":[1995,2026]
+}
