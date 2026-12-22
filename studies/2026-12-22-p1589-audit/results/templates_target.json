@@ -1,0 +1,904 @@
+[
+ {
+  "id": "d42c3c406a05e134b9431fd0151bca2b",
+  "key": "templates/d42c3c406a05e134b9431fd0151bca2b_r.fits",
+  "size": 832,
+  "band": "r",
+  "errors": []
+ },
+ {
+  "id": "bfe860ce2c379cb1e04685b9d377f822",
+  "key": "templates/bfe860ce2c379cb1e04685b9d377f822_r.fits",
+  "size": 832,
+  "band": "r",
+  "errors": []
+ },
+ {
+  "id": "a082d918e16c73e8c4aca2b03711e146",
+  "key": "templates/a082d918e16c73e8c4aca2b03711e146_i.fits",
+  "size": 832,
+  "band": "i",
+  "errors": []
+ },
+ {
+  "id": "a93395155ca85cedb5d8942b99e6e6e7",
+  "key": "templates/a93395155ca85cedb5d8942b99e6e6e7_g.fits",
+  "size": 832,
+  "band": "g",
+  "errors": []
+ },
+ {
+  "id": "fe5236c2111e2e57d3eb351600de20d2",
+  "key": "templates/fe5236c2111e2e57d3eb351600de20d2_g.fits",
+  "size": 864,
+  "band": "g",
+  "errors": []
+ },
+ {
+  "id": "55a55811bde805e39316b9068133e30b",
+  "key": "templates/55a55811bde805e39316b9068133e30b_r.fits",
+  "size": 864,
+  "band": "r",
+  "errors": []
+ },
+ {
+  "id": "793a0e26b27497c3cdc422f7495cc827",
+  "key": "templates/793a0e26b27497c3cdc422f7495cc827_g.fits",
+  "size": 896,
+  "band": "g",
+  "errors": []
+ },
+ {
+  "id": "b43fe780f1674d30a1c7f8e396556d89",
+  "key": "templates/b43fe780f1674d30a1c7f8e396556d89_i.fits",
+  "size": 896,
+  "band": "i",
+  "errors": []
+ },
+ {
+  "id": "490282bcb3bce32ca9b8861a655ccc3e",
+  "key": "templates/490282bcb3bce32ca9b8861a655ccc3e_g.fits",
+  "size": 896,
+  "band": "g",
+  "errors": []
+ },
+ {
+  "id": "df67c66852ecd098be6541a0e49d9c45",
+  "key": "templates/df67c66852ecd098be6541a0e49d9c45_g.fits",
+  "size": 896,
+  "band": "g",
+  "errors": []
+ },
+ {
+  "id": "d9681ffb5aa6c939462e3cfdf6905380",
+  "key": "templates/d9681ffb5aa6c939462e3cfdf6905380_r.fits",
+  "size": 896,
+  "band": "r",
+  "errors": []
+ },
+ {
+  "id": "c2c6c50391bce6d14e191dd93d637499",
+  "key": "templates/c2c6c50391bce6d14e191dd93d637499_g.fits",
+  "size": 896,
+  "band": "g",
+  "errors": []
+ },
+ {
+  "id": "5e03236cbe6a6ca1e8c94e86c3be6050",
+  "key": "templates/5e03236cbe6a6ca1e8c94e86c3be6050_i.fits",
+  "size": 896,
+  "band": "i",
+  "errors": []
+ },
+ {
+  "id": "5a8cca1f0d496895bb406ad3519eca57",
+  "key": "templates/5a8cca1f0d496895bb406ad3519eca57_g.fits",
+  "size": 928,
+  "band": "g",
+  "errors": []
+ },
+ {
+  "id": "42f65cd093e8b138be2b91358a90c3eb",
+  "key": "templates/42f65cd093e8b138be2b91358a90c3eb_r.fits",
+  "size": 928,
+  "band": "r",
+  "errors": []
+ },
+ {
+  "id": "3290d5ec0968fe853e0438816f73f0df",
+  "key": "templates/3290d5ec0968fe853e0438816f73f0df_r.fits",
+  "size": 928,
+  "band": "r",
+  "errors": []
+ },
+ {
+  "id": "0e4871b665332d2a130f188c0c1a0126",
+  "key": "templates/0e4871b665332d2a130f188c0c1a0126_r.fits",
+  "size": 928,
+  "band": "r",
+  "errors": []
+ },
+ {
+  "id": "4a91360b79baefb8414a2126541eb5bf",
+  "key": "templates/4a91360b79baefb8414a2126541eb5bf_i.fits",
+  "size": 928,
+  "band": "i",
+  "errors": []
+ },
+ {
+  "id": "1333492778f8be97e61dd62e4950b497",
+  "key": "templates/1333492778f8be97e61dd62e4950b497_r.fits",
+  "size": 928,
+  "band": "r",
+  "errors": []
+ },
+ {
+  "id": "6745b1fb780b3f9713ba20a172231c9f",
+  "key": "templates/6745b1fb780b3f9713ba20a172231c9f_i.fits",
+  "size": 928,
+  "band": "i",
+  "errors": []
+ },
+ {
+  "id": "acc3827b4e543b400ac6d09d23a00c9b",
+  "key": "templates/acc3827b4e543b400ac6d09d23a00c9b_i.fits",
+  "size": 928,
+  "band": "i",
+  "errors": []
+ },
+ {
+  "id": "78ac0615e9ee892d1fe9bd8a0ece3cad",
+  "key": "templates/78ac0615e9ee892d1fe9bd8a0ece3cad_r.fits",
+  "size": 928,
+  "band": "r",
+  "errors": [
+   "429 Client Error: Too Many Requests for url: https://www.legacysurvey.org/viewer/fits-cutout?ra=13.5"
+  ]
+ },
+ {
+  "id": "a3fcd79a870359313f9aa7adb8e32aa4",
+  "key": "templates/a3fcd79a870359313f9aa7adb8e32aa4_g.fits",
+  "size": 928,
+  "band": "g",
+  "errors": []
+ },
+ {
+  "id": "10b6fd13ff24a96fb64e70991b123853",
+  "key": "templates/10b6fd13ff24a96fb64e70991b123853_i.fits",
+  "size": 928,
+  "band": "i",
+  "errors": []
+ },
+ {
+  "id": "c60a851932667b02bd2321bf19576f71",
+  "key": "templates/c60a851932667b02bd2321bf19576f71_g.fits",
+  "size": 960,
+  "band": "g",
+  "errors": []
+ },
+ {
+  "id": "b9c90749ba7038f1e4132149f1f91658",
+  "key": "templates/b9c90749ba7038f1e4132149f1f91658_r.fits",
+  "size": 960,
+  "band": "r",
+  "errors": []
+ },
+ {
+  "id": "65660748464cd2397eb443ff594f6cf7",
+  "key": "templates/65660748464cd2397eb443ff594f6cf7_g.fits",
+  "size": 960,
+  "band": "g",
+  "errors": []
+ },
+ {
+  "id": "a266c874bf50d324d30fb815b3ca7aff",
+  "key": "templates/a266c874bf50d324d30fb815b3ca7aff_i.fits",
+  "size": 960,
+  "band": "i",
+  "errors": []
+ },
+ {
+  "id": "0e13cfb86c8962394a904223c299d079",
+  "key": "templates/0e13cfb86c8962394a904223c299d079_g.fits",
+  "size": 960,
+  "band": "g",
+  "errors": []
+ },
+ {
+  "id": "2dfa2df063f3d390a11e9641d6c9d536",
+  "key": "templates/2dfa2df063f3d390a11e9641d6c9d536_r.fits",
+  "size": 960,
+  "band": "r",
+  "errors": []
+ },
+ {
+  "id": "283e3559af943480850b40c8ac1717c7",
+  "key": "templates/283e3559af943480850b40c8ac1717c7_g.fits",
+  "size": 960,
+  "band": "g",
+  "errors": []
+ },
+ {
+  "id": "16f5cbb5d4dc8d4b10ef7ebfde2d2946",
+  "key": "templates/16f5cbb5d4dc8d4b10ef7ebfde2d2946_r.fits",
+  "size": 960,
+  "band": "r",
+  "errors": [
+   "429 Client Error: Too Many Requests for url: https://www.legacysurvey.org/viewer/fits-cutout?ra=13.5"
+  ]
+ },
+ {
+  "id": "2dd21ebad31d0e4d69507635851ca98f",
+  "key": "templates/2dd21ebad31d0e4d69507635851ca98f_r.fits",
+  "size": 960,
+  "band": "r",
+  "errors": [
+   "429 Client Error: Too Many Requests for url: https://www.legacysurvey.org/viewer/fits-cutout?ra=13.5"
+  ]
+ },
+ {
+  "id": "03f9fa021667462e8f85a92b4a120529",
+  "key": "templates/03f9fa021667462e8f85a92b4a120529_r.fits",
+  "size": 960,
+  "band": "r",
+  "errors": []
+ },
+ {
+  "id": "15391747d2e6f3749137b2ac3cdbe226",
+  "key": "templates/15391747d2e6f3749137b2ac3cdbe226_g.fits",
+  "size": 928,
+  "band": "g",
+  "errors": []
+ },
+ {
+  "id": "70f081700aa2d9e0e97c37f15c493e9d",
+  "key": "templates/70f081700aa2d9e0e97c37f15c493e9d_r.fits",
+  "size": 928,
+  "band": "r",
+  "errors": []
+ },
+ {
+  "id": "62b66b38048cf88bbc8bc98734860ec1",
+  "key": "templates/62b66b38048cf88bbc8bc98734860ec1_g.fits",
+  "size": 896,
+  "band": "g",
+  "errors": []
+ },
+ {
+  "id": "751a49f36f9535e48cfb5420639046eb",
+  "key": "templates/751a49f36f9535e48cfb5420639046eb_i.fits",
+  "size": 896,
+  "band": "i",
+  "errors": []
+ },
+ {
+  "id": "ed7075d49b58525d51147c69cbc05390",
+  "key": "templates/ed7075d49b58525d51147c69cbc05390_r.fits",
+  "size": 896,
+  "band": "r",
+  "errors": []
+ },
+ {
+  "id": "fc046448c83742503c1d033a178cc92e",
+  "key": "templates/fc046448c83742503c1d033a178cc92e_i.fits",
+  "size": 896,
+  "band": "i",
+  "errors": []
+ },
+ {
+  "id": "a287ca724b6ce869b797a3660fdc8efc",
+  "key": "templates/a287ca724b6ce869b797a3660fdc8efc_r.fits",
+  "size": 864,
+  "band": "r",
+  "errors": []
+ },
+ {
+  "id": "973b750ba4c4bcd3f9edaf89c691489f",
+  "key": "templates/973b750ba4c4bcd3f9edaf89c691489f_r.fits",
+  "size": 864,
+  "band": "r",
+  "errors": [
+   "429 Client Error: Too Many Requests for url: https://www.legacysurvey.org/viewer/fits-cutout?ra=13.2"
+  ]
+ },
+ {
+  "id": "cb360f527cb7f649377589557a4bf44d",
+  "key": "templates/cb360f527cb7f649377589557a4bf44d_r.fits",
+  "size": 864,
+  "band": "r",
+  "errors": []
+ },
+ {
+  "id": "2b819203661f43ba2b6f30493d5bc97a",
+  "key": "templates/2b819203661f43ba2b6f30493d5bc97a_i.fits",
+  "size": 864,
+  "band": "i",
+  "errors": []
+ },
+ {
+  "id": "49e8e177ea140b1a6994986a7a25901f",
+  "key": "templates/49e8e177ea140b1a6994986a7a25901f_z.fits",
+  "size": 1536,
+  "band": "z",
+  "errors": []
+ },
+ {
+  "id": "b3af67dc43b1944be5b3a279ecf7fc20",
+  "key": "templates/b3af67dc43b1944be5b3a279ecf7fc20_i.fits",
+  "size": 1536,
+  "band": "i",
+  "errors": []
+ },
+ {
+  "id": "abac8302b814040fe76ac342c47eda37",
+  "key": "templates/abac8302b814040fe76ac342c47eda37_g.fits",
+  "size": 1440,
+  "band": "g",
+  "errors": []
+ },
+ {
+  "id": "64a31d1676520f4d4799555eb6c49bd5",
+  "key": "templates/64a31d1676520f4d4799555eb6c49bd5_r.fits",
+  "size": 1440,
+  "band": "r",
+  "errors": []
+ },
+ {
+  "id": "71140c1eddbf8ed4b002fefc6c43e99c",
+  "key": "templates/71140c1eddbf8ed4b002fefc6c43e99c_g.fits",
+  "size": 1376,
+  "band": "g",
+  "errors": []
+ },
+ {
+  "id": "2ebeec4b73f5a703cb8d9717f8c7b935",
+  "key": "templates/2ebeec4b73f5a703cb8d9717f8c7b935_i.fits",
+  "size": 1376,
+  "band": "i",
+  "errors": []
+ },
+ {
+  "id": "dde75d045ca8099d23d890960cec6e15",
+  "key": "templates/dde75d045ca8099d23d890960cec6e15_i.fits",
+  "size": 1344,
+  "band": "i",
+  "errors": []
+ },
+ {
+  "id": "1361ea81c1b8acd53900dce231f5da8e",
+  "key": "templates/1361ea81c1b8acd53900dce231f5da8e_z.fits",
+  "size": 1344,
+  "band": "z",
+  "errors": []
+ },
+ {
+  "id": "7fc4c6997bba162b6f082edbc2d79e45",
+  "key": "templates/7fc4c6997bba162b6f082edbc2d79e45_i.fits",
+  "size": 1344,
+  "band": "i",
+  "errors": []
+ },
+ {
+  "id": "cb511503801a093d37cadedcf01eb026",
+  "key": "templates/cb511503801a093d37cadedcf01eb026_z.fits",
+  "size": 1344,
+  "band": "z",
+  "errors": []
+ },
+ {
+  "id": "e02db428f48262a7241976ebeef88263",
+  "key": "templates/e02db428f48262a7241976ebeef88263_i.fits",
+  "size": 1344,
+  "band": "i",
+  "errors": []
+ },
+ {
+  "id": "cac0b6e255a1ed95a5f3759320c4bc1d",
+  "key": "templates/cac0b6e255a1ed95a5f3759320c4bc1d_z.fits",
+  "size": 1344,
+  "band": "z",
+  "errors": []
+ },
+ {
+  "id": "68884dab5fa57d26967bcdf917634f2a",
+  "key": "templates/68884dab5fa57d26967bcdf917634f2a_r.fits",
+  "size": 1280,
+  "band": "r",
+  "errors": []
+ },
+ {
+  "id": "a6ea1fb6f620d0f369b46558adf782e8",
+  "key": "templates/a6ea1fb6f620d0f369b46558adf782e8_i.fits",
+  "size": 1280,
+  "band": "i",
+  "errors": []
+ },
+ {
+  "id": "f905527c7f8b26482ae4af2e561d95d2",
+  "key": "templates/f905527c7f8b26482ae4af2e561d95d2_g.fits",
+  "size": 1216,
+  "band": "g",
+  "errors": []
+ },
+ {
+  "id": "8dadf99f9cbdc7527a41b52d00b6b0d9",
+  "key": "templates/8dadf99f9cbdc7527a41b52d00b6b0d9_r.fits",
+  "size": 1216,
+  "band": "r",
+  "errors": []
+ },
+ {
+  "id": "a9fc363cf87884eda38e84be3a3a9593",
+  "key": "templates/a9fc363cf87884eda38e84be3a3a9593_g.fits",
+  "size": 1216,
+  "band": "g",
+  "errors": []
+ },
+ {
+  "id": "cb4459435b6b489b7712589f6dff327a",
+  "key": "templates/cb4459435b6b489b7712589f6dff327a_r.fits",
+  "size": 1216,
+  "band": "r",
+  "errors": [
+   "429 Client Error: Too Many Requests for url: https://www.legacysurvey.org/viewer/fits-cutout?ra=13.6"
+  ]
+ },
+ {
+  "id": "58ea42c8156ed363943b7b8a208bd06b",
+  "key": "templates/58ea42c8156ed363943b7b8a208bd06b_g.fits",
+  "size": 1152,
+  "band": "g",
+  "errors": []
+ },
+ {
+  "id": "cf550ca0b049b44b1a8481e1e9cf0165",
+  "key": "templates/cf550ca0b049b44b1a8481e1e9cf0165_r.fits",
+  "size": 1152,
+  "band": "r",
+  "errors": []
+ },
+ {
+  "id": "139010cc0b66faab72b522ddf911e9f5",
+  "key": "templates/139010cc0b66faab72b522ddf911e9f5_r.fits",
+  "size": 1120,
+  "band": "r",
+  "errors": []
+ },
+ {
+  "id": "9ab0d6905f7fadb908246fa537c0e8ce",
+  "key": "templates/9ab0d6905f7fadb908246fa537c0e8ce_r.fits",
+  "size": 1024,
+  "band": "r",
+  "errors": []
+ },
+ {
+  "id": "bc8861eebb48e08498de60012a053d0a",
+  "key": "templates/bc8861eebb48e08498de60012a053d0a_i.fits",
+  "size": 1024,
+  "band": "i",
+  "errors": []
+ },
+ {
+  "id": "98ae31093a9613ad5f4b980df2676859",
+  "key": "templates/98ae31093a9613ad5f4b980df2676859_i.fits",
+  "size": 992,
+  "band": "i",
+  "errors": []
+ },
+ {
+  "id": "06a92a5a7dd2f61ffee0a0fa5c6fec06",
+  "key": "templates/06a92a5a7dd2f61ffee0a0fa5c6fec06_g.fits",
+  "size": 992,
+  "band": "g",
+  "errors": []
+ },
+ {
+  "id": "7ed221624001a21126a3de32625d2edf",
+  "key": "templates/7ed221624001a21126a3de32625d2edf_i.fits",
+  "size": 992,
+  "band": "i",
+  "errors": []
+ },
+ {
+  "id": "f61f1a2060be4010a12a6c8f0183666b",
+  "key": "templates/f61f1a2060be4010a12a6c8f0183666b_g.fits",
+  "size": 960,
+  "band": "g",
+  "errors": []
+ },
+ {
+  "id": "6d8bfce87cf874347b09c664e7f44203",
+  "key": "templates/6d8bfce87cf874347b09c664e7f44203_r.fits",
+  "size": 960,
+  "band": "r",
+  "errors": []
+ },
+ {
+  "id": "e233a37fe926bd2030aa1e84524ac09f",
+  "key": "templates/e233a37fe926bd2030aa1e84524ac09f_g.fits",
+  "size": 928,
+  "band": "g",
+  "errors": []
+ },
+ {
+  "id": "b03218833ebd02b792b8495e460872fb",
+  "key": "templates/b03218833ebd02b792b8495e460872fb_r.fits",
+  "size": 896,
+  "band": "r",
+  "errors": [
+   "429 Client Error: Too Many Requests for url: https://www.legacysurvey.org/viewer/fits-cutout?ra=13.1"
+  ]
+ },
+ {
+  "id": "af59060e2f69a7e6c241627005842726",
+  "key": "templates/af59060e2f69a7e6c241627005842726_i.fits",
+  "size": 800,
+  "band": "i",
+  "errors": []
+ },
+ {
+  "id": "ac25ad90dabd0872cc822506dfce27a6",
+  "key": "templates/ac25ad90dabd0872cc822506dfce27a6_g.fits",
+  "size": 768,
+  "band": "g",
+  "errors": []
+ },
+ {
+  "id": "434decb5307ce2deb38ade82520275c5",
+  "key": "templates/434decb5307ce2deb38ade82520275c5_r.fits",
+  "size": 768,
+  "band": "r",
+  "errors": []
+ },
+ {
+  "id": "277823994b93fe75a9656a68c944b3f5",
+  "key": "templates/277823994b93fe75a9656a68c944b3f5_i.fits",
+  "size": 736,
+  "band": "i",
+  "errors": []
+ },
+ {
+  "id": "a75d63ec5c00567e3ebcde9a1d0383c4",
+  "key": "templates/a75d63ec5c00567e3ebcde9a1d0383c4_r.fits",
+  "size": 736,
+  "band": "r",
+  "errors": []
+ },
+ {
+  "id": "eedf635b06d9875ef16a6b7811ae551e",
+  "key": "templates/eedf635b06d9875ef16a6b7811ae551e_i.fits",
+  "size": 736,
+  "band": "i",
+  "errors": []
+ },
+ {
+  "id": "542e357dc146a93015df1baad14c4377",
+  "key": "templates/542e357dc146a93015df1baad14c4377_r.fits",
+  "size": 736,
+  "band": "r",
+  "errors": []
+ },
+ {
+  "id": "de78b539cbe35536e583f46096b1771b",
+  "key": "templates/de78b539cbe35536e583f46096b1771b_r.fits",
+  "size": 736,
+  "band": "r",
+  "errors": [
+   "429 Client Error: Too Many Requests for url: https://www.legacysurvey.org/viewer/fits-cutout?ra=12.9"
+  ]
+ },
+ {
+  "id": "35af1b88c58480f105b5cbb067f773ac",
+  "key": "templates/35af1b88c58480f105b5cbb067f773ac_r.fits",
+  "size": 2048,
+  "band": "r",
+  "errors": []
+ },
+ {
+  "id": "ba5cf40e95d3e903ef4f9f0c41d7866b",
+  "key": "templates/ba5cf40e95d3e903ef4f9f0c41d7866b_i.fits",
+  "size": 2048,
+  "band": "i",
+  "errors": []
+ },
+ {
+  "id": "53b88234b43a85cab93834e4ff075c38",
+  "key": "templates/53b88234b43a85cab93834e4ff075c38_g.fits",
+  "size": 2016,
+  "band": "g",
+  "errors": []
+ },
+ {
+  "id": "4c3d7290cb312485a4948002c5cc6f56",
+  "key": "templates/4c3d7290cb312485a4948002c5cc6f56_i.fits",
+  "size": 2016,
+  "band": "i",
+  "errors": []
+ },
+ {
+  "id": "6fe43fc4183dc2e478ea7c518201248e",
+  "key": "templates/6fe43fc4183dc2e478ea7c518201248e_g.fits",
+  "size": 1984,
+  "band": "g",
+  "errors": []
+ },
+ {
+  "id": "4e434956b3a2654c9b6afd648013882c",
+  "key": "templates/4e434956b3a2654c9b6afd648013882c_r.fits",
+  "size": 1984,
+  "band": "r",
+  "errors": []
+ },
+ {
+  "id": "841bb1ecb1932536fc4f1ee9fcc0b144",
+  "key": "templates/841bb1ecb1932536fc4f1ee9fcc0b144_i.fits",
+  "size": 1952,
+  "band": "i",
+  "errors": []
+ },
+ {
+  "id": "8589b0835c501343d503b5886a685fd5",
+  "key": "templates/8589b0835c501343d503b5886a685fd5_g.fits",
+  "size": 1920,
+  "band": "g",
+  "errors": []
+ },
+ {
+  "id": "b04a5292a37f79fa85470abd18c15477",
+  "key": "templates/b04a5292a37f79fa85470abd18c15477_r.fits",
+  "size": 1920,
+  "band": "r",
+  "errors": []
+ },
+ {
+  "id": "513877df7955058ee8755571e36cc840",
+  "key": "templates/513877df7955058ee8755571e36cc840_g.fits",
+  "size": 1856,
+  "band": "g",
+  "errors": []
+ },
+ {
+  "id": "bd6e6d2be2ff7e6141d2148cf75c10e3",
+  "key": "templates/bd6e6d2be2ff7e6141d2148cf75c10e3_r.fits",
+  "size": 1856,
+  "band": "r",
+  "errors": [
+   "429 Client Error: Too Many Requests for url: https://www.legacysurvey.org/viewer/fits-cutout?ra=14.2"
+  ]
+ },
+ {
+  "id": "a398f1e54441338e84a02f90da3bc9a7",
+  "key": "templates/a398f1e54441338e84a02f90da3bc9a7_r.fits",
+  "size": 1824,
+  "band": "r",
+  "errors": []
+ },
+ {
+  "id": "2a05eec77cef73032e49be600e062e48",
+  "key": "templates/2a05eec77cef73032e49be600e062e48_i.fits",
+  "size": 1792,
+  "band": "i",
+  "errors": []
+ },
+ {
+  "id": "a4b056abfa0f3808965d8bef83e20d7f",
+  "key": "templates/a4b056abfa0f3808965d8bef83e20d7f_z.fits",
+  "size": 1792,
+  "band": "z",
+  "errors": []
+ },
+ {
+  "id": "572d8d04f0d6d686b8bfeed03ee820f1",
+  "key": "templates/572d8d04f0d6d686b8bfeed03ee820f1_g.fits",
+  "size": 1728,
+  "band": "g",
+  "errors": []
+ },
+ {
+  "id": "73793003164e06e5c72e10f221790f07",
+  "key": "templates/73793003164e06e5c72e10f221790f07_r.fits",
+  "size": 1728,
+  "band": "r",
+  "errors": []
+ },
+ {
+  "id": "db6544db01bb6ee94ae45c220c587c7b",
+  "key": "templates/db6544db01bb6ee94ae45c220c587c7b_r.fits",
+  "size": 1696,
+  "band": "r",
+  "errors": [
+   "429 Client Error: Too Many Requests for url: https://www.legacysurvey.org/viewer/fits-cutout?ra=14.0"
+  ]
+ },
+ {
+  "id": "852939810aeb4f5cd5f22e2033712426",
+  "key": "templates/852939810aeb4f5cd5f22e2033712426_i.fits",
+  "size": 1696,
+  "band": "i",
+  "errors": []
+ },
+ {
+  "id": "fd048efbb61dc17ded73cda54e4a3c43",
+  "key": "templates/fd048efbb61dc17ded73cda54e4a3c43_g.fits",
+  "size": 1664,
+  "band": "g",
+  "errors": []
+ },
+ {
+  "id": "fed02807a045fbbacc43875ac4f4030b",
+  "key": "templates/fed02807a045fbbacc43875ac4f4030b_r.fits",
+  "size": 1664,
+  "band": "r",
+  "errors": []
+ },
+ {
+  "id": "c95a469ed6077194b8ccbad4afd63e47",
+  "key": "templates/c95a469ed6077194b8ccbad4afd63e47_g.fits",
+  "size": 1632,
+  "band": "g",
+  "errors": []
+ },
+ {
+  "id": "65f2d3fc9f2618b8cc4b4aa5eaf5bee8",
+  "key": "templates/65f2d3fc9f2618b8cc4b4aa5eaf5bee8_i.fits",
+  "size": 1632,
+  "band": "i",
+  "errors": []
+ },
+ {
+  "id": "61e75d2352bfa28ae5a47764ec0b9bef",
+  "key": "templates/61e75d2352bfa28ae5a47764ec0b9bef_g.fits",
+  "size": 1632,
+  "band": "g",
+  "errors": []
+ },
+ {
+  "id": "08ab7ca3641358824c43469657feac59",
+  "key": "templates/08ab7ca3641358824c43469657feac59_r.fits",
+  "size": 1632,
+  "band": "r",
+  "errors": []
+ },
+ {
+  "id": "37c79e0c23fc56ce4f90cab7407f4da5",
+  "key": "templates/37c79e0c23fc56ce4f90cab7407f4da5_z.fits",
+  "size": 1600,
+  "band": "z",
+  "errors": []
+ },
+ {
+  "id": "efddeaaf9a33513cf8713b1ac9d48f6f",
+  "key": "templates/efddeaaf9a33513cf8713b1ac9d48f6f_r.fits",
+  "size": 1568,
+  "band": "r",
+  "errors": []
+ },
+ {
+  "id": "8707e74233c09f03c9e25098ac807b68",
+  "key": "templates/8707e74233c09f03c9e25098ac807b68_i.fits",
+  "size": 1568,
+  "band": "i",
+  "errors": []
+ },
+ {
+  "id": "221ad8fbb63a5bd18a5acdf81ba73b37",
+  "key": "templates/221ad8fbb63a5bd18a5acdf81ba73b37_g.fits",
+  "size": 1536,
+  "band": "g",
+  "errors": []
+ },
+ {
+  "id": "fa32297deb6b3d0f6e4874faff5836fa",
+  "key": "templates/fa32297deb6b3d0f6e4874faff5836fa_i.fits",
+  "size": 1536,
+  "band": "i",
+  "errors": []
+ },
+ {
+  "id": "bed9aa3193da34b680c659e154f0d576",
+  "key": "templates/bed9aa3193da34b680c659e154f0d576_g.fits",
+  "size": 1536,
+  "band": "g",
+  "errors": []
+ },
+ {
+  "id": "7cce2e9ba8624c0bafbe040961e7964a",
+  "key": "templates/7cce2e9ba8624c0bafbe040961e7964a_r.fits",
+  "size": 1536,
+  "band": "r",
+  "errors": []
+ },
+ {
+  "id": "cd743d72adbff4c7cccf4c8f3d20fd0c",
+  "key": "templates/cd743d72adbff4c7cccf4c8f3d20fd0c_g.fits",
+  "size": 1536,
+  "band": "g",
+  "errors": []
+ },
+ {
+  "id": "f9dda72b8f947bb8bf51f7dbc8cf0c01",
+  "key": "templates/f9dda72b8f947bb8bf51f7dbc8cf0c01_i.fits",
+  "size": 1536,
+  "band": "i",
+  "errors": []
+ },
+ {
+  "id": "32e1ef2f3f688c6aed172da9f59e0fce",
+  "key": "templates/32e1ef2f3f688c6aed172da9f59e0fce_r.fits",
+  "size": 1536,
+  "band": "r",
+  "errors": [
+   "429 Client Error: Too Many Requests for url: https://www.legacysurvey.org/viewer/fits-cutout?ra=13.8"
+  ]
+ },
+ {
+  "id": "cd84dcc5529b8406a263db9b179f71f5",
+  "key": "templates/cd84dcc5529b8406a263db9b179f71f5_r.fits",
+  "size": 1536,
+  "band": "r",
+  "errors": []
+ },
+ {
+  "id": "86454e36e51baac2780d2b9d9078e89c",
+  "key": "templates/86454e36e51baac2780d2b9d9078e89c_i.fits",
+  "size": 1536,
+  "band": "i",
+  "errors": []
+ },
+ {
+  "id": "e83c2de1196dbe20326498f6afced1be",
+  "key": "templates/e83c2de1196dbe20326498f6afced1be_z.fits",
+  "size": 1536,
+  "band": "z",
+  "errors": []
+ },
+ {
+  "id": "9a9ded28eff8d5861c03c46a25fbaff3",
+  "key": "templates/9a9ded28eff8d5861c03c46a25fbaff3_r.fits",
+  "size": 1568,
+  "band": "r",
+  "errors": []
+ },
+ {
+  "id": "3683cb756f824b74df707bb0d37cc43c",
+  "key": "templates/3683cb756f824b74df707bb0d37cc43c_i.fits",
+  "size": 1568,
+  "band": "i",
+  "errors": []
+ },
+ {
+  "id": "1ce31228bef849b0d7876ec61d88f014",
+  "key": "templates/1ce31228bef849b0d7876ec61d88f014_r.fits",
+  "size": 1568,
+  "band": "r",
+  "errors": []
+ },
+ {
+  "id": "a582e98d5a0845a830083234e31f2c2a",
+  "key": "templates/a582e98d5a0845a830083234e31f2c2a_i.fits",
+  "size": 1568,
+  "band": "i",
+  "errors": []
+ },
+ {
+  "id": "3c339c4fe3a54f9aa7a98f643efff330",
+  "key": "templates/3c339c4fe3a54f9aa7a98f643efff330_g.fits",
+  "size": 1568,
+  "band": "g",
+  "errors": []
+ },
+ {
+  "id": "bce3bf3b15b6b9479aa10e9250c8e82c",
+  "key": "templates/bce3bf3b15b6b9479aa10e9250c8e82c_i.fits",
+  "size": 1568,
+  "band": "i",
+  "errors": []
+ },
+ {
+  "id": "57b6a9940061a511e56a93f52b1e2b63",
+  "key": "templates/57b6a9940061a511e56a93f52b1e2b63_g.fits",
+  "size": 1568,
+  "band": "g",
+  "errors": []
+ }
+]
