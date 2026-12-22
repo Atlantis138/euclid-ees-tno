@@ -1,0 +1,216 @@
+{
+ "mask": {
+  "job": {
+   "archive_filename": "/net/archive/pipeline/Q20160415/REQ13B/20140119/c4d_140105_005034_ood_z_v1.fits.fz",
+   "ifilter": "z DECam SDSS c0004 9260.0 1520.0",
+   "md5sum": "25e915a0a071f068b3927d93f67bfe52",
+   "dec_center": -0.003361111111111111,
+   "exposure": 15.0,
+   "prod_type": "dqmask",
+   "dateobs_center": "2014-01-05T00:49:41.745849Z",
+   "proc_type": "instcal",
+   "ra_center": 0.0032916666666666663,
+   "file:archive_filename": "/net/archive/pipeline/Q20160415/REQ13B/20140119/c4d_140105_005034_ood_z_v1.fits.fz",
+   "file:ifilter": "z DECam SDSS c0004 9260.0 1520.0",
+   "file:md5sum": "25e915a0a071f068b3927d93f67bfe52",
+   "file:dec_center": -0.003361111111111111,
+   "file:exposure": 15.0,
+   "file:prod_type": "dqmask",
+   "file:dateobs_center": "2014-01-05T00:49:41.745849Z",
+   "file:proc_type": "instcal",
+   "file:ra_center": 0.0032916666666666663
+  },
+  "values": [
+   [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  ],
+  "center": 1
+ },
+ "headers": [
+  {
+   "archive_filename": "/net/archive/mtn/20120922/ct4m/2012B-9999/dec011215.fits.fz",
+   "release_date": "2012-09-22",
+   "ifilter": "i DECam SDSS c0003 7835.0 1470.0",
+   "proposal": "2012B-9999",
+   "md5sum": "6f9eb220cbd1e1bcc8eb4616b96ceef6",
+   "dec_center": -0.00125,
+   "exposure": 100.0,
+   "OBJECT": "Stripe82 Field F",
+   "caldat": "2012-09-22",
+   "seeing": null,
+   "prod_type": "image",
+   "instrument": "decam",
+   "dateobs_center": "2012-09-23T05:26:21.008687Z",
+   "proc_type": "raw",
+   "ra_center": 0.004166666666666666,
+   "mjd": 56193.22663203704,
+   "sky": [
+    -0.765963683742179,
+    -0.0036938198906381198
+   ],
+   "dist": 0.7647433427110527,
+   "expnum": 135607,
+   "chips": [],
+   "pred": [
+    359.23397559514143,
+    -0.0036937915318158068
+   ]
+  },
+  {
+   "ra_center": 359.5909999999999,
+   "md5sum": "51ab5d9105d4c6040ea2439ae0f2445e",
+   "exposure": 30.0,
+   "OBJECT": "Stripe 82 Dither",
+   "archive_filename": "/net/archive/pipeline/Q20160307/DECALS/201210/c4d_121020_014849_ooi_g_a1.fits.fz",
+   "dateobs_center": "2012-10-20T01:49:04.625958Z",
+   "caldat": "2012-10-19",
+   "seeing": null,
+   "prod_type": "image",
+   "ifilter": "g DECam SDSS c0001 4720.0 1520.0",
+   "release_date": "2012-10-19",
+   "proposal": "2012B-9999",
+   "dec_center": -0.6385555555555555,
+   "proc_type": "instcal",
+   "instrument": "decam",
+   "mjd": 56220.07574797454,
+   "sky": [
+    -1.237467309222821,
+    -0.21134796272268552
+   ],
+   "dist": 0.9269784399955248,
+   "error": "400 Client Error: Bad Request for url: https://astroarchive.noirlab.edu/api/header/51ab5d9105d4c6040ea243"
+  },
+  {
+   "archive_filename": "/net/archive/pipeline/Q20160415/REQ13B/20140119/c4d_140105_004952_ooi_Y_v1.fits.fz",
+   "release_date": "2014-12-30",
+   "ifilter": "Y DECam c0005 10095.0 1130.0",
+   "proposal": "2012B-0001",
+   "md5sum": "6d4495f0eb2ebe8699b5a40d06de751d",
+   "dec_center": -0.00425,
+   "exposure": 20.0,
+   "OBJECT": "SDSSJ0000-0000",
+   "caldat": "2014-01-04",
+   "seeing": null,
+   "prod_type": "image",
+   "dateobs_center": "2014-01-05T00:48:55.169918Z",
+   "proc_type": "instcal",
+   "ra_center": 0.002999999999999999,
+   "instrument": "decam",
+   "mjd": 56662.03397186343,
+   "sky": [
+    -0.25381139897773075,
+    0.16929353366462951
+   ],
+   "dist": 0.30846289087881396,
+   "error": "400 Client Error: Bad Request for url: https://astroarchive.noirlab.edu/api/header/6d4495f0eb2ebe8699b5a4"
+  }
+ ]
+}
