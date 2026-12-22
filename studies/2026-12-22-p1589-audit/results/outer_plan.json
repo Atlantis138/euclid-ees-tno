@@ -1,0 +1,327 @@
+[
+ {
+  "id": "9ff0e6ece4687ff3aa510b4667eaf35c",
+  "band": "r",
+  "file": "outer/9ff0e6ece4687ff3aa510b4667eaf35c-30.fits",
+  "hdu": 30,
+  "mjd": 56958.1653025,
+  "prior": false,
+  "s_range": [
+   0.3200000000000003,
+   0.7200000000000002
+  ],
+  "half": 0
+ },
+ {
+  "id": "9ff0e6ece4687ff3aa510b4667eaf35c",
+  "band": "r",
+  "file": "outer/9ff0e6ece4687ff3aa510b4667eaf35c-36.fits",
+  "hdu": 36,
+  "mjd": 56958.1653025,
+  "prior": false,
+  "s_range": [
+   1.9200000000000004,
+   3.0400000000000005
+  ],
+  "half": 0
+ },
+ {
+  "id": "9ff0e6ece4687ff3aa510b4667eaf35c",
+  "band": "r",
+  "file": "outer/9ff0e6ece4687ff3aa510b4667eaf35c-37.fits",
+  "hdu": 37,
+  "mjd": 56958.1653025,
+  "prior": false,
+  "s_range": [
+   0.9600000000000004,
+   1.8400000000000003
+  ],
+  "half": 0
+ },
+ {
+  "id": "e1679224d8e609a3f3ac123bf9eef74b",
+  "band": "i",
+  "file": "outer/e1679224d8e609a3f3ac123bf9eef74b-30.fits",
+  "hdu": 30,
+  "mjd": 56958.16666564815,
+  "prior": false,
+  "s_range": [
+   0.3200000000000003,
+   0.7200000000000002
+  ],
+  "half": 0
+ },
+ {
+  "id": "e1679224d8e609a3f3ac123bf9eef74b",
+  "band": "i",
+  "file": "outer/e1679224d8e609a3f3ac123bf9eef74b-36.fits",
+  "hdu": 36,
+  "mjd": 56958.16666564815,
+  "prior": false,
+  "s_range": [
+   1.9200000000000004,
+   3.0400000000000005
+  ],
+  "half": 0
+ },
+ {
+  "id": "e1679224d8e609a3f3ac123bf9eef74b",
+  "band": "i",
+  "file": "outer/e1679224d8e609a3f3ac123bf9eef74b-37.fits",
+  "hdu": 37,
+  "mjd": 56958.16666564815,
+  "prior": false,
+  "s_range": [
+   0.9600000000000004,
+   1.8400000000000003
+  ],
+  "half": 0
+ },
+ {
+  "id": "c249dd0702f81a13249293eda38e54f1",
+  "band": "g",
+  "file": "outer/c249dd0702f81a13249293eda38e54f1-30.fits",
+  "hdu": 30,
+  "mjd": 56959.16808310185,
+  "prior": false,
+  "s_range": [
+   0.2400000000000002,
+   0.6400000000000001
+  ],
+  "half": 1
+ },
+ {
+  "id": "c249dd0702f81a13249293eda38e54f1",
+  "band": "g",
+  "file": "outer/c249dd0702f81a13249293eda38e54f1-36.fits",
+  "hdu": 36,
+  "mjd": 56959.16808310185,
+  "prior": false,
+  "s_range": [
+   1.8400000000000003,
+   3.0400000000000005
+  ],
+  "half": 1
+ },
+ {
+  "id": "c249dd0702f81a13249293eda38e54f1",
+  "band": "g",
+  "file": "outer/c249dd0702f81a13249293eda38e54f1-37.fits",
+  "hdu": 37,
+  "mjd": 56959.16808310185,
+  "prior": false,
+  "s_range": [
+   0.8800000000000003,
+   1.7600000000000002
+  ],
+  "half": 1
+ },
+ {
+  "id": "a4021c6c3f53229ab4606d17e950e5b5",
+  "band": "g",
+  "file": "outer/a4021c6c3f53229ab4606d17e950e5b5-18.fits",
+  "hdu": 18,
+  "mjd": 56959.17513497685,
+  "prior": true,
+  "s_range": [
+   -2.24,
+   -0.56
+  ],
+  "half": 1
+ },
+ {
+  "id": "15d4f58cd4870dcd5b82a05f3e2c7755",
+  "band": "i",
+  "file": "outer/15d4f58cd4870dcd5b82a05f3e2c7755-18.fits",
+  "hdu": 18,
+  "mjd": 56959.18069112269,
+  "prior": true,
+  "s_range": [
+   -2.24,
+   -0.56
+  ],
+  "half": 1
+ },
+ {
+  "id": "e88f40ec2d47dea04b0c316761b781bd",
+  "band": "z",
+  "file": "outer/e88f40ec2d47dea04b0c316761b781bd-36.fits",
+  "hdu": 36,
+  "mjd": 56962.07704056713,
+  "prior": false,
+  "s_range": [
+   1.6800000000000002,
+   3.0400000000000005
+  ],
+  "half": 0
+ },
+ {
+  "id": "e88f40ec2d47dea04b0c316761b781bd",
+  "band": "z",
+  "file": "outer/e88f40ec2d47dea04b0c316761b781bd-37.fits",
+  "hdu": 37,
+  "mjd": 56962.07704056713,
+  "prior": false,
+  "s_range": [
+   0.3200000000000003,
+   1.6
+  ],
+  "half": 0
+ },
+ {
+  "id": "fc3dbd25e5aaed02f44ff77056be4b73",
+  "band": "z",
+  "file": "outer/fc3dbd25e5aaed02f44ff77056be4b73-18.fits",
+  "hdu": 18,
+  "mjd": 56962.07927553241,
+  "prior": true,
+  "s_range": [
+   -2.4,
+   -0.7199999999999998
+  ],
+  "half": 0
+ },
+ {
+  "id": "ad808ee70140b9c7cc899285411653c6",
+  "band": "g",
+  "file": "outer/ad808ee70140b9c7cc899285411653c6-11.fits",
+  "hdu": 11,
+  "mjd": 56974.042393449075,
+  "prior": false,
+  "s_range": [
+   1.9200000000000004,
+   3.0400000000000005
+  ],
+  "half": 1
+ },
+ {
+  "id": "b38f5f0c4a6d380f401f008469ba9f52",
+  "band": "i",
+  "file": "outer/b38f5f0c4a6d380f401f008469ba9f52-11.fits",
+  "hdu": 11,
+  "mjd": 56974.043757719905,
+  "prior": false,
+  "s_range": [
+   1.9200000000000004,
+   3.0400000000000005
+  ],
+  "half": 1
+ },
+ {
+  "id": "e9d2bbbf8e3e9a084f32252d4b338a65",
+  "band": "z",
+  "file": "outer/e9d2bbbf8e3e9a084f32252d4b338a65-36.fits",
+  "hdu": 36,
+  "mjd": 56974.06217019676,
+  "prior": true,
+  "s_range": [
+   0.9600000000000004,
+   2.2399999999999998
+  ],
+  "half": 1
+ },
+ {
+  "id": "f86739ee086d00e0a04abc489f6f9116",
+  "band": "z",
+  "file": "outer/f86739ee086d00e0a04abc489f6f9116-36.fits",
+  "hdu": 36,
+  "mjd": 56974.06217019676,
+  "prior": true,
+  "s_range": [
+   0.9600000000000004,
+   2.2399999999999998
+  ],
+  "half": 1
+ },
+ {
+  "id": "1bc6f30b27aa34b3fa48af0a639fe30e",
+  "band": "z",
+  "file": "outer/1bc6f30b27aa34b3fa48af0a639fe30e-18.fits",
+  "hdu": 18,
+  "mjd": 56974.08531684028,
+  "prior": false,
+  "s_range": [
+   -3.28,
+   -1.68
+  ],
+  "half": 1
+ },
+ {
+  "id": "1bc6f30b27aa34b3fa48af0a639fe30e",
+  "band": "z",
+  "file": "outer/1bc6f30b27aa34b3fa48af0a639fe30e-24.fits",
+  "hdu": 24,
+  "mjd": 56974.08531684028,
+  "prior": false,
+  "s_range": [
+   -1.44,
+   -0.7199999999999998
+  ],
+  "half": 1
+ },
+ {
+  "id": "7cd5777c85cbe162c32ed74a1c7a42f6",
+  "band": "z",
+  "file": "outer/7cd5777c85cbe162c32ed74a1c7a42f6-1.fits",
+  "hdu": 1,
+  "mjd": 56976.0965984375,
+  "prior": false,
+  "s_range": [
+   -1.52,
+   -1.2799999999999998
+  ],
+  "half": 0
+ },
+ {
+  "id": "e7ac7d4ede829b1ee342d0ef46ded224",
+  "band": "z",
+  "file": "outer/e7ac7d4ede829b1ee342d0ef46ded224-53.fits",
+  "hdu": 53,
+  "mjd": 57324.25725501157,
+  "prior": true,
+  "s_range": [
+   -3.44,
+   -1.2799999999999998
+  ],
+  "half": 1
+ },
+ {
+  "id": "e2fdfc9a9f40ddb307b71dd8530ce08b",
+  "band": "r",
+  "file": "outer/e2fdfc9a9f40ddb307b71dd8530ce08b-29.fits",
+  "hdu": 29,
+  "mjd": 57611.33174972222,
+  "prior": true,
+  "s_range": [
+   -3.44,
+   -1.44
+  ],
+  "half": 0
+ },
+ {
+  "id": "2934bec4510b71b4e5309c6e5c292967",
+  "band": "r",
+  "file": "outer/2934bec4510b71b4e5309c6e5c292967-31.fits",
+  "hdu": 31,
+  "mjd": 58018.265290324074,
+  "prior": false,
+  "s_range": [
+   0.8800000000000003,
+   3.0400000000000005
+  ],
+  "half": 1
+ },
+ {
+  "id": "24fab543b7d425b7117ff950d9636500",
+  "band": "z",
+  "file": "outer/24fab543b7d425b7117ff950d9636500-38.fits",
+  "hdu": 38,
+  "mjd": 58436.08582800926,
+  "prior": false,
+  "s_range": [
+   0.3200000000000003,
+   2.8800000000000003
+  ],
+  "half": 0
+ }
+]

@@ -1,0 +1,14 @@
+[
+ {
+  "year": 2026,
+  "error": "502 Server Error: Bad Gateway for url: https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQ"
+ },
+ {
+  "year": 2025,
+  "error": "HTTPSConnectionPool(host='archive.eso.org', port=443): Read timed out. (read timeout=85)"
+ },
+ {
+  "year": 2024,
+  "error": "HTTPSConnectionPool(host='archive.eso.org', port=443): Read timed out. (read timeout=85)"
+ }
+]

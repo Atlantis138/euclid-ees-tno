@@ -1,0 +1,78 @@
+[
+ {
+  "key": "hscla",
+  "n": 98789
+ },
+ {
+  "key": "pdr",
+  "n": 59908
+ },
+ {
+  "key": "smo",
+  "error": "503 Server Error: Service Unavailable for url: https://smoka.nao.ac.jp/status/obslog/HSC/2020-10.txt"
+ },
+ {
+  "key": "jvo",
+  "n": 20232
+ },
+ {
+  "key": "cadc",
+  "error": "503 Server Error: Service Unavailable for url: https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/argus/cap"
+ },
+ {
+  "key": "canfar",
+  "error": "503 Server Error: Service Unavailable for url: https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/argus/syn"
+ },
+ {
+  "key": "cfht",
+  "error": "503 Server Error: Service Unavailable for url: https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/cfht/"
+ },
+ {
+  "key": "ssois",
+  "error": "503 Server Error: Service Unavailable for url: https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/ssois"
+ },
+ {
+  "key": "megapipe",
+  "error": "503 Server Error: Service Unavailable for url: https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/megap"
+ },
+ {
+  "key": "ps1",
+  "n": 16481
+ },
+ {
+  "key": "mast",
+  "error": "404 Client Error: Not Found for url: https://mast.stsci.edu/api/v0.1/panstarrs/dr2/mean.csv?ra=10.14"
+ },
+ {
+  "key": "skyview",
+  "n": 17469
+ },
+ {
+  "key": "eso",
+  "error": "HTTPSConnectionPool(host='archive.eso.org', port=443): Read timed out. (read timeout=30)"
+ },
+ {
+  "key": "gemini",
+  "n": 2
+ },
+ {
+  "key": "gaia",
+  "n": 21
+ },
+ {
+  "key": "vizier",
+  "error": "404 Client Error: Not Found for url: https://vizier.cds.unistra.fr/viz-bin/asu-tsv?-source=I%2F355%2"
+ },
+ {
+  "key": "boch",
+  "error": "401 Client Error: Unauthorized for url: https://datalab.noirlab.edu/query/query?sql=select+ra%2Cdec+"
+ },
+ {
+  "key": "ssobs",
+  "error": "405 Client Error: Method Not Allowed for url: https://astroarchive.noirlab.edu/api/adv_search/find/?"
+ },
+ {
+  "key": "smoka_main",
+  "error": "503 Server Error: Service Unavailable for url: https://smoka.nao.ac.jp/"
+ }
+]
