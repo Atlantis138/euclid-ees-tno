@@ -46,7 +46,11 @@ def shapes(tag,rows):
                 sl=np.s_[max(0,int(y)-550):int(y)+551,max(0,int(x)-550):int(x)+551]
                 a=h[1].data[sl].astype('f');var=h[3].data[sl]
                 good=np.isfinite(a)&(h[2].data[sl]&6047==0)&np.isfinite(var)&(var>0)
-                out[vid]=stars(a,good,w.slice(sl),c)
+                ww=w.slice(sl)
+                u0,v0=ww.all_world2pix([c],0)[0]
+                yy,xx=np.ogrid[:a.shape[0],:a.shape[1]]
+                good &= (xx-u0)**2+(yy-v0)**2>100**2
+                out[vid]=stars(a,good,ww,c)
     return [out[k] for k in rows]
 
 def normalize(ps):
@@ -72,14 +76,19 @@ def check(p,src):
     measured=at(gf(a,2.)-gf(a,10.),[[75+y],[75+x]],order=1)[0]
     assert abs(expected-measured)<1.e-5
     return [expected,measured]
-def run(tag,ctrl=None):
+def library(tag):
+    rows={r["visit"]:r for r in load(R/("sub_"+tag+".json"))["rows"]}
+    lib=dict(zip(rows,shapes(tag,rows)))
+    print(tag,"calibrators",[(v,len(q[1])) for v,q in lib.items()],flush=True)
+    return lib
+def run(tag,lib):
     ref=load(R/('sub_'+tag+'.json'))
     rows={r['visit']:r for r in ref['rows']}
     fs={r['visit']:(a,w) for r,a,w in frames(tag) if r['visit'] in rows}
-    shapes0=shapes(tag,rows)
-    pool=[p for info,ps in shapes0 for p in ps]
-    fallback=normalize(pool) if ctrl is None else ctrl
-    ps=[normalize(arr) if arr else fallback for _,arr in shapes0]
+    shapes0=[lib.get(k,([],[])) for k in rows]
+    pool=[p for info,ps in lib.values() for p in ps]
+    fallback=normalize(pool)
+    ps=[normalize(arr) if len(arr)>=3 else fallback for _,arr in shapes0]
     n=len(rows);cc=np.array([r['c'] for r in rows.values()])
     tm=np.array([r['tm'] for r in rows.values()])
     wt=np.array([r['noise']**-2 for r in rows.values()])
@@ -119,7 +128,7 @@ def run(tag,ctrl=None):
         f=(b-np.median(b[good]))/scale
         diag[key]=dict(score=z[0],flux=f[0],flux_mad=mad(f[good]),mag_proxy=27-2.5*np.log10(f[0]) if f[0]>0 else None,unit=scale[0],nblank=good.sum())
         pre.append((z[ids],scale[ids]/mad(b[good])))
-    out=dict(visit=list(rows),stars=[r[0] for r in shapes0],fallback=[k for k,(_,p) in zip(rows,shapes0) if not p],checks=checks,diagnostics=diag,translations=ids,injections=[])
+    out=dict(visit=list(rows),stars=[r[0] for r in shapes0],fallback=[k for k,(_,p) in zip(rows,shapes0) if len(p)<3],checks=checks,diagnostics=diag,translations=ids,injections=[])
     base=24.655+(.8 if tag in ['Nov','SEG'] else 0.)
     for m in base+np.array([-.5,0,.5,1.]):
         y=np.array([z+scale*10**(.4*(27-m)) for z,scale in pre])
@@ -127,10 +136,11 @@ def run(tag,ctrl=None):
         out['injections'].append(dict(mag=m,median=np.median(y,axis=1),pass_joint=np.sum(y[0]>=7),pass_all=np.sum(lose==3),first_loss_or_pass=lose,below_observed=np.sum(y[0]<=diag['all']['score'])))
     print(tag, [len(q[0]) for q in shapes0],len(ids),diag,[(v['mag'],v['pass_joint'],v['pass_all'],v['below_observed']) for v in out['injections']],flush=True)
     save('emp_'+tag,clean(out))
-    if ctrl is None:
+    if tag.startswith('SE'):
         assert diag['all']['score']>=7 and abs(diag['all']['mag_proxy']-ref['difference']['all']['mag'])<.6
     return fallback
 if __name__=='__main__':
-    r=run('SER');g=run('SEG')
+    r=library('Oct');g=library('Nov')
+    run('SER',r);run('SEG',g)
     if 'target' in cmd:
         run('Oct',r);run('Nov',g)
