@@ -68,3 +68,9 @@ The R2 point is compact and R ≈24.93, offset 0.017″ from the selected profil
 ### 2026-12-22 15:36 UTC | 2020 coverage
 
 The cutout headers returned seven 150 s visits from MJD 59139 in the 2019 tract, but their boresight is about 0.95° away. Several days in June have 40 s visits at other probe coordinates. Prior requests included 503 and are being retried. No target pixel ranking on these dates. Test actual 2020 science coverage for the refit and initial positions using masks and finite counts. Only if covered test frozen 2017 noP5 solution with times, joint ≥7 and halves ≥3 for a useful night, add-one fixed tail <0.01 over 500 translations, and O-02 orbit, flux and motion consistency. The Oct 14 holdout stays reserved. No inference from a gap.
+
+### 2026-12-22 15:39 UTC | Last diagnostic along the 2017 constraint
+
+[STAT] The recent training failed, maximum 4.24 with only one season contributing. All three recent fixed tracks have scores below 1. Late-season validation is locked at index 860 and extraction is now running. The 2017 R point appears compact. A single fixed-track non-detection can miss an object if the 2017 and October association is real and range remains uncertain by about 0.23 au.
+
+Profile the refitted 2017+October+VIS solution without P5 through ±3.44 formal range σ. Repeat the DECam search over the same *already chosen* files, no extra exposure selection. Summarize joint scores for 2022, 2023 and the reserved later season at the same range, clip at 4, report per-season values, displaced maxima and coverage. Require joint ≥7, each ≥3, ≥10 usable frames per group, positive majority, scan tail <0.01 amongst ≥500 controls. This combined scan is exploratory, and cannot change the primary tests. Do not tune the track after scoring. Independent July/August 2017 DES data should not be counted twice.
