@@ -5,7 +5,8 @@
 How many faint outer Solar System objects can Euclid detect near the ecliptic?
 Can a few hours of apparent motion lead to a multi-year orbit? This search uses
 public Euclid DR1 VIS images to measure the abundance and distances of slow movers.
-For one candidate, **P1-574**, earlier ground-based images test the orbital prediction.
+Earlier ground-based images test the orbital predictions for **P1-574** and
+[three additional candidates](studies/README.md#candidate-follow-up-on-the-work-branch).
 
 ## Survey results
 
@@ -42,6 +43,14 @@ Minor Planet Center (MPC) Isolated Tracklet File. [Subaru images](site/img/p1574
 show the moving source in all six visits, including one absent from the tracklet.
 A [separate fit](studies/2026-12-11-p1574-refit-2019/REPORT.md) adds the five reported positions.
 All candidates remain unconfirmed. This project has made no MPC submission.
+
+## Other archival searches
+
+The [study index](studies/README.md#research-record) links the protocols, image evidence,
+measurements and reproduction instructions for P1-583, P1-589 and P1-599.
+[OBS] Subaru recorded a mover on four nights in the P1-589 field and on one night
+in the P1-599 field. [STAT] The [589](docs/STATUS.md#p1-589) and [599](docs/STATUS.md#p1-599)
+associations across years remain conditional. P1-583 has no secure additional night.
 
 ## Data and reproducibility
 
