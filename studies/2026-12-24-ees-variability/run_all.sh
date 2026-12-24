@@ -34,7 +34,7 @@ python s29_amplitude.py --work $W
 python s32_recentre.py --work $W
 python s33_recentre_summary.py --work $W
 python s35_case_poserror.py --work $W
-python s36_case_peak.py --work $W --inflate 1.54 2.0
+python s36_case_peak.py --work $W --draws 4 --inflate 1.54 2.0
 python s30_tables.py --work $W
 python s23_null_tables.py --work $W
 python s22_figures.py --work $W
