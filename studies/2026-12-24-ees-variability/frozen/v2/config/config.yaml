@@ -1,0 +1,42 @@
+# Frozen parameters. Values were set on development controls and pilots only (see protocol.md).
+seed: 20261224
+engine:            # ees_scene.DEF; r in native pixels
+  r_data: 5.0
+  r_pad: 2.0
+  spacing: 0.8
+  r_psf: 6.5
+  tau0: 1.0        # ADU rms per static grid node
+  adapt: 1.0
+  sig_b: 0.15      # ADU
+  info_min: 0.6
+  clip: 5.0
+  model_err: 0.03
+  edge: 8.0
+  far_px: 10.0
+  nsub: 5
+  reprepare_px: 1.0
+gate:              # exposure acceptance, ees_stats.gate; tuned on development controls only
+  chi_max: 3.0
+  flag_reject: 0
+  stat_max: 0.2    # microJy of static flux under the target
+  sky_max: 1.0e+9
+  ntemp_min: 2
+  info_min: 0.80
+  partial_scale: 1.25   # variance factor where the PSF core is partly masked (info < 0.99)
+  cal_exp: 0.008   # fractional calibration error per exposure
+  cal_visit: 0.003 # and per visit
+  min_exp: 1
+pair_test:
+  window_h: [3.0, 5.0]
+  cap: 16.0
+  n_catalogues: 10000
+  n_bootstrap: 10000
+individual:
+  min_visits: 3
+  n_sim: 100000
+  bh_q: 0.05
+controls:
+  n_null: 12
+  hold_mags: [24.8, 25.6, 26.2]
+  hold_salt: 101
+  matched_salt: 202

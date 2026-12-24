@@ -1,0 +1,174 @@
+target,verdict,note
+P1-007,ok,compact source at the predicted position in every visit
+P1-020,ok,compact source at the predicted position in every visit
+P1-036,ok,compact source at the predicted position in every visit
+P1-040,ok,"neighbour inside the stamp in at least one visit, outside the measurement core"
+P1-042,ok,compact source at the predicted position in every visit
+P1-044,ok,compact source at the predicted position in every visit
+P1-050,ok,compact source at the predicted position in every visit
+P1-051,ok,compact source at the predicted position in every visit
+P1-060,ok,compact source at the predicted position in every visit
+P1-062,ok,compact source at the predicted position in every visit
+P1-064,ok,compact source at the predicted position in every visit
+P1-066,ok,masked or noisy pixels near the source in one visit
+P1-067,ok,compact source at the predicted position in every visit
+P1-069,ok,compact source at the predicted position in every visit
+P1-078,ok,compact source at the predicted position in every visit
+P1-079,ok,compact source at the predicted position in every visit
+P1-084,ok,compact source at the predicted position in every visit
+P1-086,ok,compact source at the predicted position in every visit
+P1-087,ok,compact source at the predicted position in every visit
+P1-088,ok,halo of a bright neighbour enters the stamp in the last visits; see R4
+P1-094,ok,compact source at the predicted position in every visit
+P1-095,ok,compact source at the predicted position in every visit
+P1-097,ok,compact source at the predicted position in every visit
+P1-102,ok,compact source at the predicted position in every visit
+P1-103,ok,faint static residual under the last visit; see R4
+P1-104,ok,compact source at the predicted position in every visit
+P1-107,ok,compact source at the predicted position in every visit
+P1-114,ok,masked or noisy pixels near the source in one visit
+P1-125,ok,"neighbour inside the stamp in at least one visit, outside the measurement core"
+P1-127,ok,compact source at the predicted position in every visit
+P1-132,ok,compact source at the predicted position in every visit
+P1-138,ok,"neighbour inside the stamp in at least one visit, outside the measurement core"
+P1-144,ok,compact source at the predicted position in every visit
+P1-148,ok,compact source at the predicted position in every visit
+P1-152,ok,compact source at the predicted position in every visit
+P1-165,ok,compact source at the predicted position in every visit
+P1-168,ok,compact source at the predicted position in every visit
+P1-169,ok,compact source at the predicted position in every visit
+P1-171,ok,compact source at the predicted position in every visit
+P1-174,ok,compact source at the predicted position in every visit
+P1-175,ok,compact source at the predicted position in every visit
+P1-177,ok,compact source at the predicted position in every visit
+P1-179,ok,compact source at the predicted position in every visit
+P1-181,ok,compact source at the predicted position in every visit
+P1-183,ok,compact source at the predicted position in every visit
+P1-186,ok,compact source at the predicted position in every visit
+P1-187,ok,compact source at the predicted position in every visit
+P1-188,ok,compact source at the predicted position in every visit
+P1-189,ok,compact source at the predicted position in every visit
+P1-194,ok,compact source at the predicted position in every visit
+P1-196,ok,compact source at the predicted position in every visit
+P1-197,ok,compact source at the predicted position in every visit
+P1-201,ok,compact source at the predicted position in every visit
+P1-203,ok,compact source at the predicted position in every visit
+P1-212,ok,compact source at the predicted position in every visit
+P1-215,ok,compact source at the predicted position in every visit
+P1-226,ok,compact source at the predicted position in every visit
+P1-227,ok,compact source at the predicted position in every visit
+P1-228,ok,compact source at the predicted position in every visit
+P1-229,ok,compact source at the predicted position in every visit
+P1-231,ok,compact source at the predicted position in every visit
+P1-232,ok,compact source at the predicted position in every visit
+P1-235,ok,compact source at the predicted position in every visit
+P1-246,ok,compact source at the predicted position in every visit
+P1-250,ok,compact source at the predicted position in every visit
+P1-259,ok,compact source at the predicted position in every visit
+P1-267,ok,compact source at the predicted position in every visit
+P1-268,ok,compact source at the predicted position in every visit
+P1-275,ok,"neighbour inside the stamp in at least one visit, outside the measurement core"
+P1-277,ok,compact source at the predicted position in every visit
+P1-280,ok,compact source at the predicted position in every visit
+P1-284,ok,compact source at the predicted position in every visit
+P1-290,ok,compact source at the predicted position in every visit
+P1-291,ok,compact source at the predicted position in every visit
+P1-292,ok,compact source at the predicted position in every visit
+P1-296,ok,compact source at the predicted position in every visit
+P1-297,ok,compact source at the predicted position in every visit
+P1-301,ok,masked or noisy pixels near the source in one visit
+P1-311,ok,compact source at the predicted position in every visit
+P1-314,ok,compact source at the predicted position in every visit
+P1-315,ok,compact source at the predicted position in every visit
+P1-327,ok,compact source at the predicted position in every visit
+P1-329,ok,compact source at the predicted position in every visit
+P1-345,ok,compact source at the predicted position in every visit
+P1-348,ok,compact source at the predicted position in every visit
+P1-352,ok,compact source at the predicted position in every visit
+P1-354,ok,compact source at the predicted position in every visit
+P1-356,ok,compact source at the predicted position in every visit
+P1-358,ok,compact source at the predicted position in every visit
+P1-359,ok,"neighbour inside the stamp in at least one visit, outside the measurement core"
+P1-360,ok,compact source at the predicted position in every visit
+P1-364,ok,compact source at the predicted position in every visit
+P1-366,ok,compact source at the predicted position in every visit
+P1-367,ok,compact source at the predicted position in every visit
+P1-376,ok,compact source at the predicted position in every visit
+P1-378,ok,compact source at the predicted position in every visit
+P1-381,ok,compact source at the predicted position in every visit
+P1-391,ok,compact source at the predicted position in every visit
+P1-393,ok,compact source at the predicted position in every visit
+P1-398,ok,"neighbour inside the stamp in at least one visit, outside the measurement core"
+P1-402,ok,"neighbour inside the stamp in at least one visit, outside the measurement core"
+P1-404,ok,compact source at the predicted position in every visit
+P1-405,ok,compact source at the predicted position in every visit
+P1-415,ok,compact source at the predicted position in every visit
+P1-424,ok,compact source at the predicted position in every visit
+P1-427,ok,compact source at the predicted position in every visit
+P1-428,ok,compact source at the predicted position in every visit
+P1-429,ok,"neighbour inside the stamp in at least one visit, outside the measurement core"
+P1-430,ok,compact source at the predicted position in every visit
+P1-436,ok,compact source at the predicted position in every visit
+P1-437,ok,compact source at the predicted position in every visit
+P1-441,ok,compact source at the predicted position in every visit
+P1-444,ok,compact source at the predicted position in every visit
+P1-445,ok,compact source at the predicted position in every visit
+P1-446,ok,compact source at the predicted position in every visit
+P1-450,ok,compact source at the predicted position in every visit
+P1-452,ok,compact source at the predicted position in every visit
+P1-453,ok,compact source at the predicted position in every visit
+P1-454,ok,compact source at the predicted position in every visit
+P1-464,ok,compact source at the predicted position in every visit
+P1-466,ok,compact source at the predicted position in every visit
+P1-468,ok,compact source at the predicted position in every visit
+P1-476,ok,compact source at the predicted position in every visit
+P1-477,ok,compact source at the predicted position in every visit
+P1-478,ok,compact source at the predicted position in every visit
+P1-479,ok,compact source at the predicted position in every visit
+P1-484,ok,compact source at the predicted position in every visit
+P1-488,ok,compact source at the predicted position in every visit
+P1-490,ok,compact source at the predicted position in every visit
+P1-493,ok,compact source at the predicted position in every visit
+P1-499,ok,compact source at the predicted position in every visit
+P1-502,ok,compact source at the predicted position in every visit
+P1-506,ok,compact source at the predicted position in every visit
+P1-507,ok,compact source at the predicted position in every visit
+P1-511,ok,compact source at the predicted position in every visit
+P1-513,ok,compact source at the predicted position in every visit
+P1-515,ok,masked or noisy pixels near the source in one visit
+P1-518,ok,compact source at the predicted position in every visit
+P1-520,ok,compact source at the predicted position in every visit
+P1-527,ok,compact source at the predicted position in every visit
+P1-532,ok,compact source at the predicted position in every visit
+P1-534,ok,compact source at the predicted position in every visit
+P1-535,ok,compact source at the predicted position in every visit
+P1-536,ok,compact source at the predicted position in every visit
+P1-538,ok,compact source at the predicted position in every visit
+P1-540,ok,compact source at the predicted position in every visit
+P1-541,ok,masked or noisy pixels near the source in one visit
+P1-547,ok,compact source at the predicted position in every visit
+P1-550,ok,compact source at the predicted position in every visit
+P1-553,ok,compact source at the predicted position in every visit
+P1-555,ok,compact source at the predicted position in every visit
+P1-559,ok,compact source at the predicted position in every visit
+P1-560,ok,compact source at the predicted position in every visit
+P1-566,artefact,source about one pixel from the predicted position in 66345 (unreported visit); its flux there is lost light
+P1-567,ok,compact source at the predicted position in every visit
+P1-571,ok,compact source at the predicted position in every visit
+P1-575,ok,compact source at the predicted position in every visit
+P1-576,ok,"neighbour inside the stamp in at least one visit, outside the measurement core"
+P1-578,ok,compact source at the predicted position in every visit
+P1-579,ok,compact source at the predicted position in every visit
+P1-586,ok,compact source at the predicted position in every visit
+P1-591,ok,compact source at the predicted position in every visit
+P1-593,ok,"neighbour inside the stamp in at least one visit, outside the measurement core"
+P1-599,ok,compact source at the predicted position in every visit
+P1-601,ok,compact source at the predicted position in every visit
+P1-605,ok,compact source at the predicted position in every visit
+P1-606,ok,compact source at the predicted position in every visit
+P1-608,ok,compact source at the predicted position in every visit
+P1-618,ok,"neighbour inside the stamp in at least one visit, outside the measurement core"
+P1-622,ok,compact source at the predicted position in every visit
+P1-625,ok,compact source at the predicted position in every visit
+P1-629,ok,"neighbour inside the stamp in at least one visit, outside the measurement core"
+P1-633,ok,compact source at the predicted position in every visit
