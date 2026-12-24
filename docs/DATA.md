@@ -31,6 +31,10 @@ owner's decision (`OPEN_ISSUES.md`):
 | Review574 exposure list and scan results | `review574/results/` |
 | Figures | `figures/`, `img/`, plus PNGs inside `subaru/` |
 
+**Variability study (24 December 2026, about 175 MB).** [studies/2026-12-24-ees-variability](../studies/2026-12-24-ees-variability/README.md) holds
+exposure-level photometry of 532 tracks, the supplied positions and magnitudes, and a [measurement cache](../studies/2026-12-24-ees-variability/cache/README.md)
+that reruns the statistics without images. The cache is kept in git, in parts below 10 MB, at the project lead's request.
+
 ### 2.2 External cache: `Atlantis138/hscla-cache` (private)
 
 - Commit `01ca995` (2026-12-11 02:52 UTC). 17 named archives, `tar.zst` split into parts of at most 40 MiB, **1 870 files, 2.96 GiB uncompressed**, about 0.8 GB compressed.

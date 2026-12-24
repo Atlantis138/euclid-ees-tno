@@ -1,0 +1,66 @@
+{
+  "n": 532,
+  "positions": 7380,
+  "target_visits": 2851,
+  "visits_hist": {
+    "3": 13,
+    "4": 161,
+    "5": 224,
+    "6": 32,
+    "7": 25,
+    "8": 31,
+    "9": 27,
+    "10": 19
+  },
+  "adjacent": 2319,
+  "gap_3_to_4p5": 1470,
+  "median_arc_h": 15.25892,
+  "lags_right_closed": [
+    {
+      "lo_h": 0,
+      "hi_h": 2,
+      "objects": 151,
+      "pairs": 459
+    },
+    {
+      "lo_h": 2,
+      "hi_h": 3,
+      "objects": 134,
+      "pairs": 374
+    },
+    {
+      "lo_h": 3,
+      "hi_h": 5,
+      "objects": 532,
+      "pairs": 2211
+    },
+    {
+      "lo_h": 5,
+      "hi_h": 9,
+      "objects": 529,
+      "pairs": 2147
+    },
+    {
+      "lo_h": 9,
+      "hi_h": 13,
+      "objects": 521,
+      "pairs": 1296
+    },
+    {
+      "lo_h": 13,
+      "hi_h": 18,
+      "objects": 327,
+      "pairs": 458
+    }
+  ],
+  "plan": {
+    "A": {
+      "total": 7486,
+      "est_interior": 7124
+    },
+    "B": {
+      "total": 1843,
+      "est_interior": 1766
+    }
+  }
+}

@@ -1,0 +1,3 @@
+1.0 {'best': 0.2832, 'ci95': [0.07400000000000001, 0.5583], 'mean_recovery_of_constant': 0.9280118165351169, 'constant_le_observed': 0.0, 'n_constant': 320}
+1.54 {'best': 0.33, 'ci95': [0.0925, 0.7811], 'mean_recovery_of_constant': 0.7878145867351234, 'constant_le_observed': 0.028125, 'n_constant': 320}
+2.0 {'best': 0.38180000000000003, 'ci95': [0.0946, 1.1113], 'mean_recovery_of_constant': 0.6834205051027042, 'constant_le_observed': 0.065625, 'n_constant': 320}

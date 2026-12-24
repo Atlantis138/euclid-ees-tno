@@ -1,0 +1,9 @@
+primary_A {"n": 428, "T_obs": 3.5269, "T_null": 0.9569, "D": 2.5701, "D_ci95": [2.2238518371375258, 2.941527434022925], "null_sd": 0.037, "p_one_sided": 0.0001, "pairs": 1875, "frac_objects_above_null95": 0.493, "D_ci95_sky": [2.259160942192084, 2.8896715483093494, 31], "D_ci95_day": [2.3642743918279954, 2.758807801342061, 9]}
+B {"n": 101, "T_obs": 1.5543, "T_null": 1.0435, "D": 0.5108, "D_ci95": [0.17102394957923195, 0.923973913364546], "null_sd": 0.0813, "p_one_sided": 0.0001, "pairs": 449, "frac_objects_above_null95": 0.2574, "D_ci95_sky": [0.15171159590550315, 0.9320840571265332, 29], "D_ci95_day": [0.2251516930796267, 0.9168398894620038, 9]}
+A_no_cap {"n": 428, "T_obs": 4.9992, "T_null": 0.9589, "D": 4.0403, "D_ci95": [3.2193524211087263, 4.960187075342753], "null_sd": 0.0376, "p_one_sided": 0.0001, "pairs": 1875, "frac_objects_above_null95": 0.493}
+A_drop_top1pct {"n": 423, "T_obs": 3.3797, "T_null": 0.9618, "D": 2.4179, "D_ci95": [2.097774259778011, 2.757064890656684], "null_sd": 0.0355, "p_one_sided": 0.0005, "pairs": 1861, "frac_objects_above_null95": 0.487}
+A_multi_exposure {"n": 425, "T_obs": 3.7261, "T_null": 0.9583, "D": 2.7678, "D_ci95": [2.3998297111026323, 3.1585033677369], "null_sd": 0.0411, "p_one_sided": 0.0001, "pairs": 1865, "frac_objects_above_null95": 0.4988}
+individual_A {"family": 428, "tested": 428, "bh": 169, "by": 109, "frac_p05": 0.4673, "frac_p01": 0.3481, "n_p001": 98}
+individual_B {"family": 101, "tested": 101, "bh": 4, "by": 2, "frac_p05": 0.1584, "frac_p01": 0.0495, "n_p001": 3}
+selection_A {"T_uncond": 0.983, "T_ge3": 0.9819, "T_pattern": 0.99}
+selection_B {"T_uncond": 1.0356, "T_ge3": 1.0375, "T_pattern": 1.0178}

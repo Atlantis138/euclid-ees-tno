@@ -1,15 +1,20 @@
-# Input package: what is here and what is not
+# Input package
 
-| File | Status | Content |
-|---|---|---|
-| `data/inv.json`, `data/geom.json` | published | long VIS exposures of the survey (file, start, exposure time) and their approximate footprints, from the public archive |
-| `data/targets.csv` | published without submission identifiers | the 532 objects by P1 name, batch, role and Phase 1 status |
-| `data/positions.csv` | **not published** | supplied astrometry, 7,380 rows |
-| `data/plan.csv` | **not published** | approximate pixel positions derived from it |
-| `data/compare_only.csv` | **not published** | supplied magnitudes, opened after the freeze and used only by `s18_compare.py` |
+The research package this study started from: task text, data and checks. `python3 tools/audit.py` verifies it.
 
-The unpublished files are not this project's own measurements. Their SHA-256 and sizes are in `../results/MANIFEST.json`, so a copy can be checked.
+| File | Content |
+|---|---|
+| `data/targets.csv` | 532 objects by P1 name, with batch, role, Phase 1 status and submission identifier (`trkSub`). **The only place where the two names are linked** |
+| `data/positions.csv` | 7,380 positions with errors |
+| `data/compare_only.csv` | supplied magnitudes, opened after the freeze |
+| `data/plan.csv`, `inv.json`, `geom.json` | planned object–exposure pairs, exposure list and footprints |
+| `checks/`, `tools/` | time sampling, P1-417 geometry, pilot stamps, and the supplied scripts |
+| `CLAUDE_TASK.md`, `DATA.md` | task and data dictionary (Chinese). Columns are explained in `DATA.md` |
 
-`s02_coverage.py` and every later step that fits a motion need `positions.csv`, with the columns
-`id, target, batch, visit, dithers, quad1, x0, y0, utc, ra_deg, dec_deg, rmsRA_as, rmsDec_as, rmsCorr, exp_s`.
-Phase 1 stack positions of the same tracks are public in `archive/euclid-ees/data/phase1_tracks.json`. They could stand in for it, but this was not tested and would not reproduce the numbers exactly.
+**Edited files.** Sentences that paraphrase private letters were removed from `CLAUDE_TASK.md` (marked 〔此处删去…〕) and one from `DATA.md`.
+`SHA256SUMS` lists the files as stored here. The originals had SHA-256 `5c2809e8…` and `2a86e939…`. All data files are unchanged.
+
+**Use of the positions.** The positions and magnitudes in `positions.csv` and `compare_only.csv` were measured by collaborators, not by this project. Credit them accordingly.
+**Do not submit them to the MPC.** Ask Wenhan Peng about their reporting status first.
+
+The rules on private handling in `CLAUDE_TASK.md` and `START_HERE.txt` applied while the study was running. The project lead approved publication afterwards.

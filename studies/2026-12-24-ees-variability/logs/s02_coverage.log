@@ -1,0 +1,7 @@
+rows 9329 status Counter({'inside': 8835, 'outside_all_quadrants': 235, 'edge': 148, 'just_outside': 111})
+in plan 9329 of 9329 missing from this list 0
+inside but not in plan 0
+reported exposures 7719 by status Counter({'inside': 7600, 'edge': 118, 'just_outside': 1})
+inside: reported 7600 unreported exposure in reported visit 1018 in unreported visit 217
+object-visits inside 2969 unreported visits 118
+tracks chi2/dof 0.5484713426219125

@@ -2,20 +2,32 @@
  "source": "Euclid DR1 VIS_QUAD DET, https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/<visit>/<file>",
  "access": "HTTP byte ranges: 144 quadrant headers per exposure and 9,094 strips of 2048 x 401 px (SCI, RMS, FLG). Whole files were not downloaded, so the archive's S3 ETag is listed instead of a SHA-256.",
  "bytes_per_file": 7315678080,
- "supplied_inputs_not_published": {
-  "positions.csv": {
-   "sha256": "14fd4fc3f6ed08d1c86b46c9b2fa00da0e58cbe91744442ded8dfb80ecef9ce6",
-   "bytes": 1101503
-  },
-  "plan.csv": {
-   "sha256": "91bcd180f15545b97ba7e9aa2a99fa873bd5c687a3399cd0de2abbcfe67215b8",
-   "bytes": 1790100
-  },
-  "compare_only.csv": {
+ "supplied_inputs": {
+  "data/compare_only.csv": {
    "sha256": "33edfef427fc8a77da38b40dfa02410989f5ff2f940a5f2050e604ce05e8bfa6",
    "bytes": 265788
   },
-  "targets.csv": {
+  "data/geom.json": {
+   "sha256": "bb692bb9528e1b9421667552af8168534e72bacacfc96a8cecbe4591873987fe",
+   "bytes": 319766
+  },
+  "data/inv.json": {
+   "sha256": "26d5ed2daee79edcda966a524510db1fa401db38b0f7c689dd0ff012a9aeaad6",
+   "bytes": 75141
+  },
+  "data/plan.csv": {
+   "sha256": "91bcd180f15545b97ba7e9aa2a99fa873bd5c687a3399cd0de2abbcfe67215b8",
+   "bytes": 1790100
+  },
+  "data/positions.csv": {
+   "sha256": "14fd4fc3f6ed08d1c86b46c9b2fa00da0e58cbe91744442ded8dfb80ecef9ce6",
+   "bytes": 1101503
+  },
+  "data/source_fingerprints.csv": {
+   "sha256": "f720ad4a62ddafe52194cc0c4092c4a6eb656a064bbaac485183f416a8db974f",
+   "bytes": 383
+  },
+  "data/targets.csv": {
    "sha256": "ede460b523735a2d0b6ce2a9b9abaac222875119be52de469b95b44ec2aeb315",
    "bytes": 71379
   }

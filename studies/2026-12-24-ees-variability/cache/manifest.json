@@ -1,0 +1,73 @@
+{
+ "case": {
+  "sha256": "73f519d286efa6ceb2f64695d0a1d27e0fbbc8ebf0b915820c305230c7c84e44",
+  "bytes": 8202120,
+  "parts": [
+   "case.tar.xz.00"
+  ]
+ },
+ "grid": {
+  "sha256": "747d99b43816ae2d73337dacee847a514f0a3fe2f5a61075b88f5a534220f877",
+  "bytes": 4616800,
+  "parts": [
+   "grid.tar.xz.00"
+  ]
+ },
+ "headers": {
+  "sha256": "3291b222a5eed066a087ee1d06a0588a19541c639dbd384c4797e267e0cc2390",
+  "bytes": 13920904,
+  "parts": [
+   "headers.tar.xz.00",
+   "headers.tar.xz.01"
+  ]
+ },
+ "hold": {
+  "sha256": "d49929e9dfdb2a2d43d466e1f459c52e3f208f609d2ff01738740ba32642a08c",
+  "bytes": 28624552,
+  "parts": [
+   "hold.tar.xz.00",
+   "hold.tar.xz.01",
+   "hold.tar.xz.02",
+   "hold.tar.xz.03"
+  ]
+ },
+ "matched": {
+  "sha256": "96012bd288c60ff7c0e0c2db951a077523f7874219a774e89828cb99d1894211",
+  "bytes": 17860520,
+  "parts": [
+   "matched.tar.xz.00",
+   "matched.tar.xz.01"
+  ]
+ },
+ "psf": {
+  "sha256": "e9e452a31433199959fad62a3f4e9d8f9da2a0593f085810610d1bc81bdb3b97",
+  "bytes": 18347588,
+  "parts": [
+   "psf.tar.xz.00",
+   "psf.tar.xz.01"
+  ]
+ },
+ "recentre": {
+  "sha256": "e7328e86f89d0104e40bcd59ee6342f27e0675193c039cdca722c528725a935f",
+  "bytes": 6107644,
+  "parts": [
+   "recentre.tar.xz.00"
+  ]
+ },
+ "targets": {
+  "sha256": "f561b814b3ddb6548dea90b8abd4b0784e3c181ef284cdd3b40a8f0a38dc60fe",
+  "bytes": 4304816,
+  "parts": [
+   "targets.tar.xz.00"
+  ]
+ },
+ "strips_P1-417": {
+  "sha256": "37da643b5a8bd80a35ee27c2309d911eedb6277a9b8b1803a33ba935cd944f32",
+  "bytes": 24580232,
+  "parts": [
+   "strips_P1-417.tar.xz.00",
+   "strips_P1-417.tar.xz.01",
+   "strips_P1-417.tar.xz.02"
+  ]
+ }
+}

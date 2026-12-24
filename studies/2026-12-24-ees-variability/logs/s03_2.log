@@ -1,0 +1,13 @@
+133 targets 2246 strips
+200 / 2246 29 s 1.87 GB in, 0.31 GB kept {'saved': 200}
+400 / 2246 50 s 3.56 GB in, 0.59 GB kept {'saved': 380, 'cached': 20}
+600 / 2246 72 s 5.39 GB in, 0.89 GB kept {'saved': 576, 'cached': 24}
+800 / 2246 101 s 7.25 GB in, 1.20 GB kept {'saved': 776, 'cached': 24}
+1000 / 2246 124 s 9.14 GB in, 1.51 GB kept {'saved': 976, 'cached': 24}
+1200 / 2246 148 s 10.85 GB in, 1.79 GB kept {'saved': 1159, 'cached': 41}
+1400 / 2246 168 s 12.71 GB in, 2.10 GB kept {'saved': 1359, 'cached': 41}
+1600 / 2246 191 s 14.59 GB in, 2.41 GB kept {'saved': 1559, 'cached': 41}
+1800 / 2246 214 s 16.46 GB in, 2.72 GB kept {'saved': 1759, 'cached': 41}
+2000 / 2246 236 s 18.35 GB in, 3.03 GB kept {'saved': 1959, 'cached': 41}
+2200 / 2246 263 s 20.24 GB in, 3.34 GB kept {'saved': 2159, 'cached': 41}
+2246 / 2246 263 s 20.67 GB in, 3.42 GB kept {'saved': 2205, 'cached': 41}

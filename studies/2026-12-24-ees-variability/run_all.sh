@@ -1,8 +1,6 @@
 #!/bin/bash
 # Full reproduction from an empty work directory. Every step skips finished pieces, so the script can be restarted at any time.
-# usage: EES_WORK=/path/with/30GB ./run_all.sh        
-# needs input_package/data/positions.csv, plan.csv and compare_only.csv, which are not published (see input_package/README.md)
-# (needs https access to nasa-irsa-euclid-dr1.s3.amazonaws.com for steps 01 and 03)
+# usage: EES_WORK=/path/with/30GB ./run_all.sh        (needs https access to nasa-irsa-euclid-dr1.s3.amazonaws.com for steps 01 and 03)
 set -e
 cd "$(dirname "$0")/code"; W=${EES_WORK:?set EES_WORK}; R=../results; ALL=PILOT,PRIMARY,EXTENSION,CASE
 mkdir -p $W ../logs
