@@ -1,0 +1,50 @@
+{
+ "targets": 532,
+ "exposures": 9329,
+ "status": {
+  "accepted": 8056,
+  "excluded_edge": 148,
+  "not_observed_outside": 235,
+  "excluded_masked_core": 770,
+  "outside_strip": 111,
+  "excluded_clipped_core": 2,
+  "excluded_static_source": 6,
+  "excluded_shape_chi2": 1
+ },
+ "results": {
+  "PRIMARY": {
+   "not detected": 259,
+   "needs review": 77,
+   "robust variation": 89,
+   "contaminated": 3
+  },
+  "EXTENSION": {
+   "not detected": 97,
+   "robust variation": 3,
+   "needs review": 1
+  },
+  "PILOT": {
+   "pilot": 2
+  },
+  "CASE": {
+   "case study": 1
+  }
+ },
+ "visits": 2942,
+ "accepted": 8056,
+ "accepted_unreported_exposure": 822,
+ "accepted_unreported_visit": 178,
+ "position_check": {
+  "robust variation": {
+   "holds": 92
+  },
+  "needs review": {
+   "holds": 63,
+   "weakened": 15
+  },
+  "contaminated": {
+   "holds": 2,
+   "fails": 1
+  }
+ }
+}

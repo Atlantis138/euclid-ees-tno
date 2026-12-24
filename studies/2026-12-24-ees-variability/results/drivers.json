@@ -1,0 +1,47 @@
+{
+ "start_day": {
+  "leave_one_level_out_min": 2.4896117918280316,
+  "leave_one_level_out_max": 2.6158354103744674,
+  "levels": 9
+ },
+ "ra_block": {
+  "leave_one_level_out_min": 2.4129372874735187,
+  "leave_one_level_out_max": 2.6441472445706546,
+  "levels": 4
+ },
+ "mean_static": {
+  "leave_one_level_out_min": 1.7517222902512182,
+  "leave_one_level_out_max": 2.5956859176934204,
+  "levels": 2
+ },
+ "masked": {
+  "leave_one_level_out_min": 1.9581346505682269,
+  "leave_one_level_out_max": 2.7399269346662396,
+  "levels": 2
+ },
+ "edge": {
+  "leave_one_level_out_min": 2.551910680970628,
+  "leave_one_level_out_max": 2.59577663668027,
+  "levels": 2
+ },
+ "visits": {
+  "leave_one_level_out_min": 2.4485977092691504,
+  "leave_one_level_out_max": 2.6996835950282514,
+  "levels": 3
+ },
+ "tier": {},
+ "rate": {
+  "leave_one_level_out_min": 2.398638718227636,
+  "leave_one_level_out_max": 2.7930724505642335,
+  "levels": 2
+ },
+ "concentration": {
+  "top_1_objects_share": 0.014253175580102938,
+  "top_5_objects_share": 0.07020926436809391,
+  "top_10_objects_share": 0.13829694576616805,
+  "top_20_objects_share": 0.25626022739259746,
+  "top_50_objects_share": 0.5086973166621389
+ },
+ "median_excess": 1.126274575570997,
+ "frac_positive": 0.75
+}

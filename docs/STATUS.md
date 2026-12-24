@@ -11,6 +11,7 @@ Assessment as of 12 December 2026. See the [survey results](RESULTS.md), [P1-574
 | Individual candidates | **None confirmed.** Grades: A 0 / B 195 / C 370. DECam recovered 2 of 6 controls, leaving candidate matches doubtful | `RESULTS.md §4` |
 | Surface density | **[STAT]** N(<25) = 7.0 ± 0.7 and N(<26) = 27.5 ± 1.4 deg⁻². The slope matches the literature. Not corrected for spike losses | `RESULTS.md §3` |
 | Distances | **[CALC]** 86 candidates with ≥ 3σ curvature, 24–59 AU (±25 %). Selection biases them low | `RESULTS.md §3` |
+| Short-term variability | **[STAT]** Added 24 December 2026. In a re-measurement of 532 tracks, 428 batch A objects vary as a group between visits 3–5 h apart, by about 11 % rms. 173 objects reject constant flux and 92 pass every check. P1-417 faded by an uncertain amount. Same exposures as the discovery, no rotation periods | [Variability study](../studies/2026-12-24-ees-variability/REPORT.md) |
 | P1-574 survey grade | C reflects the limited sensitivity of the survey tests at this brightness. The targeted observations are assessed separately below. | [Epoch record](P1-574.md) |
 | Phase 0 candidates (#1–#22) | Superseded: Phase 1 found all 23 tracks again independently (≤ 0.12″) under P1 names, and 2 of the 18 candidates were then rejected by rule 2 (bright star). Phase 0 statuses stay in `EXT_REPORT.md` | `RESULTS.md §1–2` |
 

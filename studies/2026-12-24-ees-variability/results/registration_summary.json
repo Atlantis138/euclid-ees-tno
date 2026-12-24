@@ -1,0 +1,13 @@
+{
+ "targets": 532,
+ "exposures": 9077,
+ "shift_rms_mas": [
+  2.1966988331490107,
+  2.2139672192355127
+ ],
+ "shift_p99_mas": 7.5438094413083965,
+ "median_pairs": 1120.5,
+ "pair_chi2_scale": 0.5807359269766885,
+ "median_formal_mas": 9.424736807394435,
+ "no_solution": []
+}

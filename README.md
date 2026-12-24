@@ -22,6 +22,8 @@ The identifiers include rejected tracks, so the numeric suffix is not a rank.
 NISP photometry supports high purity in two magnitude intervals (VIS 24.5–25 and 25.5–26).
 It cannot establish motion for an individual source. DECam recovered only two of six
 eligible known objects, leaving candidate associations uncertain.
+A [variability study](studies/2026-12-24-ees-variability/REPORT.md) of 532 tracks finds brightness changes within hours,
+about 11% rms for the main sample. It uses the same exposures and gives no rotation periods.
 See [selection and sensitivity](docs/METHODS.md), [full results](docs/RESULTS.md)
 and the [machine-readable catalogue](site/data/candidates.json).
 
